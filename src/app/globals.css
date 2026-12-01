@@ -1,0 +1,52 @@
+@import "tailwindcss";
+
+@theme {
+  --color-obsidian: #070a0f;
+  --color-bathymetry: #0b121b;
+  --color-levant: #111b27;
+  --color-levant-soft: #172434;
+  --color-parchment: #eae2d0;
+  --color-parchment-muted: #c2b8a3;
+  --color-bronze: #c89b54;
+  --color-gold: #e5b45b;
+  --color-crimson: #b91c1c;
+  --color-slate-archival: #94a3b8;
+  --color-tier-verified: #10b981;
+  --color-tier-supported: #38bdf8;
+  --color-tier-debated: #f59e0b;
+  --color-tier-hypothesis: #a78bfa;
+  --color-tier-unknown: #94a3b8;
+
+  --font-serif: var(--font-cormorant), Georgia, "Times New Roman", serif;
+  --font-sans: var(--font-jakarta), system-ui, -apple-system, sans-serif;
+  --font-mono: var(--font-jetbrains), ui-monospace, SFMono-Regular, monospace;
+}
+
+@layer base {
+  html {
+    background-color: var(--color-obsidian);
+    color: var(--color-parchment);
+    scroll-behavior: smooth;
+  }
+
+  body {
+    background-color: var(--color-obsidian);
+    color: var(--color-parchment);
+    font-family: var(--font-sans);
+    -webkit-font-smoothing: antialiased;
+    text-rendering: optimizeLegibility;
+  }
+
+  ::selection {
+    background-color: rgba(200, 155, 84, 0.28);
+    color: #ffffff;
+  }
+}
+
+.museum-grid-bg {
+  background-image:
+    radial-gradient(circle at 50% 0%, rgba(200, 155, 84, 0.08), transparent 62%),
+    linear-gradient(to right, rgba(200, 155, 84, 0.04) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(200, 155, 84, 0.04) 1px, transparent 1px);
+  background-size: 100% 100%, 64px 64px, 64px 64px;
+}
