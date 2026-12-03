@@ -111,9 +111,13 @@ export function UnrealMuseumExhibitViewer({
         {/* TOP ARCHITECTURAL MUSEUM SYNCHRONIZATION BAR */}
         <div className="flex flex-wrap items-center justify-between gap-4 border-b border-bronze/25 bg-bathymetry px-6 py-4">
           <div className="flex items-center gap-3.5">
-            <div className="flex h-9 w-9 items-center justify-center border border-bronze/45 bg-obsidian font-serif text-base font-semibold tracking-widest text-bronze">
-              TA
-            </div>
+            <img
+              src="/brand/testament-archive-crest.webp"
+              alt="The Testament Archive Crest"
+              width={42}
+              height={42}
+              className="h-10.5 w-10.5 shrink-0 object-contain"
+            />
             <div>
               <div className="font-mono text-[10px] tracking-[0.2em] text-bronze uppercase">
                 Unreal Engine 5.8 Virtual Museum · {exhibition.id}

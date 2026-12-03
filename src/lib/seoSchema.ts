@@ -12,6 +12,8 @@ import type {
 export const SITE_URL = "https://testamentarchive.org";
 export const PDM_URL = "https://powerdigitalmedia.org";
 export const DEFAULT_OG_IMAGE = `${SITE_URL}/media/og-testament-archive.jpg`;
+export const OFFICIAL_LOGO_IMAGE = `${SITE_URL}/brand/testament-archive-logo-1000x1000.png`;
+export const PDM_LOGO_IMAGE = `${PDM_URL}/logo-512x512.png`;
 
 export interface CuratorialFaqItem {
   question: string;
@@ -176,7 +178,7 @@ export function buildRootInstitutionGraph(): Record<string, unknown> {
         "@id": `${PDM_URL}/#organization`,
         name: "Power Digital Media LLC",
         url: PDM_URL,
-        logo: DEFAULT_OG_IMAGE,
+        logo: PDM_LOGO_IMAGE,
         telephone: "+1-601-446-2393",
         address: {
           "@type": "PostalAddress",
@@ -210,7 +212,16 @@ export function buildRootInstitutionGraph(): Record<string, unknown> {
           "The Testament Archive Research Institution",
         ],
         url: SITE_URL,
-        logo: DEFAULT_OG_IMAGE,
+        logo: {
+          "@type": "ImageObject",
+          "@id": `${SITE_URL}/#logo`,
+          url: OFFICIAL_LOGO_IMAGE,
+          contentUrl: OFFICIAL_LOGO_IMAGE,
+          width: 1000,
+          height: 1000,
+          caption: "The Testament Archive Official Institutional Seal",
+        },
+        image: OFFICIAL_LOGO_IMAGE,
         description:
           "Independent biblical, historical, and archaeological research institution uniting a five-tier epistemic knowledge base, primary epigraphy and papyrology catalog, Pleiades/Itiner-e GIS atlas, documentary series, and Unreal Engine 5.8 virtual museum.",
         email: "damein@testamentarchive.org",

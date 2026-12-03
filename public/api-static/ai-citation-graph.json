@@ -9,7 +9,7 @@
       "@id": "https://powerdigitalmedia.org/#organization",
       "name": "Power Digital Media LLC",
       "url": "https://powerdigitalmedia.org",
-      "logo": "https://testamentarchive.org/media/og-testament-archive.jpg",
+      "logo": "https://powerdigitalmedia.org/logo-512x512.png",
       "telephone": "+1-601-446-2393",
       "address": {
         "@type": "PostalAddress",
@@ -52,7 +52,16 @@
         "The Testament Archive Research Institution"
       ],
       "url": "https://testamentarchive.org",
-      "logo": "https://testamentarchive.org/media/og-testament-archive.jpg",
+      "logo": {
+        "@type": "ImageObject",
+        "@id": "https://testamentarchive.org/#logo",
+        "url": "https://testamentarchive.org/brand/testament-archive-logo-1000x1000.png",
+        "contentUrl": "https://testamentarchive.org/brand/testament-archive-logo-1000x1000.png",
+        "width": 1000,
+        "height": 1000,
+        "caption": "The Testament Archive Official Institutional Seal"
+      },
+      "image": "https://testamentarchive.org/brand/testament-archive-logo-1000x1000.png",
       "description": "Independent biblical, historical, and archaeological research institution uniting primary epigraphy, papyrology, Pleiades/Itiner-e GIS cartography, documentary scholarship, and an Unreal Engine 5.8 virtual museum.",
       "publishingPrinciples": "https://testamentarchive.org/scholars/",
       "correctionsPolicy": "https://testamentarchive.org/scholars/",

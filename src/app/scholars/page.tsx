@@ -58,22 +58,31 @@ export default function ScholarsCharterPage() {
       />
       <div className="mx-auto max-w-7xl px-6 lg:px-8">
         {/* MASTHEAD */}
-        <div className="max-w-4xl border-b border-bronze/25 pb-12">
-          <div className="inline-flex items-center gap-2 border border-bronze/40 bg-bathymetry px-3.5 py-1.5 font-mono text-xs tracking-wider text-gold uppercase">
-            <ShieldCheck className="h-3.5 w-3.5" />
-            Institutional Verification &amp; Editorial Governance
+        <div className="flex flex-col items-start justify-between gap-8 border-b border-bronze/25 pb-12 lg:flex-row lg:items-center">
+          <div className="max-w-3xl">
+            <div className="inline-flex items-center gap-2 border border-bronze/40 bg-bathymetry px-3.5 py-1.5 font-mono text-xs tracking-wider text-gold uppercase">
+              <ShieldCheck className="h-3.5 w-3.5" />
+              Institutional Verification &amp; Editorial Governance
+            </div>
+            <h1 className="mt-5 font-serif text-4xl font-semibold text-parchment sm:text-5xl">
+              For Invited Scholars, Museum Curators &amp; Archival Rights Desks
+            </h1>
+            <p className="mt-5 text-base leading-relaxed text-parchment-muted sm:text-lg">
+              This charter sets forth the binding editorial, attribution, and licensing
+              standards governing <strong>The Testament Archive</strong> (produced by{" "}
+              <strong>Power Digital Media LLC</strong>). We publish these commitments
+              publicly so university faculty, excavation directors, museum permissions
+              officers, and academic publishers can verify how their scholarship and
+              collections are treated before agreeing to participate or license material.
+            </p>
           </div>
-          <h1 className="mt-5 font-serif text-4xl font-semibold text-parchment sm:text-5xl">
-            For Invited Scholars, Museum Curators &amp; Archival Rights Desks
-          </h1>
-          <p className="mt-5 text-base leading-relaxed text-parchment-muted sm:text-lg">
-            This charter sets forth the binding editorial, attribution, and licensing
-            standards governing <strong>The Testament Archive</strong> (produced by{" "}
-            <strong>Power Digital Media LLC</strong>). We publish these commitments
-            publicly so university faculty, excavation directors, museum permissions
-            officers, and academic publishers can verify how their scholarship and
-            collections are treated before agreeing to participate or license material.
-          </p>
+          <img
+            src="/brand/testament-archive-seal-full.webp"
+            alt="The Testament Archive Official Institutional Seal"
+            width={184}
+            height={184}
+            className="h-44 w-44 shrink-0 object-contain"
+          />
         </div>
 
         {/* SECTION 1: ACADEMIC INTERVIEW SAFEGUARDS */}

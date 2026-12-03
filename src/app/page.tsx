@@ -388,11 +388,26 @@ export default function HomePage() {
 
             <div className="lg:col-span-5">
               <div className="sticky top-28 border border-bronze/40 bg-bathymetry p-7">
-                <div className="flex items-center gap-2 font-mono text-xs tracking-wider text-gold uppercase">
-                  <ShieldCheck className="h-4 w-4" />
-                  Academic &amp; Institutional Verification
+                <div className="mb-5 flex items-center gap-4 border-b border-bronze/20 pb-5">
+                  <img
+                    src="/brand/testament-archive-seal-full.webp"
+                    alt="The Testament Archive Official Institutional Seal"
+                    width={92}
+                    height={92}
+                    loading="lazy"
+                    className="h-22 w-22 shrink-0 object-contain"
+                  />
+                  <div>
+                    <div className="flex items-center gap-1.5 font-mono text-xs tracking-wider text-gold uppercase">
+                      <ShieldCheck className="h-4 w-4" />
+                      Institutional Seal &amp; Charter
+                    </div>
+                    <div className="mt-1 font-serif text-xl font-semibold text-parchment">
+                      Academic &amp; Archival Verification
+                    </div>
+                  </div>
                 </div>
-                <h3 className="mt-3 font-serif text-2xl font-semibold text-parchment">
+                <h3 className="font-serif text-2xl font-semibold text-parchment">
                   Invited Scholars, Museum Curators &amp; Rights Officers
                 </h3>
                 <p className="mt-3 text-sm leading-relaxed text-parchment-muted">

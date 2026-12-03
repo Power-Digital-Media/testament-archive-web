@@ -35,11 +35,15 @@ export function SiteHeader() {
     <header className="sticky top-0 z-50 border-b border-bronze/20 bg-obsidian/92 backdrop-blur-md">
       <div className="mx-auto flex h-[74px] max-w-7xl items-center justify-between gap-3 px-6 lg:px-8">
         <Link href="/" className="group flex shrink-0 items-center gap-3">
-          <div className="flex h-9 w-9 shrink-0 items-center justify-center border border-bronze/45 bg-bathymetry font-serif text-base font-semibold tracking-widest text-bronze transition-colors group-hover:border-gold group-hover:text-gold">
-            TA
-          </div>
+          <img
+            src="/brand/testament-archive-crest.webp"
+            alt="The Testament Archive Institutional Crest"
+            width={44}
+            height={44}
+            className="h-11 w-11 shrink-0 object-contain transition-transform duration-200 group-hover:scale-105"
+          />
           <div className="whitespace-nowrap">
-            <div className="font-serif text-base leading-tight font-semibold tracking-wide text-parchment sm:text-lg">
+            <div className="font-serif text-base leading-tight font-semibold tracking-wide text-parchment transition-colors group-hover:text-gold sm:text-lg">
               THE TESTAMENT ARCHIVE
             </div>
             <div className="font-mono text-[9px] leading-tight tracking-[0.16em] text-parchment-muted uppercase">

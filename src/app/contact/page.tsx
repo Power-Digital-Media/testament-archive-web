@@ -48,17 +48,26 @@ export default function ContactPage() {
         dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
       />
       <div className="mx-auto max-w-7xl px-6 lg:px-8">
-        <div className="max-w-3xl border-b border-bronze/25 pb-10">
-          <span className="font-mono text-xs tracking-[0.2em] text-bronze uppercase">
-            Production Masthead &amp; Correspondence
-          </span>
-          <h1 className="mt-3 font-serif text-4xl font-semibold text-parchment sm:text-5xl">
-            Contact The Testament Archive
-          </h1>
-          <p className="mt-4 text-base leading-relaxed text-parchment-muted">
-            Direct correspondence channels for invited academic specialists, archaeological
-            missions, museum archival permissions desks, and press inquiries.
-          </p>
+        <div className="flex flex-col items-start justify-between gap-8 border-b border-bronze/25 pb-10 lg:flex-row lg:items-center">
+          <div className="max-w-3xl">
+            <span className="font-mono text-xs tracking-[0.2em] text-bronze uppercase">
+              Production Masthead &amp; Correspondence
+            </span>
+            <h1 className="mt-3 font-serif text-4xl font-semibold text-parchment sm:text-5xl">
+              Contact The Testament Archive
+            </h1>
+            <p className="mt-4 text-base leading-relaxed text-parchment-muted">
+              Direct correspondence channels for invited academic specialists, archaeological
+              missions, museum archival permissions desks, and press inquiries.
+            </p>
+          </div>
+          <img
+            src="/brand/testament-archive-seal-full.webp"
+            alt="The Testament Archive Official Institutional Seal"
+            width={168}
+            height={168}
+            className="h-40 w-40 shrink-0 object-contain"
+          />
         </div>
 
         <div className="mt-12 grid gap-6 md:grid-cols-3">

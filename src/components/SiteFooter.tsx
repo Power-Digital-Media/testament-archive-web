@@ -6,9 +6,16 @@ export function SiteFooter() {
       <div className="mx-auto max-w-7xl px-6 py-14 lg:px-8">
         <div className="grid gap-10 sm:grid-cols-2 lg:grid-cols-12">
           <div className="sm:col-span-2 lg:col-span-4">
-            <div className="font-serif text-xl font-semibold tracking-wide text-parchment">
-              THE TESTAMENT ARCHIVE
-            </div>
+            <Link href="/" className="inline-block">
+              <img
+                src="/brand/testament-archive-seal-full.webp"
+                alt="The Testament Archive Official Institutional Seal"
+                width={152}
+                height={152}
+                loading="lazy"
+                className="h-36 w-36 object-contain"
+              />
+            </Link>
             <p className="mt-3 max-w-md text-sm leading-relaxed text-parchment-muted">
               An evidence-first historical and archaeological research institution
               investigating the texts, inscriptions, excavations, and civic worlds of

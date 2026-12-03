@@ -1,6 +1,6 @@
 {
   "bundleSchema": "testament_archive.public_web_bundle.v3.0.1",
-  "generatedUtc": "2026-12-03T06:36:28Z",
+  "generatedUtc": "2026-12-03T15:28:41Z",
   "asOfDate": "2026-12-03",
   "designTokens": {
     "institution": "The Testament Archive",
@@ -31,6 +31,14 @@
       "cornerRadiusPx": 0,
       "vitrineHairlinePx": 1,
       "calloutLeftAccentPx": 2
+    },
+    "brandAssets": {
+      "crestWebpUrl": "/brand/testament-archive-crest.webp",
+      "fullSealWebpUrl": "/brand/testament-archive-seal-full.webp",
+      "schemaLogoUrl": "https://testamentarchive.org/brand/testament-archive-logo-1000x1000.png",
+      "openGraphCardUrl": "https://testamentarchive.org/media/og-testament-archive.jpg",
+      "unrealSealTexturePath": "/Game/Museum/Brand/T_TestamentArchive_Seal_2K",
+      "unrealCrestTexturePath": "/Game/Museum/Brand/T_TestamentArchive_Crest_1K"
     }
   },
   "counts": {

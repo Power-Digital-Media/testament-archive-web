@@ -1,7 +1,7 @@
 {
   "manifestSchema": "testament_archive.unreal_museum_manifest.v1",
   "kbSchemaVersion": "3.0.1",
-  "generatedUtc": "2026-12-03T06:36:28Z",
+  "generatedUtc": "2026-12-03T15:28:41Z",
   "hardwareProfileDefault": "Profile_Museum_Interactive_8GB",
   "designTokens": {
     "institution": "The Testament Archive",
@@ -32,6 +32,14 @@
       "cornerRadiusPx": 0,
       "vitrineHairlinePx": 1,
       "calloutLeftAccentPx": 2
+    },
+    "brandAssets": {
+      "crestWebpUrl": "/brand/testament-archive-crest.webp",
+      "fullSealWebpUrl": "/brand/testament-archive-seal-full.webp",
+      "schemaLogoUrl": "https://testamentarchive.org/brand/testament-archive-logo-1000x1000.png",
+      "openGraphCardUrl": "https://testamentarchive.org/media/og-testament-archive.jpg",
+      "unrealSealTexturePath": "/Game/Museum/Brand/T_TestamentArchive_Seal_2K",
+      "unrealCrestTexturePath": "/Game/Museum/Brand/T_TestamentArchive_Crest_1K"
     }
   },
   "exhibitions": [
@@ -629,5 +637,5 @@
       ]
     }
   ],
-  "manifestSha256": "e4cf50de826fd871757a6c9f6ee4e720ba556eb85a7ea1dbadf1dd9506603c71"
+  "manifestSha256": "7d703260016e9a66f9b275de2b0b87c9c7f41aab74163404bd775b6dce45279c"
 }
