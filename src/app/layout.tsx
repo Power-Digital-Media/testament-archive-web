@@ -160,7 +160,7 @@ export default function RootLayout({
     >
       <head>
         <script
-          defer
+          async
           src="https://www.googletagmanager.com/gtm.js?id=GTM-W2L33WKV"
         />
         <script
