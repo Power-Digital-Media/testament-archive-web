@@ -19,52 +19,52 @@
   force = true
 
 [[redirects]]
-  from = "/research/v2-audit-correction-strict-chronological-cultural-accession-labeling-across-all*"
+  from = "/research/v2-audit-correction-strict-chronological-cultural-accession-labeling-across-all/*"
   to = "/research/chronological-cultural-accession-labeling-comparative-artifacts/"
   status = 301
 
 [[redirects]]
-  from = "/research/v2-correction-exact-evidentiary-boundary-of-acts-23-16-paul-s-sister-s-son-witho*"
+  from = "/research/v2-correction-exact-evidentiary-boundary-of-acts-23-16-paul-s-sister-s-son-witho/*"
   to = "/research/acts-23-16-pauls-sister-and-nephew-jerusalem-evidentiary-boundary/"
   status = 301
 
 [[redirects]]
-  from = "/research/v2-refinement-exact-scope-of-galatians-1-21-paul-s-geographical-reference-to-syr*"
+  from = "/research/v2-refinement-exact-scope-of-galatians-1-21-paul-s-geographical-reference-to-syr/*"
   to = "/research/galatians-1-21-regions-of-syria-and-cilicia-geographical-scope/"
   status = 301
 
 [[redirects]]
-  from = "/research/v2-addition-biblical-portrayal-of-jesus-messianic-son-of-man-claims-resurrection*"
+  from = "/research/v2-addition-biblical-portrayal-of-jesus-messianic-son-of-man-claims-resurrection/*"
   to = "/research/jesus-messianic-son-of-man-claims-and-early-jerusalem-church/"
   status = 301
 
 [[redirects]]
-  from = "/research/v2-refinement-two-stage-aretas-iv-chronology-distinguishing-paul-s-damascus-esca*"
+  from = "/research/v2-refinement-two-stage-aretas-iv-chronology-distinguishing-paul-s-damascus-esca/*"
   to = "/research/king-aretas-iv-damascus-escape-chronology-2-corinthians-11-32/"
   status = 301
 
 [[redirects]]
-  from = "/research/v2-refinement-roman-provincial-administration-of-cilicia-pedias-vs-cilicia-trach*"
+  from = "/research/v2-refinement-roman-provincial-administration-of-cilicia-pedias-vs-cilicia-trach/*"
   to = "/research/roman-provincial-administration-cilicia-pedias-vs-cilicia-tracheia/"
   status = 301
 
 [[redirects]]
-  from = "/research/v2-refinement-stratifying-gamaliel-i-recorded-1st-century-actions-vs-school-poli*"
+  from = "/research/v2-refinement-stratifying-gamaliel-i-recorded-1st-century-actions-vs-school-poli/*"
   to = "/research/rabban-gamaliel-first-century-evidence-vs-later-rabbinic-tradition/"
   status = 301
 
 [[redirects]]
-  from = "/research/v2-addition-historical-early-creedal-anchors-for-jesus-execution-under-pontius-p*"
+  from = "/research/v2-addition-historical-early-creedal-anchors-for-jesus-execution-under-pontius-p/*"
   to = "/research/historical-evidence-jesus-crucifixion-pontius-pilate-1-cor-15-creed/"
   status = 301
 
 [[redirects]]
-  from = "/research/v2-methodological-rule-mandatory-chronological-stratification-of-mishnah-tosefta*"
+  from = "/research/v2-methodological-rule-mandatory-chronological-stratification-of-mishnah-tosefta/*"
   to = "/research/chronological-stratification-mishnah-tosefta-talmud-first-century/"
   status = 301
 
 [[redirects]]
-  from = "/research/v2-refinement-contextual-lexical-analysis-of-kat-negka-ps-phon-in-acts-26-10-wit*"
+  from = "/research/v2-refinement-contextual-lexical-analysis-of-kat-negka-ps-phon-in-acts-26-10-wit/*"
   to = "/research/acts-26-10-katenegka-psephon-cast-my-vote-greek-lexical-analysis/"
   status = 301
 
