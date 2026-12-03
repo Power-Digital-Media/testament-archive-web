@@ -160,19 +160,14 @@ export default function RootLayout({
     >
       <head>
         <script
-          async
+          defer
           src="https://www.googletagmanager.com/gtm.js?id=GTM-W2L33WKV"
-        />
-        <script
-          async
-          src="https://www.googletagmanager.com/gtag/js?id=G-PVQQZ2X533"
         />
         <script
           dangerouslySetInnerHTML={{
             __html: `window.dataLayer = window.dataLayer || [];
 function gtag(){dataLayer.push(arguments);}
-gtag('js', new Date());
-gtag('config', 'G-PVQQZ2X533');`,
+gtag('js', new Date());`,
           }}
         />
         <link
