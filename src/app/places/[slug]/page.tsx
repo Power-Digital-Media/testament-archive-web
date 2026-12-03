@@ -5,10 +5,12 @@ import { ExternalLink } from "lucide-react";
 import { CitationExportDrawer } from "@/components/design-system/CitationExportDrawer";
 import { CuratorialFaqLedger } from "@/components/design-system/CuratorialFaqLedger";
 import { TierBadge } from "@/components/design-system/EpistemicBadges";
+import { ScholarlyStudyMonograph } from "@/components/design-system/ScholarlyStudyMonograph";
 import { ArchiveRepository } from "@/lib/archiveRepository";
 import {
   buildInstitutionalMetadata,
   buildPlaceFaqAndGraph,
+  extractDossierKeywords,
 } from "@/lib/seoSchema";
 
 export function generateStaticParams() {
@@ -24,10 +26,16 @@ export async function generateMetadata({
   const place = ArchiveRepository.getPlaceBySlug(slug);
   if (!place) return { title: "Location Not Found" };
   return buildInstitutionalMetadata({
-    title: `${place.ancientName} (${place.modernName}) — Archaeological Gazetteer`,
+    title: `${place.ancientName} (${place.modernName}) — Archaeology`,
     description: place.archaeologicalSummary,
     canonicalPath: `/places/${place.slug}/`,
-    keywords: [place.ancientName, place.modernName, place.province1stC, place.modernCountry],
+    keywords: [
+      place.ancientName,
+      place.modernName,
+      place.province1stC,
+      place.modernCountry,
+      ...extractDossierKeywords(place.studyDossier),
+    ],
   });
 }
 
@@ -196,6 +204,11 @@ export default async function PlaceDetailPage({
             )}
           </aside>
         </div>
+
+        <ScholarlyStudyMonograph
+          recordId={place.id}
+          dossier={place.studyDossier}
+        />
 
         <CuratorialFaqLedger
           recordId={place.id}

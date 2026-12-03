@@ -6,9 +6,9 @@ import { ArchiveRepository } from "@/lib/archiveRepository";
 import { buildCollectionHubGraph, buildInstitutionalMetadata } from "@/lib/seoSchema";
 
 export const metadata: Metadata = buildInstitutionalMetadata({
-  title: "BC / AD Chronological Timeline & Epigraphic Synchronisms",
+  title: "BC / AD Chronological Timeline & Historical Strata",
   description:
-    "Chronological progression of Hellenistic, Republican Roman, Second Temple Judean, and Nabataean anchors with explicit date-precision classifications.",
+    "Astronomical BC / AD chronological periods, ceramic and numismatic horizons, and epigraphic synchronisms across the Hellenistic, Roman, and Second Temple eras.",
   canonicalPath: "/timeline/",
   ogType: "website",
   keywords: [
@@ -24,9 +24,9 @@ export default function TimelinePage() {
   const events = ArchiveRepository.listEvents();
   const periods = ArchiveRepository.listPeriods();
   const jsonLd = buildCollectionHubGraph({
-    title: "Historical Chronology & Epigraphic Synchronisms",
+    title: "Historical Chronology, Stratigraphic Horizons & Synchronisms",
     description:
-      "Astronomical BC / AD timeline of verified Roman, Judean, and Nabataean chronological anchors.",
+      "Astronomical BC / AD periods, archaeological markers, and dated epigraphic synchronisms across the ancient Mediterranean and Second Temple Judea.",
     path: "/timeline/",
     items: events.map((ev) => ({
       name: `${ev.title} (${ev.dateDisplay})`,
@@ -47,12 +47,13 @@ export default function TimelinePage() {
               Chronological Instrument · Astronomical BC / AD Bounds
             </span>
             <h1 className="mt-3 font-serif text-4xl font-semibold text-parchment sm:text-5xl">
-              Historical Chronology &amp; Synchronisms
+              Historical Chronology &amp; Stratigraphic Horizons
             </h1>
             <p className="mt-4 text-base leading-relaxed text-parchment-muted">
-              Distinguishes exact consular/regnal years, narrow high-priestly windows, and{" "}
+              Distinguishes macro-historical periods and archaeological horizons from exact
+              consular/regnal years, narrow high-priestly windows, and{" "}
               <em>terminus ante quem</em> locks (such as King Aretas IV’s death in AD 40 on
-              Papyrus 46) from approximate narrative ranges.
+              Papyrus 46).
             </p>
           </div>
 
@@ -65,7 +66,53 @@ export default function TimelinePage() {
           </Link>
         </div>
 
-        <div className="mt-10">
+        {/* MACRO-HISTORICAL & ARCHAEOLOGICAL PERIOD HORIZONS (DISTINCT FROM /events/) */}
+        <section className="mt-12 border-b border-bronze/25 pb-14">
+          <div className="font-mono text-xs tracking-[0.2em] text-bronze uppercase">
+            Stratigraphic &amp; Political Horizons ({periods.length} Indexed Eras)
+          </div>
+          <h2 className="mt-2 font-serif text-3xl font-semibold text-parchment">
+            Archaeological Periods &amp; Biblical Era Correlations
+          </h2>
+
+          <div className="mt-7 grid gap-6 md:grid-cols-2">
+            {periods.map((prd) => (
+              <article
+                key={prd.id}
+                className="flex flex-col justify-between border border-bronze/25 bg-bathymetry p-6"
+              >
+                <div>
+                  <div className="flex flex-wrap items-center justify-between gap-2 font-mono text-[11px]">
+                    <span className="text-gold uppercase">{prd.dateDisplay}</span>
+                    <span className="text-slate-archival">{prd.civilizationOrPolity}</span>
+                  </div>
+                  <h3 className="mt-2 font-serif text-2xl font-semibold text-parchment">
+                    {prd.title}
+                  </h3>
+                  <p className="mt-2.5 text-sm leading-relaxed text-parchment-muted">
+                    {prd.historicalOverview}
+                  </p>
+                  <div className="mt-4 space-y-2 border-t border-bronze/15 pt-3.5 text-xs leading-relaxed text-parchment-muted">
+                    <p>
+                      <strong className="font-mono text-[10px] text-bronze uppercase">
+                        Material &amp; Stratigraphic Markers:
+                      </strong>{" "}
+                      {prd.archaeologicalMarkers}
+                    </p>
+                    <p>
+                      <strong className="font-mono text-[10px] text-gold uppercase">
+                        Biblical Correlation:
+                      </strong>{" "}
+                      {prd.biblicalEraCorrelation}
+                    </p>
+                  </div>
+                </div>
+              </article>
+            ))}
+          </div>
+        </section>
+
+        <div className="mt-12">
           <ChronologicalTimelineClient events={events} periods={periods} />
         </div>
       </div>

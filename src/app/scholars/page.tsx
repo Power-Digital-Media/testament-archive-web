@@ -99,14 +99,14 @@ export default function ScholarsCharterPage() {
               Invitations transmitted from{" "}
               <a
                 href="mailto:outreach@testamentarchive.org"
-                className="font-mono text-gold hover:underline"
+                className="font-mono text-gold underline decoration-gold/65 underline-offset-4 hover:decoration-gold"
               >
                 outreach@testamentarchive.org
               </a>{" "}
               or{" "}
               <a
                 href="mailto:damein@testamentarchive.org"
-                className="font-mono text-gold hover:underline"
+                className="font-mono text-gold underline decoration-gold/65 underline-offset-4 hover:decoration-gold"
               >
                 damein@testamentarchive.org
               </a>{" "}
@@ -182,7 +182,7 @@ export default function ScholarsCharterPage() {
                 All licensing inquiries sent from{" "}
                 <a
                   href="mailto:permissions@testamentarchive.org"
-                  className="font-mono text-gold hover:underline"
+                  className="font-mono text-gold underline decoration-gold/65 underline-offset-4 hover:decoration-gold"
                 >
                   permissions@testamentarchive.org
                 </a>{" "}
@@ -273,17 +273,17 @@ export default function ScholarsCharterPage() {
                 <Building2 className="h-4 w-4" />
                 Direct Producer &amp; Institutional Verification
               </div>
-              <h3 className="mt-2 font-serif text-2xl font-semibold text-parchment">
+              <h2 className="mt-2 font-serif text-2xl font-semibold text-parchment">
                 Damein Donald — Executive Producer, The Testament Archive
-              </h3>
+              </h2>
               <p className="mt-2 text-sm leading-relaxed text-parchment-muted">
                 Produced by <strong>Power Digital Media LLC</strong> (Jackson,
                 Mississippi, USA ·{" "}
                 <a
                   href="https://powerdigitalmedia.org"
                   target="_blank"
-                  rel="noopener"
-                  className="text-gold hover:underline"
+                  rel="noopener noreferrer"
+                  className="text-gold underline decoration-gold/65 underline-offset-4 hover:decoration-gold"
                 >
                   powerdigitalmedia.org
                 </a>

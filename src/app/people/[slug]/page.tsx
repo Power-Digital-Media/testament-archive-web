@@ -7,10 +7,12 @@ import {
   EpistemicCategoryBadge,
   TierBadge,
 } from "@/components/design-system/EpistemicBadges";
+import { ScholarlyStudyMonograph } from "@/components/design-system/ScholarlyStudyMonograph";
 import { ArchiveRepository } from "@/lib/archiveRepository";
 import {
   buildInstitutionalMetadata,
   buildPersonFaqAndGraph,
+  extractDossierKeywords,
 } from "@/lib/seoSchema";
 
 export function generateStaticParams() {
@@ -30,7 +32,12 @@ export async function generateMetadata({
     description: person.historicalBiography,
     canonicalPath: `/people/${person.slug}/`,
     ogType: "profile",
-    keywords: [person.canonicalName, ...person.alternativeNames, ...person.rolesAndTitles],
+    keywords: [
+      person.canonicalName,
+      ...person.alternativeNames,
+      ...person.rolesAndTitles,
+      ...extractDossierKeywords(person.studyDossier),
+    ],
   });
 }
 
@@ -269,6 +276,11 @@ export default async function PersonDetailPage({
             )}
           </aside>
         </div>
+
+        <ScholarlyStudyMonograph
+          recordId={person.id}
+          dossier={person.studyDossier}
+        />
 
         <CuratorialFaqLedger
           recordId={person.id}

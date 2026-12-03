@@ -1,8 +1,19 @@
 {
-  "generatedUtc": "2026-12-03T15:28:41Z",
-  "totalCanonicalUrls": 146,
-  "addedCount": 0,
+  "generatedUtc": "2026-12-03T19:12:31Z",
+  "totalCanonicalUrls": 145,
+  "addedCount": 10,
   "modifiedCount": 0,
-  "unchangedCount": 146,
-  "addedOrModifiedUrls": []
+  "unchangedCount": 135,
+  "addedOrModifiedUrls": [
+    "https://testamentarchive.org/research/chronological-cultural-accession-labeling-comparative-artifacts/",
+    "https://testamentarchive.org/research/acts-23-16-pauls-sister-and-nephew-jerusalem-evidentiary-boundary/",
+    "https://testamentarchive.org/research/galatians-1-21-regions-of-syria-and-cilicia-geographical-scope/",
+    "https://testamentarchive.org/research/jesus-messianic-son-of-man-claims-and-early-jerusalem-church/",
+    "https://testamentarchive.org/research/king-aretas-iv-damascus-escape-chronology-2-corinthians-11-32/",
+    "https://testamentarchive.org/research/roman-provincial-administration-cilicia-pedias-vs-cilicia-tracheia/",
+    "https://testamentarchive.org/research/rabban-gamaliel-first-century-evidence-vs-later-rabbinic-tradition/",
+    "https://testamentarchive.org/research/historical-evidence-jesus-crucifixion-pontius-pilate-1-cor-15-creed/",
+    "https://testamentarchive.org/research/chronological-stratification-mishnah-tosefta-talmud-first-century/",
+    "https://testamentarchive.org/research/acts-26-10-katenegka-psephon-cast-my-vote-greek-lexical-analysis/"
+  ]
 }

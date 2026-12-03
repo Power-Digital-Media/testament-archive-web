@@ -48,13 +48,39 @@ export default function MuseumIndexPage() {
             The Testament Archive Virtual Museum
           </h1>
           <p className="mt-4 text-base leading-relaxed text-parchment-muted">
-            Built in Unreal Engine 5.8 and synchronized via{" "}
+            Synchronized via{" "}
             <span className="font-mono text-xs text-parchment">museum_manifest_v1.json</span>{" "}
-            with our central Knowledge Base. Every gallery plaque, raking-light table, and
-            artifact vitrine consumes the exact same verified record as{" "}
-            <span className="font-mono text-xs text-gold">testamentarchive.org</span>—with
-            zero duplicate data entry and zero video-game HUD clutter.
+            with our central Knowledge Base. Our browser-based{" "}
+            <strong className="text-parchment">Interactive WebGL Raking-Light Vitrines</strong>{" "}
+            are live today across all 11 exhibition cases below, while the walkable first-person{" "}
+            <strong className="text-parchment">Unreal Engine 5.8 Desktop &amp; Pixel-Streamed Museum Halls</strong>{" "}
+            are currently in active architectural construction and lighting calibration.
           </p>
+        </div>
+
+        {/* TWO-TRACK BUILD & LIVE ACCESS STATUS LEDGER */}
+        <div className="mt-8 grid gap-4 md:grid-cols-2">
+          <div className="border border-tier-verified/40 bg-tier-verified/10 p-5">
+            <div className="font-mono text-[11px] tracking-wider text-tier-verified uppercase">
+              Live Today in Your Browser · WebGL 3D &amp; High-Res Plates
+            </div>
+            <p className="mt-1.5 text-sm leading-relaxed text-parchment">
+              Inspect all 11 exhibition cases right now with interactive directional grazing
+              raking light, 3D orbit controls, high-magnification plate loupes, and full
+              epigraphic transcriptions.
+            </p>
+          </div>
+          <div className="border border-gold/45 bg-bronze/10 p-5">
+            <div className="font-mono text-[11px] tracking-wider text-gold uppercase">
+              In Active Studio Construction · Unreal Engine 5.8 First-Person Halls
+            </div>
+            <p className="mt-1.5 text-sm leading-relaxed text-parchment-muted">
+              Our walkable first-person museum galleries (<em>Wing I: The World of Saul</em>)
+              are actively being built in Unreal Engine 5.8—consuming the exact same{" "}
+              <span className="font-mono text-xs text-parchment">museum_manifest_v1.json</span>{" "}
+              data contract with zero duplicate entry.
+            </p>
+          </div>
         </div>
 
         <div className="mt-12 space-y-8">

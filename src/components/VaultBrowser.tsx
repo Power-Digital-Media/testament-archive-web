@@ -7,10 +7,7 @@ import {
   AuthenticityBadge,
   TierBadge,
 } from "@/components/design-system/EpistemicBadges";
-import {
-  ArchiveRepository,
-  type CanonicalArtifact,
-} from "@/lib/archiveRepository";
+import type { CanonicalArtifact } from "@/lib/archiveRepository";
 import { cn } from "@/lib/utils";
 
 type FilterGroup =
@@ -30,7 +27,7 @@ const GROUPS: { id: FilterGroup; label: string }[] = [
   { id: "WITH_3D", label: "3D Raking-Light Study" },
 ];
 
-function matchesGroup(item: CanonicalArtifact, g: FilterGroup): boolean {
+function matchesGroup(item: VaultBrowserItem, g: FilterGroup): boolean {
   if (g === "ALL") return true;
   if (g === "WITH_3D") return item.models3d.length > 0;
   if (g === "PAPYRUS_MANUSCRIPT") return item.artifactClass === "PAPYRUS_MANUSCRIPT";
@@ -43,10 +40,11 @@ function matchesGroup(item: CanonicalArtifact, g: FilterGroup): boolean {
   );
 }
 
-export function VaultBrowser() {
-  const artifacts = ArchiveRepository.listArtifacts();
+export type VaultBrowserItem = Omit<CanonicalArtifact, "studyDossier">;
+
+export function VaultBrowser({ artifacts }: { artifacts: VaultBrowserItem[] }) {
   const [selectedGroup, setSelectedGroup] = useState<FilterGroup>("ALL");
-  const [activeArtifact, setActiveArtifact] = useState<CanonicalArtifact | null>(null);
+  const [activeArtifact, setActiveArtifact] = useState<VaultBrowserItem | null>(null);
 
   const filtered = artifacts.filter((a) => matchesGroup(a, selectedGroup));
 

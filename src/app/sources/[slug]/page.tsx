@@ -5,10 +5,12 @@ import { ExternalLink } from "lucide-react";
 import { CitationExportDrawer } from "@/components/design-system/CitationExportDrawer";
 import { CuratorialFaqLedger } from "@/components/design-system/CuratorialFaqLedger";
 import { EpistemicCategoryBadge } from "@/components/design-system/EpistemicBadges";
+import { ScholarlyStudyMonograph } from "@/components/design-system/ScholarlyStudyMonograph";
 import { ArchiveRepository } from "@/lib/archiveRepository";
 import {
   buildInstitutionalMetadata,
   buildSourceGraphAndFaqs,
+  extractDossierKeywords,
 } from "@/lib/seoSchema";
 
 export function generateStaticParams() {
@@ -23,11 +25,22 @@ export async function generateMetadata({
   const { slug } = await params;
   const src = ArchiveRepository.getSourceBySlug(slug);
   if (!src) return { title: "Source Not Found" };
+  const conciseAuthor = src.authorOrInstitution.split(/[;,(&]/)[0].trim();
+  const rawTitle =
+    conciseAuthor.length <= 28
+      ? `${src.title} — ${conciseAuthor}`
+      : src.title;
   return buildInstitutionalMetadata({
-    title: `${src.authorOrInstitution}: ${src.title} (${src.locator})`,
+    title: rawTitle,
     description: src.historicalSignificance,
     canonicalPath: `/sources/${src.slug}/`,
-    keywords: [src.authorOrInstitution, src.title, src.locator, src.originalLanguage],
+    keywords: [
+      src.authorOrInstitution,
+      src.title,
+      src.locator,
+      src.originalLanguage,
+      ...extractDossierKeywords(src.studyDossier),
+    ],
   });
 }
 
@@ -89,18 +102,26 @@ export default async function SourceDetailPage({
             {(src.originalExcerpt || src.englishExcerpt) && (
               <section className="border border-bronze/30 bg-bathymetry p-6 sm:p-8">
                 <div className="font-mono text-xs tracking-[0.2em] text-bronze uppercase">
-                  Verified Critical Excerpt &amp; Translation
+                  {src.id.startsWith("SRC-SCH-") || src.sourceKind === "MODERN_SCHOLARSHIP"
+                    ? "Analytical & Historiographical Thesis Synthesis"
+                    : "Verified Critical Excerpt & Translation"}
                 </div>
                 {src.originalExcerpt && (
-                  <p className="mt-4 font-mono text-sm leading-relaxed text-gold">
+                  <p className="mt-4 font-mono text-sm leading-relaxed text-gold whitespace-pre-line">
                     {src.originalExcerpt}
                   </p>
                 )}
-                {src.englishExcerpt && (
-                  <p className="mt-3 font-serif text-xl italic text-parchment">
-                    “{src.englishExcerpt}”
-                  </p>
-                )}
+                {src.englishExcerpt &&
+                  (src.id.startsWith("SRC-SCH-") ||
+                  src.sourceKind === "MODERN_SCHOLARSHIP" ? (
+                    <p className="mt-3 text-sm leading-relaxed text-parchment sm:text-base whitespace-pre-line">
+                      {src.englishExcerpt}
+                    </p>
+                  ) : (
+                    <p className="mt-3 font-serif text-xl leading-relaxed italic text-parchment whitespace-pre-line">
+                      “{src.englishExcerpt}”
+                    </p>
+                  ))}
               </section>
             )}
 
@@ -186,6 +207,11 @@ export default async function SourceDetailPage({
             )}
           </aside>
         </div>
+
+        <ScholarlyStudyMonograph
+          recordId={src.id}
+          dossier={src.studyDossier}
+        />
 
         <CuratorialFaqLedger
           recordId={src.id}

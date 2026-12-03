@@ -54,6 +54,29 @@ export default function EpisodesIndexPage() {
           </p>
         </div>
 
+        <div className="mt-8 grid gap-4 md:grid-cols-2">
+          <div className="border border-tier-verified/40 bg-tier-verified/10 p-5">
+            <div className="font-mono text-[11px] tracking-wider text-tier-verified uppercase">
+              Live Today · Complete Peer-Audited Research &amp; Production Dossiers
+            </div>
+            <p className="mt-1.5 text-sm leading-relaxed text-parchment">
+              Inspect the complete historical research architecture, primary inscriptions,
+              manuscript plates, Pleiades GIS sites, and five-tier epistemic claim monographs
+              for Season 01 right now.
+            </p>
+          </div>
+          <div className="border border-gold/45 bg-bronze/10 p-5">
+            <div className="font-mono text-[11px] tracking-wider text-gold uppercase">
+              In Active Studio Production · Documentary Film &amp; UE 5.8 Reconstructions
+            </div>
+            <p className="mt-1.5 text-sm leading-relaxed text-parchment-muted">
+              Long-form YouTube documentary episodes and Unreal Engine 5.8 historical
+              environments are currently in active studio production. Video embeds and
+              synchronized chapter timecodes unlock inside each dossier upon premiere.
+            </p>
+          </div>
+        </div>
+
         <div className="mt-10 grid gap-6 md:grid-cols-2">
           {kbEpisodes.map((ep) => (
             <article
@@ -91,10 +114,18 @@ export default function EpisodesIndexPage() {
           ))}
         </div>
 
-        <section className="mt-16 border-t border-bronze/20 pt-14">
+        <section id="season-slate" className="mt-16 scroll-mt-24 border-t border-bronze/20 pt-14">
           <div className="font-mono text-xs tracking-[0.2em] text-bronze uppercase">
-            Upcoming Season 01 Development Slate
+            In Active Research &amp; Studio Development · Upcoming Season 01 Slate
           </div>
+          <h2 className="mt-2 font-serif text-3xl font-semibold text-parchment">
+            Episodes 03 &amp; 04 — Research &amp; Script Architecture Underway
+          </h2>
+          <p className="mt-2 max-w-3xl text-sm leading-relaxed text-parchment-muted">
+            Primary epigraphic and geographical records for Episodes 03 and 04 are actively
+            being cataloged into the Knowledge Base while Episode 01 and Episode 02 move
+            through studio production.
+          </p>
           <div className="mt-6 grid gap-6 md:grid-cols-2">
             {SEASON_01_SLATE.slice(2).map((item) => (
               <div

@@ -7,10 +7,12 @@ import {
   EpistemicCategoryBadge,
   TierBadge,
 } from "@/components/design-system/EpistemicBadges";
+import { ScholarlyStudyMonograph } from "@/components/design-system/ScholarlyStudyMonograph";
 import { ArchiveRepository } from "@/lib/archiveRepository";
 import {
   buildEventFaqAndGraph,
   buildInstitutionalMetadata,
+  extractDossierKeywords,
 } from "@/lib/seoSchema";
 
 export function generateStaticParams() {
@@ -29,7 +31,12 @@ export async function generateMetadata({
     title: `${ev.title} (${ev.dateDisplay})`,
     description: ev.eventSummary,
     canonicalPath: `/events/${ev.slug}/`,
-    keywords: [ev.title, ev.dateDisplay, ev.id],
+    keywords: [
+      ev.title,
+      ev.dateDisplay,
+      ev.id,
+      ...extractDossierKeywords(ev.studyDossier),
+    ],
   });
 }
 
@@ -187,6 +194,11 @@ export default async function EventDetailPage({
             )}
           </aside>
         </div>
+
+        <ScholarlyStudyMonograph
+          recordId={ev.id}
+          dossier={ev.studyDossier}
+        />
 
         <CuratorialFaqLedger
           recordId={ev.id}

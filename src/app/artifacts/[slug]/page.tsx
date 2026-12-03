@@ -9,10 +9,12 @@ import {
   EpistemicCategoryBadge,
   TierBadge,
 } from "@/components/design-system/EpistemicBadges";
+import { ScholarlyStudyMonograph } from "@/components/design-system/ScholarlyStudyMonograph";
 import { ArchiveRepository } from "@/lib/archiveRepository";
 import {
   buildArtifactFaqAndGraph,
   buildInstitutionalMetadata,
+  extractDossierKeywords,
 } from "@/lib/seoSchema";
 
 export function generateStaticParams() {
@@ -39,6 +41,7 @@ export async function generateMetadata({
       artifact.originalLanguage,
       artifact.dateDisplay,
       artifact.id,
+      ...extractDossierKeywords(artifact.studyDossier),
     ],
   });
 }
@@ -226,7 +229,7 @@ export default async function ArtifactDetailPage({
                   className="flex items-center justify-between border border-gold bg-bronze/20 px-5 py-3.5 font-mono text-xs tracking-wider text-gold uppercase transition-colors hover:bg-bronze/30"
                 >
                   <span>
-                    Inspect in Unreal 5.8 Museum →{" "}
+                    Inspect in WebGL Museum Vitrine →{" "}
                     {artifact.museumExhibit.galleryTitle.split("—")[0].trim()} ·{" "}
                     {artifact.museumExhibit.exhibitId.split("-").slice(-2).join(" ")}
                   </span>
@@ -368,6 +371,11 @@ export default async function ArtifactDetailPage({
             </ul>
           </div>
         </section>
+
+        <ScholarlyStudyMonograph
+          recordId={artifact.id}
+          dossier={artifact.studyDossier}
+        />
 
         <CuratorialFaqLedger
           recordId={artifact.id}

@@ -120,7 +120,7 @@ export function UnrealMuseumExhibitViewer({
             />
             <div>
               <div className="font-mono text-[10px] tracking-[0.2em] text-bronze uppercase">
-                Unreal Engine 5.8 Virtual Museum · {exhibition.id}
+                WebGL Exhibition Vitrine · {exhibition.id}
               </div>
               <div className="font-serif text-xl font-semibold text-parchment">
                 {gallery.title}
@@ -129,11 +129,11 @@ export function UnrealMuseumExhibitViewer({
           </div>
 
           <div className="flex flex-wrap items-center gap-2 font-mono text-[10px]">
-            <span className="border border-bronze/35 bg-obsidian px-3 py-1.5 text-parchment-muted uppercase">
-              ANCHOR: {exhibit.slotAnchorTag}
+            <span className="border border-tier-verified/40 bg-tier-verified/10 px-3 py-1.5 text-tier-verified uppercase">
+              WEBGL VITRINE LIVE
             </span>
-            <span className="border border-tier-verified/40 bg-tier-verified/10 px-3 py-1.5 text-tier-verified">
-              LIVE SYNC: museum_manifest_v1.json
+            <span className="border border-gold/45 bg-bronze/15 px-3 py-1.5 text-gold uppercase">
+              UE 5.8 WALKABLE HALLS: IN ACTIVE BUILD
             </span>
           </div>
         </div>

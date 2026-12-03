@@ -85,6 +85,13 @@ export default async function MuseumExhibitionDetailPage({
           <p className="mt-3 max-w-3xl text-base leading-relaxed text-parchment-muted">
             {exhibition.curatorialThesis}
           </p>
+          <div className="mt-5 border-l-2 border-gold bg-bathymetry px-4 py-3 font-mono text-xs leading-relaxed text-parchment-muted">
+            <strong className="text-gold uppercase">Exhibition Build Status:</strong>{" "}
+            Browser WebGL 3D Raking-Light Study Vitrines &amp; Archival Plates are{" "}
+            <strong className="text-tier-verified">LIVE BELOW</strong> · Walkable First-Person{" "}
+            <strong className="text-parchment">Unreal Engine 5.8 Gallery Halls</strong> are{" "}
+            <strong className="text-gold">IN ACTIVE ARCHITECTURAL BUILD</strong>.
+          </div>
         </div>
 
         <div className="mt-10">

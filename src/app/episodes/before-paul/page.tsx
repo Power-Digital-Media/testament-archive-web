@@ -118,6 +118,16 @@ export default function Episode01Page() {
             south of Damascus strictly PRIOR to Acts 9:3 (Episode 02 investigates the
             Damascus encounter, Nabataean Arabia under Aretas IV, and the missing decade).
           </p>
+          <div className="mt-5 border border-gold/40 bg-bronze/10 p-4">
+            <div className="font-mono text-[11px] tracking-wider text-gold uppercase">
+              Studio Production Status · Film In Active Production · Research Dossier Live Today
+            </div>
+            <p className="mt-1 text-xs leading-relaxed text-parchment-muted">
+              The 8-movement script, primary-source apparatus, and museum plates below are
+              locked and open for public inspection today while the Episode 01 documentary
+              film and Unreal Engine 5.8 reconstructions are in active studio production.
+            </p>
+          </div>
         </div>
 
         {/* 8-MOVEMENT CHAPTER ARCHITECTURE */}

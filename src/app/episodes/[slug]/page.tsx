@@ -85,6 +85,16 @@ export default async function EpisodeDynamicPage({
           <p className="mt-3 text-sm leading-relaxed text-parchment-muted">
             {ep.narrativePurpose}
           </p>
+          <div className="mt-5 border border-gold/40 bg-bronze/10 p-4">
+            <div className="font-mono text-[11px] tracking-wider text-gold uppercase">
+              Studio Production Status · Film In Active Development · Research Dossier Live Today
+            </div>
+            <p className="mt-1 text-xs leading-relaxed text-parchment-muted">
+              Primary archaeological objects, geographical corridors, and scholarly research
+              questions for {ep.id} are indexed below while the documentary broadcast film and
+              Unreal Engine 5.8 environments are actively being built.
+            </p>
+          </div>
         </div>
 
         <div className="mt-12 grid gap-10 lg:grid-cols-12">

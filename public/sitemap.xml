@@ -92,12 +92,6 @@
     <priority>0.85</priority>
   </url>
   <url>
-    <loc>https://testamentarchive.org/search/</loc>
-    <lastmod>2026-12-03</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
     <loc>https://testamentarchive.org/contact/</loc>
     <lastmod>2026-12-03</lastmod>
     <changefreq>monthly</changefreq>
@@ -272,7 +266,7 @@
     </image:image>
   </url>
   <url>
-    <loc>https://testamentarchive.org/research/v2-audit-correction-strict-chronological-cultural-accession-labeling-across-all/</loc>
+    <loc>https://testamentarchive.org/research/chronological-cultural-accession-labeling-comparative-artifacts/</loc>
     <lastmod>2026-12-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.88</priority>
@@ -296,19 +290,19 @@
     <priority>0.88</priority>
   </url>
   <url>
-    <loc>https://testamentarchive.org/research/v2-correction-exact-evidentiary-boundary-of-acts-23-16-paul-s-sister-s-son-witho/</loc>
+    <loc>https://testamentarchive.org/research/acts-23-16-pauls-sister-and-nephew-jerusalem-evidentiary-boundary/</loc>
     <lastmod>2026-12-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.88</priority>
   </url>
   <url>
-    <loc>https://testamentarchive.org/research/v2-refinement-exact-scope-of-galatians-1-21-paul-s-geographical-reference-to-syr/</loc>
+    <loc>https://testamentarchive.org/research/galatians-1-21-regions-of-syria-and-cilicia-geographical-scope/</loc>
     <lastmod>2026-12-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.88</priority>
   </url>
   <url>
-    <loc>https://testamentarchive.org/research/v2-addition-biblical-portrayal-of-jesus-messianic-son-of-man-claims-resurrection/</loc>
+    <loc>https://testamentarchive.org/research/jesus-messianic-son-of-man-claims-and-early-jerusalem-church/</loc>
     <lastmod>2026-12-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.88</priority>
@@ -326,7 +320,7 @@
     <priority>0.88</priority>
   </url>
   <url>
-    <loc>https://testamentarchive.org/research/v2-refinement-two-stage-aretas-iv-chronology-distinguishing-paul-s-damascus-esca/</loc>
+    <loc>https://testamentarchive.org/research/king-aretas-iv-damascus-escape-chronology-2-corinthians-11-32/</loc>
     <lastmod>2026-12-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.88</priority>
@@ -338,7 +332,7 @@
     <priority>0.88</priority>
   </url>
   <url>
-    <loc>https://testamentarchive.org/research/v2-refinement-roman-provincial-administration-of-cilicia-pedias-vs-cilicia-trach/</loc>
+    <loc>https://testamentarchive.org/research/roman-provincial-administration-cilicia-pedias-vs-cilicia-tracheia/</loc>
     <lastmod>2026-12-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.88</priority>
@@ -368,19 +362,19 @@
     <priority>0.88</priority>
   </url>
   <url>
-    <loc>https://testamentarchive.org/research/v2-refinement-stratifying-gamaliel-i-recorded-1st-century-actions-vs-school-poli/</loc>
+    <loc>https://testamentarchive.org/research/rabban-gamaliel-first-century-evidence-vs-later-rabbinic-tradition/</loc>
     <lastmod>2026-12-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.88</priority>
   </url>
   <url>
-    <loc>https://testamentarchive.org/research/v2-addition-historical-early-creedal-anchors-for-jesus-execution-under-pontius-p/</loc>
+    <loc>https://testamentarchive.org/research/historical-evidence-jesus-crucifixion-pontius-pilate-1-cor-15-creed/</loc>
     <lastmod>2026-12-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.88</priority>
   </url>
   <url>
-    <loc>https://testamentarchive.org/research/v2-methodological-rule-mandatory-chronological-stratification-of-mishnah-tosefta/</loc>
+    <loc>https://testamentarchive.org/research/chronological-stratification-mishnah-tosefta-talmud-first-century/</loc>
     <lastmod>2026-12-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.88</priority>
@@ -428,7 +422,7 @@
     <priority>0.88</priority>
   </url>
   <url>
-    <loc>https://testamentarchive.org/research/v2-refinement-contextual-lexical-analysis-of-kat-negka-ps-phon-in-acts-26-10-wit/</loc>
+    <loc>https://testamentarchive.org/research/acts-26-10-katenegka-psephon-cast-my-vote-greek-lexical-analysis/</loc>
     <lastmod>2026-12-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.88</priority>

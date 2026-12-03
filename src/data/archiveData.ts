@@ -402,18 +402,18 @@ export const SEASON_01_SLATE = [
   },
   {
     ep: "Episode 03",
-    status: "Season 1 Development",
+    status: "In Active Research & Development · Season 1 Slate",
     title: "Antioch & The Galatian Uplands: Crossing the Gentile Threshold",
     scope:
       "Syrian Antioch's urban crucible, the Sergius Paulus inscriptions of Cyprus and Pisidian Antioch, and the fierce circumcision crisis leading to the Jerusalem Council.",
-    href: "/episodes/before-paul/#season-slate",
+    href: "/episodes/#season-slate",
   },
   {
     ep: "Episode 04",
-    status: "Season 1 Development",
+    status: "In Active Research & Development · Season 1 Slate",
     title: "Aegean Magistracies: Philippi, Gallio's Delphi Stone & Ephesus",
     scope:
       "Roman colony law at Philippi, Thessalonica's politarchs inscription, Proconsul Gallio's AD 51–52 Delphi rescript, and the Artemis economy of Ephesus.",
-    href: "/episodes/before-paul/#season-slate",
+    href: "/episodes/#season-slate",
   },
 ];

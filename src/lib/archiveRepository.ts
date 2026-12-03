@@ -49,6 +49,37 @@ export interface MuseumExhibitPlacementRef {
   museumDeepLink: string;
 }
 
+export interface CanonicalStudySection {
+  kicker: string;
+  heading: string;
+  paragraphs: string[];
+}
+
+export interface CanonicalLexicalNote {
+  termOriginal: string;
+  transliteration: string;
+  gloss: string;
+  analysis: string;
+}
+
+export interface CanonicalPrimaryWitnessParallel {
+  sourceLabel: string;
+  dateAndLanguage: string;
+  originalText: string | null;
+  englishTranslation: string;
+  studyNote: string;
+}
+
+export interface CanonicalStudyDossier {
+  studySections: CanonicalStudySection[];
+  lexicalNotes: CanonicalLexicalNote[];
+  primaryWitnesses: CanonicalPrimaryWitnessParallel[];
+  bibliography: string[];
+  curatorialFaqs: { question: string; answer: string }[];
+  extendedOriginalExcerpt?: string | null;
+  extendedEnglishExcerpt?: string | null;
+}
+
 export interface CanonicalArtifact {
   id: string;
   recordKind: "ARTIFACT" | "MANUSCRIPT";
@@ -95,6 +126,7 @@ export interface CanonicalArtifact {
   relatedClaimIds: string[];
   episodeIds: string[];
   museumExhibit: MuseumExhibitPlacementRef | null;
+  studyDossier?: CanonicalStudyDossier | null;
 }
 
 export interface CanonicalClaim {
@@ -122,6 +154,7 @@ export interface CanonicalClaim {
   }[];
   artifactIds: string[];
   relatedClaims: { claimId: string; relationType: string }[];
+  studyDossier?: CanonicalStudyDossier | null;
 }
 
 export interface CanonicalPerson {
@@ -150,6 +183,7 @@ export interface CanonicalPerson {
   claimIds: string[];
   artifactIds: string[];
   eventIds: string[];
+  studyDossier?: CanonicalStudyDossier | null;
 }
 
 export interface CanonicalPlace {
@@ -170,6 +204,7 @@ export interface CanonicalPlace {
   routeUncertainty: string;
   historicalNotes: string;
   verificationStatus: string;
+  studyDossier?: CanonicalStudyDossier | null;
 }
 
 export interface CanonicalEvent {
@@ -193,6 +228,7 @@ export interface CanonicalEvent {
   passageIds: string[];
   claimIds: string[];
   artifactIds: string[];
+  studyDossier?: CanonicalStudyDossier | null;
 }
 
 export interface CanonicalPassage {
@@ -231,6 +267,7 @@ export interface CanonicalTopic {
   scholarlyDebates: string;
   passages: { passageId: string; role: string }[];
   claims: { claimId: string; role: string }[];
+  studyDossier?: CanonicalStudyDossier | null;
 }
 
 export interface CanonicalSource {
@@ -254,6 +291,7 @@ export interface CanonicalSource {
   historicalLimitations: string;
   citationVerificationState: string;
   corpusIdentifier: string | null;
+  studyDossier?: CanonicalStudyDossier | null;
 }
 
 export interface CanonicalScholar {

@@ -17,6 +17,11 @@ export const metadata: Metadata = buildInstitutionalMetadata({
 export default function ArtifactsCatalogPage() {
   const counts = ArchiveRepository.getCounts();
   const artifacts = ArchiveRepository.listArtifacts();
+  const vaultCards = artifacts.map((art) => {
+    const copy = { ...art };
+    delete copy.studyDossier;
+    return copy;
+  });
   const jsonLd = buildCollectionHubGraph({
     title: "Archaeological, Numismatic & Manuscript Catalog",
     description:
@@ -71,7 +76,7 @@ export default function ArtifactsCatalogPage() {
         </div>
 
         <div className="mt-10">
-          <VaultBrowser />
+          <VaultBrowser artifacts={vaultCards} />
         </div>
       </div>
     </div>

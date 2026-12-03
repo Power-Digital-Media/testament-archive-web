@@ -7,10 +7,12 @@ import {
   EpistemicCategoryBadge,
   TierBadge,
 } from "@/components/design-system/EpistemicBadges";
+import { ScholarlyStudyMonograph } from "@/components/design-system/ScholarlyStudyMonograph";
 import { ArchiveRepository } from "@/lib/archiveRepository";
 import {
   buildClaimFaqAndGraph,
   buildInstitutionalMetadata,
+  extractDossierKeywords,
 } from "@/lib/seoSchema";
 
 export function generateStaticParams() {
@@ -26,10 +28,16 @@ export async function generateMetadata({
   const claim = ArchiveRepository.getClaimBySlug(slug);
   if (!claim) return { title: "Research Claim Not Found" };
   return buildInstitutionalMetadata({
-    title: `${claim.subject} (${claim.id})`,
+    title: claim.subject,
     description: claim.publicationSummary,
     canonicalPath: `/research/${claim.slug}/`,
-    keywords: [claim.subject, claim.id, claim.historicalPeriodOrDate, claim.epistemicCategory],
+    keywords: [
+      claim.subject,
+      claim.id,
+      claim.historicalPeriodOrDate,
+      claim.epistemicCategory,
+      ...extractDossierKeywords(claim.studyDossier),
+    ],
   });
 }
 
@@ -216,6 +224,11 @@ export default async function ResearchClaimDetailPage({
             )}
           </aside>
         </div>
+
+        <ScholarlyStudyMonograph
+          recordId={claim.id}
+          dossier={claim.studyDossier}
+        />
 
         <CuratorialFaqLedger
           recordId={claim.id}

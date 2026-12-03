@@ -6,6 +6,7 @@ import type {
   CanonicalPerson,
   CanonicalPlace,
   CanonicalSource,
+  CanonicalStudyDossier,
   CanonicalTopic,
 } from "@/lib/archiveRepository";
 
@@ -18,6 +19,141 @@ export const PDM_LOGO_IMAGE = `${PDM_URL}/logo-512x512.png`;
 export interface CuratorialFaqItem {
   question: string;
   answer: string;
+}
+
+const WIKIDATA_ENTITY_SAME_AS: Record<string, string[]> = {
+  // Historical & Biblical Figures
+  "PER-PAUL-OF-TARSUS": ["https://www.wikidata.org/wiki/Q9200"],
+  "PER-PONTIUS-PILATE": ["https://www.wikidata.org/wiki/Q51679"],
+  "PER-CAIAPHAS-JOSEPH": ["https://www.wikidata.org/wiki/Q208568"],
+  "PER-GAMALIEL-ELDER": ["https://www.wikidata.org/wiki/Q312316"],
+  "PER-ARETAS-IV": ["https://www.wikidata.org/wiki/Q542914"],
+  "PER-FLAVIUS-JOSEPHUS": ["https://www.wikidata.org/wiki/Q134461"],
+  "PER-STRABO-AMASEIA": ["https://www.wikidata.org/wiki/Q45936"],
+  "PER-JOHN-CHRYSOSTOM": ["https://www.wikidata.org/wiki/Q43706"],
+  "PER-STEPHEN-PROTOMARTYR": ["https://www.wikidata.org/wiki/Q161794"],
+  // Flagship Manuscripts & Excavated Inscriptions
+  "MS-P46-MICH-6238": ["https://www.wikidata.org/wiki/Q676349"],
+  "ART-CAESAREA-PILATE-TIBERIEUM-IAA1961": ["https://www.wikidata.org/wiki/Q592089"],
+  "ART-JERUSALEM-CAIAPHAS-OSSUARY-IAA1990": ["https://www.wikidata.org/wiki/Q1721398"],
+  "ART-JERUSALEM-TEMPLE-SOREG-OGIS598": ["https://www.wikidata.org/wiki/Q1434338"],
+  "ART-JERUSALEM-THEODOTOS-SYNAGOGUE-CIJ1404": ["https://www.wikidata.org/wiki/Q7782192"],
+  "ART-DAMASCUS-VIA-RECTA-ARCH": ["https://www.wikidata.org/wiki/Q1571066"],
+  "ART-MET-ROMAN-MILITARY-DIPLOMA-23-160-32": ["https://www.wikidata.org/wiki/Q746368"],
+};
+
+export function extractDossierKeywords(dossier?: CanonicalStudyDossier | null): string[] {
+  if (!dossier) return [];
+  const out: string[] = [];
+  for (const lx of dossier.lexicalNotes ?? []) {
+    if (lx.transliteration) out.push(lx.transliteration);
+    if (lx.termOriginal) out.push(lx.termOriginal);
+    if (lx.gloss) out.push(lx.gloss);
+  }
+  for (const wt of (dossier.primaryWitnesses ?? []).slice(0, 3)) {
+    if (wt.sourceLabel) out.push(wt.sourceLabel);
+  }
+  return Array.from(new Set(out)).slice(0, 14);
+}
+
+export function formatConciseSeoTitle(rawTitle: string, maxChars: number = 58): string {
+  // Strip trailing internal record IDs e.g. "(CLM-HIS-...)" while keeping real dates/shelfmarks
+  let cleaned = rawTitle
+    .replace(/\s*\((?:CLM|ART|MS|PER|GEO|EVT|TOP|SRC)-[A-Z0-9-]+\)\s*$/i, "")
+    .replace(/\s+/g, " ")
+    .trim();
+  if (cleaned.length <= maxChars) return cleaned;
+  // Prefer clean break on colon/em-dash if first segment is substantive
+  const segMatch = cleaned.split(/\s+[—–:]\s+/);
+  if (segMatch[0] && segMatch[0].length >= 28 && segMatch[0].length <= maxChars) {
+    return segMatch[0].trim();
+  }
+  return `${cleaned.slice(0, maxChars - 1).replace(/\s+\S*$/, "").trim()}…`;
+}
+
+function enrichScholarlyArticleWithMonograph(
+  articleNode: Record<string, unknown>,
+  pageUrl: string,
+  dossier?: CanonicalStudyDossier | null
+): void {
+  articleNode.publishingPrinciples = `${SITE_URL}/scholars/`;
+  articleNode.editor = { "@id": `${PDM_URL}/#damein-donald` };
+  if (!dossier || !dossier.studySections || dossier.studySections.length === 0) {
+    return;
+  }
+
+  let words = 0;
+  for (const s of dossier.studySections) {
+    words += s.heading.split(/\s+/).length;
+    for (const p of s.paragraphs) words += p.split(/\s+/).length;
+  }
+  for (const l of dossier.lexicalNotes ?? []) {
+    words += l.analysis.split(/\s+/).length + 6;
+  }
+  for (const w of dossier.primaryWitnesses ?? []) {
+    words += w.englishTranslation.split(/\s+/).length + w.studyNote.split(/\s+/).length;
+  }
+  const readMins = Math.max(3, Math.round(words / 210));
+
+  articleNode.wordCount = words;
+  articleNode.timeRequired = `PT${readMins}M`;
+  articleNode.articleSection = dossier.studySections.map((s) => s.heading);
+
+  const existingCitations = Array.isArray(articleNode.citation)
+    ? (articleNode.citation as string[])
+    : [];
+  const mergedCitations = Array.from(
+    new Set([...existingCitations, ...(dossier.bibliography ?? [])])
+  );
+  if (mergedCitations.length > 0) {
+    articleNode.citation = mergedCitations;
+  }
+
+  const kwTerms = extractDossierKeywords(dossier);
+  if (kwTerms.length > 0) {
+    articleNode.keywords = kwTerms.join(", ");
+  }
+
+  if ((dossier.lexicalNotes ?? []).length > 0) {
+    articleNode.mentions = dossier.lexicalNotes.map((lx) => ({
+      "@type": "DefinedTerm",
+      name: lx.termOriginal,
+      alternateName: lx.transliteration,
+      description: `${lx.gloss} — ${lx.analysis.slice(0, 220)}`,
+    }));
+  }
+
+  const parts: Record<string, unknown>[] = dossier.studySections.map((sec, idx) => ({
+    "@type": "WebPageElement",
+    "@id": `${pageUrl}#study-sec-${idx + 1}`,
+    name: sec.heading,
+    url: `${pageUrl}#study-sec-${idx + 1}`,
+  }));
+  if ((dossier.lexicalNotes ?? []).length > 0) {
+    parts.push({
+      "@type": "WebPageElement",
+      "@id": `${pageUrl}#study-lexical-apparatus`,
+      name: "Philological, Epigraphic & Technical Apparatus",
+      url: `${pageUrl}#study-lexical-apparatus`,
+    });
+  }
+  if ((dossier.primaryWitnesses ?? []).length > 0) {
+    parts.push({
+      "@type": "WebPageElement",
+      "@id": `${pageUrl}#study-primary-witnesses`,
+      name: "Side-by-Side Primary Textual & Scriptural Witnesses",
+      url: `${pageUrl}#study-primary-witnesses`,
+    });
+  }
+  if ((dossier.bibliography ?? []).length > 0) {
+    parts.push({
+      "@type": "WebPageElement",
+      "@id": `${pageUrl}#study-bibliography`,
+      name: "Critical Editions & Secondary Scholarship Bibliography",
+      url: `${pageUrl}#study-bibliography`,
+    });
+  }
+  articleNode.hasPart = parts;
 }
 
 const WIKIDATA_AUTHORITY_TOPICS = [
@@ -70,6 +206,7 @@ export function buildInstitutionalMetadata({
   imageUrl,
   keywords = [],
   ogType = "article",
+  noIndex = false,
 }: {
   title: string;
   description: string;
@@ -77,6 +214,7 @@ export function buildInstitutionalMetadata({
   imageUrl?: string | null;
   keywords?: string[];
   ogType?: "website" | "article" | "profile";
+  noIndex?: boolean;
 }): Metadata {
   const normalizedPath = canonicalPath.startsWith("/")
     ? canonicalPath
@@ -87,25 +225,29 @@ export function buildInstitutionalMetadata({
       ? imageUrl
       : `${SITE_URL}${imageUrl}`
     : DEFAULT_OG_IMAGE;
+  const seoTitle = formatConciseSeoTitle(title, 58);
   const cleanDesc =
     description.length > 160
       ? `${description.slice(0, 157).replace(/\s+\S*$/, "").trim()}...`
       : description;
 
   return {
-    title,
+    title: seoTitle,
     description: cleanDesc,
-    keywords: [
-      "The Testament Archive",
-      "biblical archaeology",
-      "Second Temple Judaism",
-      "New Testament history",
-      "primary inscriptions",
-      "ancient manuscripts",
-      ...keywords,
-    ],
+    keywords: Array.from(
+      new Set([
+        "The Testament Archive",
+        "biblical archaeology",
+        "Second Temple Judaism",
+        "New Testament history",
+        "primary inscriptions",
+        "ancient manuscripts",
+        ...keywords,
+      ])
+    ),
     authors: [
       { name: "The Testament Archive Research Institution", url: SITE_URL },
+      { name: "Damein Donald", url: `${SITE_URL}/contact/` },
       { name: "Power Digital Media LLC", url: PDM_URL },
     ],
     creator: "The Testament Archive",
@@ -114,11 +256,11 @@ export function buildInstitutionalMetadata({
       canonical: fullUrl,
     },
     robots: {
-      index: true,
+      index: !noIndex,
       follow: true,
       nocache: false,
       googleBot: {
-        index: true,
+        index: !noIndex,
         follow: true,
         "max-snippet": -1,
         "max-image-preview": "large",
@@ -126,7 +268,7 @@ export function buildInstitutionalMetadata({
       },
     },
     openGraph: {
-      title: `${title} | The Testament Archive`,
+      title: `${seoTitle} | The Testament Archive`,
       description: cleanDesc,
       url: fullUrl,
       siteName: "The Testament Archive",
@@ -141,7 +283,7 @@ export function buildInstitutionalMetadata({
     },
     twitter: {
       card: "summary_large_image",
-      title: `${title} | The Testament Archive`,
+      title: `${seoTitle} | The Testament Archive`,
       description: cleanDesc,
       images: [ogImg],
     },
@@ -351,7 +493,7 @@ export function buildArtifactFaqAndGraph(
   asOfDate: string
 ): { faqs: CuratorialFaqItem[]; jsonLd: Record<string, unknown> } {
   const pagePath = `/artifacts/${artifact.slug}/`;
-  const faqs: CuratorialFaqItem[] = [
+  const defaultFaqs: CuratorialFaqItem[] = [
     {
       question: `What is ${artifact.title} and where is it preserved?`,
       answer: `${artifact.title} (Permanent Record ID: ${artifact.id}; Accession: ${artifact.accession}) is a ${artifact.dateDisplay} ${artifact.artifactClass.toLowerCase().replace(/_/g, " ")} held by ${artifact.holdingInstitution}. Provenance: ${artifact.discoveryProvenance}`,
@@ -369,6 +511,8 @@ export function buildArtifactFaqAndGraph(
       answer: artifact.whatItDoesNotDemonstrate,
     },
   ];
+  const customFaqs = artifact.studyDossier?.curatorialFaqs;
+  const faqs = customFaqs && customFaqs.length > 0 ? customFaqs : defaultFaqs;
 
   const primary3d = artifact.models3d.find((m) => m.allowBrowserWebgl && m.webglGlbUrl);
   const imgUrl = artifact.imageUrl ? `${SITE_URL}${artifact.imageUrl}` : DEFAULT_OG_IMAGE;
@@ -397,6 +541,9 @@ export function buildArtifactFaqAndGraph(
       url: artifact.institutionalUrl,
     },
     isPartOf: { "@id": `${SITE_URL}/#dataset` },
+    ...(WIKIDATA_ENTITY_SAME_AS[artifact.id]
+      ? { sameAs: WIKIDATA_ENTITY_SAME_AS[artifact.id] }
+      : {}),
   };
   if (primary3d?.webglGlbUrl) {
     entityNode.subjectOf = {
@@ -427,6 +574,11 @@ export function buildArtifactFaqAndGraph(
     about: { "@id": `${SITE_URL}${pagePath}#artifact` },
     mainEntityOfPage: `${SITE_URL}${pagePath}`,
   };
+  enrichScholarlyArticleWithMonograph(
+    articleNode,
+    `${SITE_URL}${pagePath}`,
+    artifact.studyDossier
+  );
 
   return {
     faqs,
@@ -451,7 +603,7 @@ export function buildClaimFaqAndGraph(
   asOfDate: string
 ): { faqs: CuratorialFaqItem[]; jsonLd: Record<string, unknown> } {
   const pagePath = `/research/${claim.slug}/`;
-  const faqs: CuratorialFaqItem[] = [
+  const defaultFaqs: CuratorialFaqItem[] = [
     {
       question: `What does primary historical and biblical evidence show regarding: ${claim.subject}?`,
       answer: `${claim.claimStatement} (Evidentiary Tier: ${claim.confidenceLevel}; Category: ${claim.epistemicCategory.replace(/_/g, " ")}; Record ID: ${claim.id}).`,
@@ -465,6 +617,35 @@ export function buildClaimFaqAndGraph(
       answer: `${claim.evidenceScope} Limitations: ${claim.historicalLimitations}`,
     },
   ];
+  const customFaqs = claim.studyDossier?.curatorialFaqs;
+  const faqs = customFaqs && customFaqs.length > 0 ? customFaqs : defaultFaqs;
+
+  const claimArticleNode: Record<string, unknown> = {
+    "@type": ["Article", "ScholarlyArticle", "Claim"],
+    "@id": `${SITE_URL}${pagePath}#article`,
+    identifier: [
+      { "@type": "PropertyValue", propertyID: "PermanentRecordID", value: claim.id },
+      { "@type": "PropertyValue", propertyID: "EpistemicCategory", value: claim.epistemicCategory },
+      { "@type": "PropertyValue", propertyID: "ConfidenceTier", value: claim.confidenceLevel },
+    ],
+    headline: claim.subject,
+    name: claim.subject,
+    abstract: claim.claimStatement,
+    description: claim.publicationSummary,
+    image: DEFAULT_OG_IMAGE,
+    datePublished: asOfDate,
+    dateModified: asOfDate,
+    author: { "@id": `${SITE_URL}/#organization` },
+    publisher: { "@id": `${SITE_URL}/#organization` },
+    citation: citationTitles,
+    isPartOf: { "@id": `${SITE_URL}/#dataset` },
+    mainEntityOfPage: `${SITE_URL}${pagePath}`,
+  };
+  enrichScholarlyArticleWithMonograph(
+    claimArticleNode,
+    `${SITE_URL}${pagePath}`,
+    claim.studyDossier
+  );
 
   return {
     faqs,
@@ -476,27 +657,7 @@ export function buildClaimFaqAndGraph(
           { name: "Research Archive", path: "/research/" },
           { name: claim.subject, path: pagePath },
         ]),
-        {
-          "@type": ["Article", "ScholarlyArticle", "Claim"],
-          "@id": `${SITE_URL}${pagePath}#article`,
-          identifier: [
-            { "@type": "PropertyValue", propertyID: "PermanentRecordID", value: claim.id },
-            { "@type": "PropertyValue", propertyID: "EpistemicCategory", value: claim.epistemicCategory },
-            { "@type": "PropertyValue", propertyID: "ConfidenceTier", value: claim.confidenceLevel },
-          ],
-          headline: claim.subject,
-          name: claim.subject,
-          abstract: claim.claimStatement,
-          description: claim.publicationSummary,
-          image: DEFAULT_OG_IMAGE,
-          datePublished: asOfDate,
-          dateModified: asOfDate,
-          author: { "@id": `${SITE_URL}/#organization` },
-          publisher: { "@id": `${SITE_URL}/#organization` },
-          citation: citationTitles,
-          isPartOf: { "@id": `${SITE_URL}/#dataset` },
-          mainEntityOfPage: `${SITE_URL}${pagePath}`,
-        },
+        claimArticleNode,
       ],
     },
   };
@@ -512,7 +673,7 @@ export function buildPersonFaqAndGraph(
       ? `The Testament Archive explicitly stamps the following unattested details [UNKNOWN] rather than repeating later speculation: ${person.explicitUnknowns.join("; ")}.`
       : "Surviving primary texts document the figure's attested public office while leaving private undocumented years unassumed.";
 
-  const faqs: CuratorialFaqItem[] = [
+  const defaultFaqs: CuratorialFaqItem[] = [
     {
       question: `Who was ${person.canonicalName} in ancient and biblical history?`,
       answer: `${person.canonicalName} (${person.lifespanDisplay}; Record ID: ${person.id}) — ${person.historicalBiography}`,
@@ -526,6 +687,27 @@ export function buildPersonFaqAndGraph(
       answer: unknownsText,
     },
   ];
+  const customFaqs = person.studyDossier?.curatorialFaqs;
+  const faqs = customFaqs && customFaqs.length > 0 ? customFaqs : defaultFaqs;
+
+  const personArticleNode: Record<string, unknown> = {
+    "@type": ["Article", "ScholarlyArticle"],
+    "@id": `${SITE_URL}${pagePath}#dossier`,
+    headline: `${person.canonicalName} (${person.lifespanDisplay}) — Prosopographical & Biblical Dossier`,
+    description: person.historicalBiography,
+    image: DEFAULT_OG_IMAGE,
+    datePublished: asOfDate,
+    dateModified: asOfDate,
+    author: { "@id": `${SITE_URL}/#organization` },
+    publisher: { "@id": `${SITE_URL}/#organization` },
+    about: { "@id": `${SITE_URL}${pagePath}#person` },
+    mainEntityOfPage: `${SITE_URL}${pagePath}`,
+  };
+  enrichScholarlyArticleWithMonograph(
+    personArticleNode,
+    `${SITE_URL}${pagePath}`,
+    person.studyDossier
+  );
 
   return {
     faqs,
@@ -551,21 +733,12 @@ export function buildPersonFaqAndGraph(
             alternateName: person.alternativeNames,
             jobTitle: person.rolesAndTitles,
             description: person.historicalBiography,
+            ...(WIKIDATA_ENTITY_SAME_AS[person.id]
+              ? { sameAs: WIKIDATA_ENTITY_SAME_AS[person.id] }
+              : {}),
           },
         },
-        {
-          "@type": ["Article", "ScholarlyArticle"],
-          "@id": `${SITE_URL}${pagePath}#dossier`,
-          headline: `${person.canonicalName} (${person.lifespanDisplay}) — Prosopographical & Biblical Dossier`,
-          description: person.historicalBiography,
-          image: DEFAULT_OG_IMAGE,
-          datePublished: asOfDate,
-          dateModified: asOfDate,
-          author: { "@id": `${SITE_URL}/#organization` },
-          publisher: { "@id": `${SITE_URL}/#organization` },
-          about: { "@id": `${SITE_URL}${pagePath}#person` },
-          mainEntityOfPage: `${SITE_URL}${pagePath}`,
-        },
+        personArticleNode,
       ],
     },
   };
@@ -576,7 +749,7 @@ export function buildPlaceFaqAndGraph(
   asOfDate: string
 ): { faqs: CuratorialFaqItem[]; jsonLd: Record<string, unknown> } {
   const pagePath = `/places/${place.slug}/`;
-  const faqs: CuratorialFaqItem[] = [
+  const defaultFaqs: CuratorialFaqItem[] = [
     {
       question: `Where was ancient ${place.ancientName} (${place.modernName}) located in the first century?`,
       answer: `${place.ancientName} (modern ${place.modernName}, ${place.modernCountry}; Record ID: ${place.id}) lay within ${place.province1stC} at coordinates ${place.latitude.toFixed(4)}°N, ${place.longitude.toFixed(4)}°E${place.pleiadesId ? ` (Pleiades Gazetteer ID: ${place.pleiadesId})` : ""}.`,
@@ -590,6 +763,8 @@ export function buildPlaceFaqAndGraph(
       answer: `${place.chronologicalChanges} Route & border precision: ${place.routeUncertainty}`,
     },
   ];
+  const customFaqs = place.studyDossier?.curatorialFaqs;
+  const faqs = customFaqs && customFaqs.length > 0 ? customFaqs : defaultFaqs;
 
   const placeNode: Record<string, unknown> = {
     "@type": ["Place", "LandmarksOrHistoricalBuildings"],
@@ -608,6 +783,26 @@ export function buildPlaceFaqAndGraph(
     placeNode.sameAs = [place.pleiadesUri];
   }
 
+  const placeArticleNode: Record<string, unknown> = {
+    "@type": ["Article", "ScholarlyArticle"],
+    "@id": `${SITE_URL}${pagePath}#dossier`,
+    headline: `${place.ancientName} (${place.modernName}) — Archaeological & Historical Gazetteer`,
+    description: place.archaeologicalSummary,
+    image: DEFAULT_OG_IMAGE,
+    datePublished: asOfDate,
+    dateModified: asOfDate,
+    author: { "@id": `${SITE_URL}/#organization` },
+    publisher: { "@id": `${SITE_URL}/#organization` },
+    about: { "@id": `${SITE_URL}${pagePath}#place` },
+    spatialCoverage: { "@id": `${SITE_URL}${pagePath}#place` },
+    mainEntityOfPage: `${SITE_URL}${pagePath}`,
+  };
+  enrichScholarlyArticleWithMonograph(
+    placeArticleNode,
+    `${SITE_URL}${pagePath}`,
+    place.studyDossier
+  );
+
   return {
     faqs,
     jsonLd: {
@@ -619,20 +814,7 @@ export function buildPlaceFaqAndGraph(
           { name: place.ancientName, path: pagePath },
         ]),
         placeNode,
-        {
-          "@type": ["Article", "ScholarlyArticle"],
-          "@id": `${SITE_URL}${pagePath}#dossier`,
-          headline: `${place.ancientName} (${place.modernName}) — Archaeological & Historical Gazetteer`,
-          description: place.archaeologicalSummary,
-          image: DEFAULT_OG_IMAGE,
-          datePublished: asOfDate,
-          dateModified: asOfDate,
-          author: { "@id": `${SITE_URL}/#organization` },
-          publisher: { "@id": `${SITE_URL}/#organization` },
-          about: { "@id": `${SITE_URL}${pagePath}#place` },
-          spatialCoverage: { "@id": `${SITE_URL}${pagePath}#place` },
-          mainEntityOfPage: `${SITE_URL}${pagePath}`,
-        },
+        placeArticleNode,
       ],
     },
   };
@@ -643,7 +825,7 @@ export function buildEventFaqAndGraph(
   asOfDate: string
 ): { faqs: CuratorialFaqItem[]; jsonLd: Record<string, unknown> } {
   const pagePath = `/events/${event.slug}/`;
-  const faqs: CuratorialFaqItem[] = [
+  const defaultFaqs: CuratorialFaqItem[] = [
     {
       question: `How do historians and archaeologists date "${event.title}"?`,
       answer: `Dated to ${event.dateDisplay} (Precision: ${event.datePrecision}; Record ID: ${event.id}). Chronological anchor basis: ${event.chronologicalAnchorBasis}`,
@@ -657,6 +839,34 @@ export function buildEventFaqAndGraph(
       answer: event.chronologicalUncertainties,
     },
   ];
+  const customFaqs = event.studyDossier?.curatorialFaqs;
+  const faqs = customFaqs && customFaqs.length > 0 ? customFaqs : defaultFaqs;
+
+  const eventArticleNode: Record<string, unknown> = {
+    "@type": ["Article", "ScholarlyArticle"],
+    "@id": `${SITE_URL}${pagePath}#event-dossier`,
+    identifier: [
+      { "@type": "PropertyValue", propertyID: "PermanentRecordID", value: event.id },
+      { "@type": "PropertyValue", propertyID: "DatePrecision", value: event.datePrecision },
+      { "@type": "PropertyValue", propertyID: "ConfidenceTier", value: event.confidenceLevel },
+    ],
+    headline: `${event.title} (${event.dateDisplay})`,
+    name: `${event.title} (${event.dateDisplay})`,
+    abstract: event.eventSummary,
+    description: event.eventSummary,
+    temporalCoverage: event.dateDisplay,
+    image: DEFAULT_OG_IMAGE,
+    datePublished: asOfDate,
+    dateModified: asOfDate,
+    author: { "@id": `${SITE_URL}/#organization` },
+    publisher: { "@id": `${SITE_URL}/#organization` },
+    mainEntityOfPage: `${SITE_URL}${pagePath}`,
+  };
+  enrichScholarlyArticleWithMonograph(
+    eventArticleNode,
+    `${SITE_URL}${pagePath}`,
+    event.studyDossier
+  );
 
   return {
     faqs,
@@ -668,26 +878,7 @@ export function buildEventFaqAndGraph(
           { name: "Chronological Events", path: "/events/" },
           { name: event.title, path: pagePath },
         ]),
-        {
-          "@type": ["Article", "ScholarlyArticle"],
-          "@id": `${SITE_URL}${pagePath}#event-dossier`,
-          identifier: [
-            { "@type": "PropertyValue", propertyID: "PermanentRecordID", value: event.id },
-            { "@type": "PropertyValue", propertyID: "DatePrecision", value: event.datePrecision },
-            { "@type": "PropertyValue", propertyID: "ConfidenceTier", value: event.confidenceLevel },
-          ],
-          headline: `${event.title} (${event.dateDisplay})`,
-          name: `${event.title} (${event.dateDisplay})`,
-          abstract: event.eventSummary,
-          description: event.eventSummary,
-          temporalCoverage: event.dateDisplay,
-          image: DEFAULT_OG_IMAGE,
-          datePublished: asOfDate,
-          dateModified: asOfDate,
-          author: { "@id": `${SITE_URL}/#organization` },
-          publisher: { "@id": `${SITE_URL}/#organization` },
-          mainEntityOfPage: `${SITE_URL}${pagePath}`,
-        },
+        eventArticleNode,
       ],
     },
   };
@@ -698,7 +889,7 @@ export function buildTopicFaqAndGraph(
   asOfDate: string
 ): { faqs: CuratorialFaqItem[]; jsonLd: Record<string, unknown> } {
   const pagePath = `/topics/${topic.slug}/`;
-  const faqs: CuratorialFaqItem[] = [
+  const defaultFaqs: CuratorialFaqItem[] = [
     {
       question: `What is the central biblical and philological thesis of "${topic.title}"?`,
       answer: `${topic.thesisSummary} (Record ID: ${topic.id}; Category: ${topic.epistemicCategory.replace(/_/g, " ")}; Tier: ${topic.confidenceLevel}).`,
@@ -712,6 +903,33 @@ export function buildTopicFaqAndGraph(
       answer: `${topic.dispensationalDistinctions} Scholarly perspectives: ${topic.scholarlyDebates}`,
     },
   ];
+  const customFaqs = topic.studyDossier?.curatorialFaqs;
+  const faqs = customFaqs && customFaqs.length > 0 ? customFaqs : defaultFaqs;
+
+  const topicArticleNode: Record<string, unknown> = {
+    "@type": ["Article", "ScholarlyArticle"],
+    "@id": `${SITE_URL}${pagePath}#topic`,
+    identifier: [
+      { "@type": "PropertyValue", propertyID: "PermanentRecordID", value: topic.id },
+      { "@type": "PropertyValue", propertyID: "EpistemicCategory", value: topic.epistemicCategory },
+      { "@type": "PropertyValue", propertyID: "ConfidenceTier", value: topic.confidenceLevel },
+    ],
+    headline: topic.title,
+    name: topic.title,
+    abstract: topic.thesisSummary,
+    description: topic.thesisSummary,
+    image: DEFAULT_OG_IMAGE,
+    datePublished: asOfDate,
+    dateModified: asOfDate,
+    author: { "@id": `${SITE_URL}/#organization` },
+    publisher: { "@id": `${SITE_URL}/#organization` },
+    mainEntityOfPage: `${SITE_URL}${pagePath}`,
+  };
+  enrichScholarlyArticleWithMonograph(
+    topicArticleNode,
+    `${SITE_URL}${pagePath}`,
+    topic.studyDossier
+  );
 
   return {
     faqs,
@@ -723,25 +941,7 @@ export function buildTopicFaqAndGraph(
           { name: "Passages & Topics", path: "/topics/" },
           { name: topic.title, path: pagePath },
         ]),
-        {
-          "@type": ["Article", "ScholarlyArticle"],
-          "@id": `${SITE_URL}${pagePath}#topic`,
-          identifier: [
-            { "@type": "PropertyValue", propertyID: "PermanentRecordID", value: topic.id },
-            { "@type": "PropertyValue", propertyID: "EpistemicCategory", value: topic.epistemicCategory },
-            { "@type": "PropertyValue", propertyID: "ConfidenceTier", value: topic.confidenceLevel },
-          ],
-          headline: topic.title,
-          name: topic.title,
-          abstract: topic.thesisSummary,
-          description: topic.thesisSummary,
-          image: DEFAULT_OG_IMAGE,
-          datePublished: asOfDate,
-          dateModified: asOfDate,
-          author: { "@id": `${SITE_URL}/#organization` },
-          publisher: { "@id": `${SITE_URL}/#organization` },
-          mainEntityOfPage: `${SITE_URL}${pagePath}`,
-        },
+        topicArticleNode,
       ],
     },
   };
@@ -752,7 +952,7 @@ export function buildSourceGraphAndFaqs(
   asOfDate: string
 ): { jsonLd: Record<string, unknown>; faqs: CuratorialFaqItem[] } {
   const pagePath = `/sources/${source.slug}/`;
-  const faqs: CuratorialFaqItem[] = [
+  const defaultFaqs: CuratorialFaqItem[] = [
     {
       question: `What is the historical significance of ${source.authorOrInstitution}, ${source.title} (${source.locator})?`,
       answer: `${source.historicalSignificance} Composed or redacted ${source.compositionDate} in ${source.originalLanguage} (Edition: ${source.editionOrPublication}).`,
@@ -762,6 +962,31 @@ export function buildSourceGraphAndFaqs(
       answer: source.historicalLimitations,
     },
   ];
+  const customFaqs = source.studyDossier?.curatorialFaqs;
+  const faqs = customFaqs && customFaqs.length > 0 ? customFaqs : defaultFaqs;
+
+  const sourceArticleNode: Record<string, unknown> = {
+    "@type": ["Article", "ScholarlyArticle"],
+    "@id": `${SITE_URL}${pagePath}#source`,
+    identifier: source.id,
+    headline: `${source.authorOrInstitution} — ${source.title} (${source.locator})`,
+    name: `${source.authorOrInstitution} — ${source.title}`,
+    abstract: source.historicalSignificance,
+    description: source.historicalSignificance,
+    inLanguage: source.originalLanguage,
+    image: DEFAULT_OG_IMAGE,
+    datePublished: asOfDate,
+    dateModified: asOfDate,
+    author: { "@id": `${SITE_URL}/#organization` },
+    publisher: { "@id": `${SITE_URL}/#organization` },
+    isPartOf: { "@id": `${SITE_URL}/#dataset` },
+    mainEntityOfPage: `${SITE_URL}${pagePath}`,
+  };
+  enrichScholarlyArticleWithMonograph(
+    sourceArticleNode,
+    `${SITE_URL}${pagePath}`,
+    source.studyDossier
+  );
 
   return {
     faqs,
@@ -773,23 +998,7 @@ export function buildSourceGraphAndFaqs(
           { name: "Primary Sources", path: "/sources/" },
           { name: `${source.authorOrInstitution} — ${source.title}`, path: pagePath },
         ]),
-        {
-          "@type": ["Article", "ScholarlyArticle"],
-          "@id": `${SITE_URL}${pagePath}#source`,
-          identifier: source.id,
-          headline: `${source.authorOrInstitution} — ${source.title} (${source.locator})`,
-          name: `${source.authorOrInstitution} — ${source.title}`,
-          abstract: source.historicalSignificance,
-          description: source.historicalSignificance,
-          inLanguage: source.originalLanguage,
-          image: DEFAULT_OG_IMAGE,
-          datePublished: asOfDate,
-          dateModified: asOfDate,
-          author: { "@id": `${SITE_URL}/#organization` },
-          publisher: { "@id": `${SITE_URL}/#organization` },
-          isPartOf: { "@id": `${SITE_URL}/#dataset` },
-          mainEntityOfPage: `${SITE_URL}${pagePath}`,
-        },
+        sourceArticleNode,
       ],
     },
   };

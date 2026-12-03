@@ -8,10 +8,12 @@ import {
   TierBadge,
 } from "@/components/design-system/EpistemicBadges";
 import { PhilologicalExhibit } from "@/components/design-system/PhilologicalExhibit";
+import { ScholarlyStudyMonograph } from "@/components/design-system/ScholarlyStudyMonograph";
 import { ArchiveRepository } from "@/lib/archiveRepository";
 import {
   buildInstitutionalMetadata,
   buildTopicFaqAndGraph,
+  extractDossierKeywords,
 } from "@/lib/seoSchema";
 
 export function generateStaticParams() {
@@ -27,10 +29,15 @@ export async function generateMetadata({
   const topic = ArchiveRepository.getTopicBySlug(slug);
   if (!topic) return { title: "Topic Not Found" };
   return buildInstitutionalMetadata({
-    title: `${topic.title} — Biblical & Philological Study`,
+    title: topic.title,
     description: topic.thesisSummary,
     canonicalPath: `/topics/${topic.slug}/`,
-    keywords: [topic.title, topic.topicDomain.replace(/_/g, " "), topic.id],
+    keywords: [
+      topic.title,
+      topic.topicDomain.replace(/_/g, " "),
+      topic.id,
+      ...extractDossierKeywords(topic.studyDossier),
+    ],
   });
 }
 
@@ -185,6 +192,11 @@ export default async function TopicDetailPage({
             </div>
           </aside>
         </div>
+
+        <ScholarlyStudyMonograph
+          recordId={topic.id}
+          dossier={topic.studyDossier}
+        />
 
         <CuratorialFaqLedger
           recordId={topic.id}

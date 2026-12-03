@@ -2,10 +2,25 @@
 
 import { useState } from "react";
 import { Check, Copy, Quote, X } from "lucide-react";
-import { formatAcademicCitations } from "@/lib/archiveRepository";
 import { cn } from "@/lib/utils";
 
 type CiteStyle = "sbl" | "chicago" | "bibtex";
+
+function buildAcademicCitations(params: {
+  id: string;
+  title: string;
+  subtitleOrAccession?: string;
+  urlPath: string;
+}) {
+  const fullUrl = `https://testamentarchive.org${params.urlPath}`;
+  const year = "2026";
+  const sub = params.subtitleOrAccession ? ` (${params.subtitleOrAccession})` : "";
+  return {
+    sbl: `The Testament Archive, “${params.title}${sub},” Record ${params.id}, ${year}, ${fullUrl}.`,
+    chicago: `The Testament Archive. “${params.title}${sub}.” Permanent Archive Record ${params.id}. Last verified December ${year}. ${fullUrl}.`,
+    bibtex: `@misc{testamentarchive_${params.id.toLowerCase().replace(/[^a-z0-9]+/g, "_")},\n  author = {{The Testament Archive}},\n  title = {${params.title}${sub}},\n  note = {Permanent Record ID: ${params.id}},\n  year = {${year}},\n  url = {${fullUrl}}\n}`,
+  };
+}
 
 export function CitationExportDrawer({
   recordId,
@@ -22,7 +37,7 @@ export function CitationExportDrawer({
   const [style, setStyle] = useState<CiteStyle>("sbl");
   const [copied, setCopied] = useState(false);
 
-  const citations = formatAcademicCitations({
+  const citations = buildAcademicCitations({
     id: recordId,
     title,
     subtitleOrAccession,
