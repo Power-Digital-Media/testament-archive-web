@@ -15,6 +15,7 @@ import {
   buildArtifactFaqAndGraph,
   buildInstitutionalMetadata,
   extractDossierKeywords,
+  extractDossierLeadAbstract,
 } from "@/lib/seoSchema";
 
 export function generateStaticParams() {
@@ -29,11 +30,20 @@ export async function generateMetadata({
   const { slug } = await params;
   const artifact = ArchiveRepository.getArtifactBySlug(slug);
   if (!artifact) return { title: "Artifact Not Found" };
+  const asOfDate = ArchiveRepository.getAsOfDate();
   return buildInstitutionalMetadata({
     title: `${artifact.title} (${artifact.accession})`,
-    description: `${artifact.whatItDemonstrates} (${artifact.holdingInstitution}; Record ${artifact.id}).`,
+    fullScholarlyTitle: `${artifact.title} (${artifact.accession}) — ${artifact.holdingInstitution}`,
+    description: `${artifact.whatItDemonstrates} (${artifact.holdingInstitution}).`,
+    fallbackDescriptions: [
+      extractDossierLeadAbstract(artifact.studyDossier),
+      artifact.historicalSignificance,
+    ],
     canonicalPath: `/artifacts/${artifact.slug}/`,
-    imageUrl: artifact.imageUrl,
+    recordId: artifact.id,
+    section: "Material Culture, Epigraphy & Manuscripts",
+    publishedDate: asOfDate,
+    modifiedDate: asOfDate,
     keywords: [
       artifact.title,
       artifact.accession,

@@ -1,4 +1,4 @@
-import type { Metadata } from "next";
+import type { Metadata, Viewport } from "next";
 import {
   Cormorant_Garamond,
   Plus_Jakarta_Sans,
@@ -29,6 +29,13 @@ const jetbrains = JetBrains_Mono({
   variable: "--font-jetbrains",
   display: "optional",
 });
+
+export const viewport: Viewport = {
+  width: "device-width",
+  initialScale: 1,
+  themeColor: "#070a0f",
+  colorScheme: "dark",
+};
 
 export const metadata: Metadata = {
   metadataBase: new URL("https://testamentarchive.org"),
@@ -104,10 +111,12 @@ export const metadata: Metadata = {
     siteName: "The Testament Archive",
     images: [
       {
-        url: "/media/og-testament-archive.jpg",
+        url: "https://testamentarchive.org/og/home.jpg",
+        secureUrl: "https://testamentarchive.org/og/home.jpg",
         width: 1200,
         height: 630,
-        alt: "The Testament Archive — Papyrus 46 (P.Mich.inv. 6238) & Archaeological Research Portal",
+        type: "image/jpeg",
+        alt: "The Testament Archive — Biblical, Historical & Archaeological Research Institution",
       },
     ],
     locale: "en_US",
@@ -115,10 +124,25 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "The Testament Archive",
+    title: "The Testament Archive | Biblical, Historical & Archaeological Research Institution",
     description:
       "Evidence-first biblical, historical, and archaeological research institution, public knowledge base, and 3D virtual museum.",
-    images: ["/media/og-testament-archive.jpg"],
+    images: [
+      {
+        url: "https://testamentarchive.org/og/home.jpg",
+        width: 1200,
+        height: 630,
+        alt: "The Testament Archive — Biblical, Historical & Archaeological Research Institution",
+      },
+    ],
+  },
+  other: {
+    "DC.title": "The Testament Archive | Biblical, Historical & Archaeological Research Institution",
+    "DC.creator": "The Testament Archive Research Institution",
+    "DC.publisher": "The Testament Archive (Power Digital Media LLC)",
+    "DC.identifier": "https://testamentarchive.org/",
+    "DC.language": "en-US",
+    "DC.rights": "https://testamentarchive.org/scholars/",
   },
 };
 

@@ -13,6 +13,7 @@ import {
   buildInstitutionalMetadata,
   buildPersonFaqAndGraph,
   extractDossierKeywords,
+  extractDossierLeadAbstract,
 } from "@/lib/seoSchema";
 
 export function generateStaticParams() {
@@ -27,11 +28,18 @@ export async function generateMetadata({
   const { slug } = await params;
   const person = ArchiveRepository.getPersonBySlug(slug);
   if (!person) return { title: "Person Not Found" };
+  const asOfDate = ArchiveRepository.getAsOfDate();
   return buildInstitutionalMetadata({
     title: `${person.canonicalName} — Historical & Biblical Dossier`,
+    fullScholarlyTitle: `${person.canonicalName} (${person.lifespanDisplay}) — Prosopographical & Epigraphic Study`,
     description: person.historicalBiography,
+    fallbackDescriptions: [extractDossierLeadAbstract(person.studyDossier)],
     canonicalPath: `/people/${person.slug}/`,
-    ogType: "profile",
+    ogType: "article",
+    recordId: person.id,
+    section: "Historical & Biblical Prosopography",
+    publishedDate: asOfDate,
+    modifiedDate: asOfDate,
     keywords: [
       person.canonicalName,
       ...person.alternativeNames,

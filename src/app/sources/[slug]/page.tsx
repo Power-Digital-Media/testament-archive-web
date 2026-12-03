@@ -11,6 +11,7 @@ import {
   buildInstitutionalMetadata,
   buildSourceGraphAndFaqs,
   extractDossierKeywords,
+  extractDossierLeadAbstract,
 } from "@/lib/seoSchema";
 
 export function generateStaticParams() {
@@ -30,10 +31,20 @@ export async function generateMetadata({
     conciseAuthor.length <= 28
       ? `${src.title} — ${conciseAuthor}`
       : src.title;
+  const asOfDate = ArchiveRepository.getAsOfDate();
   return buildInstitutionalMetadata({
     title: rawTitle,
+    fullScholarlyTitle: `${src.title} (${src.locator}) — ${src.authorOrInstitution}`,
     description: src.historicalSignificance,
+    fallbackDescriptions: [
+      extractDossierLeadAbstract(src.studyDossier),
+      src.provenance,
+    ],
     canonicalPath: `/sources/${src.slug}/`,
+    recordId: src.id,
+    section: "Primary Ancient Texts & Critical Bibliography",
+    publishedDate: asOfDate,
+    modifiedDate: asOfDate,
     keywords: [
       src.authorOrInstitution,
       src.title,

@@ -18,10 +18,16 @@ export async function generateMetadata({
   const { slug } = await params;
   const exh = ArchiveRepository.getMuseumExhibitionBySlug(slug);
   if (!exh) return { title: "Exhibition Not Found" };
+  const asOfDate = ArchiveRepository.getAsOfDate();
   return buildInstitutionalMetadata({
     title: `${exh.title} — Unreal Engine 5.8 Virtual Museum`,
+    fullScholarlyTitle: `${exh.title}: ${exh.subtitle} (${exh.id})`,
     description: exh.curatorialThesis,
     canonicalPath: `/museum/${exh.slug}/`,
+    ogType: "website",
+    recordId: exh.id,
+    publishedDate: asOfDate,
+    modifiedDate: asOfDate,
     keywords: [exh.title, "virtual biblical museum", "3D archaeological inspection", exh.id],
   });
 }

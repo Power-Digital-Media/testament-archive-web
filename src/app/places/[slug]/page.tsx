@@ -11,6 +11,7 @@ import {
   buildInstitutionalMetadata,
   buildPlaceFaqAndGraph,
   extractDossierKeywords,
+  extractDossierLeadAbstract,
 } from "@/lib/seoSchema";
 
 export function generateStaticParams() {
@@ -25,10 +26,20 @@ export async function generateMetadata({
   const { slug } = await params;
   const place = ArchiveRepository.getPlaceBySlug(slug);
   if (!place) return { title: "Location Not Found" };
+  const asOfDate = ArchiveRepository.getAsOfDate();
   return buildInstitutionalMetadata({
     title: `${place.ancientName} (${place.modernName}) — Archaeology`,
+    fullScholarlyTitle: `${place.ancientName} (${place.modernName}) — First-Century Archaeological & Civic Study`,
     description: place.archaeologicalSummary,
+    fallbackDescriptions: [
+      extractDossierLeadAbstract(place.studyDossier),
+      place.historicalNotes,
+    ],
     canonicalPath: `/places/${place.slug}/`,
+    recordId: place.id,
+    section: "Pleiades Ancient Geography & Excavation Gazetteer",
+    publishedDate: asOfDate,
+    modifiedDate: asOfDate,
     keywords: [
       place.ancientName,
       place.modernName,

@@ -22,10 +22,17 @@ export async function generateMetadata({
   const { slug } = await params;
   const ep = ArchiveRepository.getEpisodeBySlug(slug);
   if (!ep) return { title: "Episode Not Found" };
+  const asOfDate = ArchiveRepository.getAsOfDate();
   return buildInstitutionalMetadata({
     title: `${ep.id}: ${ep.title} — Production Dossier`,
+    fullScholarlyTitle: `${ep.id}: ${ep.title} — Documentary Research & Production Dossier`,
     description: ep.centralQuestion,
+    fallbackDescriptions: [ep.narrativePurpose],
     canonicalPath: `/episodes/${ep.slug}/`,
+    recordId: ep.id,
+    section: "Documentary Production Dossiers",
+    publishedDate: asOfDate,
+    modifiedDate: asOfDate,
     keywords: [ep.title, ep.id, "biblical documentary"],
   });
 }

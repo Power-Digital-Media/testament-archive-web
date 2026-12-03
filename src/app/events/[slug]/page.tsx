@@ -13,6 +13,7 @@ import {
   buildEventFaqAndGraph,
   buildInstitutionalMetadata,
   extractDossierKeywords,
+  extractDossierLeadAbstract,
 } from "@/lib/seoSchema";
 
 export function generateStaticParams() {
@@ -27,10 +28,20 @@ export async function generateMetadata({
   const { slug } = await params;
   const ev = ArchiveRepository.getEventBySlug(slug);
   if (!ev) return { title: "Event Not Found" };
+  const asOfDate = ArchiveRepository.getAsOfDate();
   return buildInstitutionalMetadata({
     title: `${ev.title} (${ev.dateDisplay})`,
+    fullScholarlyTitle: `${ev.title} (${ev.dateDisplay})`,
     description: ev.eventSummary,
+    fallbackDescriptions: [
+      extractDossierLeadAbstract(ev.studyDossier),
+      ev.historicalContext,
+    ],
     canonicalPath: `/events/${ev.slug}/`,
+    recordId: ev.id,
+    section: "Chronological Anchors & Synchronisms",
+    publishedDate: asOfDate,
+    modifiedDate: asOfDate,
     keywords: [
       ev.title,
       ev.dateDisplay,

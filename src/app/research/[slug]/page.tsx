@@ -13,6 +13,7 @@ import {
   buildClaimFaqAndGraph,
   buildInstitutionalMetadata,
   extractDossierKeywords,
+  extractDossierLeadAbstract,
 } from "@/lib/seoSchema";
 
 export function generateStaticParams() {
@@ -27,10 +28,20 @@ export async function generateMetadata({
   const { slug } = await params;
   const claim = ArchiveRepository.getClaimBySlug(slug);
   if (!claim) return { title: "Research Claim Not Found" };
+  const asOfDate = ArchiveRepository.getAsOfDate();
   return buildInstitutionalMetadata({
     title: claim.subject,
+    fullScholarlyTitle: claim.subject,
     description: claim.publicationSummary,
+    fallbackDescriptions: [
+      claim.claimStatement,
+      extractDossierLeadAbstract(claim.studyDossier),
+    ],
     canonicalPath: `/research/${claim.slug}/`,
+    recordId: claim.id,
+    section: "Biblical, Historical & Archaeological Research Claims",
+    publishedDate: asOfDate,
+    modifiedDate: asOfDate,
     keywords: [
       claim.subject,
       claim.id,

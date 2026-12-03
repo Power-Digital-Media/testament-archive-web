@@ -42,6 +42,12 @@ const WIKIDATA_ENTITY_SAME_AS: Record<string, string[]> = {
   "ART-MET-ROMAN-MILITARY-DIPLOMA-23-160-32": ["https://www.wikidata.org/wiki/Q746368"],
 };
 
+export function extractDossierLeadAbstract(
+  dossier?: CanonicalStudyDossier | null
+): string | undefined {
+  return dossier?.studySections?.[0]?.paragraphs?.[0];
+}
+
 export function extractDossierKeywords(dossier?: CanonicalStudyDossier | null): string[] {
   if (!dossier) return [];
   const out: string[] = [];
@@ -199,6 +205,34 @@ const WIKIDATA_AUTHORITY_TOPICS = [
   },
 ];
 
+export function ogCardUrlForPath(canonicalPath: string): string {
+  const clean = canonicalPath.replace(/^\/+|\/+$/g, "");
+  if (!clean) return `${SITE_URL}/og/home.jpg`;
+  return `${SITE_URL}/og/${clean}.jpg`;
+}
+
+export function resolveRichMetaDescription(
+  primary: string,
+  ...fallbacks: Array<string | null | undefined>
+): string {
+  const candidates = [primary, ...fallbacks]
+    .map((c) =>
+      (c ?? "")
+        .replace(/\s*\((?:CLM|ART|MS|PER|GEO|EVT|TOP|SRC)-[A-Z0-9-]+\)\s*/gi, " ")
+        .replace(/\s+/g, " ")
+        .trim()
+    )
+    .filter((c) => c.length > 0);
+
+  const chosen =
+    candidates.find((c) => c.length >= 92) ??
+    candidates[0] ??
+    "Peer-audited primary archaeological, epigraphic, and manuscript research from The Testament Archive.";
+
+  if (chosen.length <= 152) return chosen;
+  return `${chosen.slice(0, 149).replace(/\s+\S*$/, "").replace(/[.,;:—–-]+$/, "").trim()}...`;
+}
+
 export function buildInstitutionalMetadata({
   title,
   description,
@@ -207,6 +241,12 @@ export function buildInstitutionalMetadata({
   keywords = [],
   ogType = "article",
   noIndex = false,
+  recordId,
+  fullScholarlyTitle,
+  section,
+  publishedDate = "2026-12-03",
+  modifiedDate = "2026-12-03",
+  fallbackDescriptions = [],
 }: {
   title: string;
   description: string;
@@ -215,6 +255,12 @@ export function buildInstitutionalMetadata({
   keywords?: string[];
   ogType?: "website" | "article" | "profile";
   noIndex?: boolean;
+  recordId?: string;
+  fullScholarlyTitle?: string;
+  section?: string;
+  publishedDate?: string;
+  modifiedDate?: string;
+  fallbackDescriptions?: Array<string | null | undefined>;
 }): Metadata {
   const normalizedPath = canonicalPath.startsWith("/")
     ? canonicalPath
@@ -224,27 +270,98 @@ export function buildInstitutionalMetadata({
     ? imageUrl.startsWith("http")
       ? imageUrl
       : `${SITE_URL}${imageUrl}`
-    : DEFAULT_OG_IMAGE;
+    : ogCardUrlForPath(normalizedPath);
   const seoTitle = formatConciseSeoTitle(title, 58);
-  const cleanDesc =
-    description.length > 160
-      ? `${description.slice(0, 157).replace(/\s+\S*$/, "").trim()}...`
-      : description;
+  const cleanDesc = resolveRichMetaDescription(description, ...fallbackDescriptions);
+  const fullCitationTitle = (fullScholarlyTitle || title).replace(/\s+/g, " ").trim();
+
+  const mergedKeywords = Array.from(
+    new Set([
+      "The Testament Archive",
+      "biblical archaeology",
+      "Second Temple Judaism",
+      "New Testament history",
+      "primary inscriptions",
+      "ancient manuscripts",
+      ...keywords.filter(Boolean),
+    ])
+  );
+
+  const isScholarlyMonograph = Boolean(recordId) || ogType === "article" || ogType === "profile";
+  const highwireDatePub = publishedDate.replace(/-/g, "/");
+  const highwireDateMod = modifiedDate.replace(/-/g, "/");
+
+  const otherMeta: Record<string, string | string[]> = {
+    "DC.title": fullCitationTitle,
+    "DC.creator": "The Testament Archive Research Institution",
+    "DC.publisher": "The Testament Archive (Power Digital Media LLC)",
+    "DC.identifier": recordId || fullUrl,
+    "DC.date": modifiedDate,
+    "DC.language": "en-US",
+    "DC.rights": `${SITE_URL}/scholars/`,
+  };
+
+  if (isScholarlyMonograph && !noIndex) {
+    otherMeta["citation_title"] = fullCitationTitle;
+    otherMeta["citation_author"] = [
+      "Donald, Damein",
+      "The Testament Archive Research Institution",
+    ];
+    otherMeta["citation_publication_date"] = highwireDatePub;
+    otherMeta["citation_online_date"] = highwireDateMod;
+    otherMeta["citation_journal_title"] =
+      "The Testament Archive Monograph & Epigraphic Series";
+    otherMeta["citation_publisher"] =
+      "The Testament Archive (Power Digital Media LLC)";
+    otherMeta["citation_technical_report_institution"] = "The Testament Archive";
+    if (recordId) {
+      otherMeta["citation_technical_report_number"] = recordId;
+    }
+    otherMeta["citation_public_url"] = fullUrl;
+    otherMeta["citation_fulltext_html_url"] = fullUrl;
+    otherMeta["citation_language"] = "en";
+    otherMeta["citation_keywords"] = mergedKeywords.slice(0, 12).join("; ");
+  }
+
+  const sharedImageObj = {
+    url: ogImg,
+    secureUrl: ogImg,
+    width: 1200,
+    height: 630,
+    type: "image/jpeg",
+    alt: `${seoTitle} — The Testament Archive`,
+  };
+
+  const openGraphBlock: Metadata["openGraph"] =
+    ogType === "article"
+      ? {
+          title: `${seoTitle} | The Testament Archive`,
+          description: cleanDesc,
+          url: fullUrl,
+          siteName: "The Testament Archive",
+          locale: "en_US",
+          type: "article",
+          publishedTime: `${publishedDate}T00:00:00Z`,
+          modifiedTime: `${modifiedDate}T00:00:00Z`,
+          section: section || "Biblical & Archaeological Research",
+          authors: [`${SITE_URL}/scholars/`],
+          tags: mergedKeywords.slice(0, 8),
+          images: [sharedImageObj],
+        }
+      : {
+          title: `${seoTitle} | The Testament Archive`,
+          description: cleanDesc,
+          url: fullUrl,
+          siteName: "The Testament Archive",
+          locale: "en_US",
+          type: ogType,
+          images: [sharedImageObj],
+        };
 
   return {
     title: seoTitle,
     description: cleanDesc,
-    keywords: Array.from(
-      new Set([
-        "The Testament Archive",
-        "biblical archaeology",
-        "Second Temple Judaism",
-        "New Testament history",
-        "primary inscriptions",
-        "ancient manuscripts",
-        ...keywords,
-      ])
-    ),
+    keywords: mergedKeywords,
     authors: [
       { name: "The Testament Archive Research Institution", url: SITE_URL },
       { name: "Damein Donald", url: `${SITE_URL}/contact/` },
@@ -267,26 +384,21 @@ export function buildInstitutionalMetadata({
         "max-video-preview": -1,
       },
     },
-    openGraph: {
-      title: `${seoTitle} | The Testament Archive`,
-      description: cleanDesc,
-      url: fullUrl,
-      siteName: "The Testament Archive",
-      locale: "en_US",
-      type: ogType,
-      images: [
-        {
-          url: ogImg,
-          alt: title,
-        },
-      ],
-    },
+    openGraph: openGraphBlock,
     twitter: {
       card: "summary_large_image",
       title: `${seoTitle} | The Testament Archive`,
       description: cleanDesc,
-      images: [ogImg],
+      images: [
+        {
+          url: ogImg,
+          width: 1200,
+          height: 630,
+          alt: `${seoTitle} — The Testament Archive`,
+        },
+      ],
     },
+    other: otherMeta,
   };
 }
 

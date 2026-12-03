@@ -10,10 +10,14 @@ import {
 
 export const metadata: Metadata = buildInstitutionalMetadata({
   title: "Episode 01 Dossier — Before Paul: The Making of Saul of Tarsus",
+  fullScholarlyTitle:
+    "Season 01, Episode 01 Production Dossier — Before Paul: The Making of Saul of Tarsus",
   description:
     "Complete 8-movement historical and archaeological production dossier for Season 1, Episode 01 of The Testament Archive, concluding strictly prior to Acts 9:3.",
   canonicalPath: "/episodes/before-paul/",
   ogType: "article",
+  recordId: "S01E01",
+  section: "Documentary Production Dossiers",
   keywords: [
     "Before Paul Saul of Tarsus",
     "Saul of Tarsus biography",

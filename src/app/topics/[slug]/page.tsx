@@ -14,6 +14,7 @@ import {
   buildInstitutionalMetadata,
   buildTopicFaqAndGraph,
   extractDossierKeywords,
+  extractDossierLeadAbstract,
 } from "@/lib/seoSchema";
 
 export function generateStaticParams() {
@@ -28,10 +29,20 @@ export async function generateMetadata({
   const { slug } = await params;
   const topic = ArchiveRepository.getTopicBySlug(slug);
   if (!topic) return { title: "Topic Not Found" };
+  const asOfDate = ArchiveRepository.getAsOfDate();
   return buildInstitutionalMetadata({
     title: topic.title,
+    fullScholarlyTitle: topic.title,
     description: topic.thesisSummary,
+    fallbackDescriptions: [
+      extractDossierLeadAbstract(topic.studyDossier),
+      topic.historicalContext,
+    ],
     canonicalPath: `/topics/${topic.slug}/`,
+    recordId: topic.id,
+    section: "Exegetical, Lexical & Theological Studies",
+    publishedDate: asOfDate,
+    modifiedDate: asOfDate,
     keywords: [
       topic.title,
       topic.topicDomain.replace(/_/g, " "),
