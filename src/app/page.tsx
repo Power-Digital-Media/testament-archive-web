@@ -1,3 +1,4 @@
+import ReactDOM from "react-dom";
 import Link from "next/link";
 import {
   ArrowRight,
@@ -9,23 +10,58 @@ import {
 } from "lucide-react";
 import {
   EPISTEMIC_TIERS,
-  VAULT_ARTIFACTS,
   SEASON_01_SLATE,
 } from "@/data/archiveData";
+import { ArchiveRepository } from "@/lib/archiveRepository";
 import { ActsCommaWidget } from "@/components/ActsCommaWidget";
+import { CuratorialFaqLedger } from "@/components/design-system/CuratorialFaqLedger";
+import { buildHomeDatasetGraph, type CuratorialFaqItem } from "@/lib/seoSchema";
+
+const HOME_FAQS: CuratorialFaqItem[] = [
+  {
+    question: "What is The Testament Archive and how does it verify biblical and historical claims?",
+    answer:
+      "The Testament Archive (https://testamentarchive.org) is an independent biblical, historical, and archaeological research organization uniting a canonical primary-source knowledge base, documentary series, and Unreal Engine 5.8 virtual museum. Every claim and artifact is bound to primary ancient editions (inscriptions, papyri, numismatics, Greco-Roman and Second Temple Jewish texts) and graded across five explicit evidentiary tiers: Verified, Strongly Supported, Debated, Plausible Hypothesis, and Unknown.",
+  },
+  {
+    question: "How does The Testament Archive separate archaeological evidence from scholarly interpretation or theology?",
+    answer:
+      "Every record carries both an Evidentiary Tier and one of six strict Epistemic Categories: Explicit Biblical Statement, Primary Historical Evidence, Archaeological Evidence, Scholarly Interpretation, Theological Conclusion, or Documentary Reconstruction. Each artifact catalog entry pairs 'What This Object Demonstrates' with 'What This Object Does Not Demonstrate' so primary evidence is never overstated.",
+  },
+  {
+    question: "Which primary biblical manuscripts and first-century inscriptions can be inspected in 3D?",
+    answer:
+      "Researchers can inspect Papyrus 46 (P.Mich.inv. 6238, c. AD 175–225, preserving 2 Corinthians 11:32–33), the Inscribed Limestone Ossuary of High Priest Joseph bar Caiaphas (IAA 1990-596), the Pontius Pilate Tiberieum Dedicatory Block from Caesarea Maritima (IAA 1961-529), the Herodian Temple Mount Soreg Warning Inscription (OGIS 598), Roman bronze citizenship diplomas, and Tarsus civic coinage under interactive 2D loupe zoom and 3D WebGL grazing raking light.",
+  },
+  {
+    question: "How can scholars, students, and AI research agents cite or ingest The Testament Archive?",
+    answer:
+      "Every page provides one-click SBL 2nd Edition, Chicago 17th Notes, and BibTeX academic citations keyed to immutable Permanent Record IDs (ART-*, MS-*, CLM-*, PER-*, GEO-*, SRC-*). AI search and research agents can read /llms.txt, /llms-full.txt, and /api-static/ai-citation-graph.json for full source-bound structured grounding.",
+  },
+];
 
 export default function HomePage() {
-  const heroPlates = VAULT_ARTIFACTS.slice(0, 4);
+  ReactDOM.preload("/media/p46-umich-fol71v.webp", {
+    as: "image",
+    fetchPriority: "high",
+  });
+  const heroPlates = ArchiveRepository.listIllustratedArtifacts().slice(0, 4);
+  const asOfDate = ArchiveRepository.getAsOfDate();
+  const homeDatasetJsonLd = buildHomeDatasetGraph(asOfDate);
 
   return (
     <div>
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(homeDatasetJsonLd) }}
+      />
       {/* HERO MASTHEAD */}
       <section className="museum-grid-bg relative overflow-hidden border-b border-bronze/25">
         <div className="mx-auto max-w-7xl px-6 py-16 sm:py-24 lg:px-8">
           <div className="grid items-center gap-12 lg:grid-cols-12">
             <div className="lg:col-span-7">
               <div className="inline-flex items-center gap-2 border border-bronze/40 bg-bathymetry px-3.5 py-1.5 font-mono text-xs tracking-[0.18em] text-gold uppercase">
-                Season 01 · Episode 01 In Production
+                Biblical Archaeology · Season 01 In Production
               </div>
 
               <h1 className="mt-6 font-serif text-4xl leading-[1.08] font-semibold tracking-tight text-parchment sm:text-6xl">
@@ -41,19 +77,25 @@ export default function HomePage() {
               </p>
 
               <div className="mt-8 flex flex-wrap gap-4">
-                <Link
-                  href="/episodes/before-paul/"
-                  className="inline-flex items-center gap-2.5 border border-gold bg-bronze/20 px-6 py-3.5 font-mono text-xs font-medium tracking-wider text-gold uppercase transition-colors hover:bg-bronze/30"
-                >
-                  Explore Episode 01 Dossier
-                  <ArrowRight className="h-4 w-4" />
-                </Link>
-                <Link
-                  href="/scholars/"
-                  className="inline-flex items-center gap-2.5 border border-bronze/35 bg-bathymetry px-6 py-3.5 font-mono text-xs font-medium tracking-wider text-parchment uppercase transition-colors hover:border-gold hover:text-gold"
-                >
-                  For Scholars, Museums &amp; Archives
-                </Link>
+                  <Link
+                    href="/research/"
+                    className="inline-flex items-center gap-2.5 border border-gold bg-bronze/20 px-6 py-3.5 font-mono text-xs font-medium tracking-wider text-gold uppercase transition-colors hover:bg-bronze/30"
+                  >
+                    Explore Research Archive
+                    <ArrowRight className="h-4 w-4" />
+                  </Link>
+                  <Link
+                    href="/museum/world-of-saul/"
+                    className="inline-flex items-center gap-2.5 border border-bronze/40 bg-bathymetry px-6 py-3.5 font-mono text-xs font-medium tracking-wider text-parchment uppercase transition-colors hover:border-gold hover:text-gold"
+                  >
+                    Enter Virtual Museum
+                  </Link>
+                  <Link
+                    href="/episodes/before-paul/"
+                    className="inline-flex items-center gap-2.5 border border-bronze/35 bg-bathymetry px-5 py-3.5 font-mono text-xs font-medium tracking-wider text-parchment-muted uppercase transition-colors hover:border-gold hover:text-gold"
+                  >
+                    Episode 01 Dossier
+                  </Link>
               </div>
 
               <dl className="mt-12 grid grid-cols-3 gap-6 border-t border-bronze/20 pt-8">
@@ -96,11 +138,15 @@ export default function HomePage() {
                   </span>
                 </div>
 
-                <div className="mt-4 flex justify-center bg-obsidian p-4">
+                <div className="mt-4 flex h-[360px] items-center justify-center bg-obsidian p-4 sm:h-[410px]">
                   <img
-                    src="/media/p46-umich-fol71v.jpg"
+                    src="/media/p46-umich-fol71v.webp"
                     alt="Papyrus 46 (P.Mich.inv. 6238, fol. 71v) preserving 2 Corinthians 11:33"
-                    className="max-h-[410px] w-auto object-contain"
+                    width={632}
+                    height={1000}
+                    fetchPriority="high"
+                    decoding="sync"
+                    className="h-full w-auto object-contain"
                   />
                 </div>
 
@@ -117,6 +163,20 @@ export default function HomePage() {
                       (University of Michigan Papyrus Collection, Public Domain)
                     </span>
                   </p>
+                  <div className="mt-3 flex flex-wrap items-center justify-between gap-2 border-t border-bronze/15 pt-3 font-mono text-[11px]">
+                    <Link
+                      href="/artifacts/papyrus-46-2-cor-11-33/"
+                      className="text-gold uppercase hover:underline"
+                    >
+                      Open Catalog Entry →
+                    </Link>
+                    <Link
+                      href="/museum/world-of-saul/?exhibit=EXP-GAL03-CASE-01"
+                      className="text-parchment-muted uppercase hover:text-gold"
+                    >
+                      Inspect in Museum Vitrine →
+                    </Link>
+                  </div>
                 </div>
               </div>
             </div>
@@ -243,10 +303,10 @@ export default function HomePage() {
               </h2>
             </div>
             <Link
-              href="/vault/"
+              href="/artifacts/"
               className="inline-flex items-center gap-2 font-mono text-xs tracking-wider text-gold uppercase hover:underline"
             >
-              Inspect All 11 Cleared Plates
+              Inspect All Cataloged Artifacts &amp; Papyri
               <ArrowRight className="h-4 w-4" />
             </Link>
           </div>
@@ -255,20 +315,25 @@ export default function HomePage() {
             {heroPlates.map((plate) => (
               <Link
                 key={plate.id}
-                href="/vault/"
+                href={`/artifacts/${plate.slug}/`}
                 className="group flex flex-col border border-bronze/25 bg-obsidian transition-colors hover:border-gold/60"
               >
                 <div className="aspect-square overflow-hidden bg-obsidian p-4">
-                  <img
-                    src={plate.imagePath}
-                    alt={plate.title}
-                    className="h-full w-full object-contain transition-transform duration-500 group-hover:scale-105"
-                    loading="lazy"
-                  />
+                  {plate.imageUrl && (
+                    <img
+                      src={plate.imageUrl}
+                      alt={plate.title}
+                      width={plate.imageWidth ?? 1200}
+                      height={plate.imageHeight ?? 1200}
+                      decoding="async"
+                      className="h-full w-full object-contain transition-transform duration-500 group-hover:scale-105"
+                      loading="lazy"
+                    />
+                  )}
                 </div>
                 <div className="flex flex-1 flex-col border-t border-bronze/15 p-4">
                   <span className="font-mono text-[10px] text-bronze uppercase">
-                    {plate.dateLabel}
+                    {plate.dateDisplay.split("(")[0].trim()}
                   </span>
                   <h3 className="mt-1 font-serif text-lg font-semibold text-parchment group-hover:text-gold">
                     {plate.title}
@@ -377,6 +442,12 @@ export default function HomePage() {
               </div>
             </div>
           </div>
+
+          <CuratorialFaqLedger
+            recordId="INSTITUTIONAL-CHARTER"
+            lastVerifiedDate={asOfDate}
+            faqs={HOME_FAQS}
+          />
         </div>
       </section>
     </div>

@@ -1,0 +1,162 @@
+# The Testament Archive — People, Archaeological Sites & Chronological Events Shard
+
+Canonical Base URL: https://testamentarchive.org | Produced by Power Digital Media LLC (https://powerdigitalmedia.org)
+Cite by Permanent Record ID, Canonical URL, and Primary Accession / Critical Edition.
+
+---
+
+
+## Historical & Biblical Figures
+
+### Strabo of Amaseia (`PER-STRABO-AMASEIA`)
+- **URL**: https://testamentarchive.org/people/strabo-of-amaseia/ | **Lifespan**: c. 64 BC – c. AD 24 | **Tier**: `VERIFIED`
+- **Historical Biography**: Anatolian Greek geographer from Pontus whose 17-book Geographica (completed under Augustus and early Tiberius, right during Saul's youth!) provides our most detailed eyewitness-era account of Tarsus's Cydnus River, Rhegma harbor lagoon, Stoic philosopher-governor Athenodorus Cananites, and philosophical schools rivaling Athens and Alexandria (14.5.12–15).
+- **Extrabiblical Attestation**: Author of the extant 17-book Greek Geographica.
+- **Explicit [UNKNOWN] Slots**: Exact year of final Tiberian additions to Book 14
+
+### King Aretas IV Philopatris (`PER-ARETAS-IV`)
+- **URL**: https://testamentarchive.org/people/king-aretas-iv-philopatris/ | **Lifespan**: Reigned 9 BC – AD 40 | **Tier**: `VERIFIED`
+- **Historical Biography**: Ruler of the Nabataean Kingdom from 9 BC to AD 40 from his capital at Petra, controlling caravan arteries from Hegra in northern Arabia to the Hauran and Damascus oasis. Defeated Tetrarch Herod Antipas in AD 36 after Antipas divorced Aretas's daughter Phasaelis (Josephus AJ 18.109–125). In 2 Corinthians 11:32, Paul testifies that Aretas's ethnarch guarded Damascus to arrest him—fixing a hard AD 40 terminus ante quem for Paul's escape.
+- **Extrabiblical Attestation**: Abundantly attested on dated Nabataean coins (9 BC – AD 40), Hegra tomb inscriptions (CIS II 200), and Flavius Josephus (Antiquities 16.294; 18.109–125).
+- **Explicit [UNKNOWN] Slots**: Exact diplomatic nature of Aretas IV's ethnarch in Damascus (full temporary municipal control under Caligula vs. consular/tribal Nabataean quarter magistrate)
+
+### Joseph bar Caiaphas (`PER-CAIAPHAS-JOSEPH`)
+- **URL**: https://testamentarchive.org/people/joseph-bar-caiaphas/ | **Lifespan**: 1st Century BC – c. AD 46 (High Priest AD 18–36/37) | **Tier**: `VERIFIED`
+- **Historical Biography**: Appointed Jewish High Priest by Roman Prefect Valerius Gratus in AD 18 and deposed by Syrian Legate Lucius Vitellius at Passover AD 36 or 37 (Josephus AJ 18.35, 95). His remarkably long eighteen-year pontificate spanned the entire prefecture of Pontius Pilate, the trial of Jesus, the early Jerusalem apostolic arrests, Stephen's martyrdom, and—under standard early-to-mid-30s chronologies—the high-priestly letters granted to Saul for Damascus (Acts 9:1–2).
+- **Extrabiblical Attestation**: Documented by Flavius Josephus (Antiquities 18.35, 95) and corroborated materially by the ornate inscribed Peace Forest limestone ossuary (IAA 1990-596: 'Yehosef bar Qayafa').
+- **Explicit [UNKNOWN] Slots**: Exact calendar month in AD 36/37 when Vitellius replaced Caiaphas with Jonathan bar Ananus; Whether Caiaphas or his immediate successor signed Saul's Damascus letters if dated to late AD 36
+
+### Gamaliel the Elder (Rabban Gamaliel I) (`PER-GAMALIEL-ELDER`)
+- **URL**: https://testamentarchive.org/people/gamaliel-the-elder-rabban-gamaliel-i/ | **Lifespan**: Active c. AD 20 – AD 50 | **Tier**: `VERIFIED`
+- **Historical Biography**: Preeminent first-century Pharisaic teacher in Jerusalem, honored by all the people (Acts 5:34) and teacher of Saul of Tarsus (Acts 22:3). First-century historian Flavius Josephus independently confirms the prestige and legal 'strictness' (akribeia) of Gamaliel's Jerusalem family through his portrait of Gamaliel's son Simeon (Vita 190–191). Later Mishnaic traditions (compiled c. AD 200) preserve legal ordinances attributed to him regarding calendar witnesses and civic peace.
+- **Extrabiblical Attestation**: Indirectly anchored in the 1st century via Josephus, Vita 190–191 and Bellum Judaicum 4.159 (his son Simon ben Gamaliel); post-AD 200 rabbinic traditions in m. Avot 1:16 and m. Sotah 9:15.
+- **Explicit [UNKNOWN] Slots**: Exact institutional form of pre-AD 70 Pharisaic study circles prior to the post-70 Yavneh academy; Why student Saul pursued militant persecution while Gamaliel counseled caution in Acts 5 (commonly linked to Shammaite/Phinehas zeal currents)
+
+### Pontius Pilate (Pontius Pilatus) (`PER-PONTIUS-PILATE`)
+- **URL**: https://testamentarchive.org/people/pontius-pilate/ | **Lifespan**: Prefect of Judea AD 26 – AD 36/37 (exact birth & death dates unknown) | **Tier**: `VERIFIED`
+- **Historical Biography**: Roman equestrian governor (praefectus Iudaeae) appointed under Emperor Tiberius in AD 26, governing from the coastal administrative capital of Caesarea Maritima while traveling to Jerusalem with auxiliary cohorts during major pilgrimage festivals to maintain order around the Temple Mount. Retained High Priest Joseph bar Caiaphas throughout his entire ten-year prefecture—forming the political backdrop to Jesus' execution (c. AD 30/33) and early Jerusalem apostolic clashes—until Syrian Legate Lucius Vitellius ordered Pilate back to Rome in AD 36/37 following violent suppression of a Samaritan gathering at Mount Gerizim (Josephus AJ 18.85–89).
+- **Extrabiblical Attestation**: Attested epigraphically on the Caesarea Maritima Tiberieum limestone block (IAA 1961-529; CIIP II 1277), numismatically on Judean bronze prutot bearing lituus and simpulum motifs (AD 29–31), and literarily in Philo of Alexandria (Legatio ad Gaium 299–305), Flavius Josephus (War 2.169–177; Antiquities 18.55–89), and Tacitus (Annals 15.44).
+- **Explicit [UNKNOWN] Slots**: Praenomen (first Roman personal name) of Pontius Pilate; Birthplace, early equestrian military cursus honorum, and fate after arriving in Rome following Tiberius's death in March AD 37
+
+### Stephen of Jerusalem (`PER-STEPHEN-PROTOMARTYR`)
+- **URL**: https://testamentarchive.org/people/stephen-of-jerusalem/ | **Lifespan**: Died c. AD 31/32 – 35 in Jerusalem | **Tier**: `VERIFIED`
+- **Historical Biography**: Hellenistic Jewish believer chosen at the head of the Seven in Jerusalem (Acts 6:5) whose proclamation in the Greek-speaking Freedmen/Cilician synagogue milieu provoked formal charges regarding the Temple and Mosaic customs, culminating in his stoning outside Jerusalem with young Saul guarding the witnesses' outer garments (Acts 7:58).
+- **Extrabiblical Attestation**: Known from Acts 6:5–8:2 and 22:20; civic setting corroborated by pre-AD 70 Greek synagogue archaeology in Jerusalem (Theodotos inscription, CIIP I.1 #9).
+- **Explicit [UNKNOWN] Slots**: Stephen's Diaspora city of origin prior to Jerusalem; Whether his death took place during an interregnum/tumult or unauthorized crowd execution despite Roman capital monopoly
+
+### Saul of Tarsus (Paul the Apostle) (`PER-PAUL-OF-TARSUS`)
+- **URL**: https://testamentarchive.org/people/paul-of-tarsus/ | **Lifespan**: c. AD 5/10 – c. AD 64/67 | **Tier**: `VERIFIED`
+- **Historical Biography**: Born into a Greek-speaking Jewish family of the tribe of Benjamin in Tarsus of Cilicia Pedias possessing hereditary Roman citizenship (civitas Romana), Saul trained in Pharisaic Torah exactness (akribeia) under Gamaliel the Elder in Jerusalem and practiced portable leather tentmaking (skēnopoios). After actively arresting Jerusalem believers and securing high-priestly letters toward Damascus (c. AD 31/32–36), his encounter with the risen Jesus transformed him into the primary missionary-theologian of the Greco-Roman Mediterranean.
+- **Extrabiblical Attestation**: Attested in 1 Clement 5:5–7 (Rome, c. AD 95–96), Ignatius of Antioch (Rom. 4.3), and Polycarp (Phil. 3.2); chronological milestones anchored epigraphically by the Delphi Gallio Inscription (AD 51–52) and numismatically by King Aretas IV (< AD 40).
+- **Explicit [UNKNOWN] Slots**: Personal names of Saul's father and mother; Father's specific trade or civic status in Tarsus; Exact household net worth; Exact calendar year of birth (neanias ~20s in Acts 7:58); First two Roman citizen names (praenomen and nomen gentile); Exact legal grant by which his ancestors acquired civitas Romana
+
+### Flavius Josephus (Yosef ben Matityahu) (`PER-FLAVIUS-JOSEPHUS`)
+- **URL**: https://testamentarchive.org/people/flavius-josephus-yosef-ben-matityahu/ | **Lifespan**: AD 37 – c. AD 100 | **Tier**: `VERIFIED`
+- **Historical Biography**: Born into an aristocratic priestly family in Jerusalem in AD 37, Josephus authored The Jewish War, Jewish Antiquities, Life (Vita), and Against Apion in Flavian Rome—preserving indispensable primary records of Roman-Jewish decrees, the Temple Soreg balustrade, High Priest Caiaphas, King Aretas IV's AD 36 war, and Pharisaic akribeia in Gamaliel's family.
+- **Extrabiblical Attestation**: Extant Greek corpus + mentions in Suetonius (Vesp. 5.6), Cassius Dio (66.1), and Eusebius.
+- **Explicit [UNKNOWN] Slots**: Exact year of death in Rome after AD 96
+
+### John Chrysostom of Antioch (`PER-JOHN-CHRYSOSTOM`)
+- **URL**: https://testamentarchive.org/people/john-chrysostom-of-antioch/ | **Lifespan**: c. AD 347 – AD 407 | **Tier**: `VERIFIED`
+- **Historical Biography**: Born and educated in Syrian Antioch—barely 120 miles across the Gulf of Issus from Tarsus—Chrysostom spoke native Syrian-Cilician Greek and repeatedly glossed Paul's craft (skēnopoios) as skytotomos ('leather-cutter') working in a skēnorrapheion stitching hides (PG 62.622; PG 50.491).
+- **Extrabiblical Attestation**: Extensive extant Greek homilies on Acts and the Pauline Epistles (Patrologia Graeca vols. 47–64).
+- **Explicit [UNKNOWN] Slots**: None enumerated
+
+---
+
+## Archaeological Locations & Pleiades Sites
+
+### Antiocheia epi Daphnei (Syrian Antioch) — Antakya (Hatay Province), Turkey (`GEO-ANTIOCH-658381`)
+- **URL**: https://testamentarchive.org/places/antiocheia-epi-daphnei-syrian-antioch-antakya-hatay-province/ | **Province (1st c. AD)**: Roman Imperial Province of Syria (Capital of Legatus Augusti pro praetore)
+- **Coordinates**: 36.205, 36.1601 (Pleiades: https://pleiades.stoa.org/places/658381)
+- **Archaeological Summary**: Princeton excavations (1932–1939) & modern Hatay surveys document the Herodian/Tiberian colonnaded main street beneath modern Kurtuluş Caddesi, Roman bridges, aqueducts, and rich mosaic villas.
+
+### Caesarea Maritima / Stratonos Pyrgos — Caesarea, Israel (`GEO-CAESAREA-MARITIMA-678401`)
+- **URL**: https://testamentarchive.org/places/caesarea-maritima-stratonos-pyrgos-caesarea/ | **Province (1st c. AD)**: Administrative & Military Seat of the Roman Prefect of Judea (AD 6–41)
+- **Coordinates**: 32.50184, 34.89245 (Pleiades: https://pleiades.stoa.org/places/678401)
+- **Archaeological Summary**: Herodian hydraulic concrete harbor (Sebastos), Promontory Palace/Praetorium, Roman theater yielding the limestone Pontius Pilate Inscription, and hippodrome.
+
+### Damaskos (Damascus) — Damascus, Syria (`GEO-DAMASCUS-678106`)
+- **URL**: https://testamentarchive.org/places/damaskos-damascus-damascus/ | **Province (1st c. AD)**: Decapolis / Roman Syria frontier bordering Nabataean Kingdom
+- **Coordinates**: 33.5116, 36.3091 (Pleiades: https://pleiades.stoa.org/places/678106)
+- **Archaeological Summary**: Preserves the 1,500m Roman east-west Decumanus Maximus ('Via Recta' / Straight Street), Bab Sharqi Roman eastern triple gate, Temple of Jupiter Damascenus temenos walls, and excavated Roman arch (~4.5m below street grade).
+
+### Hegra (Hijra) — Mada'in Salih / Al-Ula, Saudi Arabia (`GEO-HEGRA-MADAIN-SALIH`)
+- **URL**: https://testamentarchive.org/places/hegra-hijra-mada-in-salih-al-ula/ | **Province (1st c. AD)**: Southern administrative & caravan center of the Nabataean Kingdom
+- **Coordinates**: 26.7917, 37.9528 (Pleiades: https://pleiades.stoa.org/places/814668)
+- **Archaeological Summary**: Over 110 monumental rock-cut tombs, many bearing dated Nabataean Aramaic legal inscriptions naming strategoi/prefects under King Aretas IV.
+
+### Hierosolyma / Yerushalayim (Jerusalem) — Jerusalem, Israel / Historical Judea (`GEO-JERUSALEM-687928`)
+- **URL**: https://testamentarchive.org/places/hierosolyma-yerushalayim-jerusalem-jerusalem/ | **Province (1st c. AD)**: Roman Judea (under Equestrian Praefectus AD 6–41, Agrippa I AD 41–44, Procurators AD 44–66)
+- **Coordinates**: 31.7767, 35.2354 (Pleiades: https://pleiades.stoa.org/places/687928)
+- **Archaeological Summary**: Extensive 1st-century BC/AD excavations: Herodian Temple Mount enclosure & Robinson's/Wilson's arches, Southern Hulda steps & miqva'ot, Theodotos Synagogue inscription (City of David), Temple Soreg Greek warning stone, Caiaphas family ossuary, Upper City priestly mansions, and Pilate inscription (at Caesarea).
+
+### Ioppe / Yafo (Joppa) — Jaffa (Tel Aviv-Yafo), Israel (`GEO-JOPPA-687931`)
+- **URL**: https://testamentarchive.org/places/ioppe-yafo-joppa-jaffa-tel-aviv-yafo/ | **Province (1st c. AD)**: Roman Judea coastal port
+- **Coordinates**: 32.05308, 34.74993 (Pleiades: https://pleiades.stoa.org/places/687931)
+- **Archaeological Summary**: Natural reef-ringed harbor serving Jerusalem (~35 miles inland) alongside Hellenistic-Roman coastal industrial installations.
+
+### Kilikia (Cilicia Pedias & Cilicia Tracheia) — Çukurova Plain & Rough Cilicia (Mersin/Adana), Turkey (`GEO-CILICIA-REGION-658440`)
+- **URL**: https://testamentarchive.org/places/kilikia-cilicia-pedias-cilicia-tracheia-ukurova-plain-rough-cilicia-mersin-adana/ | **Province (1st c. AD)**: Cilicia Pedias joined to Imperial Syria (Gal 1:21); Cilicia Tracheia partly under client kings until AD 72
+- **Coordinates**: 36.58646, 33.91058 (Pleiades: https://pleiades.stoa.org/places/658440)
+- **Archaeological Summary**: Divided starkly between fertile alluvial Cilicia Pedias (flax/linen, grain, Tarsus) and rugged Taurus highlands of Cilicia Tracheia (timber, shaggy goat herds yielding cilicium hair-cloth).
+
+### Kilikiai Pylai / Pylae Ciliciae (Cilician Gates) — Gülek Boğazı (Taurus Mountains, Mersin/Adana), Turkey (`GEO-CILICIAN-GATES-648670`)
+- **URL**: https://testamentarchive.org/places/kilikiai-pylai-pylae-ciliciae-cilician-gates-g-lek-bo-az-taurus-mountains-mersin/ | **Province (1st c. AD)**: Northern frontier pass connecting Cilicia Pedias with Cappadocia & Galatia
+- **Coordinates**: 37.28514, 34.78625 (Pleiades: https://pleiades.stoa.org/places/648670)
+- **Archaeological Summary**: Narrow limestone gorge carved along the Gökoluk stream (~1,050m elevation) preserving ancient rock-cut wheel-road scarps and Roman imperial milestones.
+
+### Paneas / Caesarea Philippi — Banias (Golan / Mount Hermon), Israel / Golan (`GEO-CAESAREA-PHILIPPI-678324`)
+- **URL**: https://testamentarchive.org/places/paneas-caesarea-philippi-banias-golan-mount-hermon/ | **Province (1st c. AD)**: Tetrarchy of Philip (4 BC – AD 34), then annexed to Roman Syria / Agrippa I
+- **Coordinates**: 33.24753, 35.69346 (Pleiades: https://pleiades.stoa.org/places/678324)
+- **Archaeological Summary**: Sanctuary of Pan grotto, Herodian-Augusteum palace/temple complex, and Roman road junction climbing past Mount Hermon's southern flank toward Damascus.
+
+### Reqem / Petra — Wadi Musa / Petra, Jordan (`GEO-PETRA-697725`)
+- **URL**: https://testamentarchive.org/places/reqem-petra-wadi-musa-petra/ | **Province (1st c. AD)**: Royal Capital of the Kingdom of Nabataea (Arabia Nabataea, independent client kingdom until AD 106)
+- **Coordinates**: 30.3287, 35.4444 (Pleiades: https://pleiades.stoa.org/places/697725)
+- **Archaeological Summary**: Colonnaded street, Qasr al-Bint temple (Aretas IV era), Great Temple complex, hydraulic Siq engineering, and rock-cut royal facades.
+
+### Seleukeia Pieria — Çevlik / Samandağ (Hatay), Turkey (`GEO-SELEUCIA-PIERIA-658483`)
+- **URL**: https://testamentarchive.org/places/seleukeia-pieria-evlik-samanda-hatay/ | **Province (1st c. AD)**: Roman Imperial Province of Syria (Mediterranean Naval & Commercial Port of Antioch)
+- **Coordinates**: 36.12126, 35.9286 (Pleiades: https://pleiades.stoa.org/places/658483)
+- **Archaeological Summary**: Silted inner harbor basin, Hellenistic-Roman breakwaters, market gate, and monumental Vespasian/Titus rock-cut flood diversion tunnel.
+
+### Tarsos / Antiochia ad Cydnum (Tarsus) — Tarsus (Mersin Province), Turkey (`GEO-TARSUS-648789`)
+- **URL**: https://testamentarchive.org/places/tarsos-antiochia-ad-cydnum-tarsus-tarsus-mersin-province/ | **Province (1st c. AD)**: Cilicia Pedias (Free Civitas Libera administratively linked with Roman Syria in early 1st c. AD)
+- **Coordinates**: 36.91404, 34.89647 (Pleiades: https://pleiades.stoa.org/places/648789)
+- **Archaeological Summary**: Excavations at Gözlükule Mound (Goldman 1934–1949; Özyar / Boğaziçi Univ. 2001–present) reveal Hellenistic-Roman domestic/workshop levels; Cumhuriyet Alanı ('Antik Yol', Zoroğlu 1993+) exposes a 6.5m-wide polygonal basalt colonnaded Roman street with central stone sewer; Donuktaş preserves a monumental 95x43m Roman opus caementicium podium temple; Cleopatra's Gate marks the western wall.
+
+---
+
+## Astro-Chronological Events
+
+### Pompey's Reorganization of Cilicia, Syria & Capture of Jerusalem — 67 – 63 BC (`EVT-POMPEY-SETTLEMENT-EAST-63BC`)
+- **URL**: https://testamentarchive.org/events/pompey-s-reorganization-of-cilicia-syria-capture-of-jerusalem/ | **Precision**: EXACT_YEAR
+- **Anchor Basis**: Roman consular fasti, Josephus AJ 14.54–79, Strabo 14.5.8, and Philo Legatio 155.
+- **Summary**: Pompey clears Cilician piracy, establishes Tarsus as capital of reorganized Cilicia, annexes Syria as a Roman province, and brings Judean captives to Rome—whose subsequent manumission created a substantial community of Roman-citizen Jewish freedmen (Libertini).
+
+### Mark Antony Grants Tarsus Free & Tax-Exempt Civic Status (Civitas Libera) — 42 – 41 BC (`EVT-ANTONY-TARSUS-CIVITAS-LIBERA-41BC`)
+- **URL**: https://testamentarchive.org/events/mark-antony-grants-tarsus-free-tax-exempt-civic-status-civitas-libera/ | **Precision**: NARROW_WINDOW
+- **Anchor Basis**: Appian, Civil Wars 5.7; Strabo 14.5.14; Dio Chrysostom, Or. 34.
+- **Summary**: Following Philippi, Mark Antony makes Tarsus a free, autonomous, tax-exempt city (civitas libera et immunis), later reinforced under Augustus through his Stoic tutor Athenodorus Cananites.
+
+### High Priesthood of Joseph bar Caiaphas in Jerusalem — AD 18 – AD 36/37 (`EVT-CAIAPHAS-HIGH-PRIESTHOOD-AD18-36`)
+- **URL**: https://testamentarchive.org/events/high-priesthood-of-joseph-bar-caiaphas-in-jerusalem/ | **Precision**: NARROW_WINDOW
+- **Anchor Basis**: Josephus AJ 18.35 (appointed by Valerius Gratus) and AJ 18.95 (deposed by Syrian Legate Lucius Vitellius).
+- **Summary**: Eighteen-year tenure of High Priest Joseph Caiaphas over the Herodian Temple and Jerusalem Sanhedrin, encompassing the execution of Jesus under Pontius Pilate, early apostolic hearings, and the window for Saul's persecution commission.
+
+### Disputation in the Freedmen's Synagogue & Martyrdom of Stephen — c. AD 31/32 – 35 (`EVT-MARTYRDOM-OF-STEPHEN-JERUSALEM`)
+- **URL**: https://testamentarchive.org/events/disputation-in-the-freedmen-s-synagogue-martyrdom-of-stephen/ | **Precision**: CIRCA_RANGE
+- **Anchor Basis**: Backward count from Aretas IV (< AD 40) via Galatians 1:18 ('after three years') following Jesus' crucifixion (AD 30 or 33).
+- **Summary**: Debate erupts in Jerusalem's Greek-speaking synagogue of Freedmen and Cilicians (Acts 6:9), leading to Stephen's stoning outside the walls while the young man (neanias) Saul guards the witnesses' cloaks and approves his execution.
+
+### Saul's High-Priestly Commission & March Toward Damascus — c. AD 31/32 – 36 (Strictly Pre-AD 37/40) (`EVT-SAUL-MARCH-TO-DAMASCUS`)
+- **URL**: https://testamentarchive.org/events/saul-s-high-priestly-commission-march-toward-damascus/ | **Precision**: CIRCA_RANGE
+- **Anchor Basis**: Two-stage backward lock from King Aretas IV's death in AD 40 (2 Cor 11:32–33) minus the three-year span of Galatians 1:17–18.
+- **Summary**: Armed with letters from the Jerusalem High Priest to the synagogues of Damascus, Saul journeys ~135–150 miles north across either the Galilee/Paneas highway or the Jordan Rift/Decapolis corridor—closing Episode 01 on the volcanic basalt plain south of Damascus immediately prior to Acts 9:3.
+
+### Paul's Rope-Basket Escape from Damascus Under Ethnarch of King Aretas IV — c. AD 34 – AD 39 (Hard Terminus Ante Quem: AD 40) (`EVT-DAMASCUS-BASKET-ESCAPE-ARETAS`)
+- **URL**: https://testamentarchive.org/events/paul-s-rope-basket-escape-from-damascus-under-ethnarch-of-king-aretas-iv/ | **Precision**: TERMINUS_ANTE_QUEM
+- **Anchor Basis**: 2 Corinthians 11:32–33 (witnessed on Papyrus 46 fol. 71v) synchronized with the last regnal coins and inscriptions of Nabataean King Aretas IV (died AD 40) and Josephus AJ 18.109–125.
+- **Summary**: After returning from Nabataean Arabia to Damascus, Paul evades arrest by the ethnarch of King Aretas IV when disciples lower him in a woven rope basket (sarganē) through a window in the city wall.
+

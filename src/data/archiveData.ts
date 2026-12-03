@@ -101,7 +101,7 @@ export const VAULT_ARTIFACTS: VaultArtifact[] = [
     dateLabel: "c. AD 175–225",
     collection: "University of Michigan Library Papyrus Collection",
     accession: "P.Mich.inv. 6238 · Fol. 71v (Scribal p. 142; span pp. 141–142)",
-    imagePath: "/media/p46-umich-fol71v.jpg",
+    imagePath: "/media/p46-umich-fol71v.webp",
     epistemicTier: "VERIFIED",
     comparativeDisclosure: null,
     historicalContext:
@@ -398,7 +398,7 @@ export const SEASON_01_SLATE = [
     title: "The Damascus Road & The Missing Years: Arabia, Aretas & Tarsus",
     scope:
       "Damascus Straight Street, Nabataean Arabia under King Aretas IV (Hegra & Petra epigraphy), the basket escape of 2 Corinthians 11:32–33, and the quiet decade in Syria and Cilicia (Galatians 1:17–24).",
-    href: "/episodes/before-paul/#season-slate",
+    href: "/episodes/the-missing-years/",
   },
   {
     ep: "Episode 03",

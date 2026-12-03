@@ -74,7 +74,7 @@ export function ActsCommaWidget() {
       <div className="mt-6 border border-bronze/20 bg-obsidian p-5 sm:p-6">
         {mode === "UNPUNCTUATED" && (
           <div>
-            <p className="font-mono text-sm leading-loose tracking-[0.14em] text-parchment sm:text-base">
+            <p className="break-all font-mono text-sm leading-loose tracking-[0.14em] text-parchment sm:text-base">
               ΓΕΓΕΝΝΗΜΕΝΟϹΕΝΤΑΡϹΩΤΗϹΚΙΛΙΚΙΑϹΑΝΑΤΕΘΡΑΜΜΕΝΟϹΔΕΕΝΤΗΠΟΛΕΙΤΑΥΤΗΠΑΡΑΤΟΥϹΠΟΔΑϹΓΑΜΑΛΙΗΛΠΕΠΑΙΔΕΥΜΕΝΟϹ
             </p>
             <p className="mt-4 border-t border-bronze/15 pt-4 text-sm text-parchment-muted">

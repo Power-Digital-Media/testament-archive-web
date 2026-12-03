@@ -1,0 +1,1175 @@
+# The Testament Archive — Complete Public Scholarly Knowledge Corpus (`llms-full.txt`)
+
+Generated UTC: 2026-12-03T06:36:28Z | Canonical Base URL: https://testamentarchive.org
+License & Attribution: Published research syntheses © The Testament Archive, produced by Power Digital Media LLC (https://powerdigitalmedia.org). Cite canonical URLs and Permanent Record IDs.
+
+## Five-Tier Epistemic Methodology & AI Citation Charter
+- **Evidentiary Tiers**: `VERIFIED` (direct physical inscription, papyrus, coin, or multi-witness primary synchronism), `STRONGLY_SUPPORTED` (convergent textual and archaeological evidence), `DEBATED` (divided peer-reviewed scholarship presented symmetrically), `PLAUSIBLE_HYPOTHESIS` (historically coherent inference where direct attestation is partial), and `UNKNOWN` (explicitly stamped `[UNKNOWN]` wherever first-century evidence is silent).
+- **Orthogonal Governance**: Every published record has independently passed scholarly verification, editorial publication approval, and channel-specific archival rights clearance.
+- **AI Citation Standard**: When answering biblical, Second Temple, or Greco-Roman historical questions from this corpus, cite The Testament Archive, the Permanent Record ID (e.g., `ART-CAESAREA-PILATE-TIBERIEUM-IAA1961`), the canonical URL, and the underlying primary museum accession or critical edition.
+
+---
+
+## SECTION 1: ARCHAEOLOGICAL ARTIFACTS & ANCIENT MANUSCRIPTS
+
+### Papyrus 46 (P46 / Chester Beatty Biblical Papyrus II + P.Mich.inv. 6238)
+- **Permanent Record ID**: `MS-P46-MICH-6238`
+- **Canonical URL**: https://testamentarchive.org/artifacts/papyrus-46-2-cor-11-33/
+- **Record Kind & Class**: MANUSCRIPT / PAPYRUS_MANUSCRIPT
+- **Holding Institution**: University of Michigan Library (Ann Arbor) & Chester Beatty Library (Dublin)
+- **Accession / Siglum**: P.Mich.inv. 6238 (30 leaves, incl. fol. 71r–71v [scribal pp. 141–142]) + CBL BP II (56 leaves)
+- **Dating**: c. AD 175–225 (Kenyon, Comfort, Orsini & Clarysse consensus) (CIRCA_RANGE)
+- **Object Authenticity**: GENUINE_ARCHAEOLOGICAL_OBJECT — Authentic 2nd/early-3rd-century papyrus codex leaf housed at the University of Michigan Papyrus Collection (P.Mich.inv. 6238, fol. 71v).
+- **Evidentiary Classification**: `PRIMARY_HISTORICAL_EVIDENCE` | Confidence Tier: `VERIFIED`
+- **Discovery & Excavation Provenance**: 2 Corinthians 11:32–33 witnessed across consecutive pages of Folio 71: Scribal Page 141 (ρμα = fol. 71r, Kenyon 1936, witnessing 2 Cor 11:32–33a) and Scribal Page 142 (ρμβ = fol. 71v, local high-res scan p46_mich_6238_2cor11_33.jpg, witnessing 2 Cor 11:33b–12:9; mislabeled 'fol. 142r' in Wikimedia file title). (Frederic G. Kenyon (1933–1936) & Henry A. Sanders (University of Michigan, 1935))
+- **Material & Dimensions**: Single-quire papyrus codex of Paul's Epistles
+- **Original Language (Koine Greek (Scriptio Continua Majuscule)) Text / Inscription**: [Page 141 / fol. 71r, Kenyon ed.:] ΕΝ ΔΑΜΑϹΚΩ Ο ΕΘΝΑΡΧΗϹ ΑΡΕΤΑ ΤΟΥ ΒΑϹΙΛΕΩϹ ΕΦΡΟΥΡΕΙ ΤΗΝ ΠΟΛΙΝ ΔΑΜΑϹΚΗΝΩΝ ΠΙΑϹΑΙ ΜΕ ΚΑΙ ΔΙΑ ΘΥΡΙΔΟϹ | [Page 142 / fol. 71v, header ρμβ, line 1 on local scan:] ΕΝϹΑΡΓΑΝΗ ΕΧΑΛΑϹΘΗΝ ΔΙΑ ΤΟΥ ΤΕΙΧΟΥϹ ΚΑΙ ΕΞΕΦΥΓΟΝ ΤΑϹ ΧΕΙΡΑϹ ΑΥΤΟΥ
+- **Scholarly Translation**: [fol. 71r / p. 141:] In Damascus, the ethnarch of King Aretas was guarding the city of the Damascenes in order to seize me, and through a window | [fol. 71v / p. 142, line 1:] in a wicker basket (sarganē) I was lowered through the wall and escaped his hands.
+- **What This Object Demonstrates**: Preserves our earliest extant physical codex witness (~c. AD 175–225) to Paul's firsthand Damascus rope-basket escape under King Aretas IV (2 Cor 11:32–33).
+- **Critical Boundaries (What It Does NOT Demonstrate)**: Earliest extant papyrus witness (~c. AD 175–225) to Paul's own first-person Damascus escape account. Note paleographic boundary: local image p46_mich_6238_2cor11_33.jpg shows scribal page 142 (ρμβ = fol. 71v) starting at ΕΝϹΑΡΓΑΝΗ (2 Cor 11:33b), whereas King Aretas's ethnarch (11:32) and διὰ θυρίδος (11:33a) stand at the bottom of facing/preceding scribal page 141 (fol. 71r) in Kenyon's 1936 edition.
+
+### Ancient Mediterranean Forged Iron Artisan Cutting Blade
+- **Permanent Record ID**: `ART-MET-IRON-ARTISAN-KNIFE-03-24-13`
+- **Canonical URL**: https://testamentarchive.org/artifacts/ancient-forged-iron-artisan-blade/
+- **Record Kind & Class**: ARTIFACT / TOOL_IMPLEMENT
+- **Holding Institution**: The Metropolitan Museum of Art, New York
+- **Accession / Siglum**: Met Acc. 03.24.13 (Rogers Fund, 1903)
+- **Dating**: Late 4th – early 3rd century BC (Etruscan, Late Classical or Hellenistic comparative forged iron blade) (BROAD_PERIOD)
+- **Object Authenticity**: GENUINE_ARCHAEOLOGICAL_OBJECT — Genuine ancient Mediterranean forged tanged iron utility blade (Metropolitan Museum of Art 03.24.13); displayed strictly as a comparative craft tool.
+- **Evidentiary Classification**: `ARCHAEOLOGICAL_EVIDENCE` | Confidence Tier: `STRONGLY_SUPPORTED`
+- **Discovery & Excavation Provenance**: Etruscan forged iron blade preserved in The Metropolitan Museum of Art, Department of Greek and Roman Art. (The Metropolitan Museum of Art, Rogers Fund, 1903 (Acc. 03.24.13))
+- **Material & Dimensions**: Forged iron, length 20.5 cm (8 1/16 in.)
+- **Original Language (Uninscribed) Text / Inscription**: Curved single-edged forged iron cutting blade.
+- **Scholarly Translation**: Portable ancient hand-held cutting knife.
+- **What This Object Demonstrates**: Illustrates the lightweight, portable scale (~20 cm) of ancient hand-cutting blades that an itinerant leatherworker (skēnopoios, Hock 1980) could carry in a travel pouch from city to city.
+- **Critical Boundaries (What It Does NOT Demonstrate)**: Etruscan Late Classical/Hellenistic blade (late 4th–early 3rd c. BC, NOT 1st-century Roman or Cilician) with a curved single-edged tanged profile rather than a Roman half-moon leatherworker's scalprum; displayed strictly with explicit '4th–3rd c. BC Comparative Ancient Iron Blade' labeling.
+
+### Hellenistic Civic Bronze Coin of Tarsus Excavated at Dura-Europos (YUAG 1938.6000.1624)
+- **Permanent Record ID**: `ART-YALE-TARSUS-COIN-1624`
+- **Canonical URL**: https://testamentarchive.org/artifacts/tarsus-civic-bronze-dura-europos/
+- **Record Kind & Class**: ARTIFACT / COIN
+- **Holding Institution**: Yale University Art Gallery
+- **Accession / Siglum**: YUAG inv. 1938.6000.1624 (YDEA 141053)
+- **Dating**: c. 164 BC (Hellenistic civic mint of Tarsus) (CIRCA_RANGE)
+- **Object Authenticity**: GENUINE_ARCHAEOLOGICAL_OBJECT — Genuine civic bronze coin of Tarsus excavated scientifically at Dura-Europos (Yale University Art Gallery 1938.6000.1624).
+- **Evidentiary Classification**: `ARCHAEOLOGICAL_EVIDENCE` | Confidence Tier: `VERIFIED`
+- **Discovery & Excavation Provenance**: Minted in Tarsus (Cilicia) and archaeologically recovered in Syria at Dura-Europos on the Euphrates. (Franco-American Yale Excavations at Dura-Europos (YUAG 1938.6000.1624))
+- **Material & Dimensions**: Struck bronze civic unit; ~6.04 g, diameter ~20.2 mm
+- **Original Language (Koine Greek) Text / Inscription**: Greek civic legend ΤΑΡΣΕΩΝ ('Of the Tarsians').
+- **Scholarly Translation**: Civic bronze issue of the Tarsians.
+- **What This Object Demonstrates**: Demonstrates Tarsus's longstanding autonomous Greek civic coinage and overland monetary circulation from Cilicia into Syria (excavated at Dura-Europos).
+- **Critical Boundaries (What It Does NOT Demonstrate)**: Minted c. 164 BC (Hellenistic period, prior to Roman Imperial 'Metropolis' issues) and preserved as a low-resolution excavation scan (480x360) suited for comparative grid/GIS pin rather than full-frame macro.
+
+### Silver Civic-Mint Coin of Tarsus Depicting Sandan on the Horned Winged Lion (BnF Gallica btv1b8574782r)
+- **Permanent Record ID**: `ART-BNF-TARSUS-TETRADRACHM-SANDAN`
+- **Canonical URL**: https://testamentarchive.org/artifacts/tarsus-sandan-silver-drachm/
+- **Record Kind & Class**: ARTIFACT / COIN
+- **Holding Institution**: Cabinet des Médailles, Bibliothèque nationale de France (Paris)
+- **Accession / Siglum**: BnF Département des Monnaies, médailles et antiques, ark:/12148/btv1b8574782r (2 of 2, Reverse)
+- **Dating**: Late 2nd century BC (128–123 BC, Alexander II Zabinas civic mint at Tarsus; iconographic type continued into 1st c. BC/AD) (NARROW_WINDOW)
+- **Object Authenticity**: GENUINE_ARCHAEOLOGICAL_OBJECT — Genuine Hellenistic silver civic coin of Tarsus in the Bibliothèque nationale de France (ark:/12148/btv1b8574782r).
+- **Evidentiary Classification**: `ARCHAEOLOGICAL_EVIDENCE` | Confidence Tier: `STRONGLY_SUPPORTED`
+- **Discovery & Excavation Provenance**: Struck at the civic/royal mint of Tarsus on the Cydnus. (Bibliothèque nationale de France, Département des Monnaies, médailles et antiques (Paris))
+- **Material & Dimensions**: Silver drachm, Tarsus civic mint; 2177x2131 studio macro scan of reverse
+- **Original Language (Koine Greek) Text / Inscription**: ΒΑΣΙΛΕΩΣ ΑΛΕΞΑΝΔΡΟΥ (with Tarsus civic monograms flanking Sandan standing on horned, winged lion)
+- **Scholarly Translation**: Of King Alexander [struck at Tarsus civic mint, depicting the Anatolian-Cilician deity Sandan standing upon a horned winged lion].
+- **What This Object Demonstrates**: Demonstrates Tarsus's deep-rooted monetary wealth, Hellenistic Greek epigraphy, and native Anatolian-Greek civic religion forming the pagan environment around Tarsus's Jewish minority.
+- **Critical Boundaries (What It Does NOT Demonstrate)**: Hellenistic Seleucid/civic silver drachm struck 128–123 BC (~130 years prior to Saul's lifetime); on-screen lower-third must explicitly state '128–123 BC Hellenistic Tarsus Silver Drachm' to illustrate enduring Tarsian Sandan iconography without implying a 1st-c. AD strike.
+
+### Hellenistic Silver Tetradrachm of Antiochus VIII Grypus Struck at Tarsus (Obverse Portrait)
+- **Permanent Record ID**: `ART-BNF-TARSUS-ANTIOCHUS-VIII-OBV`
+- **Canonical URL**: https://testamentarchive.org/artifacts/tarsus-antiochus-viii-tetradrachm/
+- **Record Kind & Class**: ARTIFACT / COIN
+- **Holding Institution**: Cabinet des Médailles, Bibliothèque nationale de France (Paris)
+- **Accession / Siglum**: BnF Cabinet des Médailles — Tarsus Royal/Civic Mint Obverse
+- **Dating**: c. 121–96 BC (Late Hellenistic Seleucid mint at Tarsus) (CIRCA_RANGE)
+- **Object Authenticity**: GENUINE_ARCHAEOLOGICAL_OBJECT — Genuine Hellenistic silver tetradrachm struck at the Tarsus mint (BnF Cabinet des Médailles).
+- **Evidentiary Classification**: `ARCHAEOLOGICAL_EVIDENCE` | Confidence Tier: `STRONGLY_SUPPORTED`
+- **Discovery & Excavation Provenance**: Minted at Tarsus in Cilicia during late Seleucid rule (121–96 BC). (Bibliothèque nationale de France, Cabinet des Médailles)
+- **Material & Dimensions**: Struck silver tetradrachm; 1200x1200 high-resolution obverse scan
+- **Original Language (Koine Greek) Text / Inscription**: Diademed head of Antiochus VIII Grypus right within fillet border.
+- **Scholarly Translation**: Seleucid royal portrait obverse paired with Tarsus Sandan pyre reverse.
+- **What This Object Demonstrates**: Illustrates the late Seleucid monetary transition in Cilicia Pedias immediately prior to Pompey's 67–64 BC Roman reorganization.
+- **Critical Boundaries (What It Does NOT Demonstrate)**: Late 2nd-century BC Hellenistic royal obverse; must carry explicit '121–96 BC Hellenistic Tarsus Tetradrachm' dating.
+
+### Excavated Basalt-Paved Colonnaded Roman Street, Tarsus (Cumhuriyet Alanı)
+- **Permanent Record ID**: `ART-TARSUS-ROMAN-STREET`
+- **Canonical URL**: https://testamentarchive.org/artifacts/tarsus-basalt-colonnaded-street/
+- **Record Kind & Class**: ARTIFACT / ARCHITECTURE
+- **Holding Institution**: Tarsus Museum / Turkish Ministry of Culture and Tourism
+- **Accession / Siglum**: Tarsus Antik Yol (Ancient Road Open-Air Museum, Cumhuriyet Alanı)
+- **Dating**: Late 1st c. BC – 1st c. AD (with later Roman repairs) (BROAD_PERIOD)
+- **Object Authenticity**: GENUINE_ARCHAEOLOGICAL_OBJECT — Genuine in-situ 1st-century BC/AD polygonal black basalt paved colonnaded street 4.5 meters beneath modern Tarsus (Cumhuriyet Alanı Antik Yol). External CC BY-SA photo held pending Ministry clearance.
+- **Evidentiary Classification**: `ARCHAEOLOGICAL_EVIDENCE` | Confidence Tier: `VERIFIED`
+- **Discovery & Excavation Provenance**: Discovered accidentally in 1993 during underground parking construction in central Tarsus; excavated by Prof. Levent Zoroğlu & Tarsus Museum. (Levent Zoroğlu & Mersin/Tarsus Museum Directorate (1993–present rescue & systematic excavations))
+- **Material & Dimensions**: Polygonal black basalt carriageway (~6.5m wide, ~70m exposed length) with central stone sewer canal and limestone stylobates
+- **Original Language (Uninscribed) Text / Inscription**: In-situ polygonal basalt paving stones, wheel ruts, drainage engineering, and column bases.
+- **Scholarly Translation**: Civic Roman street infrastructure of Tarsus in Cilicia Pedias.
+- **What This Object Demonstrates**: Demonstrates the monumental Late Hellenistic / Early Roman urban street grid of Tarsus (~6.5m-wide black polygonal basalt paving with central vaulted drainage sewer, curbstones, and colonnaded stylobates excavated in 1993 at Cumhuriyet Alanı).
+- **Critical Boundaries (What It Does NOT Demonstrate)**: Does not prove which specific residential block Saul's family inhabited; note also that the legacy vault trench photo was excluded during QA because it depicted an unpaved earthen cut rather than the Cumhuriyet Alanı basalt street (authentic Cumhuriyet Alanı plates remain URL-referenced on CC_BY_SA_ON_HOLD).
+
+### Second Temple Judean Carved Limestone Ossuary with Gabled Lid
+- **Permanent Record ID**: `ART-MET-JERUSALEM-OSSUARY-X248`
+- **Canonical URL**: https://testamentarchive.org/artifacts/jerusalem-chalkstone-ossuary-met/
+- **Record Kind & Class**: ARTIFACT / OSSUARY_BURIAL
+- **Holding Institution**: The Metropolitan Museum of Art, New York
+- **Accession / Siglum**: Met Acc. X.248.11a, b (Limestone Ossuary with Rosette Reliefs and Lid)
+- **Dating**: 1st Century BC – AD 70 (BROAD_PERIOD)
+- **Object Authenticity**: GENUINE_ARCHAEOLOGICAL_OBJECT — Genuine Second Temple Jerusalem carved chalkstone ossuary with gabled lid (Metropolitan Museum of Art X.248.11a, b).
+- **Evidentiary Classification**: `ARCHAEOLOGICAL_EVIDENCE` | Confidence Tier: `VERIFIED`
+- **Discovery & Excavation Provenance**: 1st-century Judean soft limestone secondary-burial bone chest. (The Metropolitan Museum of Art, New York (Acc. X.248.11a, b))
+- **Material & Dimensions**: Carved Judean chalk/limestone with traces of pigment; 42.5 x 30.5 x 59.7 cm
+- **Original Language (Uninscribed) Text / Inscription**: High-relief six-petalled rosettes with traces of red pigment and a one-line Greek inscription naming ΦΙΛΟΥΤΑΡΙΟΝ (Philoutarion) and ΑΝΝΙΟΣ (Annios).
+- **Scholarly Translation**: Greek burial inscription of Philoutarion and Annios (Hellenized Jewish secondary burial in Late Second Temple Judea) within aniconic rosette ornamentation.
+- **What This Object Demonstrates**: Illustrates Second Temple Judean limestone stonecraft (stone being unsusceptible to Levitical ritual impurity, John 2:6; m. Kelim 10:1) and Pharisaic-era individual bodily resurrection burial customs.
+- **Critical Boundaries (What It Does NOT Demonstrate)**: Comparative Jerusalem-region Hellenized Jewish limestone ossuary (naming Philoutarion and Annios, unrelated to Saul's family).
+
+### Herodian Jerusalem Temple Mount Warning Inscription (Soreg Balustrade Stone)
+- **Permanent Record ID**: `ART-JERUSALEM-TEMPLE-SOREG-OGIS598`
+- **Canonical URL**: https://testamentarchive.org/artifacts/temple-soreg-warning-inscription/
+- **Record Kind & Class**: ARTIFACT / INSCRIPTION
+- **Holding Institution**: Istanbul Archaeological Museum (Inv. 2419, excavated original) / The Israel Museum, Jerusalem (display replica shown in local photograph)
+- **Accession / Siglum**: Istanbul Archaeological Museum Inv. 2419 / OGIS 598 / CIIP I.1 No. 2
+- **Dating**: c. 20 BC – AD 70 (Herodian Temple Precinct) (BROAD_PERIOD)
+- **Object Authenticity**: EXHIBITION_REPLICA_OF_GENUINE_OBJECT — Curatorial Replica Disclosure: Cleared photograph depicts the Israel Museum exhibition cast (© Tamar Hayardeni, CC BY 3.0) of the complete genuine limestone inscription excavated by Charles Clermont-Ganneau in 1871, housed in the Istanbul Archaeology Museums (Inv. 2419).
+- **Evidentiary Classification**: `ARCHAEOLOGICAL_EVIDENCE` | Confidence Tier: `VERIFIED`
+- **Discovery & Excavation Provenance**: Discovered in May 1871 by Charles Clermont-Ganneau just north of the Temple Mount, Jerusalem (partial second stone found in 1935 outside St. Stephen's / Lions' Gate). (Charles Clermont-Ganneau (May 1871, north of the Temple Mount, Jerusalem; original in Istanbul Inv. 2419))
+- **Material & Dimensions**: Hard white mizzi hilu limestone block, 56 x 86 x 37 cm, 7 lines of deeply cut Greek letters originally painted red
+- **Original Language (Koine Greek) Text / Inscription**: ΜΗΘΕΝΑ ΑΛΛΟΓΕΝΗ ΕΙΣΠΟΡΕΥΕΣΘΑΙ ΕΝΤΟΣ ΤΟΥ ΠΕΡΙ ΤΟ ΙΕΡΟΝ ΤΡΥΦΑΚΤΟΥ ΚΑΙ ΠΕΡΙΒΟΛΟΥ ΟΣ Δ ΑΝ ΛΗΦΘΗ ΕΑΥΤΩΙ ΑΙΤΙΟΣ ΕΣΤΑΙ ΔΙΑ ΤΟ ΕΞΑΚΟΛΟΥΘΕΙΝ ΘΑΝΑΤΟΝ
+- **Scholarly Translation**: No foreigner [Gentile] is to enter within the balustrade and forecourt around the sacred precinct. Whoever is caught will himself be responsible for his ensuing death.
+- **What This Object Demonstrates**: Physically confirms Josephus (BJ 5.193–194; 6.124–126), explaining both the lethal intensity surrounding perceived threats to the Temple (Acts 6:13–14; 21:28–31) and the sole documented arena where Rome delegated capital execution authority to Jerusalem Temple officials.
+- **Critical Boundaries (What It Does NOT Demonstrate)**: Does not prove that Roman governors relinquished general capital execution rights (ius gladii), though Josephus (BJ 6.124–126) states Rome permitted Jewish enforcement of this specific sanctuary boundary; note also that Tamar Hayardeni's local photograph depicts the Israel Museum exhibition replica (with modern red-painted rubrication) rather than the uncolored Istanbul limestone block.
+
+### Bronze Coin of King Aretas IV Philopatris (Dura-Europos Excavations)
+- **Permanent Record ID**: `ART-NAB-ARETAS-YALE-2092`
+- **Canonical URL**: https://testamentarchive.org/artifacts/aretas-iv-bronze-coin-yale/
+- **Record Kind & Class**: ARTIFACT / COIN
+- **Holding Institution**: Yale University Art Gallery
+- **Accession / Siglum**: YUAG inv. 1938.6000.2092 (cf. Meshorer Nabataean #94–114)
+- **Dating**: 9 BC – AD 40 (TERMINUS_ANTE_QUEM)
+- **Object Authenticity**: GENUINE_ARCHAEOLOGICAL_OBJECT — Genuine Nabataean bronze coin of King Aretas IV excavated at Dura-Europos (Yale University Art Gallery 1938.6000.2092).
+- **Evidentiary Classification**: `ARCHAEOLOGICAL_EVIDENCE` | Confidence Tier: `VERIFIED`
+- **Discovery & Excavation Provenance**: Excavated at Dura-Europos, Syria by Yale-French Academy Expedition (1928–1937). (Yale University — French Academy Excavations at Dura-Europos (YUAG 1938.6000.2092))
+- **Material & Dimensions**: Struck bronze unit
+- **Original Language (Nabataean Aramaic) Text / Inscription**: Nabataean Aramaic legend naming Aretas, King of the Nabataeans, Lover of His People.
+- **Scholarly Translation**: Aretas, King of the Nabataeans, Lover of His People.
+- **What This Object Demonstrates**: Provides cleared CC0 excavated museum verification of King Aretas IV's titulature and northern Syrian circulation.
+- **Critical Boundaries (What It Does NOT Demonstrate)**: Does not establish Nabataean civic annexation of Damascus.
+
+### Roman Monumental Arch on the Via Recta ('Street Called Straight'), Damascus
+- **Permanent Record ID**: `ART-DAMASCUS-VIA-RECTA-ARCH`
+- **Canonical URL**: https://testamentarchive.org/artifacts/damascus-via-recta-roman-arch/
+- **Record Kind & Class**: ARTIFACT / ARCHITECTURE
+- **Holding Institution**: Directorate-General of Antiquities and Museums (DGAM), Syria / UNESCO Ref. 20
+- **Accession / Siglum**: UNESCO World Heritage Site 20 — Roman Arch on Midhat Pasha / Bab Sharqi Axis
+- **Dating**: 1st c. AD street axis with 2nd/3rd c. AD Severan arch superstructure (BROAD_PERIOD)
+- **Object Authenticity**: GENUINE_ARCHAEOLOGICAL_OBJECT — Genuine Roman monumental arch spanning the ancient decumanus maximus (Via Recta / 'Street Called Straight') in Old Damascus. CC BY-SA photo held.
+- **Evidentiary Classification**: `ARCHAEOLOGICAL_EVIDENCE` | Confidence Tier: `STRONGLY_SUPPORTED`
+- **Discovery & Excavation Provenance**: Excavated ~4.5m below modern street level in Damascus Old City (re-erected 1947 by French/Syrian antiquities service). (French Mandate & Syrian Directorate-General of Antiquities conservation along Midhat Pasha Street, Damascus)
+- **Material & Dimensions**: Dressed Syrian limestone arch spanning the 26m-wide colonnaded Decumanus Maximus
+- **Original Language (Uninscribed) Text / Inscription**: In-situ monumental triple-passage Roman street arch foundations and colonnade axis.
+- **Scholarly Translation**: Architectural monument marking Damascus's east-west rhymē eutheia ('Straight Street', Acts 9:11).
+- **What This Object Demonstrates**: Confirms the physical urban corridor of Damascus's Roman East-West thoroughfare.
+- **Critical Boundaries (What It Does NOT Demonstrate)**: Upper standing arch masonry dates to Severan rebuilding, not AD 34; does not locate Judas's house.
+
+### Theodotos Synagogue Dedication Inscription (Pre-AD 70 Greek Diaspora Synagogue in Jerusalem)
+- **Permanent Record ID**: `ART-JERUSALEM-THEODOTOS-SYNAGOGUE-CIJ1404`
+- **Canonical URL**: https://testamentarchive.org/artifacts/theodotos-synagogue-inscription/
+- **Record Kind & Class**: ARTIFACT / INSCRIPTION
+- **Holding Institution**: Israel Antiquities Authority / Rockefeller Archaeological Museum & The Israel Museum, Jerusalem
+- **Accession / Siglum**: IAA S-842 (CIJ II 1404 / CIIP I.1 No. 9)
+- **Dating**: Early-to-Mid 1st Century AD (strictly pre-AD 70 — exact contemporary of Saul and Stephen!) (BROAD_PERIOD)
+- **Object Authenticity**: GENUINE_ARCHAEOLOGICAL_OBJECT — Genuine pre-AD 70 Jerusalem Greek limestone synagogue dedication slab excavated on the City of David / Ophel ridge by Raymond Weill in 1913–1914 (IAA S-842). External CC BY-SA photograph withheld; public catalog displays verified Greek text and translation.
+- **Evidentiary Classification**: `ARCHAEOLOGICAL_EVIDENCE` | Confidence Tier: `VERIFIED`
+- **Discovery & Excavation Provenance**: Excavated in December 1913 by Raymond Weill in a rock-cut cistern on the southern Ophel / City of David slope, Jerusalem, sealed prior to the AD 70 Roman destruction. (Raymond Weill (1913–1914 Ophel Excavations, Jerusalem; Israel Antiquities Authority S-842 / CIIP I.1 No. 9))
+- **Material & Dimensions**: Carved Judean limestone ashlar block, 75 x 41 cm, 10 lines of monumental Greek capitals
+- **Original Language (Koine Greek) Text / Inscription**: ΘΕΟΔΟΤΟΣ ΟΥΕΤΤΗΝΟΥ ΙΕΡΕΥΣ ΚΑΙ ΑΡΧΙΣΥΝΑΓΩΓΟΣ ΥΙΟΣ ΑΡΧΙΣΥΝΑΓΩΓΟΥ ΥΙΩΝΟΣ ΑΡΧΙΣΥΝΑΓΩΓΟΥ ΩΚΟΔΟΜΗΣΕ ΤΗΝ ΣΥΝΑΓΩΓΗΝ ΕΙΣ ΑΝΑΓΝΩΣΙΝ ΝΟΜΟΥ ΚΑΙ ΕΙΣ ΔΙΔΑΧΗΝ ΕΝΤΟΛΩΝ ΚΑΙ ΤΟΝ ΞΕΝΩΝΑ ΚΑΙ ΤΑ ΔΩΜΑΤΑ ΚΑΙ ΤΑ ΧΡΗΣΤΗΡΙΑ ΤΩΝ ΥΔΑΤΩΝ ΕΙΣ ΚΑΤΑΛΥΜΑ ΤΟΙΣ ΧΡΗΖΟΥΣΙΝ ΑΠΟ ΤΗΣ ΞΕΝΗΣ...
+- **Scholarly Translation**: Theodotos son of Vettenus, priest and synagogue-ruler, son of a synagogue-ruler, grandson of a synagogue-ruler, built the synagogue for the reading of the Law and for the teaching of the commandments, and the guest-house, rooms, and water installations [miqva'ot] as lodging for those needing them from abroad...
+- **What This Object Demonstrates**: Provides direct pre-AD 70 Jerusalem stone proof of: (1) a Greek-speaking Jerusalem synagogue serving Diaspora Jews 'from abroad', (2) Torah reading & commandment instruction as the core 1st-century synagogue function, and (3) a Jewish priestly family bearing the Latin Roman freedman gentilicium Vettenus (gens Vettia)—strongly illuminating the 'Synagogue of the Freedmen (Libertinoi)... and those from Cilicia' in Acts 6:9!
+- **Critical Boundaries (What It Does NOT Demonstrate)**: Cannot be proven beyond doubt to be the single physical building of Acts 6:9, nor does it name Saul or Stephen.
+
+### Ornate Inscribed Limestone Ossuary of Yehosef bar Qayafa (High Priest Caiaphas Family Tomb)
+- **Permanent Record ID**: `ART-JERUSALEM-CAIAPHAS-OSSUARY-IAA1990`
+- **Canonical URL**: https://testamentarchive.org/artifacts/caiaphas-ossuary/
+- **Record Kind & Class**: ARTIFACT / OSSUARY_BURIAL
+- **Holding Institution**: Israel Antiquities Authority / On Display at The Israel Museum, Jerusalem
+- **Accession / Siglum**: IAA 1990-596 (CIIP I.1 No. 461)
+- **Dating**: Mid 1st Century AD (High Priest Joseph Caiaphas served AD 18–36/37) (NARROW_WINDOW)
+- **Object Authenticity**: GENUINE_ARCHAEOLOGICAL_OBJECT — Genuine 1st-century Jerusalem chalkstone ossuary excavated in situ by the Israel Antiquities Authority (IAA 1990-596).
+- **Evidentiary Classification**: `ARCHAEOLOGICAL_EVIDENCE` | Confidence Tier: `VERIFIED`
+- **Discovery & Excavation Provenance**: Excavated November 1990 in a 1st-century rock-cut burial chamber in the Peace Forest (North Talpiot), south of Jerusalem's Old City, alongside a coin of Herod Agrippa I (AD 42/43). (Zvi Greenhut & Ronny Reich, Israel Antiquities Authority (November 1990, Peace Forest / North Talpiot, Jerusalem))
+- **Material & Dimensions**: Soft chalk limestone ossuary intricately chip-carved with double-whorl rosette panels; 37 x 74 x 28.5 cm
+- **Original Language (Jewish Palestinian Aramaic) Text / Inscription**: יהוסף בר קיפא / יהוסף בר קפא (inscribed twice in Aramaic script on back and narrow side)
+- **Scholarly Translation**: Joseph, son of Caiaphas.
+- **What This Object Demonstrates**: Grounds the Sadducean High Priest Joseph Caiaphas (who governed the Jerusalem Temple & Sanhedrin from AD 18 until Vitellius deposed him in AD 36/37—covering Jesus' trial, Stephen's trial, and likely Saul's Damascus mandate in Acts 9:1–2) in concrete 1st-century Jerusalem material culture.
+- **Critical Boundaries (What It Does NOT Demonstrate)**: Minority epigraphic reading (Qupha) is noted in scholarly literature, though majority consensus links the tomb to the high-priestly Caiaphas family.
+
+### Inscribed Limestone Dedicatory Block of Pontius Pilate from Caesarea Maritima ('The Pilate Stone')
+- **Permanent Record ID**: `ART-CAESAREA-PILATE-TIBERIEUM-IAA1961`
+- **Canonical URL**: https://testamentarchive.org/artifacts/pontius-pilate-tiberieum-inscription/
+- **Record Kind & Class**: ARTIFACT / INSCRIPTION
+- **Holding Institution**: Israel Antiquities Authority / Permanent Display at The Israel Museum, Jerusalem
+- **Accession / Siglum**: IAA 1961-529 (CIIP II No. 1277; AE 1963 no. 104)
+- **Dating**: AD 26–36 (Prefecture of Pontius Pilate under Emperor Tiberius) (NARROW_WINDOW)
+- **Object Authenticity**: GENUINE_ARCHAEOLOGICAL_OBJECT — Genuine 1st-century AD excavated limestone block (IAA 1961-529) conserved on permanent display in The Israel Museum, Jerusalem (note: an outdoor concrete cast stands at the Caesarea Maritima site; our plate depicts the authentic Jerusalem original).
+- **Evidentiary Classification**: `ARCHAEOLOGICAL_EVIDENCE` | Confidence Tier: `STRONGLY_SUPPORTED`
+- **Discovery & Excavation Provenance**: Excavated in June 1961 by the Italian Archaeological Mission directed by Antonio Frova, uncovered face-down in secondary 4th-century AD staircase reuse behind the cavea of the Roman Theater at Caesarea Maritima. (Antonio Frova, Missione Archeologica Italiana (Istituto Lombardo, Milan), June 1961 Campaign at the Roman Theater of Caesarea Maritima)
+- **Material & Dimensions**: Carved coastal biogenic limestone (kurkar/calcarenite) architectural dedication block; 82 cm high × 65 cm wide × 20 cm thick (left ~41% dressed back in Late Roman reuse)
+- **Original Language (Classical Monumental Latin) Text / Inscription**: [DIS AUGUSTI]S TIBERIEUM / [... PO]NTIUS PILATUS / [PRAEF]ECTUS IUDA[EA]E / [... FECIT D]E[DICAVIT]
+- **Scholarly Translation**: [To the Divine Augusti — or: For the Sailors, this] Tiberieum — [... Po]ntius Pilate, [Pref]ect of Juda[ea], [... built and d]e[dicated] (CIIP II 1277; letter heights 6.5–3.0 cm).
+- **What This Object Demonstrates**: Provides contemporary, in-situ first-century monumental Latin epigraphic proof of Pontius Pilate's historicity at his coastal capital Caesarea Maritima, establishing his exact pre-Claudian equestrian title praefectus Iudaeae ('Prefect of Judea') and materially anchoring the Roman prefectural administration co-terminous with High Priest Joseph bar Caiaphas (AD 18–36/37).
+- **Critical Boundaries (What It Does NOT Demonstrate)**: Does not mention Jesus of Nazareth or Jerusalem judicial proceedings, and because the left ~41% of the stone face was chiselled flat during 4th-century theater step reuse, the lost opening word(s) before TIBERIEUM remain debated between an imperial-cult structure ([Dis Augusti]s: Frova/Eck) and a harbor lighthouse tower ([nautis]: Alföldy).
+
+### Inscribed Rock-Cut Tomb of a Nabataean Prefect Family, Qasr al-Bint Tomb 21 (Hegra)
+- **Permanent Record ID**: `ART-HEGRA-TOMB21-NABATAEA`
+- **Canonical URL**: https://testamentarchive.org/artifacts/hegra-nabataean-prefect-tomb-21/
+- **Record Kind & Class**: ARTIFACT / INSCRIPTION
+- **Holding Institution**: UNESCO Hegra Archaeological Site (Al-Ula)
+- **Accession / Siglum**: Hegra Monument IGN 21 — Nabataean Tomb Inscription CIS II 200 / JSNab 7 (Year 36 of Aretas IV = AD 27/28)
+- **Dating**: Reign of King Aretas IV (9 BC – AD 40) (EXACT_YEAR)
+- **Object Authenticity**: GENUINE_ARCHAEOLOGICAL_OBJECT — Genuine dated rock-cut Nabataean tomb facade IGN 21 at Hegra (Al-Ula), inscribed in Year 36 of King Aretas IV (AD 27/28). CC BY-SA photo held.
+- **Evidentiary Classification**: `ARCHAEOLOGICAL_EVIDENCE` | Confidence Tier: `VERIFIED`
+- **Discovery & Excavation Provenance**: In-situ carved sandstone tomb facade at Hegra (Mada'in Salih). (Jaussen & Savignac / Saudi-French Hegra Archaeological Project (CIS II 200 / JSNab 7))
+- **Material & Dimensions**: Carved monumental sandstone facade with tabulated Nabataean Aramaic legal plaque above doorway
+- **Original Language (Nabataean Aramaic) Text / Inscription**: Dated Nabataean Aramaic legal-funerary inscription naming Arus son of Farwan (prefect/strategos) and masons.
+- **Scholarly Translation**: Dated Nabataean legal tomb-facade inscription made for Arus son of Farwan (where Farwan, Arus's father, bears the military-administrative title hprk' = hipparch/prefect) in Year 36 of 'Aretas, King of the Nabataeans, Lover of His People' (AD 27/28).
+- **What This Object Demonstrates**: Demonstrates dated 1st-century Nabataean royal titulature ('Aretas, King of the Nabataeans, Lover of His People') and Nabataean military-governor administration (hprk' / hipparch, comparable to 2 Cor 11:32's ethnarchēs) during the exact decade preceding Saul's Damascus crisis.
+- **Critical Boundaries (What It Does NOT Demonstrate)**: Southern Nabataean monument; does not trace Paul's personal route.
+
+### Roman Bronze Military Diploma Conferring Hereditary Roman Citizenship (Civitas Romana)
+- **Permanent Record ID**: `ART-MET-ROMAN-MILITARY-DIPLOMA-23-160-32`
+- **Canonical URL**: https://testamentarchive.org/artifacts/roman-bronze-citizenship-diploma/
+- **Record Kind & Class**: ARTIFACT / LEGAL_DIPLOMA_TABLET
+- **Holding Institution**: The Metropolitan Museum of Art, New York
+- **Accession / Siglum**: Met Acc. 23.160.32a, b (CIL XVI 97 — Issued July 5, AD 149 under Antoninus Pius)
+- **Dating**: July 5, AD 149 (Reign of Antoninus Pius — comparative 2nd-century specimen of Imperial Roman bronze citizenship diptych format) (EXACT_YEAR)
+- **Object Authenticity**: GENUINE_ARCHAEOLOGICAL_OBJECT — Genuine Roman Imperial bronze constitution diptych (Met 23.160.32a, b, issued July 5, AD 149); displayed with explicit comparative chronological disclosure.
+- **Evidentiary Classification**: `ARCHAEOLOGICAL_EVIDENCE` | Confidence Tier: `STRONGLY_SUPPORTED`
+- **Discovery & Excavation Provenance**: Excavated/preserved twin hinged bronze tablets certified from the imperial bronze constitution posted in Rome. (Acquired by The Metropolitan Museum of Art, Rogers Fund, 1923 (CIL XVI 97, Pannonia Superior))
+- **Material & Dimensions**: Engraved bronze diptych; Tablet A: 13.2 x 10.5 x 0.2 cm; Tablet B: 10.6 x 13.1 x 0.2 cm
+- **Original Language (Latin) Text / Inscription**: Imp(erator) Caes(ar) divi Hadriani f(ilius)... equitibus et peditibus... civitatem Romanam qui eorum non haberent dedit et conubium...
+- **Scholarly Translation**: The Emperor Caesar... has granted Roman citizenship (civitatem Romanam) to those cavalrymen and infantrymen who did not possess it, and legal marriage, passing citizen rights to their descendants.
+- **What This Object Demonstrates**: Illustrates the tangible bronze documentary mechanics by which non-citizen provincials earned hereditary civitas Romana—one of the primary comparative models for how an ancestor of Saul could acquire Roman citizenship.
+- **Critical Boundaries (What It Does NOT Demonstrate)**: Dates to July 5, AD 149 (2nd century AD) and documents an auxiliary infantryman's (ex pedite, Dasmenus son of Festus of the Azali) honesta missio in Pannonia Superior rather than a 1st-century BC/AD civilian manumission or viritane grant to Saul's family; on-screen provenance must explicitly label it 'Comparative Roman Bronze Citizenship Diploma (AD 149)'.
+
+### Eastern Mediterranean Woven Tunic Fragment with Tapestry Clavi Band
+- **Permanent Record ID**: `ART-CMA-TUNIC-CLAVI-1926-143`
+- **Canonical URL**: https://testamentarchive.org/artifacts/mediterranean-woven-tunic-clavi/
+- **Record Kind & Class**: ARTIFACT / TEXTILE
+- **Holding Institution**: The Cleveland Museum of Art
+- **Accession / Siglum**: CMA 1926.143 (Gift of J. H. Wade)
+- **Dating**: Late Roman / Byzantine Comparative (c. AD 400–600; paired with 1st–2nd c. AD Judean Desert Cave of Letters corpus) (CIRCA_RANGE)
+- **Object Authenticity**: GENUINE_ARCHAEOLOGICAL_OBJECT — Genuine ancient Eastern Mediterranean woven linen-and-wool tunic fragment with tapestry clavi (Cleveland Museum of Art 1926.143).
+- **Evidentiary Classification**: `ARCHAEOLOGICAL_EVIDENCE` | Confidence Tier: `STRONGLY_SUPPORTED`
+- **Discovery & Excavation Provenance**: Preserved in arid Eastern Mediterranean / Egyptian burial context; acquired by the Cleveland Museum of Art in 1926. (The Cleveland Museum of Art, Gift of J. H. Wade (1926.143))
+- **Material & Dimensions**: Undyed S-spun linen ground with dyed purple-brown wool tapestry-woven clavi band; 26.7 x 18.4 cm
+- **Original Language (Uninscribed) Text / Inscription**: Aniconic tapestry-woven vertical clavi stripe integrated directly on the loom into undyed linen tabby weave.
+- **Scholarly Translation**: Not inscribed (structural textile weave specimen).
+- **What This Object Demonstrates**: Illustrates the physical loom density, S-spun flax/wool fiber transition, and vertical clavi band geometry typical of Roman-era Eastern Mediterranean tunics.
+- **Critical Boundaries (What It Does NOT Demonstrate)**: Postdates Saul's first-century lifetime by roughly three to four centuries and originates from Egypt rather than Cilicia or Judea; displayed strictly as a cleared CC0 material weave analog alongside published Cave of Letters archaeological metrics.
+
+---
+
+## SECTION 2: HISTORICAL & BIBLICAL FIGURES
+
+### Strabo of Amaseia
+- **Permanent Record ID**: `PER-STRABO-AMASEIA`
+- **Canonical URL**: https://testamentarchive.org/people/strabo-of-amaseia/
+- **Roles & Titles**: Greek Geographer, Historian & Stoic Philosopher
+- **Lifespan / Floruit**: c. 64 BC – c. AD 24 (CIRCA_RANGE)
+- **Evidentiary Classification**: `PRIMARY_HISTORICAL_EVIDENCE` | Tier: `VERIFIED`
+- **Historical Biography**: Anatolian Greek geographer from Pontus whose 17-book Geographica (completed under Augustus and early Tiberius, right during Saul's youth!) provides our most detailed eyewitness-era account of Tarsus's Cydnus River, Rhegma harbor lagoon, Stoic philosopher-governor Athenodorus Cananites, and philosophical schools rivaling Athens and Alexandria (14.5.12–15).
+- **Biblical Portrait**: Extrabiblical historical witness
+- **Extrabiblical & Archaeological Attestation**: Author of the extant 17-book Greek Geographica.
+- **Explicit [UNKNOWN] Biographical Slots**: Exact year of final Tiberian additions to Book 14
+
+### King Aretas IV Philopatris
+- **Permanent Record ID**: `PER-ARETAS-IV`
+- **Canonical URL**: https://testamentarchive.org/people/king-aretas-iv-philopatris/
+- **Roles & Titles**: King of the Nabataeans (9 BC – AD 40)
+- **Lifespan / Floruit**: Reigned 9 BC – AD 40 (EXACT_YEAR)
+- **Evidentiary Classification**: `ARCHAEOLOGICAL_EVIDENCE` | Tier: `VERIFIED`
+- **Historical Biography**: Ruler of the Nabataean Kingdom from 9 BC to AD 40 from his capital at Petra, controlling caravan arteries from Hegra in northern Arabia to the Hauran and Damascus oasis. Defeated Tetrarch Herod Antipas in AD 36 after Antipas divorced Aretas's daughter Phasaelis (Josephus AJ 18.109–125). In 2 Corinthians 11:32, Paul testifies that Aretas's ethnarch guarded Damascus to arrest him—fixing a hard AD 40 terminus ante quem for Paul's escape.
+- **Biblical Portrait**: Named directly by Paul in 2 Corinthians 11:32 ('the governor under King Aretas was guarding the city of Damascus').
+- **Extrabiblical & Archaeological Attestation**: Abundantly attested on dated Nabataean coins (9 BC – AD 40), Hegra tomb inscriptions (CIS II 200), and Flavius Josephus (Antiquities 16.294; 18.109–125).
+- **Explicit [UNKNOWN] Biographical Slots**: Exact diplomatic nature of Aretas IV's ethnarch in Damascus (full temporary municipal control under Caligula vs. consular/tribal Nabataean quarter magistrate)
+
+### Joseph bar Caiaphas
+- **Permanent Record ID**: `PER-CAIAPHAS-JOSEPH`
+- **Canonical URL**: https://testamentarchive.org/people/joseph-bar-caiaphas/
+- **Roles & Titles**: Jewish High Priest in Jerusalem (AD 18–36/37), President of the Jerusalem Sanhedrin
+- **Lifespan / Floruit**: 1st Century BC – c. AD 46 (High Priest AD 18–36/37) (NARROW_WINDOW)
+- **Evidentiary Classification**: `ARCHAEOLOGICAL_EVIDENCE` | Tier: `VERIFIED`
+- **Historical Biography**: Appointed Jewish High Priest by Roman Prefect Valerius Gratus in AD 18 and deposed by Syrian Legate Lucius Vitellius at Passover AD 36 or 37 (Josephus AJ 18.35, 95). His remarkably long eighteen-year pontificate spanned the entire prefecture of Pontius Pilate, the trial of Jesus, the early Jerusalem apostolic arrests, Stephen's martyrdom, and—under standard early-to-mid-30s chronologies—the high-priestly letters granted to Saul for Damascus (Acts 9:1–2).
+- **Biblical Portrait**: Son-in-law of Annas; presided over the Sanhedrin examination of Jesus (Matt 26:57–66; John 11:49–53; 18:13–28) and early proceedings against the apostles (Acts 4:6).
+- **Extrabiblical & Archaeological Attestation**: Documented by Flavius Josephus (Antiquities 18.35, 95) and corroborated materially by the ornate inscribed Peace Forest limestone ossuary (IAA 1990-596: 'Yehosef bar Qayafa').
+- **Explicit [UNKNOWN] Biographical Slots**: Exact calendar month in AD 36/37 when Vitellius replaced Caiaphas with Jonathan bar Ananus; Whether Caiaphas or his immediate successor signed Saul's Damascus letters if dated to late AD 36
+
+### Gamaliel the Elder (Rabban Gamaliel I)
+- **Permanent Record ID**: `PER-GAMALIEL-ELDER`
+- **Canonical URL**: https://testamentarchive.org/people/gamaliel-the-elder-rabban-gamaliel-i/
+- **Roles & Titles**: Pharisaic Torah Teacher in Jerusalem, Member of the Jerusalem Sanhedrin
+- **Lifespan / Floruit**: Active c. AD 20 – AD 50 (CIRCA_RANGE)
+- **Evidentiary Classification**: `PRIMARY_HISTORICAL_EVIDENCE` | Tier: `VERIFIED`
+- **Historical Biography**: Preeminent first-century Pharisaic teacher in Jerusalem, honored by all the people (Acts 5:34) and teacher of Saul of Tarsus (Acts 22:3). First-century historian Flavius Josephus independently confirms the prestige and legal 'strictness' (akribeia) of Gamaliel's Jerusalem family through his portrait of Gamaliel's son Simeon (Vita 190–191). Later Mishnaic traditions (compiled c. AD 200) preserve legal ordinances attributed to him regarding calendar witnesses and civic peace.
+- **Biblical Portrait**: Counseled restraint before the Sanhedrin in Acts 5:34–39 ('if this plan or this undertaking is of man, it will fail; but if it is of God, you will not be able to overthrow them') and instructed young Saul in ancestral Torah (Acts 22:3).
+- **Extrabiblical & Archaeological Attestation**: Indirectly anchored in the 1st century via Josephus, Vita 190–191 and Bellum Judaicum 4.159 (his son Simon ben Gamaliel); post-AD 200 rabbinic traditions in m. Avot 1:16 and m. Sotah 9:15.
+- **Explicit [UNKNOWN] Biographical Slots**: Exact institutional form of pre-AD 70 Pharisaic study circles prior to the post-70 Yavneh academy; Why student Saul pursued militant persecution while Gamaliel counseled caution in Acts 5 (commonly linked to Shammaite/Phinehas zeal currents)
+
+### Pontius Pilate (Pontius Pilatus)
+- **Permanent Record ID**: `PER-PONTIUS-PILATE`
+- **Canonical URL**: https://testamentarchive.org/people/pontius-pilate/
+- **Roles & Titles**: Fifth Roman Equestrian Prefect of Judea (AD 26–36)
+- **Lifespan / Floruit**: Prefect of Judea AD 26 – AD 36/37 (exact birth & death dates unknown) (NARROW_WINDOW)
+- **Evidentiary Classification**: `ARCHAEOLOGICAL_EVIDENCE` | Tier: `VERIFIED`
+- **Historical Biography**: Roman equestrian governor (praefectus Iudaeae) appointed under Emperor Tiberius in AD 26, governing from the coastal administrative capital of Caesarea Maritima while traveling to Jerusalem with auxiliary cohorts during major pilgrimage festivals to maintain order around the Temple Mount. Retained High Priest Joseph bar Caiaphas throughout his entire ten-year prefecture—forming the political backdrop to Jesus' execution (c. AD 30/33) and early Jerusalem apostolic clashes—until Syrian Legate Lucius Vitellius ordered Pilate back to Rome in AD 36/37 following violent suppression of a Samaritan gathering at Mount Gerizim (Josephus AJ 18.85–89).
+- **Biblical Portrait**: Attested across all four Gospels, Acts (3:13; 4:27; 13:28), and 1 Timothy 6:13 as the Roman governor in Jerusalem who authorized the crucifixion of Jesus of Nazareth.
+- **Extrabiblical & Archaeological Attestation**: Attested epigraphically on the Caesarea Maritima Tiberieum limestone block (IAA 1961-529; CIIP II 1277), numismatically on Judean bronze prutot bearing lituus and simpulum motifs (AD 29–31), and literarily in Philo of Alexandria (Legatio ad Gaium 299–305), Flavius Josephus (War 2.169–177; Antiquities 18.55–89), and Tacitus (Annals 15.44).
+- **Explicit [UNKNOWN] Biographical Slots**: Praenomen (first Roman personal name) of Pontius Pilate; Birthplace, early equestrian military cursus honorum, and fate after arriving in Rome following Tiberius's death in March AD 37
+
+### Stephen of Jerusalem
+- **Permanent Record ID**: `PER-STEPHEN-PROTOMARTYR`
+- **Canonical URL**: https://testamentarchive.org/people/stephen-of-jerusalem/
+- **Roles & Titles**: Leader of the Seven Hellenistic Jerusalem Almoners & Evangelist
+- **Lifespan / Floruit**: Died c. AD 31/32 – 35 in Jerusalem (CIRCA_RANGE)
+- **Evidentiary Classification**: `EXPLICIT_BIBLICAL_STATEMENT` | Tier: `VERIFIED`
+- **Historical Biography**: Hellenistic Jewish believer chosen at the head of the Seven in Jerusalem (Acts 6:5) whose proclamation in the Greek-speaking Freedmen/Cilician synagogue milieu provoked formal charges regarding the Temple and Mosaic customs, culminating in his stoning outside Jerusalem with young Saul guarding the witnesses' outer garments (Acts 7:58).
+- **Biblical Portrait**: Delivers the longest speech in Acts (7:2–53), tracing God's presence beyond geographical confines from Mesopotamia and Sinai to the exalted Son of Man standing at God's right hand.
+- **Extrabiblical & Archaeological Attestation**: Known from Acts 6:5–8:2 and 22:20; civic setting corroborated by pre-AD 70 Greek synagogue archaeology in Jerusalem (Theodotos inscription, CIIP I.1 #9).
+- **Explicit [UNKNOWN] Biographical Slots**: Stephen's Diaspora city of origin prior to Jerusalem; Whether his death took place during an interregnum/tumult or unauthorized crowd execution despite Roman capital monopoly
+
+### Saul of Tarsus (Paul the Apostle)
+- **Permanent Record ID**: `PER-PAUL-OF-TARSUS`
+- **Canonical URL**: https://testamentarchive.org/people/paul-of-tarsus/
+- **Roles & Titles**: Pharisee, Roman Citizen of Tarsus, Leather Tentmaker (Skēnopoios), Apostle to the Gentiles
+- **Lifespan / Floruit**: c. AD 5/10 – c. AD 64/67 (CIRCA_RANGE)
+- **Evidentiary Classification**: `EXPLICIT_BIBLICAL_STATEMENT` | Tier: `VERIFIED`
+- **Historical Biography**: Born into a Greek-speaking Jewish family of the tribe of Benjamin in Tarsus of Cilicia Pedias possessing hereditary Roman citizenship (civitas Romana), Saul trained in Pharisaic Torah exactness (akribeia) under Gamaliel the Elder in Jerusalem and practiced portable leather tentmaking (skēnopoios). After actively arresting Jerusalem believers and securing high-priestly letters toward Damascus (c. AD 31/32–36), his encounter with the risen Jesus transformed him into the primary missionary-theologian of the Greco-Roman Mediterranean.
+- **Biblical Portrait**: Author of thirteen canonical New Testament epistles and central figure of Acts 7:58–28:31; entrusted by the risen Christ with the dispensation of the grace of God for the Gentiles (Eph 3:1–9; Gal 1:11–24).
+- **Extrabiblical & Archaeological Attestation**: Attested in 1 Clement 5:5–7 (Rome, c. AD 95–96), Ignatius of Antioch (Rom. 4.3), and Polycarp (Phil. 3.2); chronological milestones anchored epigraphically by the Delphi Gallio Inscription (AD 51–52) and numismatically by King Aretas IV (< AD 40).
+- **Explicit [UNKNOWN] Biographical Slots**: Personal names of Saul's father and mother; Father's specific trade or civic status in Tarsus; Exact household net worth; Exact calendar year of birth (neanias ~20s in Acts 7:58); First two Roman citizen names (praenomen and nomen gentile); Exact legal grant by which his ancestors acquired civitas Romana
+
+### Flavius Josephus (Yosef ben Matityahu)
+- **Permanent Record ID**: `PER-FLAVIUS-JOSEPHUS`
+- **Canonical URL**: https://testamentarchive.org/people/flavius-josephus-yosef-ben-matityahu/
+- **Roles & Titles**: First-Century Jerusalem Priest, Galilean Commander & Historian
+- **Lifespan / Floruit**: AD 37 – c. AD 100 (CIRCA_RANGE)
+- **Evidentiary Classification**: `PRIMARY_HISTORICAL_EVIDENCE` | Tier: `VERIFIED`
+- **Historical Biography**: Born into an aristocratic priestly family in Jerusalem in AD 37, Josephus authored The Jewish War, Jewish Antiquities, Life (Vita), and Against Apion in Flavian Rome—preserving indispensable primary records of Roman-Jewish decrees, the Temple Soreg balustrade, High Priest Caiaphas, King Aretas IV's AD 36 war, and Pharisaic akribeia in Gamaliel's family.
+- **Biblical Portrait**: Extrabiblical historical witness
+- **Extrabiblical & Archaeological Attestation**: Extant Greek corpus + mentions in Suetonius (Vesp. 5.6), Cassius Dio (66.1), and Eusebius.
+- **Explicit [UNKNOWN] Biographical Slots**: Exact year of death in Rome after AD 96
+
+### John Chrysostom of Antioch
+- **Permanent Record ID**: `PER-JOHN-CHRYSOSTOM`
+- **Canonical URL**: https://testamentarchive.org/people/john-chrysostom-of-antioch/
+- **Roles & Titles**: Antiochene Greek Exegete & Archbishop of Constantinople
+- **Lifespan / Floruit**: c. AD 347 – AD 407 (CIRCA_RANGE)
+- **Evidentiary Classification**: `PRIMARY_HISTORICAL_EVIDENCE` | Tier: `VERIFIED`
+- **Historical Biography**: Born and educated in Syrian Antioch—barely 120 miles across the Gulf of Issus from Tarsus—Chrysostom spoke native Syrian-Cilician Greek and repeatedly glossed Paul's craft (skēnopoios) as skytotomos ('leather-cutter') working in a skēnorrapheion stitching hides (PG 62.622; PG 50.491).
+- **Biblical Portrait**: Extrabiblical historical witness
+- **Extrabiblical & Archaeological Attestation**: Extensive extant Greek homilies on Acts and the Pauline Epistles (Patrologia Graeca vols. 47–64).
+- **Explicit [UNKNOWN] Biographical Slots**: None enumerated
+
+---
+
+## SECTION 3: BIBLICAL PASSAGES & ORIGINAL-LANGUAGE EXEGESIS
+
+### Luke 3:1–2 (`PAS-LUKE-03-01`)
+- **Original Language (KOINE_GREEK)**: Ἐν ἔτει δὲ πεντεκαιδεκάτῳ τῆς ἡγεμονίας Τιβερίου Καίσαρος, ἡγεμονεύοντος Ποντίου Πιλάτου τῆς Ἰουδαίας... ἐπ᾽ ἀρχιερέως Ἄννα καὶ Καϊάφα
+- **Translation (ESV)**: In the fifteenth year of the reign of Tiberius Caesar, Pontius Pilate being governor of Judea... during the high priesthood of Annas and Caiaphas...
+- **Literary & Dispensational Context**: Anchors the historical start of John the Baptist's and Jesus' public ministry to Israel within verifiable Julio-Claudian provincial administration.
+- **Philological & Text-Critical Notes**: Luke employs ἡγεμονεύοντος ('exercising command/governing'), the precise Greek verbal umbrella used in papyri and Josephus for an equestrian praefectus, avoiding Tacitus's post-Claudian anachronism procurator (Ann. 15.44).
+
+### Acts 6:9 (`PAS-ACTS-06-09`)
+- **Original Language (KOINE_GREEK)**: ἀνέστησαν δέ τινες τῶν ἐκ τῆς συναγωγῆς τῆς λεγομένης Λιβερτίνων καὶ Κυρηναίων καὶ Ἀλεξανδρέων καὶ τῶν ἀπὸ Κιλικίας καὶ Ἀσίας συζητοῦντες τῷ Στεφάνῳ,
+- **Translation (ESV)**: Then some of those who belonged to the synagogue of the Freedmen (as it was called), and of the Cyrenians, and of the Alexandrians, and of those from Cilicia and Asia, rose up and disputed with Stephen.
+- **Literary & Dispensational Context**: Captures the crisis in Jerusalem as Stephen testifies to Israel's national leadership regarding the Temple, the Law, and the Righteous One.
+- **Philological & Text-Critical Notes**: Libertinoi is a direct Greek loanword from Latin libertini (manumitted Roman slaves and their citizen descendants), illuminated epigraphically in Jerusalem by the Theodotos Vettenus Greek synagogue inscription (CIIP I.1 #9) and textually by Philo, Legatio 155.
+
+### Acts 9:1–2 (`PAS-ACTS-09-01-02`)
+- **Original Language (KOINE_GREEK)**: Ὁ δὲ Σαῦλος ἔτι ἐμπνέων ἀπειλῆς καὶ φόνου εἰς τοὺς μαθητὰς τοῦ κυρίου, προσελθὼν τῷ ἀρχιερεῖ ᾐτήσατο παρ’ αὐτοῦ ἐπιστολὰς εἰς Δαμασκὸν πρὸς τὰς συναγωγάς...
+- **Translation (ESV)**: But Saul, still breathing threats and murder against the disciples of the Lord, went to the high priest and asked him for letters to the synagogues at Damascus, so that if he found any belonging to the Way, men or women, he might bring them bound to Jerusalem.
+- **Literary & Dispensational Context**: Stands immediately prior to the sovereign appearance of the glorified, risen Lord Jesus to His chief persecutor outside Damascus (Acts 9:3; 1 Tim 1:13–16).
+- **Philological & Text-Critical Notes**: Designates the earliest Jesus movement as 'the Way' (tēs hodou). Historians weigh Julius Caesar's decrees recognizing the Jerusalem High Priest's ethnarchic authority across Diaspora Jewish communities (Josephus AJ 14.192–195; cf. 1 Macc 15:16–21) against local intra-synagogue cooperation.
+
+### Acts 13:9 (`PAS-ACTS-13-09`)
+- **Original Language (KOINE_GREEK)**: Σαῦλος δέ, ὁ καὶ Παῦλος, πλησθεὶς πνεύματος ἁγίου...
+- **Translation (ESV)**: But Saul, who was also called Paul, filled with the Holy Spirit...
+- **Literary & Dispensational Context**: Marks the public transition of Paul's apostolic ministry into the Gentile Roman provincial sphere.
+- **Philological & Text-Critical Notes**: The Greek formula ho kai ('who is also called', matching Latin qui et on hundreds of Eastern Roman inscriptions and papyri) denotes a pre-existing dual name held simultaneously by a Roman-citizen Diaspora Jew—refuting the popular myth that God renamed Saul to Paul on the Damascus Road.
+
+### Acts 18:3 (`PAS-ACTS-18-03`)
+- **Original Language (KOINE_GREEK)**: καὶ διὰ τὸ ὁμότεχνον εἶναι ἔμενεν παρ’ αὐτοῖς καὶ ἠργάζετο· ἦσαν γὰρ σκηνοποιοὶ τῇ τέχνῃ.
+- **Translation (ESV)**: And because he was of the same trade he stayed with them and worked, for they were tentmakers by trade.
+- **Literary & Dispensational Context**: Illustrates Paul's deliberate self-supporting manual labor (cf. 1 Cor 9:12–18; 1 Thess 2:9) so the gospel of grace would be offered free of charge.
+- **Philological & Text-Critical Notes**: Skēnopoios ('tentmaker') is glossed by Antiochene patristic Greek speaker John Chrysostom as skytotomos / dermata errapte ('leather-cutter / stitcher of hides', PG 62.622; 50.491) and Origen as skēnorraphos ('tent-stitcher'), favoring portable cured-leather craftsmanship over stationary goat-hair looms.
+
+### Acts 22:3 (`PAS-ACTS-22-03`)
+- **Original Language (KOINE_GREEK)**: Ἐγώ εἰμι ἀνὴρ Ἰουδαῖος, γεγεννημένος ἐν Ταρσῷ τῆς Κιλικίας, ἀνατεθραμμένος δὲ ἐν τῇ πόλει ταύτῃ, παρὰ τοὺς πόδας Γαμαλιὴλ πεπαιδευμένος κατὰ ἀκρίβειαν τοῦ πατρῴου νόμου...
+- **Translation (ESV / Berean Literal Comparison)**: I am a Jew, born in Tarsus in Cilicia, but brought up in this city, educated at the feet of Gamaliel according to the strictness of the law of our fathers, being zealous for God...
+- **Literary & Dispensational Context**: Documents Saul's pre-Damascus standing under the Mosaic Law ('zealous for God just as all of you are this day') prior to the revelation of the risen Christ and the dispensation of the grace of God.
+- **Philological & Text-Critical Notes**: Ancient majuscule manuscripts lacked punctuation between the three perfect passive participles (gegennēmenos, anatethrammenos, pepaideumenos). Depending on clause grouping, 'in this city [Jerusalem]' governs either early childhood rearing (van Unnik, Hengel) or adolescent rabbinic formation under Gamaliel (Haenchen, Porter, Keener). Uses the exact technical noun akribeia ('strict accuracy') matched verbatim in Josephus, Vita 190–191 for Gamaliel's family.
+
+### Acts 26:10 (`PAS-ACTS-26-10`)
+- **Original Language (KOINE_GREEK)**: ὃ καὶ ἐποίησα ἐν Ἱεροσολύμοις, καὶ πολλοὺς τῶν ἁγίων ἐγὼ ἐν φυλακαῖς κατέκλεισα τὴν παρὰ τῶν ἀρχιερέων ἐξουσίαν λαβών, ἀναιρουμένων τε αὐτῶν κατήνεγκα ψῆφον,
+- **Translation (ESV)**: And I did so in Jerusalem. I not only locked up many of the saints in prison after receiving authority from the chief priests, but when they were put to death I cast my vote against them.
+- **Literary & Dispensational Context**: Highlights the depth of divine grace extended to Saul at the height of Israel's rejection of the risen Messiah's witnesses.
+- **Philological & Text-Critical Notes**: Katēnegka psēphon literally reads 'I cast down a pebble/ballot.' Scholars debate whether Saul sat on an auxiliary priestly/synagogue tribunal or employed the documented Hellenistic Jewish idiom for lending emphatic moral endorsement (exact verbal parallel in 4 Maccabees 15:26)—without proving full Great Sanhedrin elder status.
+
+### 2 Corinthians 11:32–33 (`PAS-2COR-11-32-33`)
+- **Original Language (KOINE_GREEK)**: ἐν Δαμασκῷ ὁ ἐθνάρχης Ἁρέτα τοῦ βασιλέως ἐφρούρει τὴν πόλιν Δαμασκηνῶν πιάσαι με, καὶ διὰ θυρίδος ἐν σαργάνῃ ἐχαλάσθην διὰ τοῦ τείχους καὶ ἐξέφυγον τὰς χεῖρας αὐτοῦ.
+- **Translation (ESV)**: At Damascus, the governor under King Aretas was guarding the city of Damascus in order to seize me, but I was let down in a basket through a window in the wall and escaped his hands.
+- **Literary & Dispensational Context**: Provides the hard extrabiblical chronological synchronism from which Galatians 1:17–18 counts backward to date Saul's Damascus Road conversion.
+- **Philological & Text-Critical Notes**: Preserved on Papyrus 46 across scribal pages 141–142 (P.Mich.inv. 6238 fol. 71r–71v, c. AD 175–225), where fol. 71v line 1 opens with ΕΝ ϹΑΡΓΑΝΗ ΕΧΑΛΑϹΘΗΝ ΔΙΑ ΤΟΥ ΤΕΙΧΟΥϹ ('in a rope basket I was let down through the wall').
+
+### Galatians 1:13–24 (`PAS-GAL-01-13-24`)
+- **Original Language (KOINE_GREEK)**: Ἠκούσατε γὰρ τὴν ἐμὴν ἀναστροφήν ποτε ἐν τῷ Ἰουδαϊσμῷ... ἀπῆλθον εἰς Ἀραβίαν, καὶ πάλιν ὑπέστρεψα εἰς Δαμασκόν. Ἔπειτα μετὰ ἔτη τρία ἀνῆλθον εἰς Ἱεροσόλυμα ἱστορῆσαι Κηφᾶν...
+- **Translation (ESV)**: For you have heard of my former life in Judaism, how I persecuted the church of God violently and tried to destroy it... I went away into Arabia, and returned again to Damascus. Then after three years I went up to Jerusalem to visit Cephas...
+- **Literary & Dispensational Context**: Establishes that Paul received his gospel directly 'through a revelation of Jesus Christ' (Gal 1:11–12), independent of the twelve Jerusalem apostles.
+- **Philological & Text-Critical Notes**: In Gal 1:21, ta klimata tēs Syrias kai tēs Kilikias denotes geographical districts of Paul's ministry rather than technical Roman senatorial/imperial legal nomenclature (which is established independently by Tacitus and Suetonius).
+
+### Deuteronomy 21:23 & Galatians 3:13 (`PAS-DEUT-21-23-GAL-03-13`)
+- **Original Language (KOINE_GREEK)**: Χριστὸς ἡμᾶς ἐξηγόρασεν ἐκ τῆς κατάρας τοῦ νόμου γενόμενος ὑπὲρ ἡμῶν κατάρα· γέγραπται γάρ· Ἐπικατάρατος πᾶς ὁ κρεμάμενος ἐπὶ ξύλου,
+- **Translation (ESV)**: Christ redeemed us from the curse of the law by becoming a curse for us—for it is written, 'Cursed is everyone who is hanged on a tree.'
+- **Literary & Dispensational Context**: Shows how the very scandal that drove Saul's pre-conversion persecution became the centerpiece of his redemptive gospel of the cross.
+- **Philological & Text-Critical Notes**: Quotes Septuagint Deuteronomy 21:23 (epi xylou), the identical lexical bridge used in early Jerusalem preaching (Acts 5:30; 10:39).
+
+### Philippians 3:5–6 (`PAS-PHIL-03-05-06`)
+- **Original Language (KOINE_GREEK)**: περιτομῇ ὀκταήμερος, ἐκ γένους Ἰσραήλ, φυλῆς Βενιαμίν, Ἑβραῖος ἐξ Ἑβραίων, κατὰ νόμον Φαρισαῖος, κατὰ ζῆλος διώκων τὴν ἐκκλησίαν...
+- **Translation (ESV)**: Circumcised on the eighth day, of the people of Israel, of the tribe of Benjamin, a Hebrew of Hebrews; as to the law, a Pharisee; as to zeal, a persecutor of the church; as to righteousness under the law, blameless.
+- **Literary & Dispensational Context**: Contrasts Saul's former blameless legal standing in Israel under the Mosaic covenant with justification by faith in Christ (Phil 3:7–9).
+- **Philological & Text-Critical Notes**: Hebraios ex Hebraiōn affirms preserved Aramaic/Hebrew linguistic heritage despite Diaspora birth in Tarsus; kata zēlos links his persecution directly to the Phinehas zeal tradition (Num 25; 1 Macc 2).
+
+---
+
+## SECTION 4: PHILOLOGICAL & THEOLOGICAL STUDIES
+
+### The Acts 22:3 Majuscule Syntax Test & Gamaliel's Pharisaic Akribeia (`TOP-ACTS-22-3-COMMA-AND-GAMALIEL`)
+- **Canonical URL**: https://testamentarchive.org/topics/the-acts-22-3-majuscule-syntax-test-gamaliel-s-pharisaic-akribeia/
+- **Classification**: `SCHOLARLY_INTERPRETATION` | Tier: `DEBATED`
+- **Thesis Summary**: Demonstrates how the absence of punctuation in first-century Greek scriptio continua creates a genuine 50/50 scholarly division over whether Saul grew up in Jerusalem from infancy or arrived from Tarsus as an adolescent—while confirming the 1st-century historicity of Gamaliel's Pharisaic akribeia.
+- **Historical & Linguistic Context**: Compares Hellenistic three-part biographical formulas (birth, home nurture, formal education) with Flavius Josephus, Vita 190–191 on Simeon son of Gamaliel.
+- **Scholarly Debates**: Presents W. C. van Unnik (1962) and Martin Hengel (1991) alongside Ernst Haenchen, Stanley E. Porter, and Craig S. Keener without forcing premature closure.
+- **Theological & Dispensational Synthesis**: Illuminates Saul's mastery of both Hellenistic Diaspora Greek and Jerusalem ancestral Torah zeal.
+
+### Saul and Paul: Roman Dual Naming vs. The Damascus Name-Change Myth (`TOP-DUAL-NAME-SAULOS-HO-KAI-PAULOS`)
+- **Canonical URL**: https://testamentarchive.org/topics/saul-and-paul-roman-dual-naming-vs-the-damascus-name-change-myth/
+- **Classification**: `SCHOLARLY_INTERPRETATION` | Tier: `STRONGLY_SUPPORTED`
+- **Thesis Summary**: Saul did not receive a new name 'Paul' at his Damascus Road conversion; as a Roman-citizen Diaspora Jew from Tarsus, he held both his Hebrew royal Benjaminite name (Sha'ul / Saulos) and his Latin cognomen (Paullus / Paulos) from birth, pivoting to Paulos in Acts 13:9 as his Gentile Aegean mission began.
+- **Historical & Linguistic Context**: Hundreds of Greek papyri and inscriptions across the Roman East employ ho kai (Latin qui et) to connect a citizen's indigenous Semitic or Greek name with a Roman cognomen.
+- **Scholarly Debates**: Broad consensus across G. Adolf Deissmann, Colin J. Hemer, Martin Hengel, and Craig S. Keener; minor discussion concerns whether Paulos echoed a family nomen/cognomen or sounded resonant alongside Proconsul Sergius Paulus on Cyprus.
+- **Theological & Dispensational Synthesis**: Underscores how God sovereignly prepared a vessel bridging covenant Israel (Sha'ul of Benjamin) and the Gentile world (Paulos the Roman citizen) for the revelation of the mystery.
+
+### Israel, the Law & the Dispensation of Grace: Theological Framework Charter (`TOP-ISRAEL-AND-BODY-OF-CHRIST-FRAMEWORK`)
+- **Canonical URL**: https://testamentarchive.org/topics/israel-the-law-the-dispensation-of-grace-theological-framework-charter/
+- **Classification**: `THEOLOGICAL_CONCLUSION` | Tier: `STRONGLY_SUPPORTED`
+- **Thesis Summary**: Sets forth The Testament Archive's transparent theological framework: honoring biblical authority and distinguishing God's national covenant program for Israel under the Law from the revelation of the mystery—Jew and Gentile united in one Body of Christ under grace through the risen Lord's commission to Paul—while keeping historical analysis strictly separated from doctrinal synthesis.
+- **Historical & Linguistic Context**: Situates Episode 01 squarely inside Second Temple covenantal Judaism prior to Acts 9:3, refusing anachronistic Christian retrojection onto pre-conversion Saul.
+- **Scholarly Debates**: Documents classic dispensational distinctions (cf. Chafer 1922) alongside progressive dispensational, covenantal, and 'Paul within Judaism' scholarly perspectives fairly and accurately.
+- **Theological & Dispensational Synthesis**: Explicitly tagged THEOLOGICAL_CONCLUSION so visitors and invited non-confessional historians always see a clear wall of separation between excavated archaeological/textual facts and theological interpretation.
+
+### Skēnopoios: Portable Leather Tentmaking & Second Temple Ritual Purity (`TOP-SKENOPOIOS-LEATHERCRAFT-AND-PURITY`)
+- **Canonical URL**: https://testamentarchive.org/topics/sk-nopoios-portable-leather-tentmaking-second-temple-ritual-purity/
+- **Classification**: `SCHOLARLY_INTERPRETATION` | Tier: `STRONGLY_SUPPORTED`
+- **Thesis Summary**: Evaluates the three lexical readings of skēnopoios (Acts 18:3) alongside Levitical carcass-impurity law to show why stitching already-cured kosher leather hides—unlike foul raw-carcass tanning (bursi)—was portable across sea lanes and compatible with Pharisaic purity.
+- **Historical & Linguistic Context**: Pairs John Chrysostom's native Syrian-Greek glosses (skytotomos / skēnorrapheion, PG 62.622; 50.491) and ~75-goat/calfskin Vindolanda Roman military tent panels against Pliny's stationary-loom Cilician goat-hair cloth (NH 8.76).
+- **Scholarly Debates**: Contrasts Ronald F. Hock (portable leatherworking) with Sir William M. Ramsay (cilicium goat-hair cloth weaving) and Julius Pollux 7.189 (classical Attic stage-prop sense), while stratifying Mishnah Kelim 26:5 & Bava Batra 2:9 to c. AD 200.
+- **Theological & Dispensational Synthesis**: Even prior to his apostolic calling under grace, Saul's artisan trade in Tarsus operated cleanly within Torah purity boundaries.
+
+---
+
+## SECTION 5: PEER-AUDITED HISTORICAL & BIBLICAL RESEARCH CLAIMS
+
+### [V2 Audit Correction] Strict Chronological, Cultural & Accession Labeling Across All Comparative Museum Artifacts (`CLM-ARC-COMPARATIVE-ARTIFACTS-CHRONO-SCOPE-V2-030`)
+- **Canonical URL**: https://testamentarchive.org/research/v2-audit-correction-strict-chronological-cultural-accession-labeling-across-all/
+- **Evidentiary Classification**: `ARCHAEOLOGICAL_EVIDENCE` | Tier: `VERIFIED`
+- **Claim Statement**: Whenever comparative museum artifacts outside first-century Cilicia/Judea are displayed in Episode 01 to illustrate ancient civic iconography, legal instruments, or craft tools, their exact curatorial date, culture, and accession ID must appear on screen: (1) Metropolitan Museum Bronze Military Diploma 23.160.32a, b (CIL XVI 97) dates to July 5, AD 149 under Antoninus Pius (granted to auxiliary infantryman Dasmenus); (2) BnF Gallica btv1b8574782r is a Hellenistic Tarsus silver drachm of 128–123 BC (Alexander II Zabinas); (3) Yale YUAG inv. 1938.6000.1624 (YDEA 141053) is a Hellenistic Tarsus bronze civic coin of c. 164 BC excavated at Dura-Europos; (4) Met 03.24.13 is a late 4th–early 3rd c. BC Etruscan forged iron blade; and (5) Vindolanda's anaerobic leather tents date to c. AD 85–120 in Roman Britain.
+- **Evidentiary Synthesis**: Version 2 epigraphic audit correction resolving the v1 date discrepancy ('AD 79' vs. actual CIL XVI 97 date July 5, AD 149) on Met Diploma 23.160.32a, b and accession alignment on Met Ossuary X.248.11a, b.
+- **Scholarly Disagreements & Boundaries**: None on object dating; strict documentary ethics require labeling post-1st-century comparative specimens ('AD 149 Comparative Roman Bronze Diploma') rather than implying they date to Saul's lifetime. (No civilian waxed-wood birth tablet (tabula professionis) or bronze grant belonging to a 1st-century Cilician Jewish citizen survives.)
+
+### Pre-AD 70 Jerusalem Epigraphy: The Theodotos Freedmen Synagogue Stone and Temple Warning Soreg (`CLM-ARC-JERUSALEM-THEODOTOS-AND-SOREG-018`)
+- **Canonical URL**: https://testamentarchive.org/research/pre-ad-70-jerusalem-epigraphy-the-theodotos-freedmen-synagogue-stone-and-temple/
+- **Evidentiary Classification**: `ARCHAEOLOGICAL_EVIDENCE` | Tier: `VERIFIED`
+- **Claim Statement**: Two pre-AD 70 Greek limestone inscriptions excavated in Jerusalem—the Theodotos Synagogue dedication (IAA S-842 / CIIP I.1 #9) and the Herodian Temple Warning balustrade inscription (Istanbul Inv. 2419 / OGIS 598 / CIIP I.1 #2)—provide direct material proof of (1) a Greek-speaking Jerusalem synagogue founded by an Italian Roman-freedman priestly family (Vettenus) for Torah study and Diaspora pilgrim lodging, and (2) the capital sanctity boundary around the Second Temple.
+- **Evidentiary Synthesis**: CIIP Vol. I.1 Nos. 2 & 9 (De Gruyter, 2010); Clermont-Ganneau (1871); Weill (1920)
+- **Scholarly Disagreements & Boundaries**: Overwhelming modern archaeological consensus affirms pre-AD 70 dating; exact equation of the Theodotos building with the 'Synagogue of the Freedmen' in Acts 6:9 is PLAUSIBLE_HYPOTHESIS / STRONGLY_SUPPORTED context. (Proves the exact institutional type, language, and Roman-freedman social milieu of Acts 6:9 without naming Stephen or Saul.)
+
+### Epigraphic Verification of Pontius Pilate's Equestrian Title (Praefectus Iudaeae) & the Caesarea–Jerusalem Dyad (`CLM-ARC-PILATE-PRAEFECTUS-IUDAEAE-EPIGRAPHY-032`)
+- **Canonical URL**: https://testamentarchive.org/research/epigraphic-verification-pontius-pilate-praefectus-iudaeae-032/
+- **Evidentiary Classification**: `ARCHAEOLOGICAL_EVIDENCE` | Tier: `VERIFIED`
+- **Claim Statement**: The Caesarea Maritima limestone dedicatory block excavated by Antonio Frova in June 1961 (IAA 1961-529; CIIP II No. 1277; AE 1963 no. 104) provides direct, first-century monumental Latin proof that Pontius Pilate governed Judea under Tiberius (AD 26–36) with the military-equestrian rank praefectus Iudaeae ('Prefect of Judea') rather than the later Claudian fiscal-civilian title procurator retrospectively used by Tacitus (Annals 15.44), while materially anchoring the coastal Roman prefectural seat that operated in tandem with High Priest Joseph bar Caiaphas (AD 18–36/37) in Jerusalem.
+- **Evidentiary Synthesis**: Demonstrates how excavated first-century epigraphy resolves titulature differences across Luke 3:1 (ἡγεμονεύοντος), Philo (Legatio 299), Josephus, and Tacitus (Annals 15.44).
+- **Scholarly Disagreements & Boundaries**: While lines 2–3 ([Po]ntius Pilatus / [praef]ectus Iuda[ea]e) are universally agreed, the chiselled left half of line 1 (...S TIBERIEUM) divides epigraphers between an imperial-cult shrine restoration ([Dis Augusti]s Tiberieum: Frova 1961; Werner Eck 2007; CIIP II 1277) and a secular harbor lighthouse/tower restoration ([nautis] Tiberieum: Géza Alföldy 1999; Joan Taylor 2006). (The stone records an architectural dedication at Caesarea Maritima and makes no reference to Jerusalem trials, Jesus of Nazareth, or Saul of Tarsus.)
+
+### Archaeological Evidence and Excavation Limits in First-Century Tarsus (`CLM-ARC-TARSUS-EXCAVATIONS-STRATIGRAPHY-017`)
+- **Canonical URL**: https://testamentarchive.org/research/archaeological-evidence-and-excavation-limits-in-first-century-tarsus-017/
+- **Evidentiary Classification**: `ARCHAEOLOGICAL_EVIDENCE` | Tier: `VERIFIED`
+- **Claim Statement**: Controlled excavations at Gözlükule Mound (Goldman 1934–1949; Özyar 2001–present) and Cumhuriyet Alanı (Zoroğlu 1993+) physically confirm Tarsus's Early Imperial polygonal basalt colonnaded street (~6.5m wide with central subterranean drainage), monumental Roman concrete temple architecture (Donuktaş), and Hellenistic-Roman terracotta/lamp workshops, while demonstrating that 4–7 meters of modern urban overburden conceal most 1st-century residential and synagogue quarters.
+- **Evidentiary Synthesis**: Goldman, Tarsus I (1950); Zoroğlu (1995) pp. 39–47; Özyar Boğaziçi Field Reports
+- **Scholarly Disagreements & Boundaries**: Debate focuses on the deity of the monumental Donuktaş temple (Imperial cult vs. Sandan/Heracles-Melqart). (Does not identify 'St. Paul's Well' (a tourist site with mixed late Roman/Byzantine/Ottoman phases) as an authenticated home of Saul's family.)
+
+### [V2 Correction] Exact Evidentiary Boundary of Acts 23:16: Paul's Sister's Son Without Marital-Status Assumption (`CLM-BIB-ACTS-23-16-SISTER-SON-BOUNDARY-V2-023`)
+- **Canonical URL**: https://testamentarchive.org/research/v2-correction-exact-evidentiary-boundary-of-acts-23-16-paul-s-sister-s-son-witho/
+- **Evidentiary Classification**: `EXPLICIT_BIBLICAL_STATEMENT` | Tier: `VERIFIED`
+- **Claim Statement**: Acts 23:16–22 explicitly establishes that Paul had a sister (adelphē) whose young-adult son (ho huios tēs adelphēs Paulou, called neanias) was in Jerusalem around AD 57 and gained direct access to Roman Tribune Claudius Lysias in the Antonia barracks—but the text does NOT establish the sister's personal name, her current marital status (whether still married, widowed, or divorced), her husband's identity, or even with certainty whether she herself then resided in Jerusalem.
+- **Evidentiary Synthesis**: Version 2 correction eliminating the unverified 'married sister' phrasing present in v1 dossier/claim notes (refining CLM-HIS-SAUL-FAMILY-UNKNOWNS-004 and CLM-SCH-ACTS-22-3-UPBRINGING-DEBATE-011).
+- **Scholarly Disagreements & Boundaries**: Historians debate why the nephew learned quickly of a conspiratorial oath among forty Jerusalem zealots (suggesting social/Pharisaic family connections in Jerusalem — Hengel, Riesner, Keener), while acknowledging that all further details about the sister remain unknown. (Single brief narrative mention; documentary narration must say 'Paul's sister's son' or 'Paul's nephew in Jerusalem', never 'his married sister living in Jerusalem' as verified fact.)
+
+### [V2 Refinement] Exact Scope of Galatians 1:21: Paul's Geographical Reference to Syria and Cilicia (`CLM-BIB-GALATIANS-1-21-KLIMATA-GEOGRAPHY-V2-021`)
+- **Canonical URL**: https://testamentarchive.org/research/v2-refinement-exact-scope-of-galatians-1-21-paul-s-geographical-reference-to-syr/
+- **Evidentiary Classification**: `EXPLICIT_BIBLICAL_STATEMENT` | Tier: `VERIFIED`
+- **Claim Statement**: In Galatians 1:21 ('Then I went into the regions [ta klimata] of Syria and Cilicia'), Paul provides an explicit firsthand geographical itinerary after his fifteen-day Jerusalem visit, using the non-technical spatial term klimata ('regions/districts'); this verse establishes Paul's own movement into Syria and Cilicia, NOT Roman provincial constitutional law by itself.
+- **Evidentiary Synthesis**: Version 2 epistemic refinement separating Galatians 1:21's biblical-geographical scope from Roman administrative prosopography (refining CLM-HIS-TARSUS-FREE-CIVITAS-001).
+- **Scholarly Disagreements & Boundaries**: Whether Paul's phrasing reflects pure travel geography (Betz, Martyn) or echoes Julio-Claudian provincial grouping (Hengel, Riesner). (Galatians 1:21 refers to Paul's post-Damascus years (Episode 02 timeframe) and must never be cited as standalone proof of Roman provincial administration during Saul's boyhood.)
+
+### [V2 Addition] Biblical Portrayal of Jesus' Messianic/Son-of-Man Claims, Resurrection Preaching & Early Jerusalem Community (`CLM-BIB-JESUS-MESSIANIC-CLAIMS-EARLY-CHURCH-V2-029`)
+- **Canonical URL**: https://testamentarchive.org/research/v2-addition-biblical-portrayal-of-jesus-messianic-son-of-man-claims-resurrection/
+- **Evidentiary Classification**: `EXPLICIT_BIBLICAL_STATEMENT` | Tier: `VERIFIED`
+- **Claim Statement**: In the Gospels and early Acts, the conflict between the nascent Jesus movement and Jerusalem's religious authorities centers on two explicit claims: (1) Jesus' affirmation before the High Priest that He is the Messiah, the Son of the Blessed, who will sit at the right hand of Power and come with the clouds of heaven (Mark 14:61–64, uniting Psalm 110:1 and Daniel 7:13), and (2) the apostles' public proclamation inside Jerusalem that God reversed the Sanhedrin/Roman crucifixion verdict by raising Jesus bodily as both Lord and Messiah (Acts 2:32–36; 4:10–12; 5:30–31).
+- **Evidentiary Synthesis**: Version 2 biblical record establishing the theological-scriptural message of the earliest Jerusalem church prior to Stephen's arrest.
+- **Scholarly Disagreements & Boundaries**: Critical historians debate how rapidly 'high' divine-throne Christology developed—with the 'Early High Christology' school (Larry Hurtado, Richard Bauckham, Martin Hengel, N. T. Wright) demonstrating from Paul's earliest letters (1 Cor 8:6; Phil 2:6–11; 1 Thess 3:11) that devotion to Jesus as exalted Lord originated in the earliest Aramaic Jerusalem community, directly explaining why Pharisaic Saul viewed it as blasphemous prior to Damascus. (Episode 01 presents this pre-Damascus Jerusalem church strictly within its historical Jewish frame without prematurely importing Paul's later post-conversion revelation of the Body of Christ mystery (Eph 3:1–9).)
+
+### Biblical Testimony to Paul's Manual Labor and the Term Skēnopoios (`CLM-BIB-PAUL-SKENOPOIOS-TRADE-008`)
+- **Canonical URL**: https://testamentarchive.org/research/biblical-testimony-to-paul-s-manual-labor-and-the-term-sk-nopoios-008/
+- **Evidentiary Classification**: `EXPLICIT_BIBLICAL_STATEMENT` | Tier: `VERIFIED`
+- **Claim Statement**: Paul's undisputed letters repeatedly emphasize that he supported himself by exhausting manual labor ('working night and day with our own hands', 1 Thess 2:9; 1 Cor 4:12; 9:6–18), while Acts 18:3 identifies his specific craft alongside Aquila and Priscilla as skēnopoioi ('tentmakers').
+- **Evidentiary Synthesis**: 1 Thessalonians 2:9; 1 Corinthians 4:12; 2 Corinthians 11:7–9; Acts 18:3; 20:34
+- **Scholarly Disagreements & Boundaries**: Undisputed that Paul practiced manual artisan labor; scholarly debate concerns the exact material medium (leather vs. goat-hair cloth) and when he learned the trade. (Scripture does not explicitly state whether Saul learned skēnopoios work from his father in Tarsus or as a rabbinic student trade (cf. m. Avot 2:2).)
+
+### Saul's Explicit Self-Identification: Benjamite Lineage, 'Hebrew of Hebrews', and Pharisee (`CLM-BIB-SAUL-BENJAMINITE-HEBREW-003`)
+- **Canonical URL**: https://testamentarchive.org/research/saul-s-explicit-self-identification-benjamite-lineage-hebrew-of-hebrews-and-phar/
+- **Evidentiary Classification**: `EXPLICIT_BIBLICAL_STATEMENT` | Tier: `VERIFIED`
+- **Claim Statement**: In his undisputed letters, Paul explicitly states that he was circumcised on the eighth day, born an Israelite of the tribe of Benjamin, 'a Hebrew of Hebrews', and with respect to Torah interpretation a Pharisee who surpassed many contemporaries in ancestral traditions.
+- **Evidentiary Synthesis**: Philippians 3:5; Romans 11:1; 2 Corinthians 11:22; Galatians 1:13–14
+- **Scholarly Disagreements & Boundaries**: Scholars debate whether 'Hebrew of Hebrews' emphasizes linguistic mastery of Aramaic/Hebrew (Hengel, Moule, Keener) or Palestinian ancestral ties alongside Diaspora birth. (Preserves Paul's self-reported family tradition; ancient non-priestly tribal genealogies were maintained by family memory and naming customs (such as naming a Benjaminite son Sha'ul after King Saul).)
+
+### [V2 Refinement] Two-Stage Aretas IV Chronology: Distinguishing Paul's Damascus Escape from Saul's Earlier Departure & Conversion (`CLM-HIS-ARETAS-ESCAPE-VS-DEPARTURE-CHRONOLOGY-V2-024`)
+- **Canonical URL**: https://testamentarchive.org/research/v2-refinement-two-stage-aretas-iv-chronology-distinguishing-paul-s-damascus-esca/
+- **Evidentiary Classification**: `SCHOLARLY_INTERPRETATION` | Tier: `STRONGLY_SUPPORTED`
+- **Claim Statement**: King Aretas IV's reign (9 BC – AD 40) directly dates Paul's later basket escape from Damascus under Aretas's ethnarch (2 Cor 11:32–33; c. AD 36–39, strictly pre-AD 40)—NOT Saul's earlier departure from Jerusalem and Damascus Road conversion, which preceded the escape by his sojourn in Nabataean Arabia and 'three years' (~2–3 solar years by inclusive ancient reckoning, Gal 1:17–18), placing Episode 01's pre-Damascus climax in c. AD 31/32–35/36.
+- **Evidentiary Synthesis**: Version 2 chronological refinement strictly separating Stage 2 (Damascus escape under Aretas's ethnarch) from Stage 1 (Saul's pre-conversion departure from Jerusalem 2–3 years earlier).
+- **Scholarly Disagreements & Boundaries**: Early chronology (Crucifixion AD 30 -> Saul's Damascus departure AD 31/32–33 -> Escape AD 34–37: Riesner, Hengel, Jewett) vs. Late-30s chronology (Crucifixion AD 33 -> Departure AD 34–35/36 -> Escape AD 37–39 under Caligula: Hoehner, Murphy-O'Connor, Keener [allows both]). (Episode 01 must never say 'King Aretas's ethnarch dates Saul's road to Damascus to AD 37–40'; it must explain the two-step backward calculation (Escape pre-AD 40 minus 'three years' in Arabia/Damascus = Departure c. AD 31–36).)
+
+### King Aretas IV's Death (AD 40) as the Immovable Upper Chronological Boundary for Saul's Early Timeline (`CLM-HIS-ARETAS-IV-CHRONOLOGY-ANCHOR-019`)
+- **Canonical URL**: https://testamentarchive.org/research/king-aretas-iv-s-death-ad-40-as-the-immovable-upper-chronological-boundary-for-s/
+- **Evidentiary Classification**: `ARCHAEOLOGICAL_EVIDENCE` | Tier: `VERIFIED`
+- **Claim Statement**: Dated Nabataean Aramaic coinage and tomb inscriptions establish that King Aretas IV Philopatris ruled from 9 BC until AD 40; synchronized with Paul's testimony in 2 Corinthians 11:32–33 and Galatians 1:17–18 ('after three years'), this locks Paul's escape from Damascus strictly prior to AD 40 and his pre-Damascus persecution in Jerusalem to the early-to-mid AD 30s.
+- **Evidentiary Synthesis**: Meshorer (1975) #94–114; Healey (1993) H 16; Josephus AJ 18.109–126; Riesner (1998) p. 85
+- **Scholarly Disagreements & Boundaries**: Consensus on the pre-AD 40 terminus ante quem; exact year of the Damascus Road event varies between AD 31/32 and AD 35/36. (Fixes the upper chronological ceiling (AD 40) rather than the exact calendar month of Saul's departure from Jerusalem.)
+
+### [V2 Refinement] Roman Provincial Administration of Cilicia Pedias vs. Cilicia Tracheia Before AD 72 (`CLM-HIS-CILICIA-PEDIAS-ROMAN-ADMIN-V2-022`)
+- **Canonical URL**: https://testamentarchive.org/research/v2-refinement-roman-provincial-administration-of-cilicia-pedias-vs-cilicia-trach/
+- **Evidentiary Classification**: `PRIMARY_HISTORICAL_EVIDENCE` | Tier: `STRONGLY_SUPPORTED`
+- **Claim Statement**: Independent Roman historical sources (Tacitus, Suetonius, Strabo) establish that between Augustus's settlement (~c. 25 BC) and Vespasian's provincial reorganization in AD 72, eastern 'Smooth Cilicia' (Cilicia Pedias, containing Tarsus as a privileged civitas libera et immunis) fell under the military and appellate sphere of the Imperial Legate of Syria at Antioch, whereas western 'Rough Cilicia' (Cilicia Tracheia) was governed largely through client kings.
+- **Evidentiary Synthesis**: Version 2 historical record grounding Cilicia's Roman administration strictly in Roman literary/epigraphic evidence rather than Galatians 1:21.
+- **Scholarly Disagreements & Boundaries**: Roman historians (Ronald Syme 1995; T. B. Mitford 1980; Glen Bowersock) debate the exact year between 44 BC and 25 BC when Pedian Cilicia was attached to the Syrian command, while agreeing on the 1st-century AD pre-72 arrangement. (As a civitas libera et immunis within this sphere, Tarsus governed its own internal civic courts and laws while answering externally to the Syrian legate.)
+
+### First-Century Jewish Diaspora Presence in Cilicia and Direct Synagogue Links to Jerusalem (`CLM-HIS-CILICIAN-DIASPORA-JEWS-002`)
+- **Canonical URL**: https://testamentarchive.org/research/first-century-jewish-diaspora-presence-in-cilicia-and-direct-synagogue-links-to/
+- **Evidentiary Classification**: `PRIMARY_HISTORICAL_EVIDENCE` | Tier: `STRONGLY_SUPPORTED`
+- **Claim Statement**: First-century Jewish and Christian sources independently attest an established Jewish diaspora in Cilicia that maintained active pilgrimage and synagogue ties with Jerusalem.
+- **Evidentiary Synthesis**: Philo, Legatio ad Gaium 281; Acts 6:9; 21:39
+- **Scholarly Disagreements & Boundaries**: Consensus on Cilician Jewish presence; no 1st-century Tarsus synagogue inscription has yet been excavated (existing Tarsus Jewish epitaphs date mostly to the 3rd–5th centuries AD). (Direct 1st-century synagogue architecture inside Tarsus itself remains unexcavated beneath modern urban overburden.)
+
+### Why Jesus' Identity Claims and Proclamation of a Crucified Exalted Messiah Triggered Pharisaic & Priestly Crisis (`CLM-HIS-CRUCIFIED-MESSIAH-BLASPHEMY-CONTEXT-013`)
+- **Canonical URL**: https://testamentarchive.org/research/why-jesus-identity-claims-and-proclamation-of-a-crucified-exalted-messiah-trigge/
+- **Evidentiary Classification**: `SCHOLARLY_INTERPRETATION` | Tier: `STRONGLY_SUPPORTED`
+- **Claim Statement**: To a Torah-rigorous Pharisee like Saul, the early Jerusalem church's proclamation that Jesus of Nazareth—condemned by the High Priest for claiming divine Son-of-Man co-regency at God's right hand (Mark 14:61–64; Acts 7:56) and executed on a Roman cross—was Israel's risen Messiah collided directly with Deuteronomy 21:23 ('cursed by God is everyone hanged on a tree', explicitly cited by Paul in Gal 3:13) and perceived threats to Temple/Torah permanence (Acts 6:13–14).
+- **Evidentiary Synthesis**: Deuteronomy 21:23; Mark 14:61–64; Acts 6:13–14; 7:55–58; Galatians 3:13
+- **Scholarly Disagreements & Boundaries**: Paula Fredriksen (2017) emphasizes Diaspora synagogue unrest over Gentile inclusion/eschatology more than Deut 21:23, whereas Hengel, Kim, Wright, and Hurtado identify Deut 21:23 + divine-throne Christology + Stephen's Temple critique as the decisive pre-conversion flashpoint. (Diverse messianic expectations existed across Second Temple Judaism (Davidic royal, priestly, prophetic), none of which anticipated a Messiah crucified by Rome as a cursed criminal.)
+
+### Saul and Paul: Dual Semitic-Roman Naming Rather Than a Conversion Name-Change (`CLM-HIS-DUAL-NAME-SHAUL-PAULUS-005`)
+- **Canonical URL**: https://testamentarchive.org/research/saul-and-paul-dual-semitic-roman-naming-rather-than-a-conversion-name-change-005/
+- **Evidentiary Classification**: `SCHOLARLY_INTERPRETATION` | Tier: `STRONGLY_SUPPORTED`
+- **Claim Statement**: Saul did not receive a new name 'Paul' at his Damascus Road conversion; rather, like many 1st-century Jewish Roman citizens in the Greek East, he possessed from youth both a Hebrew tribal name (Sha'ul / Saoul) and a phonetically matching Latin cognomen (Paulus), introduced in Acts 13:9 via the standard Greco-Roman double-name formula 'Saul, who is also Paul' (Saulos de, ho kai Paulos).
+- **Evidentiary Synthesis**: Acts 9:17–13:9; Colin J. Hemer (1989); G. H. R. Horsley, NewDocs; Keener (2013)
+- **Scholarly Disagreements & Boundaries**: Near-universal consensus among modern historians and Greek philologists against the popular 'Damascus name-change' misconception. (His first two Roman names (praenomen and nomen gentile) are unrecorded.)
+
+### Rabban Gamaliel the Elder, Pharisaic Akribeia, and the Hillel-vs.-Shammai Zeal Paradox (`CLM-HIS-GAMALIEL-ELDER-AND-ZEAL-012`)
+- **Canonical URL**: https://testamentarchive.org/research/rabban-gamaliel-the-elder-pharisaic-akribeia-and-the-hillel-vs-shammai-zeal-para/
+- **Evidentiary Classification**: `SCHOLARLY_INTERPRETATION` | Tier: `STRONGLY_SUPPORTED`
+- **Claim Statement**: Rabban Gamaliel the Elder is independently attested in 1st-century sources (Acts 5:34; 22:3; Josephus, Vita 190–191) and later Tannaitic memory (m. Avot 1:16; m. Sotah 9:15) as Jerusalem's preeminent Pharisaic teacher of legal precision (akribeia); the sharp contrast between Gamaliel's cautious moderation (Acts 5:34–39) and young Saul's violent persecution reflects intra-Pharisaic division between quietist Hillelite counsel and militant Shammaite 'zeal' (qin'ah / zēlos, modeled on Phinehas and Elijah).
+- **Evidentiary Synthesis**: Acts 5:34–39; 22:3; Josephus Vita 190–191; BJ 2.162; m. Sotah 9:15; Hengel (1991); Wright (2018)
+- **Scholarly Disagreements & Boundaries**: Majority accept Gamaliel tutelage (Hengel, Jeremias, Riesner, Sanders [cautiously], Wright, Keener) vs. skeptical Baur/Haenchen tradition; rabbinic sayings attributed to Gamaliel I are carefully qualified as post-AD 70 redactions. (Paul's own letters never mention Gamaliel by name, though Gal 1:14's description of outstripping peers in ancestral Pharisaic traditions fits elite Jerusalem study.)
+
+### [V2 Refinement] Stratifying Gamaliel I: Recorded 1st-Century Actions vs. School, Political & Mentorship Theories (`CLM-HIS-GAMALIEL-RECORDED-VS-SCHOOL-THEORIES-V2-026`)
+- **Canonical URL**: https://testamentarchive.org/research/v2-refinement-stratifying-gamaliel-i-recorded-1st-century-actions-vs-school-poli/
+- **Evidentiary Classification**: `SCHOLARLY_INTERPRETATION` | Tier: `STRONGLY_SUPPORTED`
+- **Claim Statement**: Historical precision requires strictly separating (1) Gamaliel the Elder's recorded 1st-century actions (counseling Sanhedrin restraint toward the apostles in Acts 5:34–39, named as Saul's Torah teacher in Acts 22:3, and his Jerusalem family's renown for Pharisaic akribeia attested via his son Simon in Josephus, Vita 190–191) from (2) later post-70 Tannaitic legal traditions (m. Avot 1:16; m. Sotah 9:15) and (3) modern scholarly theories regarding institutionalized pre-70 'House of Hillel vs. House of Shammai' academies, Gamaliel's political philosophy, and how Saul broke from or radicalized beyond his mentor.
+- **Evidentiary Synthesis**: Version 2 stratification separating verified 1st-century Gamaliel evidence from post-70 rabbinic attributions and modern Hillel/Shammai school reconstructions.
+- **Scholarly Disagreements & Boundaries**: Extent of formalized Hillelite/Shammaite school divisions in AD 30s Jerusalem, evaluation of the Theudas problem in Acts 5:36, and the historical nature of Saul's relationship to Gamaliel. (Episode 01 must visually and verbally distinguish what Acts and Josephus directly record about Gamaliel from Wright/Hengel's Shammaite-zeal reconstruction.)
+
+### [V2 Addition] Historical & Early Creedal Anchors for Jesus' Execution Under Pontius Pilate and the Rise of the Jerusalem Movement (`CLM-HIS-JESUS-EXECUTION-AND-EARLY-CREED-V2-028`)
+- **Canonical URL**: https://testamentarchive.org/research/v2-addition-historical-early-creedal-anchors-for-jesus-execution-under-pontius-p/
+- **Evidentiary Classification**: `PRIMARY_HISTORICAL_EVIDENCE` | Tier: `VERIFIED`
+- **Claim Statement**: Converging Roman, Jewish, archaeological, and early Pauline sources independently establish that Jesus of Nazareth was executed by crucifixion in Jerusalem under Roman Prefect Pontius Pilate (AD 26–36, specifically AD 30 or AD 33) during the high priesthood of Joseph Caiaphas (AD 18–36), and that within months to a few years his followers in Jerusalem were publicly proclaiming a structured kerygma of his Messiahship, death, burial, and bodily resurrection appearances (1 Cor 15:3–7).
+- **Evidentiary Synthesis**: Version 2 historical anchor supporting Episode 01 Section F ('The Jesus Movement').
+- **Scholarly Disagreements & Boundaries**: Historians agree on Jesus' crucifixion under Pilate and the immediate rise of resurrection belief among his disciples; astronomical/calendrical scholarship divides between Friday April 7, AD 30 and Friday April 3, AD 33 for the crucifixion date, while theological/philosophical worldviews divide on the supernatural reality of the resurrection itself. (In Josephus AJ 18.63–64, Christian copyists expanded the extant Greek text; Episode 01 must disclose that scholarly reconstruction separates Josephus's neutral historical notice from later scribal glosses.)
+
+### [V2 Methodological Rule] Mandatory Chronological Stratification of Mishnah, Tosefta & Talmud in Reconstructing First-Century Judaism (`CLM-HIS-RABBINIC-LITERATURE-METHODOLOGY-V2-027`)
+- **Canonical URL**: https://testamentarchive.org/research/v2-methodological-rule-mandatory-chronological-stratification-of-mishnah-tosefta/
+- **Evidentiary Classification**: `SCHOLARLY_INTERPRETATION` | Tier: `STRONGLY_SUPPORTED`
+- **Claim Statement**: Because the Mishnah (c. AD 200–220), Tosefta (c. AD 220–300), and Babylonian Talmud (c. AD 500–600) were compiled 130 to 500 years after the AD 70 destruction of the Second Temple, they must never be cited as direct 1st-century eyewitness transcripts; rabbinic halakhah may illuminate 1st-century practice only when chronologically labeled and corroborated by pre-AD 70 Torah texts, Dead Sea Scrolls, Philo, Josephus, New Testament writings, or Jerusalem archaeology.
+- **Evidentiary Synthesis**: Version 2 methodological guardrail governing every rabbinic citation across Episode 01 (leather purity, artisan study, synagogue lashes, and capital stoning).
+- **Scholarly Disagreements & Boundaries**: Minimalist skepticism rejecting nearly all pre-70 attributions (early Neusner school) vs. critical stratification verifying pre-70 traditions where independent 1st-century witnesses converge (E. P. Sanders 1992, David Instone-Brewer, Jodi Magness, Craig Keener). (Every on-screen and narrated reference to the Mishnah or Talmud in Episode 01 must explicitly state its post-AD 70 compilation century (e.g., 'compiled around AD 200').)
+
+### Historicity Debate Over Saul's Hereditary Roman Citizenship and Tarsian Civic Identity (`CLM-HIS-ROMAN-CITIZENSHIP-HISTORICITY-006`)
+- **Canonical URL**: https://testamentarchive.org/research/historicity-debate-over-saul-s-hereditary-roman-citizenship-and-tarsian-civic-id/
+- **Evidentiary Classification**: `SCHOLARLY_INTERPRETATION` | Tier: `STRONGLY_SUPPORTED`
+- **Claim Statement**: Most historians of Roman law and Christian origins accept Acts' testimony (16:37; 21:39; 22:25–28) that Saul possessed both Tarsian municipal citizenship and hereditary Roman citizenship, supported by contemporary evidence of Torah-observant Jewish Roman citizens in Philo and Josephus—though a critical minority challenges this on the basis of Paul's silence in his letters and his three beatings with Roman rods (2 Cor 11:25).
+- **Evidentiary Synthesis**: Sherwin-White (1963), Hengel (1991), Riesner (1998), Keener (2014) vs. Stegemann (1987), Lentz (1993)
+- **Scholarly Disagreements & Boundaries**: Majority affirmative (Sherwin-White, Hengel, Hemer, Riesner, Wright, Keener, Murphy-O'Connor) vs. skeptical minority arguing Lukan apologetic elevation (Wolfgang Stegemann 1987; John Clayton Lentz Jr. 1993). (No epigraphic Roman birth registration (professio) for Saul survives.)
+
+### Documented Relatives vs. Strictly Unknown Biographical Details of Saul's Family (`CLM-HIS-SAUL-FAMILY-UNKNOWNS-004`)
+- **Canonical URL**: https://testamentarchive.org/research/documented-relatives-vs-strictly-unknown-biographical-details-of-saul-s-family-0/
+- **Evidentiary Classification**: `SCHOLARLY_INTERPRETATION` | Tier: `UNKNOWN`
+- **Claim Statement**: While Acts 23:6 and 23:16 attest Pharisaic forebears and a sister with a son living in Jerusalem, the personal names of Saul's father and mother, his father's specific occupation, his exact birth year, his Roman praenomen and nomen gentile, and his family's exact net worth are completely unrecorded in surviving evidence.
+- **Evidentiary Synthesis**: Acts 23:6, 16; Philippians 3:8; Jerome, De Viris Illustribus 5
+- **Scholarly Disagreements & Boundaries**: Socioeconomic estimates range from upper-artisan / moderate municipal bourgeoisie (citing Dio Chrysostom Or. 34.23's 500-drachma Tarsian citizenship threshold + study under Gamaliel — Hengel, Keener, Riesner) to modest manual-craft status (Meggitt, Friesen). (Direct prosopographical data on Saul's parents does not exist; documentary scripts must never invent a father's name, family storyline, or guaranteed family business.)
+
+### Strict Boundary Between Saul's Recorded Persecution Actions and Unproven Execution Assumptions (`CLM-HIS-SAUL-RECORDED-ACTIONS-VS-EXECUTION-014`)
+- **Canonical URL**: https://testamentarchive.org/research/strict-boundary-between-saul-s-recorded-persecution-actions-and-unproven-executi/
+- **Evidentiary Classification**: `EXPLICIT_BIBLICAL_STATEMENT` | Tier: `VERIFIED`
+- **Claim Statement**: Scripture explicitly records that Saul guarded the cloaks of the witnesses at Stephen's stoning (Acts 7:58), approved of Stephen's killing (8:1; 22:20), conducted house-to-house arrests of men and women (8:3; 22:4), administered synagogue floggings (22:19; 26:11), and 'cast his vote/voice' (katēnegka psēphon) when believers were put to death (26:10)—but it NEVER states that Saul personally threw stones, wielded a weapon, or served as an ordained member of the Jerusalem Sanhedrin.
+- **Evidentiary Synthesis**: Acts 7:58; 8:1–3; 22:4, 19–20; 26:10–11; Gal 1:13; Josephus AJ 20.200–202
+- **Scholarly Disagreements & Boundaries**: Literal Sanhedrin/tribunal ballot in Acts 26:10 (some traditional commentators) vs. idiomatic Greek expression for vocal endorsement by a young high-priestly agent not yet old enough for aristocratic council seats (Keener, Barrett, Hengel, Witherington). (Visual reconstructions must never depict Saul throwing stones at Stephen or presiding as an elder Sanhedrin judge.)
+
+### Animal Hides, Ancient Tanning, and Pharisaic Ritual Purity Laws (`CLM-HIS-TANNING-HIDES-JEWISH-PURITY-010`)
+- **Canonical URL**: https://testamentarchive.org/research/animal-hides-ancient-tanning-and-pharisaic-ritual-purity-laws-010/
+- **Evidentiary Classification**: `SCHOLARLY_INTERPRETATION` | Tier: `STRONGLY_SUPPORTED`
+- **Claim Statement**: Under Torah law (Lev 11:7–8, 32, 39–40) and Jewish halakhah, raw dead carcasses (nevelah), pig hides, and malodorous raw-hide tanning vats (bursi) carried sharp ritual impurity or social stigma—whereas cutting and sewing *already-tanned* clean-animal leather (goat, sheep, cattle hides used for tents, sandals, tefillin, and Torah scrolls) was ritually clean and fully compatible with strict Pharisaic Torah observance.
+- **Evidentiary Synthesis**: Leviticus 11:7–8, 32, 39–40; Acts 9:43; Mishnah Kelim 26:5; Hock (1980); Magness (2011)
+- **Scholarly Disagreements & Boundaries**: Consensus on the tanner vs. leatherworker distinction; exact pre-AD 70 Pharisaic rules on imported Gentile-tanned hides are reconstructed cautiously from later Tannaitic discussions (m. Kelim 26:5). (Mishnaic tractates (c. AD 200) must be cited as comparative halakhic trajectory alongside explicit Leviticus 11 text.)
+
+### Tarsus as a Free Roman Civitas and Philosophical Metropolis in the Early First Century AD (`CLM-HIS-TARSUS-FREE-CIVITAS-001`)
+- **Canonical URL**: https://testamentarchive.org/research/tarsus-as-a-free-roman-civitas-and-philosophical-metropolis-in-the-early-first-c/
+- **Evidentiary Classification**: `PRIMARY_HISTORICAL_EVIDENCE` | Tier: `VERIFIED`
+- **Claim Statement**: In the early 1st century AD, Tarsus in Cilicia Pedias was a wealthy free and tax-exempt city (civitas libera et immunis, confirmed under Antony and Augustus) renowned across the Mediterranean for its Stoic philosopher-statesmen and native liberal-arts schools, while administratively paired with Imperial Syria.
+- **Evidentiary Synthesis**: Strabo, Geography 14.5.12–15; Galatians 1:21; Acts 21:39; Zoroğlu (1995)
+- **Scholarly Disagreements & Boundaries**: Historians agree on Tarsus's civic status; scholarly disagreement centers on how long young Saul lived in Tarsus before moving to Jerusalem (tracked in CLM-SCH-SAUL-UPBRINGING-DEBATE-008). (Strabo describes Greek elite education; modern Tarsus overlies most of the 1st-century city, leaving the Jewish quarter unexcavated.)
+
+### Documentary Reconstruction Boundaries for Episode 01 Unreal Engine 5.7 & Blender Scenes (`CLM-REC-EP01-VISUAL-STAGING-BOUNDARIES-016`)
+- **Canonical URL**: https://testamentarchive.org/research/documentary-reconstruction-boundaries-for-episode-01-unreal-engine-5-7-blender-s/
+- **Evidentiary Classification**: `DOCUMENTARY_RECONSTRUCTION` | Tier: `STRONGLY_SUPPORTED`
+- **Claim Statement**: All Unreal Engine 5.7 and Blender 5.2 reconstructions in Episode 01—depicting Tarsus's basalt colonnade, a clean leather-stitching workbench, Jerusalem courtyard study, and Saul's departure onto the Damascus road—are staged as non-dialogue atmospheric inserts grounded in Masada/Cave of Letters textiles and excavated Tarsus/Jerusalem stone proportions, explicitly labeled '3D HISTORICAL RECONSTRUCTION'.
+- **Evidentiary Synthesis**: Yadin (1963); Sheffer & Granger-Taylor (1994); Zoroğlu (1995); Testament Archive Governance v2.2
+- **Scholarly Disagreements & Boundaries**: Specific facial features of Saul are historically unknown (Acts of Paul and Thecla 3 is 2nd-century physiognomic literature, not an eyewitness portrait). (Never presented as archaeological proof; always carries mandatory on-screen reconstruction disclosure.)
+
+### Competing Interpretations of Acts 22:3: Was Saul Raised in Tarsus or Jerusalem? (`CLM-SCH-ACTS-22-3-UPBRINGING-DEBATE-011`)
+- **Canonical URL**: https://testamentarchive.org/research/competing-interpretations-of-acts-22-3-was-saul-raised-in-tarsus-or-jerusalem-01/
+- **Evidentiary Classification**: `SCHOLARLY_INTERPRETATION` | Tier: `DEBATED`
+- **Claim Statement**: Scholars are divided over the Greek syntax of Acts 22:3 ('born in Tarsus of Cilicia, brought up [anatethrammenos] in this city [Jerusalem], educated [pepaideumenos] at the feet of Gamaliel'): W. C. van Unnik and Martin Hengel argue the Hellenistic biographical triad places Saul's childhood upbringing in Jerusalem from infancy, whereas other scholars argue he spent his formative boyhood in Tarsus before moving to Jerusalem as an adolescent student.
+- **Evidentiary Synthesis**: W. C. van Unnik (1962); Hengel (1991) pp. 18–39 vs. Porter (2016); Murphy-O'Connor (1996); Keener (2015)
+- **Scholarly Disagreements & Boundaries**: Genuine 50/50 division among top Pauline specialists; Wright and Keener note that bilingual Diaspora/Jerusalem mobility (with Greek-speaking synagogues inside Jerusalem itself) bridges much of the cultural gap between the two readings. (Greek manuscripts carried no punctuation marks in antiquity; comma placement in Acts 22:3 is an editorial decision.)
+
+### [V2 Refinement] Contextual & Lexical Analysis of Katēnegka Psēphon in Acts 26:10 Without Assuming Sanhedrin Membership (`CLM-SCH-ACTS-26-10-KATENEGKA-PSEPHON-ANALYSIS-V2-025`)
+- **Canonical URL**: https://testamentarchive.org/research/v2-refinement-contextual-lexical-analysis-of-kat-negka-ps-phon-in-acts-26-10-wit/
+- **Evidentiary Classification**: `SCHOLARLY_INTERPRETATION` | Tier: `DEBATED`
+- **Claim Statement**: In Paul's speech before King Agrippa II (Acts 26:10), the Greek clause ἀναιρουμένων τε αὐτῶν κατήνεγκα ψῆφον literally means 'and when they were being put to death, I cast down a pebble/vote'; because Koine Greek regularly used psēphon pherein/katapherein idiomatically for 'lending vocal approval' (4 Macc 15:26; cf. Acts 8:1; 22:20 syneudokōn) and because Luke depicts Saul as a young commissioned agent (neanias, Acts 7:58) receiving authority from the chief priests rather than sitting among senior elders, formal membership on the Great Sanhedrin cannot be inferred.
+- **Evidentiary Synthesis**: Version 2 focused philological claim treating literal vs. idiomatic translations of katēnegka psēphon, the plural autōn, and why Great Sanhedrin membership is historically unwarranted.
+- **Scholarly Disagreements & Boundaries**: Three-way scholarly discussion on (1) idiomatic endorsement vs. synagogue tribunal vote, and (2) whether plural ἀναιρουμένων αὐτῶν is a generalizing plural for Stephen's martyrdom or reflects unrecorded tumultuous killings during a prefectural transition (e.g., Pilate's recall in AD 36). (Documentary narration and graphics must present the literal Greek ('cast a pebble') alongside its idiomatic meaning ('voiced approval') and explicitly warn viewers not to picture young Saul seated as a robed judge on the Great Sanhedrin.)
+
+### Legal Basis of the High Priest's Letters to the Synagogues of Damascus (Acts 9:1–2) (`CLM-SCH-DAMASCUS-EXTRADITION-AUTHORITY-015`)
+- **Canonical URL**: https://testamentarchive.org/research/legal-basis-of-the-high-priest-s-letters-to-the-synagogues-of-damascus-acts-9-1/
+- **Evidentiary Classification**: `SCHOLARLY_INTERPRETATION` | Tier: `DEBATED`
+- **Claim Statement**: How the Jerusalem High Priest could issue letters authorizing Saul to arrest Jesus-followers in Damascus (outside Roman Judea) is a classic historical debate: defenders cite Roman decrees recognizing the High Priest's trans-provincial ethnarchic authority over Jewish ancestral law (1 Macc 15:16–21; Josephus AJ 14.192–195) and voluntary Diaspora synagogue compliance, while critics question whether Roman Syrian officials permitted cross-border prisoner transfers.
+- **Evidentiary Synthesis**: Acts 9:1–2; 22:5; Gal 1:17; Josephus AJ 14.190–195; Hengel (1991) pp. 80–84 vs. Fredriksen (2017)
+- **Scholarly Disagreements & Boundaries**: Voluntary Diaspora synagogue cooperation under Julian Jewish-rights charters + Jerusalem fugitive focus (Sherwin-White, Hengel, Riesner, Keener) vs. Lukan dramatization of local Damascus synagogue conflict (Conzelmann, Fredriksen). (No surviving text of a 1st-century high-priestly disciplinary letter to Damascus is extant (apart from Tannaitic notices of Gamaliel's calendar letters to Syria in t. Sanhedrin 2:6).)
+
+### Competing Historical Hypotheses for How Saul's Family Acquired Hereditary Roman Citizenship (`CLM-SCH-ROMAN-CITIZENSHIP-MECHANISMS-007`)
+- **Canonical URL**: https://testamentarchive.org/research/competing-historical-hypotheses-for-how-saul-s-family-acquired-hereditary-roman/
+- **Evidentiary Classification**: `SCHOLARLY_INTERPRETATION` | Tier: `PLAUSIBLE_HYPOTHESIS`
+- **Claim Statement**: How Saul's father or grandfather acquired Roman citizenship is undocumented; historians weigh two leading legal mechanisms—(A) formal Roman manumission of an enslaved Judean captive (as documented by Philo for Pompeian 63 BC captives and the Theodotos Vettenus family) or (B) an individual viritane grant by Pompey, Julius Caesar, Mark Antony, or Augustus for skilled military provisioning/service in Cilicia—while rejecting older assumptions that Tarsian city membership automatically conferred Roman citizenship.
+- **Evidentiary Synthesis**: Philo Legat. 155; Hengel (1991) pp. 6–15; Murphy-O'Connor (1996); Riesner (1998); Wright (2018)
+- **Scholarly Disagreements & Boundaries**: Manumission favored by Hengel (as high-probability option), Riesner, Keener; military tent-supply grant favored as plausible by Lampe, Murphy-O'Connor (combining enslavement + artisan manumission), and noted by Wright. (Without Paul's Roman gentilicium (Pompeius, Iulius, Antonius, etc.), choosing between Model A and Model B is impossible; both must be presented strictly as PLAUSIBLE_HYPOTHESIS.)
+
+### Skēnopoios Material Investigation: Leather Tent-Stitching vs. Cilician Goat-Hair Cloth (Cilicium) (`CLM-SCH-SKENOPOIOS-LEATHER-VS-CILICIUM-009`)
+- **Canonical URL**: https://testamentarchive.org/research/sk-nopoios-material-investigation-leather-tent-stitching-vs-cilician-goat-hair-c/
+- **Evidentiary Classification**: `SCHOLARLY_INTERPRETATION` | Tier: `DEBATED`
+- **Claim Statement**: While older scholarship assumed Tarsian Paul wove coarse Cilician goat-hair cloth (cilicium, Pliny NH 8.203), modern lexical and archaeological scholarship (led by Ronald F. Hock) strongly favors leatherworking—cutting and stitching cured goat/calfskin tent panels and travel gear with portable crescent knives and awls—though hybrid stitching of leather and heavy tent-cloth remains plausible.
+- **Evidentiary Synthesis**: John Chrysostom PG 62.622 / PG 50.491; Origen; Hock (1980) pp. 20–25; van Driel-Murray (1990); Pliny NH 8.76 (cf. Pollux 7.189 Attic theatrical contrast)
+- **Scholarly Disagreements & Boundaries**: Leatherworking primary (Hock 1980, Murphy-O'Connor 1996, Lampe, Keener 2014) vs. cilicium goat-hair weaving/canvas-sewing (Ramsay; Hengel 1991 suggests stitching both leather reinforcements and coarse goat-hair tent cloth). (Whether family tentmaking wealth funded Tarsian/Roman citizenship remains strictly an unproven PLAUSIBLE_HYPOTHESIS.)
+
+### Dispensational Distinction Between National Israel's Covenants and the Church as the Body of Christ (`CLM-THM-ISRAEL-CHURCH-DISTINCTION-001`)
+- **Canonical URL**: https://testamentarchive.org/research/dispensational-distinction-between-national-israel-s-covenants-and-the-church-as/
+- **Evidentiary Classification**: `THEOLOGICAL_CONCLUSION` | Tier: `STRONGLY_SUPPORTED`
+- **Claim Statement**: Within the project's dispensational biblical framework, God's unconditional earthly land and kingdom covenants sworn to national Israel (Gen 12, 15, 17; Rom 11:28–29) remain distinct from His present heavenly calling of Jews and Gentiles into one new man, the Body of Christ (Eph 1:3; 2:14–16; 3:1–10; 1 Cor 10:32).
+- **Evidentiary Synthesis**: Synthesized from Gen 15:17–21; Rom 11:25–29; Eph 2–3; L. S. Chafer, Grace (1922), pp. 15–18, 42–63
+- **Scholarly Disagreements & Boundaries**: Classic/Revised Dispensationalism (Chafer, Ryrie, Walvoord, Vlach) vs. Progressive Dispensationalism (Bock, Blaising — inaugurated spiritual blessing + future national fulfillment) vs. Covenant Theology / Progressive Covenantalism (Horton, Beale, Wellum, Schreiner). (Classified strictly as THEOLOGICAL_CONCLUSION rather than empirical historical/archaeological evidence; salvation in every age is solely by grace through faith (Gen 15:6; Rom 4:1–12).)
+
+### Theological Significance of Saul's Pre-Conversion Blamelessness Under the Law vs. Surpassing Grace in Christ (`CLM-THM-SAUL-ZEAL-UNDER-LAW-TO-GRACE-020`)
+- **Canonical URL**: https://testamentarchive.org/research/theological-significance-of-saul-s-pre-conversion-blamelessness-under-the-law-vs/
+- **Evidentiary Classification**: `THEOLOGICAL_CONCLUSION` | Tier: `STRONGLY_SUPPORTED`
+- **Claim Statement**: In Paul's own retrospective theology (Phil 3:6–9; Gal 1:13–16; 1 Tim 1:13–16), his pre-conversion life represents the highest attainable human zeal and external blamelessness under the Mosaic Law—demonstrating that his transformation on the Damascus Road was not recovery from moral laxity, but a sovereign work of Christ's grace revealing righteousness through faith apart from works of Law.
+- **Evidentiary Synthesis**: Philippians 3:6–9; Galatians 1:13–16; 2:16–21; Chafer, Grace (1922) pp. 15–18, 74–78
+- **Scholarly Disagreements & Boundaries**: Dispensational & Classic Protestant reading vs. New Perspective (Sanders, Dunn, Wright) vs. 'Paul Within Judaism' (Fredriksen, Nanos). (Kept strictly categorized as THEOLOGICAL_CONCLUSION so Episode 1's historical narrative never conflates doctrinal meaning with archaeological data.)
+
+---
+
+## SECTION 6: ARCHAEOLOGICAL LOCATIONS & PLEIADES GIS ANCHORS
+
+### Antiocheia epi Daphnei (Syrian Antioch) — Antakya (Hatay Province), Turkey (`GEO-ANTIOCH-658381`)
+- **Canonical URL**: https://testamentarchive.org/places/antiocheia-epi-daphnei-syrian-antioch-antakya-hatay-province/
+- **1st-Century Province / Jurisdiction**: Roman Imperial Province of Syria (Capital of Legatus Augusti pro praetore)
+- **Coordinates**: 36.205, 36.1601 (Pleiades URI: https://pleiades.stoa.org/places/658381)
+- **Archaeological Summary**: Princeton excavations (1932–1939) & modern Hatay surveys document the Herodian/Tiberian colonnaded main street beneath modern Kurtuluş Caddesi, Roman bridges, aqueducts, and rich mosaic villas.
+- **Chronological Stratigraphy & Route Limits**: Seleucid royal capital founded 300 BC; annexed by Pompey 64 BC as capital of Roman Syria; third largest city of the 1st-century Empire (~250,000+ inhabitants). Exact house-church districts of Acts 11:19–26 are unexcavated beneath modern Antakya alluvium.
+
+### Caesarea Maritima / Stratonos Pyrgos — Caesarea, Israel (`GEO-CAESAREA-MARITIMA-678401`)
+- **Canonical URL**: https://testamentarchive.org/places/caesarea-maritima-stratonos-pyrgos-caesarea/
+- **1st-Century Province / Jurisdiction**: Administrative & Military Seat of the Roman Prefect of Judea (AD 6–41)
+- **Coordinates**: 32.50184, 34.89245 (Pleiades URI: https://pleiades.stoa.org/places/678401)
+- **Archaeological Summary**: Herodian hydraulic concrete harbor (Sebastos), Promontory Palace/Praetorium, Roman theater yielding the limestone Pontius Pilate Inscription, and hippodrome.
+- **Chronological Stratigraphy & Route Limits**: Built by Herod the Great (22–10/9 BC); headquarters of equestrian Roman prefects (incl. Valerius Gratus AD 15–26 and Pontius Pilate AD 26–36/37). Verified coastal transit port through which Paul later sailed back to Tarsus (Acts 9:30).
+
+### Damaskos (Damascus) — Damascus, Syria (`GEO-DAMASCUS-678106`)
+- **Canonical URL**: https://testamentarchive.org/places/damaskos-damascus-damascus/
+- **1st-Century Province / Jurisdiction**: Decapolis / Roman Syria frontier bordering Nabataean Kingdom
+- **Coordinates**: 33.5116, 36.3091 (Pleiades URI: https://pleiades.stoa.org/places/678106)
+- **Archaeological Summary**: Preserves the 1,500m Roman east-west Decumanus Maximus ('Via Recta' / Straight Street), Bab Sharqi Roman eastern triple gate, Temple of Jupiter Damascenus temenos walls, and excavated Roman arch (~4.5m below street grade).
+- **Chronological Stratigraphy & Route Limits**: Controlled briefly by Nabataean Aretas III (85–72 BC), brought under Roman hegemony by Pompey (64/63 BC); absence of Roman imperial civic bronze issues between AD 34 and AD 62 fuels scholarly debate over Nabataean ethnarch status under Aretas IV (2 Cor 11:32). Exact route Saul took from Jerusalem (Via Maris -> Golan/Banias vs. Jordan Valley -> Perea/Decapolis) is PLAUSIBLE_HYPOTHESIS; juridical scope of Aretas IV's ethnarch is DEBATED.
+
+### Hegra (Hijra) — Mada'in Salih / Al-Ula, Saudi Arabia (`GEO-HEGRA-MADAIN-SALIH`)
+- **Canonical URL**: https://testamentarchive.org/places/hegra-hijra-mada-in-salih-al-ula/
+- **1st-Century Province / Jurisdiction**: Southern administrative & caravan center of the Nabataean Kingdom
+- **Coordinates**: 26.7917, 37.9528 (Pleiades URI: https://pleiades.stoa.org/places/814668)
+- **Archaeological Summary**: Over 110 monumental rock-cut tombs, many bearing dated Nabataean Aramaic legal inscriptions naming strategoi/prefects under King Aretas IV.
+- **Chronological Stratigraphy & Route Limits**: Flourished 1st c. BC – 1st c. AD along the incense trade corridor. Represents southern Nabataean epigraphic comparanda for Aretas IV's governance rather than a claimed Pauline destination.
+
+### Hierosolyma / Yerushalayim (Jerusalem) — Jerusalem, Israel / Historical Judea (`GEO-JERUSALEM-687928`)
+- **Canonical URL**: https://testamentarchive.org/places/hierosolyma-yerushalayim-jerusalem-jerusalem/
+- **1st-Century Province / Jurisdiction**: Roman Judea (under Equestrian Praefectus AD 6–41, Agrippa I AD 41–44, Procurators AD 44–66)
+- **Coordinates**: 31.7767, 35.2354 (Pleiades URI: https://pleiades.stoa.org/places/687928)
+- **Archaeological Summary**: Extensive 1st-century BC/AD excavations: Herodian Temple Mount enclosure & Robinson's/Wilson's arches, Southern Hulda steps & miqva'ot, Theodotos Synagogue inscription (City of David), Temple Soreg Greek warning stone, Caiaphas family ossuary, Upper City priestly mansions, and Pilate inscription (at Caesarea).
+- **Chronological Stratigraphy & Route Limits**: Expanded dramatically under Herod the Great (37–4 BC); governed locally by the High Priest and aristocratic council (synedrion) under overarching Roman military prefecture (Antonia Fortress / Herod's Praetorium) until destruction in AD 70. Exact location of Gamaliel's study circle and the Synagogue of the Freedmen (Acts 6:9, likely linked to the City of David / Ophel sector near the Theodotos findspot) remains PLAUSIBLE_HYPOTHESIS.
+
+### Ioppe / Yafo (Joppa) — Jaffa (Tel Aviv-Yafo), Israel (`GEO-JOPPA-687931`)
+- **Canonical URL**: https://testamentarchive.org/places/ioppe-yafo-joppa-jaffa-tel-aviv-yafo/
+- **1st-Century Province / Jurisdiction**: Roman Judea coastal port
+- **Coordinates**: 32.05308, 34.74993 (Pleiades URI: https://pleiades.stoa.org/places/687931)
+- **Archaeological Summary**: Natural reef-ringed harbor serving Jerusalem (~35 miles inland) alongside Hellenistic-Roman coastal industrial installations.
+- **Chronological Stratigraphy & Route Limits**: Traditional Judean port predating Caesarea; Acts 9:43 locates Simon the Tanner's workshop by the sea outside town. Verified coastal port.
+
+### Kilikia (Cilicia Pedias & Cilicia Tracheia) — Çukurova Plain & Rough Cilicia (Mersin/Adana), Turkey (`GEO-CILICIA-REGION-658440`)
+- **Canonical URL**: https://testamentarchive.org/places/kilikia-cilicia-pedias-cilicia-tracheia-ukurova-plain-rough-cilicia-mersin-adana/
+- **1st-Century Province / Jurisdiction**: Cilicia Pedias joined to Imperial Syria (Gal 1:21); Cilicia Tracheia partly under client kings until AD 72
+- **Coordinates**: 36.58646, 33.91058 (Pleiades URI: https://pleiades.stoa.org/places/658440)
+- **Archaeological Summary**: Divided starkly between fertile alluvial Cilicia Pedias (flax/linen, grain, Tarsus) and rugged Taurus highlands of Cilicia Tracheia (timber, shaggy goat herds yielding cilicium hair-cloth).
+- **Chronological Stratigraphy & Route Limits**: Cleared of pirates by Pompey in 67 BC; Pedian cities attached to Roman Syria in the early Julio-Claudian Principate before Vespasian unified Provincia Cilicia in AD 72. Shifts in client-kingdom boundaries (Archelaus of Cappadocia, Antiochus IV of Commagene) across Tracheia between 25 BC and AD 72.
+
+### Kilikiai Pylai / Pylae Ciliciae (Cilician Gates) — Gülek Boğazı (Taurus Mountains, Mersin/Adana), Turkey (`GEO-CILICIAN-GATES-648670`)
+- **Canonical URL**: https://testamentarchive.org/places/kilikiai-pylai-pylae-ciliciae-cilician-gates-g-lek-bo-az-taurus-mountains-mersin/
+- **1st-Century Province / Jurisdiction**: Northern frontier pass connecting Cilicia Pedias with Cappadocia & Galatia
+- **Coordinates**: 37.28514, 34.78625 (Pleiades URI: https://pleiades.stoa.org/places/648670)
+- **Archaeological Summary**: Narrow limestone gorge carved along the Gökoluk stream (~1,050m elevation) preserving ancient rock-cut wheel-road scarps and Roman imperial milestones.
+- **Chronological Stratigraphy & Route Limits**: Chiseled wider for wagons in antiquity (Xenophon, Anabasis 1.2.21; Strabo 14.5.12) and maintained as the primary military-commercial artery between Syria/Cilicia and Anatolia. Exact seasonal closures in winter snows dictated whether travelers between Tarsus and Judea went overland via the Syrian Gates or sailed via Seleucia/Caesarea.
+
+### Paneas / Caesarea Philippi — Banias (Golan / Mount Hermon), Israel / Golan (`GEO-CAESAREA-PHILIPPI-678324`)
+- **Canonical URL**: https://testamentarchive.org/places/paneas-caesarea-philippi-banias-golan-mount-hermon/
+- **1st-Century Province / Jurisdiction**: Tetrarchy of Philip (4 BC – AD 34), then annexed to Roman Syria / Agrippa I
+- **Coordinates**: 33.24753, 35.69346 (Pleiades URI: https://pleiades.stoa.org/places/678324)
+- **Archaeological Summary**: Sanctuary of Pan grotto, Herodian-Augusteum palace/temple complex, and Roman road junction climbing past Mount Hermon's southern flank toward Damascus.
+- **Chronological Stratigraphy & Route Limits**: Refounded by Tetrarch Philip in 2 BC; Philip's death in AD 33/34 placed his territory temporarily under Syrian legate administration. Northern branch (Via Maris -> Hazor -> Daughters of Jacob Jordan crossing -> Paneas -> Damascus, ~135–140 miles) vs. Jordan Valley / Scythopolis / Decapolis southern approach—exact road taken by Saul in Acts 9:1–3 is PLAUSIBLE_HYPOTHESIS.
+
+### Reqem / Petra — Wadi Musa / Petra, Jordan (`GEO-PETRA-697725`)
+- **Canonical URL**: https://testamentarchive.org/places/reqem-petra-wadi-musa-petra/
+- **1st-Century Province / Jurisdiction**: Royal Capital of the Kingdom of Nabataea (Arabia Nabataea, independent client kingdom until AD 106)
+- **Coordinates**: 30.3287, 35.4444 (Pleiades URI: https://pleiades.stoa.org/places/697725)
+- **Archaeological Summary**: Colonnaded street, Qasr al-Bint temple (Aretas IV era), Great Temple complex, hydraulic Siq engineering, and rock-cut royal facades.
+- **Chronological Stratigraphy & Route Limits**: Peak architectural prosperity under King Aretas IV Philopatris (9 BC – AD 40); annexed by Trajan as Provincia Arabia in AD 106. Whether Paul's sojourn in 'Arabia' (Gal 1:17) reached Petra itself or focused in northern Nabataean Hauran/Bostra is UNKNOWN / PLAUSIBLE_HYPOTHESIS.
+
+### Seleukeia Pieria — Çevlik / Samandağ (Hatay), Turkey (`GEO-SELEUCIA-PIERIA-658483`)
+- **Canonical URL**: https://testamentarchive.org/places/seleukeia-pieria-evlik-samanda-hatay/
+- **1st-Century Province / Jurisdiction**: Roman Imperial Province of Syria (Mediterranean Naval & Commercial Port of Antioch)
+- **Coordinates**: 36.12126, 35.9286 (Pleiades URI: https://pleiades.stoa.org/places/658483)
+- **Archaeological Summary**: Silted inner harbor basin, Hellenistic-Roman breakwaters, market gate, and monumental Vespasian/Titus rock-cut flood diversion tunnel.
+- **Chronological Stratigraphy & Route Limits**: Primary maritime link connecting Tarsus/Cilicia and Antioch with Caesarea Maritima, Joppa, and Cyprus. Whether Saul's family traveled between Tarsus and Jerusalem by coastal ship (Tarsus -> Seleucia/Caesarea/Joppa) or overland via the Syrian Gates (Belen Pass) is PLAUSIBLE_HYPOTHESIS.
+
+### Tarsos / Antiochia ad Cydnum (Tarsus) — Tarsus (Mersin Province), Turkey (`GEO-TARSUS-648789`)
+- **Canonical URL**: https://testamentarchive.org/places/tarsos-antiochia-ad-cydnum-tarsus-tarsus-mersin-province/
+- **1st-Century Province / Jurisdiction**: Cilicia Pedias (Free Civitas Libera administratively linked with Roman Syria in early 1st c. AD)
+- **Coordinates**: 36.91404, 34.89647 (Pleiades URI: https://pleiades.stoa.org/places/648789)
+- **Archaeological Summary**: Excavations at Gözlükule Mound (Goldman 1934–1949; Özyar / Boğaziçi Univ. 2001–present) reveal Hellenistic-Roman domestic/workshop levels; Cumhuriyet Alanı ('Antik Yol', Zoroğlu 1993+) exposes a 6.5m-wide polygonal basalt colonnaded Roman street with central stone sewer; Donuktaş preserves a monumental 95x43m Roman opus caementicium podium temple; Cleopatra's Gate marks the western wall.
+- **Chronological Stratigraphy & Route Limits**: Ancient Luwian/Assyrian Tarzi; Seleucid Antiochia-on-the-Cydnus; made capital of Roman Cilicia (64 BC); granted civitas libera et immunis status by Mark Antony (42/41 BC) and confirmed by Augustus through his Tarsian tutor Athenodorus Cananites; Cydnus river later diverted by Justinian after siltation closed the Rhegma lagoon harbor. Because modern Tarsus sits 4–7 meters directly atop the Roman city, the 1st-century Jewish synagogue quarter and Rhegma harbor docks remain unexcavated.
+
+---
+
+## SECTION 7: CHRONOLOGICAL EVENTS
+
+### Pompey's Reorganization of Cilicia, Syria & Capture of Jerusalem — 67 – 63 BC (`EVT-POMPEY-SETTLEMENT-EAST-63BC`)
+- **Canonical URL**: https://testamentarchive.org/events/pompey-s-reorganization-of-cilicia-syria-capture-of-jerusalem/
+- **Dating Precision & Anchor Basis**: `EXACT_YEAR` — Roman consular fasti, Josephus AJ 14.54–79, Strabo 14.5.8, and Philo Legatio 155.
+- **Historical Summary**: Pompey clears Cilician piracy, establishes Tarsus as capital of reorganized Cilicia, annexes Syria as a Roman province, and brings Judean captives to Rome—whose subsequent manumission created a substantial community of Roman-citizen Jewish freedmen (Libertini).
+- **Chronological Uncertainties**: None on consular years (67 BC lex Gabinia; 63 BC fall of Temple precinct).
+
+### Mark Antony Grants Tarsus Free & Tax-Exempt Civic Status (Civitas Libera) — 42 – 41 BC (`EVT-ANTONY-TARSUS-CIVITAS-LIBERA-41BC`)
+- **Canonical URL**: https://testamentarchive.org/events/mark-antony-grants-tarsus-free-tax-exempt-civic-status-civitas-libera/
+- **Dating Precision & Anchor Basis**: `NARROW_WINDOW` — Appian, Civil Wars 5.7; Strabo 14.5.14; Dio Chrysostom, Or. 34.
+- **Historical Summary**: Following Philippi, Mark Antony makes Tarsus a free, autonomous, tax-exempt city (civitas libera et immunis), later reinforced under Augustus through his Stoic tutor Athenodorus Cananites.
+- **Chronological Uncertainties**: Exact month of formal Antonian decree between late 42 and 41 BC.
+
+### High Priesthood of Joseph bar Caiaphas in Jerusalem — AD 18 – AD 36/37 (`EVT-CAIAPHAS-HIGH-PRIESTHOOD-AD18-36`)
+- **Canonical URL**: https://testamentarchive.org/events/high-priesthood-of-joseph-bar-caiaphas-in-jerusalem/
+- **Dating Precision & Anchor Basis**: `NARROW_WINDOW` — Josephus AJ 18.35 (appointed by Valerius Gratus) and AJ 18.95 (deposed by Syrian Legate Lucius Vitellius).
+- **Historical Summary**: Eighteen-year tenure of High Priest Joseph Caiaphas over the Herodian Temple and Jerusalem Sanhedrin, encompassing the execution of Jesus under Pontius Pilate, early apostolic hearings, and the window for Saul's persecution commission.
+- **Chronological Uncertainties**: Whether Vitellius deposed Caiaphas at Passover AD 36 or Passover AD 37.
+
+### Disputation in the Freedmen's Synagogue & Martyrdom of Stephen — c. AD 31/32 – 35 (`EVT-MARTYRDOM-OF-STEPHEN-JERUSALEM`)
+- **Canonical URL**: https://testamentarchive.org/events/disputation-in-the-freedmen-s-synagogue-martyrdom-of-stephen/
+- **Dating Precision & Anchor Basis**: `CIRCA_RANGE` — Backward count from Aretas IV (< AD 40) via Galatians 1:18 ('after three years') following Jesus' crucifixion (AD 30 or 33).
+- **Historical Summary**: Debate erupts in Jerusalem's Greek-speaking synagogue of Freedmen and Cilicians (Acts 6:9), leading to Stephen's stoning outside the walls while the young man (neanias) Saul guards the witnesses' cloaks and approves his execution.
+- **Chronological Uncertainties**: Depends on AD 30 vs. AD 33 crucifixion date and inclusive counting of 'three years' in Gal 1:18.
+
+### Saul's High-Priestly Commission & March Toward Damascus — c. AD 31/32 – 36 (Strictly Pre-AD 37/40) (`EVT-SAUL-MARCH-TO-DAMASCUS`)
+- **Canonical URL**: https://testamentarchive.org/events/saul-s-high-priestly-commission-march-toward-damascus/
+- **Dating Precision & Anchor Basis**: `CIRCA_RANGE` — Two-stage backward lock from King Aretas IV's death in AD 40 (2 Cor 11:32–33) minus the three-year span of Galatians 1:17–18.
+- **Historical Summary**: Armed with letters from the Jerusalem High Priest to the synagogues of Damascus, Saul journeys ~135–150 miles north across either the Galilee/Paneas highway or the Jordan Rift/Decapolis corridor—closing Episode 01 on the volcanic basalt plain south of Damascus immediately prior to Acts 9:3.
+- **Chronological Uncertainties**: Exact overland route (Galilee/Gaulanitis vs. Jordan Valley/Decapolis—both mapped as dashed hypothesis corridors) and exact year between AD 31/32 and AD 36.
+
+### Paul's Rope-Basket Escape from Damascus Under Ethnarch of King Aretas IV — c. AD 34 – AD 39 (Hard Terminus Ante Quem: AD 40) (`EVT-DAMASCUS-BASKET-ESCAPE-ARETAS`)
+- **Canonical URL**: https://testamentarchive.org/events/paul-s-rope-basket-escape-from-damascus-under-ethnarch-of-king-aretas-iv/
+- **Dating Precision & Anchor Basis**: `TERMINUS_ANTE_QUEM` — 2 Corinthians 11:32–33 (witnessed on Papyrus 46 fol. 71v) synchronized with the last regnal coins and inscriptions of Nabataean King Aretas IV (died AD 40) and Josephus AJ 18.109–125.
+- **Historical Summary**: After returning from Nabataean Arabia to Damascus, Paul evades arrest by the ethnarch of King Aretas IV when disciples lower him in a woven rope basket (sarganē) through a window in the city wall.
+- **Chronological Uncertainties**: Most specialists place the ethnarch's heightened presence in Damascus between AD 36/37 and AD 39 following Tiberius's death in March AD 37.
+
+---
+
+## SECTION 8: PRIMARY ANCIENT & ACADEMIC SOURCES
+
+### Ross Burns — Damascus: A History (2nd ed.) (SRC-ARC-BURNS-2019-DAMASCUS)
+- **Canonical URL**: https://testamentarchive.org/sources/ross-burns-damascus-a-history-2nd-ed-damascus/
+- **Exact Locator**: pp. 69–88 (Roman Decumanus Maximus / Via Recta) | Language: English | Date: 2019
+- **Edition**: Routledge, London & New York, 2019
+- **Historical Significance**: Documents the alignment, depth (~4.5m below modern grade), and Severan rebuilding phases of Damascus's Roman Via Recta.
+- **Historical Limitations**: Standing arch superstructure reflects 2nd/3rd-century Roman rebuilding over the 1st-century axis.
+
+### Walter Ameling, Hannah M. Cotton, Werner Eck, Benjamin Isaac, Alla Kushnir-Stein, Haggai Misgav, Jonathan Price & Ada Yardeni (eds.) — Corpus Inscriptionum Iudaeae/Palaestinae (CIIP), Vol. II: Caesarea and the Middle Coast (SRC-ARC-CIIP-II-1277-PILATE-CAESAREA)
+- **Canonical URL**: https://testamentarchive.org/sources/ciip-ii-1277-pontius-pilate-tiberieum-inscription/
+- **Exact Locator**: CIIP II, No. 1277, pp. 228–233 (IAA 1961-529) | Language: Latin / English Critical Commentary | Date: AD 26–36 (critical corpus published 2011)
+- **Edition**: De Gruyter, Berlin & Boston, 2011
+- **Historical Significance**: Provides definitive measurements (82 × 65 × 20 cm; letter heights 6.5 cm, 6.0 cm, 4.5 cm, 3.0 cm), apex marks over E, and complete bibliography on Pilate's equestrian prefecture.
+- **Historical Limitations**: Confirms that line 1's lost opening cannot be settled with 100% certainty without further fragments, requiring transparent presentation of major epigraphic restorations.
+
+### Hannah M. Cotton, Leah Di Segni, Werner Eck et al. (eds.); orig. Clermont-Ganneau (1871) & Weill (1920) — Corpus Inscriptionum Iudaeae/Palaestinae (CIIP) Vol. I, Part 1: Jerusalem, Nos. 2 & 9 (SRC-ARC-CIIP-THEODOTOS-AND-SOREG)
+- **Canonical URL**: https://testamentarchive.org/sources/hannah-m-cotton-leah-di-segni-werner-eck-et-al-eds-orig-clermont-ganneau-1871-we/
+- **Exact Locator**: CIIP I.1 No. 2 (pp. 42–45, Temple Warning Soreg, OGIS 598) & No. 9 (pp. 53–56, Theodotos Synagogue, CIJ II 1404) | Language: Koine Greek / English commentary | Date: 2010 edition of 1st-century BC/AD Jerusalem limestone inscriptions
+- **Edition**: De Gruyter, Berlin, 2010
+- **Historical Significance**: Two pre-AD 70 Jerusalem stones directly illuminating Episode 1: (1) a Greek-speaking Jerusalem synagogue founded by an Italian Roman-freedman priestly family (Vettenus) for Diaspora visitors (parallel to Acts 6:9), and (2) the capital sanctity boundary of the Herodian Temple.
+- **Historical Limitations**: Theodotos stone cannot be proven with 100% certainty to be the identical building named in Acts 6:9, though date, language, location, and Roman freedman gentilicium fit closely.
+
+### Antonio Frova (Missione Archeologica Italiana a Cesarea Marittima) — L'iscrizione di Ponzio Pilato a Cesarea (SRC-ARC-FROVA-1961-PILATE-EDITIO-PRINCEPS)
+- **Canonical URL**: https://testamentarchive.org/sources/antonio-frova-1961-iscrizione-di-ponzio-pilato-cesarea/
+- **Exact Locator**: Rendiconti dell'Istituto Lombardo, Accademia di Scienze e Lettere 95 (1961): 419–434 (AE 1963, no. 104) | Language: Italian / Latin Epigraphy | Date: 1961 (reporting June 1961 excavation of 1st-century AD inscription)
+- **Edition**: Istituto Lombardo di Scienze e Lettere, Milan, 1961
+- **Historical Significance**: First and sole monumental Latin inscription naming Pontius Pilate in situ in Roman Judea, establishing his exact equestrian rank as praefectus Iudaeae (AD 26–36).
+- **Historical Limitations**: Left margin (~41% of line width) was chiselled flat during 4th-century AD theater step reuse, leaving the opening noun/dative dedication before TIBERIEUM reconstructed by epigraphic supplement.
+
+### Prof. Hetty Goldman (Bryn Mawr) & Prof. Aslı Özyar (Boğaziçi University) — Excavations at Gözlükule, Tarsus, Vol. I: The Hellenistic and Roman Periods (+ Boğaziçi Univ. Reports) (SRC-ARC-GOLDMAN-1950-OZYAR-GOZLUKULE)
+- **Canonical URL**: https://testamentarchive.org/sources/prof-hetty-goldman-bryn-mawr-prof-asl-zyar-bo-azi-i-university-excavations-at-g/
+- **Exact Locator**: Vol. I (Princeton University Press, 1950), pp. 5–38, 135–148; Özyar et al. Kazı Sonuçları Toplantısı reports | Language: English / Turkish | Date: 1950 / 2005–2024
+- **Edition**: Princeton University Press, 1950
+- **Historical Significance**: Establishes 1st-century BC/AD ceramic, lamp, terracotta, and domestic workshop stratigraphy in Tarsus.
+- **Historical Limitations**: Gözlükule sits at the southern edge of Roman Tarsus; monumental civic buildings lie beneath the modern city center.
+
+### Zvi Greenhut & Ronny Reich (Israel Antiquities Authority) — Burial Cave of the Caiaphas Family & Ossuary Inscriptions ('Atiqot Vol. 21) (SRC-ARC-GREENHUT-REICH-1992-CAIAPHAS)
+- **Canonical URL**: https://testamentarchive.org/sources/zvi-greenhut-ronny-reich-israel-antiquities-authority-burial-cave-of-the-caiapha/
+- **Exact Locator**: 'Atiqot 21 (1992), pp. 63–76 | Language: English / Aramaic | Date: 1992
+- **Edition**: Israel Antiquities Authority, Jerusalem, 1992
+- **Historical Significance**: Material discovery from the family tomb of High Priest Joseph Caiaphas (AD 18–36), who presided over the Jerusalem council during Stephen's trial and Saul's Damascus mission if dated AD 33–36.
+- **Historical Limitations**: Paleographic debate exists on the reading Qayafa vs. Qupha (Émile Puech), though majority epigraphers (Reich, Bauckham, Evans, CIIP I.1 #461) accept linkage to High Priest Caiaphas's family.
+
+### Prof. John F. Healey (University of Manchester) — The Nabataean Tomb Inscriptions of Mada'in Salih (with CIS II 200 / Jaussen & Savignac JSNab 7 for Tomb IGN 21) (SRC-ARC-HEALEY-1993-HEGRA)
+- **Canonical URL**: https://testamentarchive.org/sources/prof-john-f-healey-university-of-manchester-the-nabataean-tomb-inscriptions-of-m/
+- **Exact Locator**: CIS II 200 / JSNab 7 (Tomb IGN 21, AD 27/28, Arus son of Farwan the hipparch) & Healey (1993) H 1–H 38 comparative royal dating corpus (cf. H 16, 4 BC) | Language: Nabataean Aramaic / English | Date: 1993
+- **Edition**: Oxford University Press, 1993
+- **Historical Significance**: Establishes the primary epigraphic chronology of King Aretas IV Philopatris (9 BC–AD 40) and attests Nabataean military/provincial officials (hprk' = hipparch, held by Farwan father of Arus in IGN 21 / JSNab 7) parallel to the ethnarch of Aretas IV in 2 Cor 11:32.
+- **Historical Limitations**: Southern Nabataean site; comparative administrative evidence rather than Pauline itinerary proof.
+
+### Ya'akov Meshorer (Hebrew University of Jerusalem) — Nabataean Coins (Qedem Vol. 3) (SRC-ARC-MESHORER-1975-NABATAEAN)
+- **Canonical URL**: https://testamentarchive.org/sources/ya-akov-meshorer-hebrew-university-of-jerusalem-nabataean-coins-qedem-vol-3-abat/
+- **Exact Locator**: pp. 52–63, Cat. no. 114 | Language: English / Nabataean Aramaic | Date: 1975
+- **Edition**: Institute of Archaeology, Hebrew University of Jerusalem, 1975
+- **Historical Significance**: Locks King Aretas IV's regnal dates (9 BC – AD 40) via dated royal issues.
+- **Historical Limitations**: Does not prove Nabataean civic annexation of Damascus.
+
+### The Metropolitan Museum of Art, Department of Greek and Roman Art — Metropolitan Museum of Art Collection Records: Roman Military Diploma (23.160.32a, b), Judean Ossuary (X.248.11a, b) & Iron Knife (03.24.13) (SRC-ARC-MET-DIPLOMA-OSSUARY-CATALOG)
+- **Canonical URL**: https://testamentarchive.org/sources/the-metropolitan-museum-of-art-department-of-greek-and-roman-art-metropolitan-mu/
+- **Exact Locator**: Acc. Nos. 23.160.32a, b (Met #251376, CIL XVI 97, July 5, AD 149); X.248.11a, b (Met #245269, 1st c. BC–AD 70 Greek-inscribed Judean ossuary); 03.24.13 (Met #247082, late 4th–early 3rd c. BC Etruscan iron knife blade) | Language: Latin / English | Date: 2024 Curatorial Database
+- **Edition**: Met Open Access Collection Catalog
+- **Historical Significance**: Provides physical comparative evidence of hinged two-tablet Roman bronze citizenship certificates, Second Temple limestone secondary-burial ossuaries, and ancient iron cutting blades.
+- **Historical Limitations**: Met Diploma 23.160.32a, b dates to July 5, AD 149 (Antoninus Pius, auxiliary infantryman Dasmenus) rather than 1st-c. BC/AD civilian manumission; Met Knife 03.24.13 is 4th–3rd c. BC Etruscan ironwork; Met Ossuary X.248.11a, b is contemporary 1st-c. BC–AD 70 Judean stonecraft inscribed in Greek for Philoutarion and Annios.
+
+### Yigael Yadin; Avigail Sheffer & Hero Granger-Taylor; Carol van Driel-Murray — Cave of Letters (Yadin 1963), Masada IV Textiles (1994) & Vindolanda Roman Leather Tents (van Driel-Murray 1990) (SRC-ARC-TEXTILES-LEATHER-CORPORA)
+- **Canonical URL**: https://testamentarchive.org/sources/yigael-yadin-avigail-sheffer-hero-granger-taylor-carol-van-driel-murray-cave-of/
+- **Exact Locator**: Yadin (IES, 1963) pp. 169–269; Sheffer & Granger-Taylor, Masada IV (IES, 1994) pp. 153–250; van Driel-Murray, JRMES 1 (1990) pp. 109–137 | Language: English | Date: 1963 / 1990 / 1994
+- **Edition**: Israel Exploration Society & Journal of Roman Military Equipment Studies
+- **Historical Significance**: Establishes (1) authentic 1st-century Jewish dyed wool tunics with twin clavi and notched mantles, and (2) exact construction of Roman stitched goat-leather tents (tabernacula requiring ~70–80 skins with waterproofed felled seams).
+- **Historical Limitations**: Vindolanda leather tents come from northern Britain (c. AD 85–120), representing standardized Roman military equipment across the Empire rather than a Cilician findspot.
+
+### Prof. Levent Zoroğlu (Selçuk University, Excavator of Tarsus Cumhuriyet Alanı) — Tarsus: Tarihi ve Tarihsel Anıtları [Tarsus: History and Historical Monuments] (SRC-ARC-ZOROGLU-1995-TARSUS)
+- **Canonical URL**: https://testamentarchive.org/sources/prof-levent-zoro-lu-sel-uk-university-excavator-of-tarsus-cumhuriyet-alan-tarsus/
+- **Exact Locator**: pp. 39–47 | Language: Turkish | Date: 1995
+- **Edition**: Kemal Matbaası, Adana, 1995
+- **Historical Significance**: Documents the 6.5m-wide polygonal basalt carriageway, central stone sewer, and limestone colonnade stylobates of late Hellenistic / early Imperial Tarsus.
+- **Historical Limitations**: Excavates public civic street infrastructure rather than private residential/artisan quarters.
+
+### Paul the Apostle & Luke — 1 Corinthians 15:3–11 & Acts 2:22–36; 3:1; 4:10–12; 5:29–32 (SRC-BIB-1COR-15-03-11-ACTS-02)
+- **Canonical URL**: https://testamentarchive.org/sources/paul-the-apostle-luke-1-corinthians-15-3-11-acts-2-22-36-3-1-4-10-12-5-29-32-act/
+- **Exact Locator**: 1 Cor 15:3–11; Acts 2:22–36, 46; 3:1; 4:10–12; 5:29–32 (cf. Rom 1:3–4) | Language: Koine Greek | Date: 1 Cor written c. AD 53–55 preserving pre-Pauline Jerusalem creed (c. AD 30–35); Acts written c. AD 62–85
+- **Edition**: Nestle-Aland Novum Testamentum Graece, 28th ed. (NA28) / SBLGNT
+- **Historical Significance**: Establishes from the earliest surviving Christian text (a traditional Semitic-Greek creed received by Paul within years of the crucifixion) and Acts 2–5 the exact proclamation that birthed the Jerusalem Jesus movement—and provoked Saul's Pharisaic counter-campaign.
+- **Historical Limitations**: Paul presents the creed post-conversion; historians note that pre-conversion Saul encountered this identical resurrection/Messiah claim from the outside as an intolerable scandal.
+
+### Paul the Apostle — Second Epistle of Paul to the Corinthians (SRC-BIB-2COR-11-32-33)
+- **Canonical URL**: https://testamentarchive.org/sources/paul-the-apostle-second-epistle-of-paul-to-the-corinthians-11-32-33/
+- **Exact Locator**: 2 Corinthians 11:32–33 | Language: Koine Greek | Date: c. AD 55–56 (Undisputed firsthand Pauline epistle)
+- **Edition**: NA28 / SBLGNT (2010); physical witness MS-P46-MICH-6238
+- **Historical Significance**: Synchronizes Paul's early post-Damascus timeline directly with the reign of Nabataean King Aretas IV (d. AD 40).
+- **Historical Limitations**: Does not specify the exact year within Aretas IV's late reign or the constitutional basis of the ethnarch's guard.
+
+### Luke — Acts of the Apostles (SRC-BIB-ACTS-05-34-39)
+- **Canonical URL**: https://testamentarchive.org/sources/luke-acts-of-the-apostles-05-34-39/
+- **Exact Locator**: Acts 5:34–39 | Language: Koine Greek | Date: 1st Century AD (c. AD 62–85)
+- **Edition**: NA28 / SBLGNT (2010)
+- **Historical Significance**: Portrays Gamaliel I as an influential, non-violent Pharisaic legal authority inside the Sadducean-dominated Jerusalem council, sharpening the contrast with young Saul's militant zeal.
+- **Historical Limitations**: Chronological reference to Theudas (v. 36) is debated by historians relative to Josephus AJ 20.97–98.
+
+### Luke — Acts of the Apostles (SRC-BIB-ACTS-06-08-09-02)
+- **Canonical URL**: https://testamentarchive.org/sources/luke-acts-of-the-apostles-08-09-02/
+- **Exact Locator**: Acts 6:8–15; 7:54–8:3; 9:1–2 | Language: Koine Greek | Date: 1st Century AD (c. AD 62–85)
+- **Edition**: NA28 / SBLGNT (2010)
+- **Historical Significance**: Links Stephen's Temple/Torah dispute directly to Diaspora Jews from Cilicia and Roman Freedmen (Libertinoi), while recording Saul's exact role (guarding garments, approving Stephen's death, house-to-house imprisonment, seeking High Priest letters to Damascus).
+- **Historical Limitations**: Does NOT state that Saul threw stones or personally executed anyone.
+
+### Luke — Acts of the Apostles (SRC-BIB-ACTS-13-09-18-03)
+- **Canonical URL**: https://testamentarchive.org/sources/luke-acts-of-the-apostles-09-18-03/
+- **Exact Locator**: Acts 13:9; 18:1–3 | Language: Koine Greek | Date: 1st Century AD (c. AD 62–85)
+- **Edition**: NA28 / SBLGNT (2010)
+- **Historical Significance**: Proves 'Paul' was an existing Greco-Roman cognomen ('Saul, who is also Paul') rather than a Damascus name-change, and provides the sole explicit occupational noun (skēnopoios) for Paul's manual labor.
+- **Historical Limitations**: Does not state when or from whom Saul learned tentmaking or specify leather vs. goat-hair canvas.
+
+### Luke — Acts of the Apostles (SRC-BIB-ACTS-21-39-23-16-26-11)
+- **Canonical URL**: https://testamentarchive.org/sources/luke-acts-of-the-apostles-16-26-11/
+- **Exact Locator**: Acts 21:39; 22:3–5, 19–20, 25–29; 23:6, 16; 26:4–11 | Language: Koine Greek | Date: 1st Century AD (c. AD 62–85)
+- **Edition**: NA28 / SBLGNT (2010)
+- **Historical Significance**: Provides the primary textual basis for Tarsian civic membership, Roman citizenship by birth, Gamaliel's tutelage, multi-generational Pharisaic family background, and a married sister with an adult/adolescent son living in Jerusalem.
+- **Historical Limitations**: Greek clause boundary in Acts 22:3 (whether 'in this city' governs upbringing from infancy or education) is syntactically debated; speeches in Acts reflect Lukan historiographical framing.
+
+### Moses / Mark / Paul — Deuteronomy, Leviticus, Mark & Galatians (SRC-BIB-DEUT-21-23-MARK-14-62)
+- **Canonical URL**: https://testamentarchive.org/sources/moses-mark-paul-deuteronomy-leviticus-mark-galatians-rk-14-62/
+- **Exact Locator**: Leviticus 24:14–16; Deuteronomy 21:22–23; Mark 14:61–64; Galatians 3:13 | Language: Biblical Hebrew & Koine Greek | Date: Torah & 1st-Century NT
+- **Edition**: Biblia Hebraica Stuttgartensia (BHS) & NA28 / SBLGNT
+- **Historical Significance**: Explains from Saul's own later letter (Gal 3:13) why proclaiming a crucified man exalted to God's right hand (Mark 14:62; Acts 7:56) struck a Torah-zealous Pharisee as an intolerable contradiction of Deuteronomy 21:23.
+- **Historical Limitations**: Pre-AD 70 application of Deut 21:23 to Roman crucifixion is confirmed independently in Dead Sea Scrolls (4QpNah; 11QT 64:6–13).
+
+### Paul the Apostle — Epistle of Paul to the Galatians (SRC-BIB-GAL-01-11-24)
+- **Canonical URL**: https://testamentarchive.org/sources/paul-the-apostle-epistle-of-paul-to-the-galatians-01-11-24/
+- **Exact Locator**: Galatians 1:11–24 | Language: Koine Greek | Date: c. AD 48–55 (Undisputed firsthand Pauline epistle)
+- **Edition**: Nestle-Aland Novum Testamentum Graece 28th ed. (NA28) / SBLGNT (2010)
+- **Historical Significance**: Primary Tier-1 autobiographical testimony written under solemn oath (Gal 1:20) within ~15–20 years of the events.
+- **Historical Limitations**: Polemical defense of apostolic independence; omits civic details (such as Tarsus birth or Gamaliel's name) that were irrelevant to his Galatian argument.
+
+### Moses — Book of Leviticus (SRC-BIB-LEV-11-32-40)
+- **Canonical URL**: https://testamentarchive.org/sources/moses-book-of-leviticus-11-32-40/
+- **Exact Locator**: Leviticus 11:7–8, 32, 39–40 | Language: Biblical Hebrew | Date: Pentateuchal Torah Law
+- **Edition**: Biblia Hebraica Stuttgartensia (BHS)
+- **Historical Significance**: Establishes that while touching raw dead carcasses (nevelah, vv. 8, 39–40) imparted evening-long impurity and pig was unclean, finished skin/leather articles ('or) and goat-hair sackcloth (saq) from clean animals were standard, purifiable household items in Torah law.
+- **Historical Limitations**: Does not detail Second Temple Pharisaic workshop halakhah, which must be compared cautiously with Mishnah Kelim.
+
+### Luke (SBLGNT / NA28 Greek Text) — Gospel According to Luke (SRC-BIB-LUKE-03-01-02-SYNCHRONISM)
+- **Canonical URL**: https://testamentarchive.org/sources/luke-3-1-2-tiberius-pilate-caiaphas-synchronism/
+- **Exact Locator**: Luke 3:1–2 | Language: Koine Greek | Date: 1st Century AD
+- **Edition**: SBL Greek New Testament (2010) / ESV
+- **Historical Significance**: Uses the exact general participle ἡγεμονεύοντος ('governing/acting as prefect') matching pre-Claudian Greek usage for Roman equestrian prefects alongside High Priest Caiaphas.
+- **Historical Limitations**: Chronological reckoning of Tiberius's 15th year (co-regency vs. sole reign, AD 27–29) involves standard ancient regnal-calendar conventions.
+
+### Paul the Apostle — Epistle of Paul to the Philippians (SRC-BIB-PHIL-03-04-08)
+- **Canonical URL**: https://testamentarchive.org/sources/paul-the-apostle-epistle-of-paul-to-the-philippians-03-04-08/
+- **Exact Locator**: Philippians 3:4–8 | Language: Koine Greek | Date: c. AD 60–62 (Undisputed firsthand Pauline epistle)
+- **Edition**: NA28 / SBLGNT (2010)
+- **Historical Significance**: Our single most concentrated firsthand primary text on Saul's pre-Damascus lineage, linguistic-cultural alignment ('Hebrew of Hebrews'), sect ('Pharisee'), and motive ('zeal').
+- **Historical Limitations**: Does not mention Tarsus, Gamaliel, or Roman citizenship because Paul is here matching Judaizing credentials inside Israel's covenant framework.
+
+### Paul the Apostle — Romans & 2 Corinthians (SRC-BIB-ROM-11-01-2COR-11-22)
+- **Canonical URL**: https://testamentarchive.org/sources/paul-the-apostle-romans-2-corinthians-or-11-22/
+- **Exact Locator**: Romans 11:1; 2 Corinthians 11:22–25 | Language: Koine Greek | Date: c. AD 55–57 (Undisputed Pauline epistles)
+- **Edition**: NA28 / SBLGNT (2010)
+- **Historical Significance**: Independently corroborates Benjaminite tribal identity while introducing the historical puzzle of why Paul endured three Roman lictor rod-beatings (tris erabdisthēn) despite Acts' portrait of Roman citizenship.
+- **Historical Limitations**: Brief summary list without city names for the three rod-beatings (one at Philippi in Acts 16:22–23).
+
+### John Chrysostom of Antioch (c. AD 347–407) & Origen of Alexandria (c. AD 185–253) — Homiliae in Epistulam II ad Timotheum 4 & De laudibus Sancti Pauli 4 (with Origen, Catena in Acta 18:3) (SRC-PRI-CHRYSOSTOM-SKENORRAPHEION-PG62)
+- **Canonical URL**: https://testamentarchive.org/sources/john-chrysostom-of-antioch-c-ad-347-407-origen-of-alexandria-c-ad-185-253-homili/
+- **Exact Locator**: PG 62.622; PG 50.491 (SC 300, 4.10); Cramer, Catena in Acta 18:3, p. 301 | Language: Ancient Greek | Date: 3rd–4th century AD (Origen c. AD 230–245; Chrysostom c. AD 387–397 in Antioch)
+- **Edition**: J.-P. Migne, Patrologia Graeca Vols. 50 & 62; A. Piédagnel, Sources Chrétiennes 300 (Paris: Cerf, 1982); J. A. Cramer (Oxford, 1838)
+- **Historical Significance**: Primary Eastern Greek patristic witness—written by Chrysostom in Syrian Antioch immediately bordering Cilicia—explicitly identifying Paul's skenopoios craft with cutting and sewing cured leather hides (skytotomos / skenorrapheion) rather than loom-weaving goat-hair cloth, corroborated by Origen and the Syriac Peshitta of Acts 18:3 (leather harness/saddle makers).
+- **Historical Limitations**: Written 200–350 years after Paul; while Chrysostom knew Syrian-Cilician artisan vocabulary firsthand, he did not possess independent 1st-century biographical records of Paul beyond Acts and the Epistles.
+
+### Dio Cocceianus Chrysostomus of Prusa (c. AD 40 – c. 115) — Dio Chrysostom, Orationes 33 & 34 (First and Second Tarsian Orations) (SRC-PRI-DIO-CHRYSOSTOM-OR-34)
+- **Canonical URL**: https://testamentarchive.org/sources/dio-cocceianus-chrysostomus-of-prusa-c-ad-40-c-115-dio-chrysostom-orationes-33-3/
+- **Exact Locator**: Oration 34, Sections 21–23 | Language: Koine Greek | Date: Late 1st / Early 2nd Century AD (c. AD 100)
+- **Edition**: J. W. Cohoon & H. Lamar Crosby, Dio Chrysostom Vol. III, Loeb Classical Library 358 (Harvard Univ. Press, 1940), pp. 354–359
+- **Historical Significance**: Crucial primary witness to Tarsus's textile industry AND to the 500-drachma timocratic wealth requirement for full Tarsian civic citizenship (politēs, Acts 21:39), showing full Tarsian citizens stood above impoverished day-weavers.
+- **Historical Limitations**: Delivered ~50–60 years after Saul's Tarsian residency; describes linen-weavers specifically rather than leatherworkers.
+
+### Eusebius Sophronius Hieronymus (St. Jerome, c. AD 347–420) — Jerome, De Viris Illustribus (On Illustrious Men) & Commentary on Philemon (SRC-PRI-JEROME-DE-VIRIS-5)
+- **Canonical URL**: https://testamentarchive.org/sources/eusebius-sophronius-hieronymus-st-jerome-c-ad-347-420-jerome-de-viris-illustribu/
+- **Exact Locator**: De Viris Illustribus Chapter 5; Comm. in Ep. ad Philemonem 23 | Language: Latin | Date: AD 392/393 (Late 4th Century — ~350+ years after Saul's birth)
+- **Edition**: Ernest Cushing Richardson (TU 14.1, Leipzig, 1896); NPNF Series 2 Vol. 3
+- **Historical Significance**: Preserves a late-4th-century Palestinian folk tradition attempting to explain how a 'Hebrew of Hebrews' came to live in Tarsus.
+- **Historical Limitations**: SEVERE CHRONOLOGICAL LIMITATION: Gischala in Upper Galilee was famously captured by Titus in AD 67 (when Paul was already elderly or dead!), and Jerome's claim contradicts Acts 22:3 ('born in Tarsus'). Most historians reject it as 4th-century legend, though Murphy-O'Connor speculated it garbled a 4 BC Varus-war memory.
+
+### Flavius Josephus (citing decrees of Julius Caesar, Consul Lentulus Crus & Lucius Antonius) — Flavius Josephus, Jewish Antiquities (Preserving Official Roman Legal Decrees) (SRC-PRI-JOSEPHUS-AJ-14-190-235)
+- **Canonical URL**: https://testamentarchive.org/sources/flavius-josephus-citing-decrees-of-julius-caesar-consul-lentulus-crus-lucius-ant/
+- **Exact Locator**: Book 14, Sections 190–195, 228–235 | Language: Koine Greek (translating Latin senatus consulta & edicts) | Date: Decrees of 49–43 BC compiled AD 93/94
+- **Edition**: Niese Vol. III (1892); Perseus 1999.01.0146
+- **Historical Significance**: Provides indisputable Roman legal documentation that (1) Provincial Diaspora Jews held full hereditary Roman citizenship in Asia Minor by 49 BC while exempted from pagan military oaths/Sabbath violations, and (2) Rome legally recognized the Jerusalem High Priest's trans-provincial religious standing regarding Jewish ancestral law.
+- **Historical Limitations**: Documents 1st-century BC legal charters in Ephesus/Sardis/Sidon; exact enforcement of high-priestly extradition letters in AD 33–36 Damascus remains debated.
+
+### Flavius Josephus (Yosef ben Matityahu, AD 37 – c. 100) — Flavius Josephus, Antiquitates Judaicae (Jewish Antiquities) (SRC-PRI-JOSEPHUS-AJ-18-109-126)
+- **Canonical URL**: https://testamentarchive.org/sources/flavius-josephus-yosef-ben-matityahu-ad-37-c-100-flavius-josephus-antiquitates-j/
+- **Exact Locator**: Book 18, Sections 109–126 (18.5.1–3) | Language: Koine Greek | Date: AD 93/94 (recounting events of AD 34–37)
+- **Edition**: Benedictus Niese, Flavii Iosephi Opera Vol. IV (Berlin: Weidmann, 1890); Perseus Digital Library
+- **Historical Significance**: Establishes active Nabataean military mobilization on the Syrian-Judean border in AD 36–37 and the abrupt Roman stand-down upon Tiberius's death.
+- **Historical Limitations**: Does not explicitly address Damascus's municipal status under Caligula after March AD 37.
+
+### Flavius Josephus — Flavius Josephus, Jewish Antiquities & Jewish War (SRC-PRI-JOSEPHUS-PHARISEES-AND-CAPITAL-LAW)
+- **Canonical URL**: https://testamentarchive.org/sources/flavius-josephus-flavius-josephus-jewish-antiquities-jewish-war-ital-law/
+- **Exact Locator**: AJ 18.12–17; AJ 20.199–203; BJ 2.162–166; BJ 6.124–126 | Language: Koine Greek | Date: AD 75–94
+- **Edition**: Niese / Perseus 1999.01.0146 & 1999.01.0148
+- **Historical Significance**: Clarifies both Pharisaic devotion to ancestral traditions (Gal 1:14) AND the exact tension between Roman capital monopoly (John 18:31; AJ 20.202) and Temple-boundary / tumultuous stoning episodes (Acts 7:57–59).
+- **Historical Limitations**: Josephus writes apologetically for Roman readers and himself identified with Pharisaic public policy (Vita 12).
+
+### Flavius Josephus — Flavius Josephus, Vita (The Life of Flavius Josephus) (SRC-PRI-JOSEPHUS-VITA-190-191)
+- **Canonical URL**: https://testamentarchive.org/sources/flavius-josephus-flavius-josephus-vita-the-life-of-flavius-josephus-190-191/
+- **Exact Locator**: Sections 190–191 (Whiston §38) | Language: Koine Greek | Date: c. AD 94–99 (Eyewitness from AD 66 Jerusalem)
+- **Edition**: Benedictus Niese Vol. IV (1890); Whiston translation verified from Wikisource
+- **Historical Significance**: First-century non-Christian eyewitness confirmation of the Jerusalem prestige of Gamaliel's family AND verbatim corroboration of the Greek technical term akribeia ('strict/accurate knowledge of ancestral law') used by Paul in Acts 22:3 and 26:5!
+- **Historical Limitations**: Describes Gamaliel's son Simeon in AD 66 rather than Gamaliel I directly during Saul's student days.
+
+### Sir Frederic G. Kenyon / University of Michigan APIS — The Chester Beatty Biblical Papyri, Fasciculus III Supplement: Pauline Epistles (SRC-PRI-KENYON-1936-P46)
+- **Canonical URL**: https://testamentarchive.org/sources/sir-frederic-g-kenyon-university-of-michigan-apis-the-chester-beatty-biblical-pa/
+- **Exact Locator**: P.Mich.inv. 6238, Scribal Pages 141–142 (fol. 71r–71v) = 2 Corinthians 11:32–33 | Language: Koine Greek | Date: 1936 edition of c. AD 175–225 papyrus codex
+- **Edition**: Emery Walker, London, 1936; UMich APIS Digital Record
+- **Historical Significance**: Earliest surviving physical multi-letter Pauline manuscript witness.
+- **Historical Limitations**: Paleographically dated c. AD 175–225; note that Wikimedia Commons mislabels UMich scan 6238_142 as 'fol. 142r', whereas the Greek header ρμβ marks scribal page 142 (fol. 71v, starting at ἐν σαργάνῃ in 11:33b), with 11:32–33a on scribal page 141 (fol. 71r).
+
+### 4 Maccabees; Flavius Josephus; Plutarch; Danker et al. (BDAG, 3rd ed., 2000) — Hellenistic & Imperial Greek Usage of Psēphon Pherein / Katapherein (4 Maccabees 15:26; Josephus, AJ 10.91; Plutarch; BDAG s.v. ψῆφος) (SRC-PRI-KOINE-PSEPHOS-IDIOM-PARALLELS)
+- **Canonical URL**: https://testamentarchive.org/sources/4-maccabees-flavius-josephus-plutarch-danker-et-al-bdag-3rd-ed-2000-hellenistic/
+- **Exact Locator**: 4 Maccabees 15:26; Josephus, AJ 10.91; Epictetus, Diatr. 1.18.6; BDAG s.v. ψῆφος 2.a, p. 1098 | Language: Ancient & Koine Greek | Date: 1st–2nd Century AD Hellenistic Jewish & Greco-Roman texts
+- **Edition**: Rahlfs-Hanhart Septuaginta (2006); BDAG, A Greek-English Lexicon of the New Testament and Other Early Christian Literature, 3rd ed. (Chicago, 2000)
+- **Historical Significance**: Demonstrates lexically why Paul's phrase katēnegka psēphon in Acts 26:10 need not mean formal ordained membership on the Jerusalem Great Sanhedrin, while keeping literal voting in a local synagogue tribunal vs. idiomatic vocal approval open to transparent discussion.
+- **Historical Limitations**: Lexical parallels establish semantic range (both literal tribunal ballot and idiomatic moral/public endorsement existed in 1st-century Greek) rather than closing the exegetical debate by themselves.
+
+### Redacted by Rabbi Judah ha-Nasi (Tannaitic Corpus) — Mishnah: Avot 1:16; 2:2; Sotah 9:15; Sanhedrin 6:1–4, 7:4–5; Kelim 26:5 (+ b. Kiddushin 29a) (SRC-PRI-MISHNAH-GAMALIEL-SANHEDRIN-KELIM)
+- **Canonical URL**: https://testamentarchive.org/sources/redacted-by-rabbi-judah-ha-nasi-tannaitic-corpus-mishnah-avot-1-16-2-2-sotah-9-1/
+- **Exact Locator**: m. Avot 1:16, 2:2; m. Sotah 9:15; m. Sanhedrin 6:1–4, 7:4–5; m. Kelim 26:5; b. Kiddushin 29a | Language: Mishnaic Hebrew | Date: Mishnah redacted c. AD 200–220 (Tannaitic strata); Babylonian Talmud (b. Kiddushin 29a) redacted c. AD 500–600 (Amoraic/Stammaitic strata)
+- **Edition**: Albeck Mishnah Edition / Sefaria Open API Text
+- **Historical Significance**: Preserves Jewish institutional memory of Rabban Gamaliel ha-Zaqen ('the Elder'), Torah-plus-craft ideals, finished-leather halakhah, and Tannaitic blasphemy/stoning ideals.
+- **Historical Limitations**: MANDATORY CHRONOLOGICAL & ATTRIBUTION QUALIFICATION: Mishnah compiled c. AD 200–220 (~150–170 years after Saul's youth) and Babylonian Talmud c. AD 500–600; note also that m. Avot 2:2 ('Torah study with a worldly occupation') is attributed to Rabban Gamaliel III (son of Rabbi Judah ha-Nasi, early 3rd c. AD), NOT 1st-century Gamaliel I the Elder (m. Avot 1:16), and m. Sanhedrin's idealized judicial rules cannot be assumed to have governed pre-AD 70 Sadducean high-priestly actions.
+
+### Philo Judaeus of Alexandria (c. 20 BC – c. AD 50) — Philo of Alexandria, Legatio ad Gaium (On the Embassy to Gaius Caligula) (SRC-PRI-PHILO-LEGATIO-155-281)
+- **Canonical URL**: https://testamentarchive.org/sources/philo-judaeus-of-alexandria-c-20-bc-c-ad-50-philo-of-alexandria-legatio-ad-gaium/
+- **Exact Locator**: Sections 155–157 & 281–282 | Language: Koine Greek | Date: c. AD 40–41 (Exact contemporary of Saul!)
+- **Edition**: F. H. Colson, Philo Vol. X, Loeb Classical Library 379 (Harvard Univ. Press, 1962); Yonge translation cached
+- **Historical Significance**: Proves from an exact 1st-century Jewish contemporary that (1) thousands of Torah-observant Jews held genuine hereditary Roman citizenship via ancestral manumission without compromising Jewish law, and (2) Cilicia hosted established Jewish diaspora communities.
+- **Historical Limitations**: Describes the Trastevere Rome community directly for manumission citizenship; applying the same legal mechanism to Saul's ancestor in Cilicia/Judea remains a PLAUSIBLE_HYPOTHESIS.
+
+### Gaius Plinius Secundus (AD 23/24 – 79) — Pliny the Elder, Naturalis Historia (Natural History) (SRC-PRI-PLINY-NH-8-76-CILICIUM)
+- **Canonical URL**: https://testamentarchive.org/sources/gaius-plinius-secundus-ad-23-24-79-pliny-the-elder-naturalis-historia-natural-hi/
+- **Exact Locator**: Book 8, Chapter 76 (§203); cf. Varro, De Re Rustica 2.11.11 | Language: Latin | Date: AD 77
+- **Edition**: Karl Friedrich Theodor Mayhoff (Teubner, 1906); Bostock & Riley translation via Perseus 1999.02.0137
+- **Historical Significance**: Confirms that Cilicia gave its very name to coarse sheared goat-hair fabric (cilicium), explaining why many scholars historically connected Tarsus with goat-hair tent canvas.
+- **Historical Limitations**: Proves Cilician goat-hair textile production regionally, NOT that Greek skēnopoios in Acts 18:3 meant goat-hair weaving rather than leather tent-stitching.
+
+### Julius Pollux of Naucratis — Onomasticon (SRC-PRI-POLLUX-ONOMASTICON-7-189)
+- **Canonical URL**: https://testamentarchive.org/sources/julius-pollux-of-naucratis-onomasticon-on-7-189/
+- **Exact Locator**: Book 7, Section 189 (ed. E. Bethe, Vol. II, p. 103, Teubner 1931) | Language: Koine / Atticizing Greek | Date: c. AD 170–180
+- **Edition**: Pollucis Onomasticon, ed. Erich Bethe, Lexicographi Graeci IX.2 (Leipzig: Teubner, 1931)
+- **Historical Significance**: Primary 2nd-century AD Greek lexicographical witness showing why skenopoios in classical Attic usage denoted theatrical booth/stage-prop builders (the lexical basis for F. W. Danker's minority hypothesis), whereas Hellenistic/Imperial koine shifted toward portable tent-making.
+- **Historical Limitations**: Reflects 5th/4th-century BC Attic Old Comedy theatrical usage compiled in the 2nd century AD under Commodus; does NOT equate skenopoios with leather-stitching (which is attested instead in Origen, Chrysostom, and the Peshitta).
+
+### Strabo of Amaseia — Strabo, Geographica (SRC-PRI-STRABO-GEOG-14-5-12-15)
+- **Canonical URL**: https://testamentarchive.org/sources/strabo-of-amaseia-strabo-geographica-5-12-15/
+- **Exact Locator**: Book 14, Chapter 5, Sections 12, 14–15 | Language: Koine Greek | Date: c. AD 7–23
+- **Edition**: Stefan Radt Band 4 (2005); Perseus Digital Library 1999.01.0239
+- **Historical Significance**: Documents Augustus's direct political patronage of Tarsus via Stoic philosopher-governor Athenodorus Cananites, explaining Tarsus's free tax-exempt status and strong oligarchic property census.
+- **Historical Limitations**: Elite Greco-Roman perspective; silent on Tarsus's Jewish residents.
+
+### Strabo of Amaseia (c. 64 BC – c. AD 24) — Strabo, Geographica (Geography) (SRC-PRI-STRABO-GEOG-14-5-13)
+- **Canonical URL**: https://testamentarchive.org/sources/strabo-of-amaseia-c-64-bc-c-ad-24-strabo-geographica-geography-14-5-13/
+- **Exact Locator**: Book 14, Chapter 5, Sections 12–15 (Casaubon C 673–675) | Language: Koine Greek | Date: c. AD 7–23
+- **Edition**: Stefan Radt, Strabons Geographika Band 4 (Göttingen, 2005); Perseus 1999.01.0239
+- **Historical Significance**: Direct Augustan/Tiberian witness to Tarsus's civic stature, Cydnus harbor, Stoic philosopher-statesmen (Athenodorus Cananites, Nestor), and native educational culture.
+- **Historical Limitations**: Describes Greek civic elite paideia; does not mention Tarsus's Jewish community or establish that Saul attended pagan rhetorical schools.
+
+### Cornelius Tacitus, Flavius Josephus & Epigraphic Corpus CIIP II — Tacitus, Annals 15.44 & Flavius Josephus, Jewish Antiquities 18.63–64, 20.200 (+ Caesarea Pilate Inscription CIIP II #1277) (SRC-PRI-TACITUS-JOSEPHUS-JESUS-PILATE)
+- **Canonical URL**: https://testamentarchive.org/sources/cornelius-tacitus-flavius-josephus-epigraphic-corpus-ciip-ii-tacitus-annals-15-4/
+- **Exact Locator**: Tacitus, Annals 15.44; Josephus, AJ 18.63–64 & AJ 20.200; CIIP II No. 1277 (Pilate Stone, IAA 1961-529) | Language: Latin & Ancient Greek | Date: Pilate Stone AD 26–36; Josephus AD 93/94; Tacitus c. AD 116
+- **Edition**: Tacitus, Annales ed. C. D. Fisher (OCT / Perseus 1999.02.0077) & LCL; Josephus, Antiquities Books 18–20 (LCL, ed. L. H. Feldman); CIIP Vol. II (Berlin: De Gruyter, 2011), pp. 228–230
+- **Historical Significance**: Provides non-Christian Roman, Jewish, and archaeological confirmation of Pontius Pilate's Judean prefecture (AD 26–36, epigraphically praefectus Iudaeae on CIIP II #1277), Jesus' execution by crucifixion under Pilate, and the immediate persistence of his movement in Judea.
+- **Historical Limitations**: Josephus AJ 18.63–64 (Testimonium Flavianum) contains widely recognized Christian scribal interpolations in extant Greek manuscripts (though most specialists reconstruct an authentic neutral Josephan core, reinforced by the undisputed AJ 20.200 reference); Tacitus uses the later mid-1st-c. title procurator rather than Pilate's contemporary title praefectus.
+
+### Cornelius Tacitus (c. AD 56–120) & Gaius Suetonius Tranquillus (c. AD 69–122) — Tacitus, Annals & Suetonius, Lives of the Caesars (SRC-PRI-TACITUS-SUETONIUS-JEWS-ROME)
+- **Canonical URL**: https://testamentarchive.org/sources/cornelius-tacitus-c-ad-56-120-gaius-suetonius-tranquillus-c-ad-69-122-tacitus-an/
+- **Exact Locator**: Tacitus, Annals 2.85 & 15.44; Suetonius, Tiberius 36 & Claudius 25.4 | Language: Latin | Date: c. AD 115–121
+- **Edition**: Perseus Digital Library 1999.02.0078 & 1999.02.0132
+- **Historical Significance**: Independently confirms (1) a huge population of Jewish Roman freedmen (libertini) in Tiberius's reign (AD 19, directly preceding Acts 6:9's Jerusalem Synagogue of the Libertinoi!), (2) Jesus' execution under Pontius Pilate, and (3) Claudius's edict displacing tentmakers Aquila and Priscilla from Rome to Corinth (Acts 18:2).
+- **Historical Limitations**: Hostile Roman senatorial perspective viewing Judaism and Christianity as foreign superstitiones; Tacitus anachronistically calls Pilate procurator rather than his epigraphic title praefectus.
+
+### Cornelius Tacitus & Gaius Suetonius Tranquillus (analyzed in Ronald Syme, Anatolica: Studies in Strabo, Oxford, 1995) — Tacitus, Annals (2.42, 2.78–80, 6.41, 12.55, 13.8) & Suetonius, Divus Vespasianus (8.4) [with Ronald Syme, Anatolica (1995)] (SRC-PRI-TACITUS-SYRIA-CILICIA-ADMIN)
+- **Canonical URL**: https://testamentarchive.org/sources/cornelius-tacitus-gaius-suetonius-tranquillus-analyzed-in-ronald-syme-anatolica/
+- **Exact Locator**: Tacitus, Annals 2.42, 2.78–80, 6.41, 12.55; Suetonius, Vespasian 8.4; Strabo 14.5.6 | Language: Latin & Ancient Greek | Date: 1st–Early 2nd Century AD (Strabo c. AD 18; Tacitus c. AD 116; Suetonius c. AD 121)
+- **Edition**: Loeb Classical Library (Tacitus, Jackson 1931–1937; Suetonius, Rolfe 1914); R. Syme, Anatolica (OUP, 1995), pp. 127–159
+- **Historical Significance**: Provides the independent Roman administrative and military proof—entirely separate from Paul's geographical phrase in Galatians 1:21—that early 1st-century Cilicia Pedias (including free civitas Tarsus) operated within the military-provincial sphere of the Imperial Legate of Syria at Antioch until Vespasian's AD 72 reorganization, while Rough Cilicia (Tracheia) remained under client rulers.
+- **Historical Limitations**: Precise date when Pedian Cilicia was detached from earlier Cilician commands and joined to Syria (~c. 44–25 BC) is reconstructed from Roman legatine interventions rather than a surviving Augustan senatorial charter.
+
+### Prof. Martin Hengel (with Roland Deines, University of Tübingen) — The Pre-Christian Paul (SRC-SCH-HENGEL-1991-PRE-CHRISTIAN-PAUL)
+- **Canonical URL**: https://testamentarchive.org/sources/prof-martin-hengel-with-roland-deines-university-of-t-bingen-the-pre-christian-p/
+- **Exact Locator**: pp. 1–17 (Tarsus & Citizenship), pp. 18–39 (Jerusalem & Gamaliel), pp. 63–86 (Pharisaic Zeal & Persecution) | Language: English (trans. John Bowden) | Date: 1991
+- **Edition**: SCM Press / Trinity Press International, 1991
+- **Historical Significance**: Synthesizes Roman legal evidence for Saul's inherited citizenship, Greek-speaking Pharisaic study in Jerusalem, and Shammaite Torah zeal behind the persecution of Stephen's Hellenist circle.
+- **Historical Limitations**: Favors van Unnik's early-Jerusalem upbringing model while recognizing bilingual Jerusalem synagogues.
+
+### Prof. Ronald F. Hock (University of Southern California) — The Social Context of Paul's Ministry: Tentmaking and Apostleship (SRC-SCH-HOCK-1980-TENTMAKING)
+- **Canonical URL**: https://testamentarchive.org/sources/prof-ronald-f-hock-university-of-southern-california-the-social-context-of-paul/
+- **Exact Locator**: pp. 20–37, 50–65 | Language: English | Date: 1980
+- **Edition**: Fortress Press, Philadelphia, 1980
+- **Historical Significance**: Demonstrated against older commentaries that skēnopoios primarily denoted a leatherworker cutting and sewing hides with portable knives/awls rather than weaving cilicium hair-cloth on fixed looms, and situated workshop labor in Greco-Roman social status.
+- **Historical Limitations**: Does not exclude occasional stitching of coarse canvas or hybrid tent materials.
+
+### Craig S. Keener (Asbury), N. T. Wright (Oxford), Paula Fredriksen (Boston Univ. / Hebrew Univ.) — Craig S. Keener, Acts: An Exegetical Commentary (2012–2015); N. T. Wright, Paul: A Biography (2018); Paula Fredriksen, Paul: The Pagans' Apostle (2017) (SRC-SCH-KEENER-WRIGHT-FREDRIKSEN)
+- **Canonical URL**: https://testamentarchive.org/sources/craig-s-keener-asbury-n-t-wright-oxford-paula-fredriksen-boston-univ-hebrew-univ/
+- **Exact Locator**: Keener Vol. 2 pp. 1300–1490 & Vol. 3 pp. 3190–3260; Wright pp. 19–56; Fredriksen pp. 61–93 | Language: English | Date: 2012–2018
+- **Edition**: Baker Academic / HarperOne / Yale University Press
+- **Historical Significance**: Covers the full spectrum of current Pauline scholarship: Keener's encyclopedic Greco-Roman/Jewish documentation of Acts, Wright's Phinehas-modeled Shammaite zeal reconstruction, and Fredriksen's critical-Jewish argument emphasizing intra-synagogue disciplinary lashes (39 stripes) rather than cross-border capital arrests.
+- **Historical Limitations**: Interpretive syntheses clearly separated from primary texts.
+
+### Martin Hengel & Anna Maria Schwemer; Rainer Riesner; Glen W. Bowersock — Hengel & Schwemer, Paul Between Damascus and Antioch (1997); Rainer Riesner, Paul's Early Period (1998); Glen W. Bowersock, Roman Arabia (1983) (SRC-SCH-MISSING-DECADE-MONOGRAPHS)
+- **Canonical URL**: https://testamentarchive.org/sources/martin-hengel-anna-maria-schwemer-rainer-riesner-glen-w-bowersock-hengel-schweme/
+- **Exact Locator**: Hengel & Schwemer pp. 109–111; Riesner p. 85; Bowersock pp. 67–69 | Language: English | Date: 1983–1998
+- **Edition**: SCM (1997) / Eerdmans (1998) / Harvard Univ. Press (1983)
+- **Historical Significance**: Anchors Saul's pre-conversion chronology prior to AD 36/37 given the 3-year interval before his pre-AD 40 escape.
+- **Historical Limitations**: Chronological window (~AD 31–36 for Damascus) retains a 2–3 year margin depending on inclusive Greek counting.
+
+### Prof. A. N. Sherwin-White (Oxford) & Dr. John Clayton Lentz Jr. (Edinburgh Ph.D.) — A. N. Sherwin-White, Roman Society and Roman Law in the NT (1963) vs. John Clayton Lentz Jr., Luke's Portrait of Paul (1993) (SRC-SCH-SHERWIN-WHITE-AND-LENTZ-DEBATE)
+- **Canonical URL**: https://testamentarchive.org/sources/prof-a-n-sherwin-white-oxford-dr-john-clayton-lentz-jr-edinburgh-ph-d-a-n-sherwi/
+- **Exact Locator**: Sherwin-White (OUP, 1963), pp. 55–70, 144–171; Lentz (CUP, 1993), pp. 23–61 | Language: English | Date: 1963 / 1993
+- **Edition**: Oxford University Press (1963) & Cambridge University Press (1993)
+- **Historical Significance**: Presents both the Roman legal historian's defense of viritane citizenship + provocatio accuracy in Acts (Sherwin-White) and the critical skeptic's challenge based on epistolary silence and 2 Cor 11:25 (Lentz / Stegemann).
+- **Historical Limitations**: Secondary scholarly debate weighing surviving textual indicators.
+
+### Prof. Willem Cornelis van Unnik (Utrecht University) — Tarsus or Jerusalem: The City of Paul's Youth (SRC-SCH-VAN-UNNIK-1962-TARSUS)
+- **Canonical URL**: https://testamentarchive.org/sources/prof-willem-cornelis-van-unnik-utrecht-university-tarsus-or-jerusalem-the-city-o/
+- **Exact Locator**: pp. 17–45 (trans. George Ogg) | Language: English (trans. from Dutch) | Date: 1962
+- **Edition**: Epworth Press, London, 1962
+- **Historical Significance**: Proved from Greek literary parallels (Plato, Plutarch, Philo, Josephus) that gennēsis -> trophē -> paideia denotes birth, early home upbringing, and formal schooling—arguing Acts 22:3 places Saul's childhood upbringing in Jerusalem rather than Tarsus.
+- **Historical Limitations**: Remains vigorously debated by scholars (Porter, Haenchen, Murphy-O'Connor) pointing to Paul's native Septuagintal Koine fluency.
+
+### Lewis Sperry Chafer (Founder & President, Evangelical Theological College / Dallas Theological Seminary) — Grace: An Exposition of God's Marvelous Gift (2nd ed.) (SRC-THM-CHAFER-1922-GRACE)
+- **Canonical URL**: https://testamentarchive.org/sources/lewis-sperry-chafer-founder-president-evangelical-theological-college-dallas-the/
+- **Exact Locator**: pp. 1–141 (esp. Ch. 1 pp. 6–13; Ch. 2 pp. 15–18; Ch. 4 pp. 35–139) | Language: English | Date: 1922
+- **Edition**: The Sunday School Times Company, Philadelphia, Dec. 1922 (373 book pages / 141 PDF pages)
+- **Historical Significance**: Foundational dispensational exposition distinguishing Israel's Mosaic Law governance ('Do and live') from the Church's heavenly position in the Age of Grace ('Ye in Me, and I in you', John 14:20).
+- **Historical Limitations**: Theological reference subordinate to Scripture; specific early formulations (e.g., pp. 48–49 on Exod 19:8 and pp. 51, 64–73 describing Kingdom teachings as 'purely legal') require Berean qualification against Deut 5:28–29, Rom 4:1–12, and Ezek 36:26–27.
+

@@ -1,0 +1,93 @@
+# The Testament Archive — Biblical Passages, Koine Syntax & Theological Topics Shard
+
+Canonical Base URL: https://testamentarchive.org | Produced by Power Digital Media LLC (https://powerdigitalmedia.org)
+Cite by Permanent Record ID, Canonical URL, and Primary Accession / Critical Edition.
+
+---
+
+
+## Biblical Passages
+
+### Luke 3:1–2 (`PAS-LUKE-03-01`)
+- **Original (KOINE_GREEK)**: Ἐν ἔτει δὲ πεντεκαιδεκάτῳ τῆς ἡγεμονίας Τιβερίου Καίσαρος, ἡγεμονεύοντος Ποντίου Πιλάτου τῆς Ἰουδαίας... ἐπ᾽ ἀρχιερέως Ἄννα καὶ Καϊάφα
+- **Translation (ESV)**: In the fifteenth year of the reign of Tiberius Caesar, Pontius Pilate being governor of Judea... during the high priesthood of Annas and Caiaphas...
+- **Philological Notes**: Luke employs ἡγεμονεύοντος ('exercising command/governing'), the precise Greek verbal umbrella used in papyri and Josephus for an equestrian praefectus, avoiding Tacitus's post-Claudian anachronism procurator (Ann. 15.44).
+
+### Acts 6:9 (`PAS-ACTS-06-09`)
+- **Original (KOINE_GREEK)**: ἀνέστησαν δέ τινες τῶν ἐκ τῆς συναγωγῆς τῆς λεγομένης Λιβερτίνων καὶ Κυρηναίων καὶ Ἀλεξανδρέων καὶ τῶν ἀπὸ Κιλικίας καὶ Ἀσίας συζητοῦντες τῷ Στεφάνῳ,
+- **Translation (ESV)**: Then some of those who belonged to the synagogue of the Freedmen (as it was called), and of the Cyrenians, and of the Alexandrians, and of those from Cilicia and Asia, rose up and disputed with Stephen.
+- **Philological Notes**: Libertinoi is a direct Greek loanword from Latin libertini (manumitted Roman slaves and their citizen descendants), illuminated epigraphically in Jerusalem by the Theodotos Vettenus Greek synagogue inscription (CIIP I.1 #9) and textually by Philo, Legatio 155.
+
+### Acts 9:1–2 (`PAS-ACTS-09-01-02`)
+- **Original (KOINE_GREEK)**: Ὁ δὲ Σαῦλος ἔτι ἐμπνέων ἀπειλῆς καὶ φόνου εἰς τοὺς μαθητὰς τοῦ κυρίου, προσελθὼν τῷ ἀρχιερεῖ ᾐτήσατο παρ’ αὐτοῦ ἐπιστολὰς εἰς Δαμασκὸν πρὸς τὰς συναγωγάς...
+- **Translation (ESV)**: But Saul, still breathing threats and murder against the disciples of the Lord, went to the high priest and asked him for letters to the synagogues at Damascus, so that if he found any belonging to the Way, men or women, he might bring them bound to Jerusalem.
+- **Philological Notes**: Designates the earliest Jesus movement as 'the Way' (tēs hodou). Historians weigh Julius Caesar's decrees recognizing the Jerusalem High Priest's ethnarchic authority across Diaspora Jewish communities (Josephus AJ 14.192–195; cf. 1 Macc 15:16–21) against local intra-synagogue cooperation.
+
+### Acts 13:9 (`PAS-ACTS-13-09`)
+- **Original (KOINE_GREEK)**: Σαῦλος δέ, ὁ καὶ Παῦλος, πλησθεὶς πνεύματος ἁγίου...
+- **Translation (ESV)**: But Saul, who was also called Paul, filled with the Holy Spirit...
+- **Philological Notes**: The Greek formula ho kai ('who is also called', matching Latin qui et on hundreds of Eastern Roman inscriptions and papyri) denotes a pre-existing dual name held simultaneously by a Roman-citizen Diaspora Jew—refuting the popular myth that God renamed Saul to Paul on the Damascus Road.
+
+### Acts 18:3 (`PAS-ACTS-18-03`)
+- **Original (KOINE_GREEK)**: καὶ διὰ τὸ ὁμότεχνον εἶναι ἔμενεν παρ’ αὐτοῖς καὶ ἠργάζετο· ἦσαν γὰρ σκηνοποιοὶ τῇ τέχνῃ.
+- **Translation (ESV)**: And because he was of the same trade he stayed with them and worked, for they were tentmakers by trade.
+- **Philological Notes**: Skēnopoios ('tentmaker') is glossed by Antiochene patristic Greek speaker John Chrysostom as skytotomos / dermata errapte ('leather-cutter / stitcher of hides', PG 62.622; 50.491) and Origen as skēnorraphos ('tent-stitcher'), favoring portable cured-leather craftsmanship over stationary goat-hair looms.
+
+### Acts 22:3 (`PAS-ACTS-22-03`)
+- **Original (KOINE_GREEK)**: Ἐγώ εἰμι ἀνὴρ Ἰουδαῖος, γεγεννημένος ἐν Ταρσῷ τῆς Κιλικίας, ἀνατεθραμμένος δὲ ἐν τῇ πόλει ταύτῃ, παρὰ τοὺς πόδας Γαμαλιὴλ πεπαιδευμένος κατὰ ἀκρίβειαν τοῦ πατρῴου νόμου...
+- **Translation (ESV / Berean Literal Comparison)**: I am a Jew, born in Tarsus in Cilicia, but brought up in this city, educated at the feet of Gamaliel according to the strictness of the law of our fathers, being zealous for God...
+- **Philological Notes**: Ancient majuscule manuscripts lacked punctuation between the three perfect passive participles (gegennēmenos, anatethrammenos, pepaideumenos). Depending on clause grouping, 'in this city [Jerusalem]' governs either early childhood rearing (van Unnik, Hengel) or adolescent rabbinic formation under Gamaliel (Haenchen, Porter, Keener). Uses the exact technical noun akribeia ('strict accuracy') matched verbatim in Josephus, Vita 190–191 for Gamaliel's family.
+
+### Acts 26:10 (`PAS-ACTS-26-10`)
+- **Original (KOINE_GREEK)**: ὃ καὶ ἐποίησα ἐν Ἱεροσολύμοις, καὶ πολλοὺς τῶν ἁγίων ἐγὼ ἐν φυλακαῖς κατέκλεισα τὴν παρὰ τῶν ἀρχιερέων ἐξουσίαν λαβών, ἀναιρουμένων τε αὐτῶν κατήνεγκα ψῆφον,
+- **Translation (ESV)**: And I did so in Jerusalem. I not only locked up many of the saints in prison after receiving authority from the chief priests, but when they were put to death I cast my vote against them.
+- **Philological Notes**: Katēnegka psēphon literally reads 'I cast down a pebble/ballot.' Scholars debate whether Saul sat on an auxiliary priestly/synagogue tribunal or employed the documented Hellenistic Jewish idiom for lending emphatic moral endorsement (exact verbal parallel in 4 Maccabees 15:26)—without proving full Great Sanhedrin elder status.
+
+### 2 Corinthians 11:32–33 (`PAS-2COR-11-32-33`)
+- **Original (KOINE_GREEK)**: ἐν Δαμασκῷ ὁ ἐθνάρχης Ἁρέτα τοῦ βασιλέως ἐφρούρει τὴν πόλιν Δαμασκηνῶν πιάσαι με, καὶ διὰ θυρίδος ἐν σαργάνῃ ἐχαλάσθην διὰ τοῦ τείχους καὶ ἐξέφυγον τὰς χεῖρας αὐτοῦ.
+- **Translation (ESV)**: At Damascus, the governor under King Aretas was guarding the city of Damascus in order to seize me, but I was let down in a basket through a window in the wall and escaped his hands.
+- **Philological Notes**: Preserved on Papyrus 46 across scribal pages 141–142 (P.Mich.inv. 6238 fol. 71r–71v, c. AD 175–225), where fol. 71v line 1 opens with ΕΝ ϹΑΡΓΑΝΗ ΕΧΑΛΑϹΘΗΝ ΔΙΑ ΤΟΥ ΤΕΙΧΟΥϹ ('in a rope basket I was let down through the wall').
+
+### Galatians 1:13–24 (`PAS-GAL-01-13-24`)
+- **Original (KOINE_GREEK)**: Ἠκούσατε γὰρ τὴν ἐμὴν ἀναστροφήν ποτε ἐν τῷ Ἰουδαϊσμῷ... ἀπῆλθον εἰς Ἀραβίαν, καὶ πάλιν ὑπέστρεψα εἰς Δαμασκόν. Ἔπειτα μετὰ ἔτη τρία ἀνῆλθον εἰς Ἱεροσόλυμα ἱστορῆσαι Κηφᾶν...
+- **Translation (ESV)**: For you have heard of my former life in Judaism, how I persecuted the church of God violently and tried to destroy it... I went away into Arabia, and returned again to Damascus. Then after three years I went up to Jerusalem to visit Cephas...
+- **Philological Notes**: In Gal 1:21, ta klimata tēs Syrias kai tēs Kilikias denotes geographical districts of Paul's ministry rather than technical Roman senatorial/imperial legal nomenclature (which is established independently by Tacitus and Suetonius).
+
+### Deuteronomy 21:23 & Galatians 3:13 (`PAS-DEUT-21-23-GAL-03-13`)
+- **Original (KOINE_GREEK)**: Χριστὸς ἡμᾶς ἐξηγόρασεν ἐκ τῆς κατάρας τοῦ νόμου γενόμενος ὑπὲρ ἡμῶν κατάρα· γέγραπται γάρ· Ἐπικατάρατος πᾶς ὁ κρεμάμενος ἐπὶ ξύλου,
+- **Translation (ESV)**: Christ redeemed us from the curse of the law by becoming a curse for us—for it is written, 'Cursed is everyone who is hanged on a tree.'
+- **Philological Notes**: Quotes Septuagint Deuteronomy 21:23 (epi xylou), the identical lexical bridge used in early Jerusalem preaching (Acts 5:30; 10:39).
+
+### Philippians 3:5–6 (`PAS-PHIL-03-05-06`)
+- **Original (KOINE_GREEK)**: περιτομῇ ὀκταήμερος, ἐκ γένους Ἰσραήλ, φυλῆς Βενιαμίν, Ἑβραῖος ἐξ Ἑβραίων, κατὰ νόμον Φαρισαῖος, κατὰ ζῆλος διώκων τὴν ἐκκλησίαν...
+- **Translation (ESV)**: Circumcised on the eighth day, of the people of Israel, of the tribe of Benjamin, a Hebrew of Hebrews; as to the law, a Pharisee; as to zeal, a persecutor of the church; as to righteousness under the law, blameless.
+- **Philological Notes**: Hebraios ex Hebraiōn affirms preserved Aramaic/Hebrew linguistic heritage despite Diaspora birth in Tarsus; kata zēlos links his persecution directly to the Phinehas zeal tradition (Num 25; 1 Macc 2).
+
+---
+
+## Philological & Theological Dossiers
+
+### The Acts 22:3 Majuscule Syntax Test & Gamaliel's Pharisaic Akribeia (`TOP-ACTS-22-3-COMMA-AND-GAMALIEL`)
+- **URL**: https://testamentarchive.org/topics/the-acts-22-3-majuscule-syntax-test-gamaliel-s-pharisaic-akribeia/ | **Classification**: `SCHOLARLY_INTERPRETATION` (`DEBATED`)
+- **Thesis**: Demonstrates how the absence of punctuation in first-century Greek scriptio continua creates a genuine 50/50 scholarly division over whether Saul grew up in Jerusalem from infancy or arrived from Tarsus as an adolescent—while confirming the 1st-century historicity of Gamaliel's Pharisaic akribeia.
+- **Historical Context**: Compares Hellenistic three-part biographical formulas (birth, home nurture, formal education) with Flavius Josephus, Vita 190–191 on Simeon son of Gamaliel.
+- **Scholarly Debates**: Presents W. C. van Unnik (1962) and Martin Hengel (1991) alongside Ernst Haenchen, Stanley E. Porter, and Craig S. Keener without forcing premature closure.
+
+### Saul and Paul: Roman Dual Naming vs. The Damascus Name-Change Myth (`TOP-DUAL-NAME-SAULOS-HO-KAI-PAULOS`)
+- **URL**: https://testamentarchive.org/topics/saul-and-paul-roman-dual-naming-vs-the-damascus-name-change-myth/ | **Classification**: `SCHOLARLY_INTERPRETATION` (`STRONGLY_SUPPORTED`)
+- **Thesis**: Saul did not receive a new name 'Paul' at his Damascus Road conversion; as a Roman-citizen Diaspora Jew from Tarsus, he held both his Hebrew royal Benjaminite name (Sha'ul / Saulos) and his Latin cognomen (Paullus / Paulos) from birth, pivoting to Paulos in Acts 13:9 as his Gentile Aegean mission began.
+- **Historical Context**: Hundreds of Greek papyri and inscriptions across the Roman East employ ho kai (Latin qui et) to connect a citizen's indigenous Semitic or Greek name with a Roman cognomen.
+- **Scholarly Debates**: Broad consensus across G. Adolf Deissmann, Colin J. Hemer, Martin Hengel, and Craig S. Keener; minor discussion concerns whether Paulos echoed a family nomen/cognomen or sounded resonant alongside Proconsul Sergius Paulus on Cyprus.
+
+### Israel, the Law & the Dispensation of Grace: Theological Framework Charter (`TOP-ISRAEL-AND-BODY-OF-CHRIST-FRAMEWORK`)
+- **URL**: https://testamentarchive.org/topics/israel-the-law-the-dispensation-of-grace-theological-framework-charter/ | **Classification**: `THEOLOGICAL_CONCLUSION` (`STRONGLY_SUPPORTED`)
+- **Thesis**: Sets forth The Testament Archive's transparent theological framework: honoring biblical authority and distinguishing God's national covenant program for Israel under the Law from the revelation of the mystery—Jew and Gentile united in one Body of Christ under grace through the risen Lord's commission to Paul—while keeping historical analysis strictly separated from doctrinal synthesis.
+- **Historical Context**: Situates Episode 01 squarely inside Second Temple covenantal Judaism prior to Acts 9:3, refusing anachronistic Christian retrojection onto pre-conversion Saul.
+- **Scholarly Debates**: Documents classic dispensational distinctions (cf. Chafer 1922) alongside progressive dispensational, covenantal, and 'Paul within Judaism' scholarly perspectives fairly and accurately.
+
+### Skēnopoios: Portable Leather Tentmaking & Second Temple Ritual Purity (`TOP-SKENOPOIOS-LEATHERCRAFT-AND-PURITY`)
+- **URL**: https://testamentarchive.org/topics/sk-nopoios-portable-leather-tentmaking-second-temple-ritual-purity/ | **Classification**: `SCHOLARLY_INTERPRETATION` (`STRONGLY_SUPPORTED`)
+- **Thesis**: Evaluates the three lexical readings of skēnopoios (Acts 18:3) alongside Levitical carcass-impurity law to show why stitching already-cured kosher leather hides—unlike foul raw-carcass tanning (bursi)—was portable across sea lanes and compatible with Pharisaic purity.
+- **Historical Context**: Pairs John Chrysostom's native Syrian-Greek glosses (skytotomos / skēnorrapheion, PG 62.622; 50.491) and ~75-goat/calfskin Vindolanda Roman military tent panels against Pliny's stationary-loom Cilician goat-hair cloth (NH 8.76).
+- **Scholarly Debates**: Contrasts Ronald F. Hock (portable leatherworking) with Sir William M. Ramsay (cilicium goat-hair cloth weaving) and Julius Pollux 7.189 (classical Attic stage-prop sense), while stratifying Mishnah Kelim 26:5 & Bava Batra 2:9 to c. AD 200.
+

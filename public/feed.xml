@@ -1,0 +1,413 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <title>The Testament Archive — Verified Archaeological &amp; Historical Research Feed</title>
+  <subtitle>Primary inscriptions, manuscripts, Pleiades GIS dossiers, and epistemic historical investigations.</subtitle>
+  <link href="https://testamentarchive.org/feed.xml" rel="self" type="application/atom+xml" />
+  <link href="https://testamentarchive.org/" rel="alternate" type="text/html" />
+  <id>https://testamentarchive.org/#atom-feed</id>
+  <updated>2026-12-03T03:47:58Z</updated>
+  <author>
+    <name>The Testament Archive (Power Digital Media LLC)</name>
+    <uri>https://testamentarchive.org</uri>
+  </author>
+  <entry>
+    <title>[Artifact · IAA 1961-529 (CIIP II No. 1277; AE 1963 no. 104)] Inscribed Limestone Dedicatory Block of Pontius Pilate from Caesarea Maritima ('The Pilate Stone')</title>
+    <link href="https://testamentarchive.org/artifacts/pontius-pilate-tiberieum-inscription/" rel="alternate" type="text/html" />
+    <id>https://testamentarchive.org/artifacts/pontius-pilate-tiberieum-inscription/</id>
+    <updated>2026-12-03T03:47:58Z</updated>
+    <category term="ARCHAEOLOGICAL_EVIDENCE" />
+    <summary>Provides contemporary, in-situ first-century monumental Latin epigraphic proof of Pontius Pilate's historicity at his coastal capital Caesarea Maritima, establishing his exact pre-Claudian equestrian title praefectus Iudaeae ('Prefect of Judea') and materially anchoring the Roman prefectural administration co-terminous with High Priest Joseph bar Caiaphas (AD 18–36/37). (Boundaries: Does not mention Jesus of Nazareth or Jerusalem judicial proceedings, and because the left ~41% of the stone face was chiselled flat during 4th-century theater step reuse, the lost opening word(s) before TIBERIEUM remain debated between an imperial-cult structure ([Dis Augusti]s: Frova/Eck) and a harbor lighthouse tower ([nautis]: Alföldy).)</summary>
+  </entry>
+  <entry>
+    <title>[Research · VERIFIED] Epigraphic Verification of Pontius Pilate's Equestrian Title (Praefectus Iudaeae) &amp; the Caesarea–Jerusalem Dyad</title>
+    <link href="https://testamentarchive.org/research/epigraphic-verification-pontius-pilate-praefectus-iudaeae-032/" rel="alternate" type="text/html" />
+    <id>https://testamentarchive.org/research/epigraphic-verification-pontius-pilate-praefectus-iudaeae-032/</id>
+    <updated>2026-12-03T03:47:54Z</updated>
+    <category term="ARCHAEOLOGICAL_EVIDENCE" />
+    <summary>Demonstrates how excavated first-century epigraphy resolves titulature differences across Luke 3:1 (ἡγεμονεύοντος), Philo (Legatio 299), Josephus, and Tacitus (Annals 15.44).</summary>
+  </entry>
+  <entry>
+    <title>[Artifact · P.Mich.inv. 6238 (30 leaves, incl. fol. 71r–71v [scribal pp. 141–142]) + CBL BP II (56 leaves)] Papyrus 46 (P46 / Chester Beatty Biblical Papyrus II + P.Mich.inv. 6238)</title>
+    <link href="https://testamentarchive.org/artifacts/papyrus-46-2-cor-11-33/" rel="alternate" type="text/html" />
+    <id>https://testamentarchive.org/artifacts/papyrus-46-2-cor-11-33/</id>
+    <updated>2026-12-02T23:55:00Z</updated>
+    <category term="PRIMARY_HISTORICAL_EVIDENCE" />
+    <summary>Preserves our earliest extant physical codex witness (~c. AD 175–225) to Paul's firsthand Damascus rope-basket escape under King Aretas IV (2 Cor 11:32–33). (Boundaries: Earliest extant papyrus witness (~c. AD 175–225) to Paul's own first-person Damascus escape account. Note paleographic boundary: local image p46_mich_6238_2cor11_33.jpg shows scribal page 142 (ρμβ = fol. 71v) starting at ΕΝϹΑΡΓΑΝΗ (2 Cor 11:33b), whereas King Aretas's ethnarch (11:32) and διὰ θυρίδος (11:33a) stand at the bottom of facing/preceding scribal page 141 (fol. 71r) in Kenyon's 1936 edition.)</summary>
+  </entry>
+  <entry>
+    <title>[Artifact · Met Acc. 03.24.13 (Rogers Fund, 1903)] Ancient Mediterranean Forged Iron Artisan Cutting Blade</title>
+    <link href="https://testamentarchive.org/artifacts/ancient-forged-iron-artisan-blade/" rel="alternate" type="text/html" />
+    <id>https://testamentarchive.org/artifacts/ancient-forged-iron-artisan-blade/</id>
+    <updated>2026-12-02T23:55:00Z</updated>
+    <category term="ARCHAEOLOGICAL_EVIDENCE" />
+    <summary>Illustrates the lightweight, portable scale (~20 cm) of ancient hand-cutting blades that an itinerant leatherworker (skēnopoios, Hock 1980) could carry in a travel pouch from city to city. (Boundaries: Etruscan Late Classical/Hellenistic blade (late 4th–early 3rd c. BC, NOT 1st-century Roman or Cilician) with a curved single-edged tanged profile rather than a Roman half-moon leatherworker's scalprum; displayed strictly with explicit '4th–3rd c. BC Comparative Ancient Iron Blade' labeling.)</summary>
+  </entry>
+  <entry>
+    <title>[Artifact · YUAG inv. 1938.6000.1624 (YDEA 141053)] Hellenistic Civic Bronze Coin of Tarsus Excavated at Dura-Europos (YUAG 1938.6000.1624)</title>
+    <link href="https://testamentarchive.org/artifacts/tarsus-civic-bronze-dura-europos/" rel="alternate" type="text/html" />
+    <id>https://testamentarchive.org/artifacts/tarsus-civic-bronze-dura-europos/</id>
+    <updated>2026-12-02T23:55:00Z</updated>
+    <category term="ARCHAEOLOGICAL_EVIDENCE" />
+    <summary>Demonstrates Tarsus's longstanding autonomous Greek civic coinage and overland monetary circulation from Cilicia into Syria (excavated at Dura-Europos). (Boundaries: Minted c. 164 BC (Hellenistic period, prior to Roman Imperial 'Metropolis' issues) and preserved as a low-resolution excavation scan (480x360) suited for comparative grid/GIS pin rather than full-frame macro.)</summary>
+  </entry>
+  <entry>
+    <title>[Artifact · BnF Département des Monnaies, médailles et antiques, ark:/12148/btv1b8574782r (2 of 2, Reverse)] Silver Civic-Mint Coin of Tarsus Depicting Sandan on the Horned Winged Lion (BnF Gallica btv1b8574782r)</title>
+    <link href="https://testamentarchive.org/artifacts/tarsus-sandan-silver-drachm/" rel="alternate" type="text/html" />
+    <id>https://testamentarchive.org/artifacts/tarsus-sandan-silver-drachm/</id>
+    <updated>2026-12-02T23:55:00Z</updated>
+    <category term="ARCHAEOLOGICAL_EVIDENCE" />
+    <summary>Demonstrates Tarsus's deep-rooted monetary wealth, Hellenistic Greek epigraphy, and native Anatolian-Greek civic religion forming the pagan environment around Tarsus's Jewish minority. (Boundaries: Hellenistic Seleucid/civic silver drachm struck 128–123 BC (~130 years prior to Saul's lifetime); on-screen lower-third must explicitly state '128–123 BC Hellenistic Tarsus Silver Drachm' to illustrate enduring Tarsian Sandan iconography without implying a 1st-c. AD strike.)</summary>
+  </entry>
+  <entry>
+    <title>[Artifact · BnF Cabinet des Médailles — Tarsus Royal/Civic Mint Obverse] Hellenistic Silver Tetradrachm of Antiochus VIII Grypus Struck at Tarsus (Obverse Portrait)</title>
+    <link href="https://testamentarchive.org/artifacts/tarsus-antiochus-viii-tetradrachm/" rel="alternate" type="text/html" />
+    <id>https://testamentarchive.org/artifacts/tarsus-antiochus-viii-tetradrachm/</id>
+    <updated>2026-12-02T23:55:00Z</updated>
+    <category term="ARCHAEOLOGICAL_EVIDENCE" />
+    <summary>Illustrates the late Seleucid monetary transition in Cilicia Pedias immediately prior to Pompey's 67–64 BC Roman reorganization. (Boundaries: Late 2nd-century BC Hellenistic royal obverse; must carry explicit '121–96 BC Hellenistic Tarsus Tetradrachm' dating.)</summary>
+  </entry>
+  <entry>
+    <title>[Artifact · Tarsus Antik Yol (Ancient Road Open-Air Museum, Cumhuriyet Alanı)] Excavated Basalt-Paved Colonnaded Roman Street, Tarsus (Cumhuriyet Alanı)</title>
+    <link href="https://testamentarchive.org/artifacts/tarsus-basalt-colonnaded-street/" rel="alternate" type="text/html" />
+    <id>https://testamentarchive.org/artifacts/tarsus-basalt-colonnaded-street/</id>
+    <updated>2026-12-02T23:55:00Z</updated>
+    <category term="ARCHAEOLOGICAL_EVIDENCE" />
+    <summary>Demonstrates the monumental Late Hellenistic / Early Roman urban street grid of Tarsus (~6.5m-wide black polygonal basalt paving with central vaulted drainage sewer, curbstones, and colonnaded stylobates excavated in 1993 at Cumhuriyet Alanı). (Boundaries: Does not prove which specific residential block Saul's family inhabited; note also that the legacy vault trench photo was excluded during QA because it depicted an unpaved earthen cut rather than the Cumhuriyet Alanı basalt street (authentic Cumhuriyet Alanı plates remain URL-referenced on CC_BY_SA_ON_HOLD).)</summary>
+  </entry>
+  <entry>
+    <title>[Artifact · Met Acc. X.248.11a, b (Limestone Ossuary with Rosette Reliefs and Lid)] Second Temple Judean Carved Limestone Ossuary with Gabled Lid</title>
+    <link href="https://testamentarchive.org/artifacts/jerusalem-chalkstone-ossuary-met/" rel="alternate" type="text/html" />
+    <id>https://testamentarchive.org/artifacts/jerusalem-chalkstone-ossuary-met/</id>
+    <updated>2026-12-02T23:55:00Z</updated>
+    <category term="ARCHAEOLOGICAL_EVIDENCE" />
+    <summary>Illustrates Second Temple Judean limestone stonecraft (stone being unsusceptible to Levitical ritual impurity, John 2:6; m. Kelim 10:1) and Pharisaic-era individual bodily resurrection burial customs. (Boundaries: Comparative Jerusalem-region Hellenized Jewish limestone ossuary (naming Philoutarion and Annios, unrelated to Saul's family).)</summary>
+  </entry>
+  <entry>
+    <title>[Artifact · Istanbul Archaeological Museum Inv. 2419 / OGIS 598 / CIIP I.1 No. 2] Herodian Jerusalem Temple Mount Warning Inscription (Soreg Balustrade Stone)</title>
+    <link href="https://testamentarchive.org/artifacts/temple-soreg-warning-inscription/" rel="alternate" type="text/html" />
+    <id>https://testamentarchive.org/artifacts/temple-soreg-warning-inscription/</id>
+    <updated>2026-12-02T23:55:00Z</updated>
+    <category term="ARCHAEOLOGICAL_EVIDENCE" />
+    <summary>Physically confirms Josephus (BJ 5.193–194; 6.124–126), explaining both the lethal intensity surrounding perceived threats to the Temple (Acts 6:13–14; 21:28–31) and the sole documented arena where Rome delegated capital execution authority to Jerusalem Temple officials. (Boundaries: Does not prove that Roman governors relinquished general capital execution rights (ius gladii), though Josephus (BJ 6.124–126) states Rome permitted Jewish enforcement of this specific sanctuary boundary; note also that Tamar Hayardeni's local photograph depicts the Israel Museum exhibition replica (with modern red-painted rubrication) rather than the uncolored Istanbul limestone block.)</summary>
+  </entry>
+  <entry>
+    <title>[Artifact · YUAG inv. 1938.6000.2092 (cf. Meshorer Nabataean #94–114)] Bronze Coin of King Aretas IV Philopatris (Dura-Europos Excavations)</title>
+    <link href="https://testamentarchive.org/artifacts/aretas-iv-bronze-coin-yale/" rel="alternate" type="text/html" />
+    <id>https://testamentarchive.org/artifacts/aretas-iv-bronze-coin-yale/</id>
+    <updated>2026-12-02T23:55:00Z</updated>
+    <category term="ARCHAEOLOGICAL_EVIDENCE" />
+    <summary>Provides cleared CC0 excavated museum verification of King Aretas IV's titulature and northern Syrian circulation. (Boundaries: Does not establish Nabataean civic annexation of Damascus.)</summary>
+  </entry>
+  <entry>
+    <title>[Artifact · UNESCO World Heritage Site 20 — Roman Arch on Midhat Pasha / Bab Sharqi Axis] Roman Monumental Arch on the Via Recta ('Street Called Straight'), Damascus</title>
+    <link href="https://testamentarchive.org/artifacts/damascus-via-recta-roman-arch/" rel="alternate" type="text/html" />
+    <id>https://testamentarchive.org/artifacts/damascus-via-recta-roman-arch/</id>
+    <updated>2026-12-02T23:55:00Z</updated>
+    <category term="ARCHAEOLOGICAL_EVIDENCE" />
+    <summary>Confirms the physical urban corridor of Damascus's Roman East-West thoroughfare. (Boundaries: Upper standing arch masonry dates to Severan rebuilding, not AD 34; does not locate Judas's house.)</summary>
+  </entry>
+  <entry>
+    <title>[Artifact · IAA S-842 (CIJ II 1404 / CIIP I.1 No. 9)] Theodotos Synagogue Dedication Inscription (Pre-AD 70 Greek Diaspora Synagogue in Jerusalem)</title>
+    <link href="https://testamentarchive.org/artifacts/theodotos-synagogue-inscription/" rel="alternate" type="text/html" />
+    <id>https://testamentarchive.org/artifacts/theodotos-synagogue-inscription/</id>
+    <updated>2026-12-02T23:55:00Z</updated>
+    <category term="ARCHAEOLOGICAL_EVIDENCE" />
+    <summary>Provides direct pre-AD 70 Jerusalem stone proof of: (1) a Greek-speaking Jerusalem synagogue serving Diaspora Jews 'from abroad', (2) Torah reading &amp; commandment instruction as the core 1st-century synagogue function, and (3) a Jewish priestly family bearing the Latin Roman freedman gentilicium Vettenus (gens Vettia)—strongly illuminating the 'Synagogue of the Freedmen (Libertinoi)... and those from Cilicia' in Acts 6:9! (Boundaries: Cannot be proven beyond doubt to be the single physical building of Acts 6:9, nor does it name Saul or Stephen.)</summary>
+  </entry>
+  <entry>
+    <title>[Artifact · IAA 1990-596 (CIIP I.1 No. 461)] Ornate Inscribed Limestone Ossuary of Yehosef bar Qayafa (High Priest Caiaphas Family Tomb)</title>
+    <link href="https://testamentarchive.org/artifacts/caiaphas-ossuary/" rel="alternate" type="text/html" />
+    <id>https://testamentarchive.org/artifacts/caiaphas-ossuary/</id>
+    <updated>2026-12-02T23:55:00Z</updated>
+    <category term="ARCHAEOLOGICAL_EVIDENCE" />
+    <summary>Grounds the Sadducean High Priest Joseph Caiaphas (who governed the Jerusalem Temple &amp; Sanhedrin from AD 18 until Vitellius deposed him in AD 36/37—covering Jesus' trial, Stephen's trial, and likely Saul's Damascus mandate in Acts 9:1–2) in concrete 1st-century Jerusalem material culture. (Boundaries: Minority epigraphic reading (Qupha) is noted in scholarly literature, though majority consensus links the tomb to the high-priestly Caiaphas family.)</summary>
+  </entry>
+  <entry>
+    <title>[Artifact · Hegra Monument IGN 21 — Nabataean Tomb Inscription CIS II 200 / JSNab 7 (Year 36 of Aretas IV = AD 27/28)] Inscribed Rock-Cut Tomb of a Nabataean Prefect Family, Qasr al-Bint Tomb 21 (Hegra)</title>
+    <link href="https://testamentarchive.org/artifacts/hegra-nabataean-prefect-tomb-21/" rel="alternate" type="text/html" />
+    <id>https://testamentarchive.org/artifacts/hegra-nabataean-prefect-tomb-21/</id>
+    <updated>2026-12-02T23:55:00Z</updated>
+    <category term="ARCHAEOLOGICAL_EVIDENCE" />
+    <summary>Demonstrates dated 1st-century Nabataean royal titulature ('Aretas, King of the Nabataeans, Lover of His People') and Nabataean military-governor administration (hprk' / hipparch, comparable to 2 Cor 11:32's ethnarchēs) during the exact decade preceding Saul's Damascus crisis. (Boundaries: Southern Nabataean monument; does not trace Paul's personal route.)</summary>
+  </entry>
+  <entry>
+    <title>[Artifact · Met Acc. 23.160.32a, b (CIL XVI 97 — Issued July 5, AD 149 under Antoninus Pius)] Roman Bronze Military Diploma Conferring Hereditary Roman Citizenship (Civitas Romana)</title>
+    <link href="https://testamentarchive.org/artifacts/roman-bronze-citizenship-diploma/" rel="alternate" type="text/html" />
+    <id>https://testamentarchive.org/artifacts/roman-bronze-citizenship-diploma/</id>
+    <updated>2026-12-02T23:55:00Z</updated>
+    <category term="ARCHAEOLOGICAL_EVIDENCE" />
+    <summary>Illustrates the tangible bronze documentary mechanics by which non-citizen provincials earned hereditary civitas Romana—one of the primary comparative models for how an ancestor of Saul could acquire Roman citizenship. (Boundaries: Dates to July 5, AD 149 (2nd century AD) and documents an auxiliary infantryman's (ex pedite, Dasmenus son of Festus of the Azali) honesta missio in Pannonia Superior rather than a 1st-century BC/AD civilian manumission or viritane grant to Saul's family; on-screen provenance must explicitly label it 'Comparative Roman Bronze Citizenship Diploma (AD 149)'.)</summary>
+  </entry>
+  <entry>
+    <title>[Artifact · CMA 1926.143 (Gift of J. H. Wade)] Eastern Mediterranean Woven Tunic Fragment with Tapestry Clavi Band</title>
+    <link href="https://testamentarchive.org/artifacts/mediterranean-woven-tunic-clavi/" rel="alternate" type="text/html" />
+    <id>https://testamentarchive.org/artifacts/mediterranean-woven-tunic-clavi/</id>
+    <updated>2026-12-02T23:55:00Z</updated>
+    <category term="ARCHAEOLOGICAL_EVIDENCE" />
+    <summary>Illustrates the physical loom density, S-spun flax/wool fiber transition, and vertical clavi band geometry typical of Roman-era Eastern Mediterranean tunics. (Boundaries: Postdates Saul's first-century lifetime by roughly three to four centuries and originates from Egypt rather than Cilicia or Judea; displayed strictly as a cleared CC0 material weave analog alongside published Cave of Letters archaeological metrics.)</summary>
+  </entry>
+  <entry>
+    <title>[Research · VERIFIED] [V2 Audit Correction] Strict Chronological, Cultural &amp; Accession Labeling Across All Comparative Museum Artifacts</title>
+    <link href="https://testamentarchive.org/research/v2-audit-correction-strict-chronological-cultural-accession-labeling-across-all/" rel="alternate" type="text/html" />
+    <id>https://testamentarchive.org/research/v2-audit-correction-strict-chronological-cultural-accession-labeling-across-all/</id>
+    <updated>2026-12-02T23:55:00Z</updated>
+    <category term="ARCHAEOLOGICAL_EVIDENCE" />
+    <summary>Version 2 epigraphic audit correction resolving the v1 date discrepancy ('AD 79' vs. actual CIL XVI 97 date July 5, AD 149) on Met Diploma 23.160.32a, b and accession alignment on Met Ossuary X.248.11a, b.</summary>
+  </entry>
+  <entry>
+    <title>[Research · VERIFIED] Pre-AD 70 Jerusalem Epigraphy: The Theodotos Freedmen Synagogue Stone and Temple Warning Soreg</title>
+    <link href="https://testamentarchive.org/research/pre-ad-70-jerusalem-epigraphy-the-theodotos-freedmen-synagogue-stone-and-temple/" rel="alternate" type="text/html" />
+    <id>https://testamentarchive.org/research/pre-ad-70-jerusalem-epigraphy-the-theodotos-freedmen-synagogue-stone-and-temple/</id>
+    <updated>2026-12-02T23:55:00Z</updated>
+    <category term="ARCHAEOLOGICAL_EVIDENCE" />
+    <summary>CIIP Vol. I.1 Nos. 2 &amp; 9 (De Gruyter, 2010); Clermont-Ganneau (1871); Weill (1920)</summary>
+  </entry>
+  <entry>
+    <title>[Research · VERIFIED] Archaeological Evidence and Excavation Limits in First-Century Tarsus</title>
+    <link href="https://testamentarchive.org/research/archaeological-evidence-and-excavation-limits-in-first-century-tarsus-017/" rel="alternate" type="text/html" />
+    <id>https://testamentarchive.org/research/archaeological-evidence-and-excavation-limits-in-first-century-tarsus-017/</id>
+    <updated>2026-12-02T23:55:00Z</updated>
+    <category term="ARCHAEOLOGICAL_EVIDENCE" />
+    <summary>Goldman, Tarsus I (1950); Zoroğlu (1995) pp. 39–47; Özyar Boğaziçi Field Reports</summary>
+  </entry>
+  <entry>
+    <title>[Research · VERIFIED] [V2 Correction] Exact Evidentiary Boundary of Acts 23:16: Paul's Sister's Son Without Marital-Status Assumption</title>
+    <link href="https://testamentarchive.org/research/v2-correction-exact-evidentiary-boundary-of-acts-23-16-paul-s-sister-s-son-witho/" rel="alternate" type="text/html" />
+    <id>https://testamentarchive.org/research/v2-correction-exact-evidentiary-boundary-of-acts-23-16-paul-s-sister-s-son-witho/</id>
+    <updated>2026-12-02T23:55:00Z</updated>
+    <category term="EXPLICIT_BIBLICAL_STATEMENT" />
+    <summary>Version 2 correction eliminating the unverified 'married sister' phrasing present in v1 dossier/claim notes (refining CLM-HIS-SAUL-FAMILY-UNKNOWNS-004 and CLM-SCH-ACTS-22-3-UPBRINGING-DEBATE-011).</summary>
+  </entry>
+  <entry>
+    <title>[Research · VERIFIED] [V2 Refinement] Exact Scope of Galatians 1:21: Paul's Geographical Reference to Syria and Cilicia</title>
+    <link href="https://testamentarchive.org/research/v2-refinement-exact-scope-of-galatians-1-21-paul-s-geographical-reference-to-syr/" rel="alternate" type="text/html" />
+    <id>https://testamentarchive.org/research/v2-refinement-exact-scope-of-galatians-1-21-paul-s-geographical-reference-to-syr/</id>
+    <updated>2026-12-02T23:55:00Z</updated>
+    <category term="EXPLICIT_BIBLICAL_STATEMENT" />
+    <summary>Version 2 epistemic refinement separating Galatians 1:21's biblical-geographical scope from Roman administrative prosopography (refining CLM-HIS-TARSUS-FREE-CIVITAS-001).</summary>
+  </entry>
+  <entry>
+    <title>[Research · VERIFIED] [V2 Addition] Biblical Portrayal of Jesus' Messianic/Son-of-Man Claims, Resurrection Preaching &amp; Early Jerusalem Community</title>
+    <link href="https://testamentarchive.org/research/v2-addition-biblical-portrayal-of-jesus-messianic-son-of-man-claims-resurrection/" rel="alternate" type="text/html" />
+    <id>https://testamentarchive.org/research/v2-addition-biblical-portrayal-of-jesus-messianic-son-of-man-claims-resurrection/</id>
+    <updated>2026-12-02T23:55:00Z</updated>
+    <category term="EXPLICIT_BIBLICAL_STATEMENT" />
+    <summary>Version 2 biblical record establishing the theological-scriptural message of the earliest Jerusalem church prior to Stephen's arrest.</summary>
+  </entry>
+  <entry>
+    <title>[Research · VERIFIED] Biblical Testimony to Paul's Manual Labor and the Term Skēnopoios</title>
+    <link href="https://testamentarchive.org/research/biblical-testimony-to-paul-s-manual-labor-and-the-term-sk-nopoios-008/" rel="alternate" type="text/html" />
+    <id>https://testamentarchive.org/research/biblical-testimony-to-paul-s-manual-labor-and-the-term-sk-nopoios-008/</id>
+    <updated>2026-12-02T23:55:00Z</updated>
+    <category term="EXPLICIT_BIBLICAL_STATEMENT" />
+    <summary>1 Thessalonians 2:9; 1 Corinthians 4:12; 2 Corinthians 11:7–9; Acts 18:3; 20:34</summary>
+  </entry>
+  <entry>
+    <title>[Research · VERIFIED] Saul's Explicit Self-Identification: Benjamite Lineage, 'Hebrew of Hebrews', and Pharisee</title>
+    <link href="https://testamentarchive.org/research/saul-s-explicit-self-identification-benjamite-lineage-hebrew-of-hebrews-and-phar/" rel="alternate" type="text/html" />
+    <id>https://testamentarchive.org/research/saul-s-explicit-self-identification-benjamite-lineage-hebrew-of-hebrews-and-phar/</id>
+    <updated>2026-12-02T23:55:00Z</updated>
+    <category term="EXPLICIT_BIBLICAL_STATEMENT" />
+    <summary>Philippians 3:5; Romans 11:1; 2 Corinthians 11:22; Galatians 1:13–14</summary>
+  </entry>
+  <entry>
+    <title>[Research · STRONGLY_SUPPORTED] [V2 Refinement] Two-Stage Aretas IV Chronology: Distinguishing Paul's Damascus Escape from Saul's Earlier Departure &amp; Conversion</title>
+    <link href="https://testamentarchive.org/research/v2-refinement-two-stage-aretas-iv-chronology-distinguishing-paul-s-damascus-esca/" rel="alternate" type="text/html" />
+    <id>https://testamentarchive.org/research/v2-refinement-two-stage-aretas-iv-chronology-distinguishing-paul-s-damascus-esca/</id>
+    <updated>2026-12-02T23:55:00Z</updated>
+    <category term="SCHOLARLY_INTERPRETATION" />
+    <summary>Version 2 chronological refinement strictly separating Stage 2 (Damascus escape under Aretas's ethnarch) from Stage 1 (Saul's pre-conversion departure from Jerusalem 2–3 years earlier).</summary>
+  </entry>
+  <entry>
+    <title>[Research · VERIFIED] King Aretas IV's Death (AD 40) as the Immovable Upper Chronological Boundary for Saul's Early Timeline</title>
+    <link href="https://testamentarchive.org/research/king-aretas-iv-s-death-ad-40-as-the-immovable-upper-chronological-boundary-for-s/" rel="alternate" type="text/html" />
+    <id>https://testamentarchive.org/research/king-aretas-iv-s-death-ad-40-as-the-immovable-upper-chronological-boundary-for-s/</id>
+    <updated>2026-12-02T23:55:00Z</updated>
+    <category term="ARCHAEOLOGICAL_EVIDENCE" />
+    <summary>Meshorer (1975) #94–114; Healey (1993) H 16; Josephus AJ 18.109–126; Riesner (1998) p. 85</summary>
+  </entry>
+  <entry>
+    <title>[Research · STRONGLY_SUPPORTED] [V2 Refinement] Roman Provincial Administration of Cilicia Pedias vs. Cilicia Tracheia Before AD 72</title>
+    <link href="https://testamentarchive.org/research/v2-refinement-roman-provincial-administration-of-cilicia-pedias-vs-cilicia-trach/" rel="alternate" type="text/html" />
+    <id>https://testamentarchive.org/research/v2-refinement-roman-provincial-administration-of-cilicia-pedias-vs-cilicia-trach/</id>
+    <updated>2026-12-02T23:55:00Z</updated>
+    <category term="PRIMARY_HISTORICAL_EVIDENCE" />
+    <summary>Version 2 historical record grounding Cilicia's Roman administration strictly in Roman literary/epigraphic evidence rather than Galatians 1:21.</summary>
+  </entry>
+  <entry>
+    <title>[Research · STRONGLY_SUPPORTED] First-Century Jewish Diaspora Presence in Cilicia and Direct Synagogue Links to Jerusalem</title>
+    <link href="https://testamentarchive.org/research/first-century-jewish-diaspora-presence-in-cilicia-and-direct-synagogue-links-to/" rel="alternate" type="text/html" />
+    <id>https://testamentarchive.org/research/first-century-jewish-diaspora-presence-in-cilicia-and-direct-synagogue-links-to/</id>
+    <updated>2026-12-02T23:55:00Z</updated>
+    <category term="PRIMARY_HISTORICAL_EVIDENCE" />
+    <summary>Philo, Legatio ad Gaium 281; Acts 6:9; 21:39</summary>
+  </entry>
+  <entry>
+    <title>[Research · STRONGLY_SUPPORTED] Why Jesus' Identity Claims and Proclamation of a Crucified Exalted Messiah Triggered Pharisaic &amp; Priestly Crisis</title>
+    <link href="https://testamentarchive.org/research/why-jesus-identity-claims-and-proclamation-of-a-crucified-exalted-messiah-trigge/" rel="alternate" type="text/html" />
+    <id>https://testamentarchive.org/research/why-jesus-identity-claims-and-proclamation-of-a-crucified-exalted-messiah-trigge/</id>
+    <updated>2026-12-02T23:55:00Z</updated>
+    <category term="SCHOLARLY_INTERPRETATION" />
+    <summary>Deuteronomy 21:23; Mark 14:61–64; Acts 6:13–14; 7:55–58; Galatians 3:13</summary>
+  </entry>
+  <entry>
+    <title>[Research · STRONGLY_SUPPORTED] Saul and Paul: Dual Semitic-Roman Naming Rather Than a Conversion Name-Change</title>
+    <link href="https://testamentarchive.org/research/saul-and-paul-dual-semitic-roman-naming-rather-than-a-conversion-name-change-005/" rel="alternate" type="text/html" />
+    <id>https://testamentarchive.org/research/saul-and-paul-dual-semitic-roman-naming-rather-than-a-conversion-name-change-005/</id>
+    <updated>2026-12-02T23:55:00Z</updated>
+    <category term="SCHOLARLY_INTERPRETATION" />
+    <summary>Acts 9:17–13:9; Colin J. Hemer (1989); G. H. R. Horsley, NewDocs; Keener (2013)</summary>
+  </entry>
+  <entry>
+    <title>[Research · STRONGLY_SUPPORTED] Rabban Gamaliel the Elder, Pharisaic Akribeia, and the Hillel-vs.-Shammai Zeal Paradox</title>
+    <link href="https://testamentarchive.org/research/rabban-gamaliel-the-elder-pharisaic-akribeia-and-the-hillel-vs-shammai-zeal-para/" rel="alternate" type="text/html" />
+    <id>https://testamentarchive.org/research/rabban-gamaliel-the-elder-pharisaic-akribeia-and-the-hillel-vs-shammai-zeal-para/</id>
+    <updated>2026-12-02T23:55:00Z</updated>
+    <category term="SCHOLARLY_INTERPRETATION" />
+    <summary>Acts 5:34–39; 22:3; Josephus Vita 190–191; BJ 2.162; m. Sotah 9:15; Hengel (1991); Wright (2018)</summary>
+  </entry>
+  <entry>
+    <title>[Research · STRONGLY_SUPPORTED] [V2 Refinement] Stratifying Gamaliel I: Recorded 1st-Century Actions vs. School, Political &amp; Mentorship Theories</title>
+    <link href="https://testamentarchive.org/research/v2-refinement-stratifying-gamaliel-i-recorded-1st-century-actions-vs-school-poli/" rel="alternate" type="text/html" />
+    <id>https://testamentarchive.org/research/v2-refinement-stratifying-gamaliel-i-recorded-1st-century-actions-vs-school-poli/</id>
+    <updated>2026-12-02T23:55:00Z</updated>
+    <category term="SCHOLARLY_INTERPRETATION" />
+    <summary>Version 2 stratification separating verified 1st-century Gamaliel evidence from post-70 rabbinic attributions and modern Hillel/Shammai school reconstructions.</summary>
+  </entry>
+  <entry>
+    <title>[Research · VERIFIED] [V2 Addition] Historical &amp; Early Creedal Anchors for Jesus' Execution Under Pontius Pilate and the Rise of the Jerusalem Movement</title>
+    <link href="https://testamentarchive.org/research/v2-addition-historical-early-creedal-anchors-for-jesus-execution-under-pontius-p/" rel="alternate" type="text/html" />
+    <id>https://testamentarchive.org/research/v2-addition-historical-early-creedal-anchors-for-jesus-execution-under-pontius-p/</id>
+    <updated>2026-12-02T23:55:00Z</updated>
+    <category term="PRIMARY_HISTORICAL_EVIDENCE" />
+    <summary>Version 2 historical anchor supporting Episode 01 Section F ('The Jesus Movement').</summary>
+  </entry>
+  <entry>
+    <title>[Research · STRONGLY_SUPPORTED] [V2 Methodological Rule] Mandatory Chronological Stratification of Mishnah, Tosefta &amp; Talmud in Reconstructing First-Century Judaism</title>
+    <link href="https://testamentarchive.org/research/v2-methodological-rule-mandatory-chronological-stratification-of-mishnah-tosefta/" rel="alternate" type="text/html" />
+    <id>https://testamentarchive.org/research/v2-methodological-rule-mandatory-chronological-stratification-of-mishnah-tosefta/</id>
+    <updated>2026-12-02T23:55:00Z</updated>
+    <category term="SCHOLARLY_INTERPRETATION" />
+    <summary>Version 2 methodological guardrail governing every rabbinic citation across Episode 01 (leather purity, artisan study, synagogue lashes, and capital stoning).</summary>
+  </entry>
+  <entry>
+    <title>[Research · STRONGLY_SUPPORTED] Historicity Debate Over Saul's Hereditary Roman Citizenship and Tarsian Civic Identity</title>
+    <link href="https://testamentarchive.org/research/historicity-debate-over-saul-s-hereditary-roman-citizenship-and-tarsian-civic-id/" rel="alternate" type="text/html" />
+    <id>https://testamentarchive.org/research/historicity-debate-over-saul-s-hereditary-roman-citizenship-and-tarsian-civic-id/</id>
+    <updated>2026-12-02T23:55:00Z</updated>
+    <category term="SCHOLARLY_INTERPRETATION" />
+    <summary>Sherwin-White (1963), Hengel (1991), Riesner (1998), Keener (2014) vs. Stegemann (1987), Lentz (1993)</summary>
+  </entry>
+  <entry>
+    <title>[Research · UNKNOWN] Documented Relatives vs. Strictly Unknown Biographical Details of Saul's Family</title>
+    <link href="https://testamentarchive.org/research/documented-relatives-vs-strictly-unknown-biographical-details-of-saul-s-family-0/" rel="alternate" type="text/html" />
+    <id>https://testamentarchive.org/research/documented-relatives-vs-strictly-unknown-biographical-details-of-saul-s-family-0/</id>
+    <updated>2026-12-02T23:55:00Z</updated>
+    <category term="SCHOLARLY_INTERPRETATION" />
+    <summary>Acts 23:6, 16; Philippians 3:8; Jerome, De Viris Illustribus 5</summary>
+  </entry>
+  <entry>
+    <title>[Research · VERIFIED] Strict Boundary Between Saul's Recorded Persecution Actions and Unproven Execution Assumptions</title>
+    <link href="https://testamentarchive.org/research/strict-boundary-between-saul-s-recorded-persecution-actions-and-unproven-executi/" rel="alternate" type="text/html" />
+    <id>https://testamentarchive.org/research/strict-boundary-between-saul-s-recorded-persecution-actions-and-unproven-executi/</id>
+    <updated>2026-12-02T23:55:00Z</updated>
+    <category term="EXPLICIT_BIBLICAL_STATEMENT" />
+    <summary>Acts 7:58; 8:1–3; 22:4, 19–20; 26:10–11; Gal 1:13; Josephus AJ 20.200–202</summary>
+  </entry>
+  <entry>
+    <title>[Research · STRONGLY_SUPPORTED] Animal Hides, Ancient Tanning, and Pharisaic Ritual Purity Laws</title>
+    <link href="https://testamentarchive.org/research/animal-hides-ancient-tanning-and-pharisaic-ritual-purity-laws-010/" rel="alternate" type="text/html" />
+    <id>https://testamentarchive.org/research/animal-hides-ancient-tanning-and-pharisaic-ritual-purity-laws-010/</id>
+    <updated>2026-12-02T23:55:00Z</updated>
+    <category term="SCHOLARLY_INTERPRETATION" />
+    <summary>Leviticus 11:7–8, 32, 39–40; Acts 9:43; Mishnah Kelim 26:5; Hock (1980); Magness (2011)</summary>
+  </entry>
+  <entry>
+    <title>[Research · VERIFIED] Tarsus as a Free Roman Civitas and Philosophical Metropolis in the Early First Century AD</title>
+    <link href="https://testamentarchive.org/research/tarsus-as-a-free-roman-civitas-and-philosophical-metropolis-in-the-early-first-c/" rel="alternate" type="text/html" />
+    <id>https://testamentarchive.org/research/tarsus-as-a-free-roman-civitas-and-philosophical-metropolis-in-the-early-first-c/</id>
+    <updated>2026-12-02T23:55:00Z</updated>
+    <category term="PRIMARY_HISTORICAL_EVIDENCE" />
+    <summary>Strabo, Geography 14.5.12–15; Galatians 1:21; Acts 21:39; Zoroğlu (1995)</summary>
+  </entry>
+  <entry>
+    <title>[Research · STRONGLY_SUPPORTED] Documentary Reconstruction Boundaries for Episode 01 Unreal Engine 5.7 &amp; Blender Scenes</title>
+    <link href="https://testamentarchive.org/research/documentary-reconstruction-boundaries-for-episode-01-unreal-engine-5-7-blender-s/" rel="alternate" type="text/html" />
+    <id>https://testamentarchive.org/research/documentary-reconstruction-boundaries-for-episode-01-unreal-engine-5-7-blender-s/</id>
+    <updated>2026-12-02T23:55:00Z</updated>
+    <category term="DOCUMENTARY_RECONSTRUCTION" />
+    <summary>Yadin (1963); Sheffer &amp; Granger-Taylor (1994); Zoroğlu (1995); Testament Archive Governance v2.2</summary>
+  </entry>
+  <entry>
+    <title>[Research · DEBATED] Competing Interpretations of Acts 22:3: Was Saul Raised in Tarsus or Jerusalem?</title>
+    <link href="https://testamentarchive.org/research/competing-interpretations-of-acts-22-3-was-saul-raised-in-tarsus-or-jerusalem-01/" rel="alternate" type="text/html" />
+    <id>https://testamentarchive.org/research/competing-interpretations-of-acts-22-3-was-saul-raised-in-tarsus-or-jerusalem-01/</id>
+    <updated>2026-12-02T23:55:00Z</updated>
+    <category term="SCHOLARLY_INTERPRETATION" />
+    <summary>W. C. van Unnik (1962); Hengel (1991) pp. 18–39 vs. Porter (2016); Murphy-O'Connor (1996); Keener (2015)</summary>
+  </entry>
+  <entry>
+    <title>[Research · DEBATED] [V2 Refinement] Contextual &amp; Lexical Analysis of Katēnegka Psēphon in Acts 26:10 Without Assuming Sanhedrin Membership</title>
+    <link href="https://testamentarchive.org/research/v2-refinement-contextual-lexical-analysis-of-kat-negka-ps-phon-in-acts-26-10-wit/" rel="alternate" type="text/html" />
+    <id>https://testamentarchive.org/research/v2-refinement-contextual-lexical-analysis-of-kat-negka-ps-phon-in-acts-26-10-wit/</id>
+    <updated>2026-12-02T23:55:00Z</updated>
+    <category term="SCHOLARLY_INTERPRETATION" />
+    <summary>Version 2 focused philological claim treating literal vs. idiomatic translations of katēnegka psēphon, the plural autōn, and why Great Sanhedrin membership is historically unwarranted.</summary>
+  </entry>
+  <entry>
+    <title>[Research · DEBATED] Legal Basis of the High Priest's Letters to the Synagogues of Damascus (Acts 9:1–2)</title>
+    <link href="https://testamentarchive.org/research/legal-basis-of-the-high-priest-s-letters-to-the-synagogues-of-damascus-acts-9-1/" rel="alternate" type="text/html" />
+    <id>https://testamentarchive.org/research/legal-basis-of-the-high-priest-s-letters-to-the-synagogues-of-damascus-acts-9-1/</id>
+    <updated>2026-12-02T23:55:00Z</updated>
+    <category term="SCHOLARLY_INTERPRETATION" />
+    <summary>Acts 9:1–2; 22:5; Gal 1:17; Josephus AJ 14.190–195; Hengel (1991) pp. 80–84 vs. Fredriksen (2017)</summary>
+  </entry>
+  <entry>
+    <title>[Research · PLAUSIBLE_HYPOTHESIS] Competing Historical Hypotheses for How Saul's Family Acquired Hereditary Roman Citizenship</title>
+    <link href="https://testamentarchive.org/research/competing-historical-hypotheses-for-how-saul-s-family-acquired-hereditary-roman/" rel="alternate" type="text/html" />
+    <id>https://testamentarchive.org/research/competing-historical-hypotheses-for-how-saul-s-family-acquired-hereditary-roman/</id>
+    <updated>2026-12-02T23:55:00Z</updated>
+    <category term="SCHOLARLY_INTERPRETATION" />
+    <summary>Philo Legat. 155; Hengel (1991) pp. 6–15; Murphy-O'Connor (1996); Riesner (1998); Wright (2018)</summary>
+  </entry>
+  <entry>
+    <title>[Research · DEBATED] Skēnopoios Material Investigation: Leather Tent-Stitching vs. Cilician Goat-Hair Cloth (Cilicium)</title>
+    <link href="https://testamentarchive.org/research/sk-nopoios-material-investigation-leather-tent-stitching-vs-cilician-goat-hair-c/" rel="alternate" type="text/html" />
+    <id>https://testamentarchive.org/research/sk-nopoios-material-investigation-leather-tent-stitching-vs-cilician-goat-hair-c/</id>
+    <updated>2026-12-02T23:55:00Z</updated>
+    <category term="SCHOLARLY_INTERPRETATION" />
+    <summary>John Chrysostom PG 62.622 / PG 50.491; Origen; Hock (1980) pp. 20–25; van Driel-Murray (1990); Pliny NH 8.76 (cf. Pollux 7.189 Attic theatrical contrast)</summary>
+  </entry>
+  <entry>
+    <title>[Research · STRONGLY_SUPPORTED] Dispensational Distinction Between National Israel's Covenants and the Church as the Body of Christ</title>
+    <link href="https://testamentarchive.org/research/dispensational-distinction-between-national-israel-s-covenants-and-the-church-as/" rel="alternate" type="text/html" />
+    <id>https://testamentarchive.org/research/dispensational-distinction-between-national-israel-s-covenants-and-the-church-as/</id>
+    <updated>2026-12-02T23:55:00Z</updated>
+    <category term="THEOLOGICAL_CONCLUSION" />
+    <summary>Synthesized from Gen 15:17–21; Rom 11:25–29; Eph 2–3; L. S. Chafer, Grace (1922), pp. 15–18, 42–63</summary>
+  </entry>
+  <entry>
+    <title>[Research · STRONGLY_SUPPORTED] Theological Significance of Saul's Pre-Conversion Blamelessness Under the Law vs. Surpassing Grace in Christ</title>
+    <link href="https://testamentarchive.org/research/theological-significance-of-saul-s-pre-conversion-blamelessness-under-the-law-vs/" rel="alternate" type="text/html" />
+    <id>https://testamentarchive.org/research/theological-significance-of-saul-s-pre-conversion-blamelessness-under-the-law-vs/</id>
+    <updated>2026-12-02T23:55:00Z</updated>
+    <category term="THEOLOGICAL_CONCLUSION" />
+    <summary>Philippians 3:6–9; Galatians 1:13–16; 2:16–21; Chafer, Grace (1922) pp. 15–18, 74–78</summary>
+  </entry>
+  <entry>
+    <title>[Study · DEBATED] The Acts 22:3 Majuscule Syntax Test &amp; Gamaliel's Pharisaic Akribeia</title>
+    <link href="https://testamentarchive.org/topics/the-acts-22-3-majuscule-syntax-test-gamaliel-s-pharisaic-akribeia/" rel="alternate" type="text/html" />
+    <id>https://testamentarchive.org/topics/the-acts-22-3-majuscule-syntax-test-gamaliel-s-pharisaic-akribeia/</id>
+    <updated>2026-12-02T23:55:00Z</updated>
+    <category term="SCHOLARLY_INTERPRETATION" />
+    <summary>Demonstrates how the absence of punctuation in first-century Greek scriptio continua creates a genuine 50/50 scholarly division over whether Saul grew up in Jerusalem from infancy or arrived from Tarsus as an adolescent—while confirming the 1st-century historicity of Gamaliel's Pharisaic akribeia.</summary>
+  </entry>
+  <entry>
+    <title>[Study · STRONGLY_SUPPORTED] Saul and Paul: Roman Dual Naming vs. The Damascus Name-Change Myth</title>
+    <link href="https://testamentarchive.org/topics/saul-and-paul-roman-dual-naming-vs-the-damascus-name-change-myth/" rel="alternate" type="text/html" />
+    <id>https://testamentarchive.org/topics/saul-and-paul-roman-dual-naming-vs-the-damascus-name-change-myth/</id>
+    <updated>2026-12-02T23:55:00Z</updated>
+    <category term="SCHOLARLY_INTERPRETATION" />
+    <summary>Saul did not receive a new name 'Paul' at his Damascus Road conversion; as a Roman-citizen Diaspora Jew from Tarsus, he held both his Hebrew royal Benjaminite name (Sha'ul / Saulos) and his Latin cognomen (Paullus / Paulos) from birth, pivoting to Paulos in Acts 13:9 as his Gentile Aegean mission began.</summary>
+  </entry>
+</feed>

@@ -1,0 +1,152 @@
+# The Testament Archive — Archaeological Artifacts & Manuscripts Shard
+
+Canonical Base URL: https://testamentarchive.org | Produced by Power Digital Media LLC (https://powerdigitalmedia.org)
+Cite by Permanent Record ID, Canonical URL, and Primary Accession / Critical Edition.
+
+---
+
+
+## Papyrus 46 (P46 / Chester Beatty Biblical Papyrus II + P.Mich.inv. 6238)
+- **Permanent Record ID**: `MS-P46-MICH-6238` | **URL**: https://testamentarchive.org/artifacts/papyrus-46-2-cor-11-33/
+- **Holding Institution & Accession**: University of Michigan Library (Ann Arbor) & Chester Beatty Library (Dublin) (P.Mich.inv. 6238 (30 leaves, incl. fol. 71r–71v [scribal pp. 141–142]) + CBL BP II (56 leaves))
+- **Dating**: c. AD 175–225 (Kenyon, Comfort, Orsini & Clarysse consensus) (CIRCA_RANGE) | **Tier**: `VERIFIED` (`PRIMARY_HISTORICAL_EVIDENCE`)
+- **Original Language (Koine Greek (Scriptio Continua Majuscule))**: [Page 141 / fol. 71r, Kenyon ed.:] ΕΝ ΔΑΜΑϹΚΩ Ο ΕΘΝΑΡΧΗϹ ΑΡΕΤΑ ΤΟΥ ΒΑϹΙΛΕΩϹ ΕΦΡΟΥΡΕΙ ΤΗΝ ΠΟΛΙΝ ΔΑΜΑϹΚΗΝΩΝ ΠΙΑϹΑΙ ΜΕ ΚΑΙ ΔΙΑ ΘΥΡΙΔΟϹ | [Page 142 / fol. 71v, header ρμβ, line 1 on local scan:] ΕΝϹΑΡΓΑΝΗ ΕΧΑΛΑϹΘΗΝ ΔΙΑ ΤΟΥ ΤΕΙΧΟΥϹ ΚΑΙ ΕΞΕΦΥΓΟΝ ΤΑϹ ΧΕΙΡΑϹ ΑΥΤΟΥ
+- **Scholarly Translation**: [fol. 71r / p. 141:] In Damascus, the ethnarch of King Aretas was guarding the city of the Damascenes in order to seize me, and through a window | [fol. 71v / p. 142, line 1:] in a wicker basket (sarganē) I was lowered through the wall and escaped his hands.
+- **What This Object Demonstrates**: Preserves our earliest extant physical codex witness (~c. AD 175–225) to Paul's firsthand Damascus rope-basket escape under King Aretas IV (2 Cor 11:32–33).
+- **Critical Boundaries (What It Does NOT Demonstrate)**: Earliest extant papyrus witness (~c. AD 175–225) to Paul's own first-person Damascus escape account. Note paleographic boundary: local image p46_mich_6238_2cor11_33.jpg shows scribal page 142 (ρμβ = fol. 71v) starting at ΕΝϹΑΡΓΑΝΗ (2 Cor 11:33b), whereas King Aretas's ethnarch (11:32) and διὰ θυρίδος (11:33a) stand at the bottom of facing/preceding scribal page 141 (fol. 71r) in Kenyon's 1936 edition.
+
+## Ancient Mediterranean Forged Iron Artisan Cutting Blade
+- **Permanent Record ID**: `ART-MET-IRON-ARTISAN-KNIFE-03-24-13` | **URL**: https://testamentarchive.org/artifacts/ancient-forged-iron-artisan-blade/
+- **Holding Institution & Accession**: The Metropolitan Museum of Art, New York (Met Acc. 03.24.13 (Rogers Fund, 1903))
+- **Dating**: Late 4th – early 3rd century BC (Etruscan, Late Classical or Hellenistic comparative forged iron blade) (BROAD_PERIOD) | **Tier**: `STRONGLY_SUPPORTED` (`ARCHAEOLOGICAL_EVIDENCE`)
+- **Original Language (Uninscribed)**: Curved single-edged forged iron cutting blade.
+- **Scholarly Translation**: Portable ancient hand-held cutting knife.
+- **What This Object Demonstrates**: Illustrates the lightweight, portable scale (~20 cm) of ancient hand-cutting blades that an itinerant leatherworker (skēnopoios, Hock 1980) could carry in a travel pouch from city to city.
+- **Critical Boundaries (What It Does NOT Demonstrate)**: Etruscan Late Classical/Hellenistic blade (late 4th–early 3rd c. BC, NOT 1st-century Roman or Cilician) with a curved single-edged tanged profile rather than a Roman half-moon leatherworker's scalprum; displayed strictly with explicit '4th–3rd c. BC Comparative Ancient Iron Blade' labeling.
+
+## Hellenistic Civic Bronze Coin of Tarsus Excavated at Dura-Europos (YUAG 1938.6000.1624)
+- **Permanent Record ID**: `ART-YALE-TARSUS-COIN-1624` | **URL**: https://testamentarchive.org/artifacts/tarsus-civic-bronze-dura-europos/
+- **Holding Institution & Accession**: Yale University Art Gallery (YUAG inv. 1938.6000.1624 (YDEA 141053))
+- **Dating**: c. 164 BC (Hellenistic civic mint of Tarsus) (CIRCA_RANGE) | **Tier**: `VERIFIED` (`ARCHAEOLOGICAL_EVIDENCE`)
+- **Original Language (Koine Greek)**: Greek civic legend ΤΑΡΣΕΩΝ ('Of the Tarsians').
+- **Scholarly Translation**: Civic bronze issue of the Tarsians.
+- **What This Object Demonstrates**: Demonstrates Tarsus's longstanding autonomous Greek civic coinage and overland monetary circulation from Cilicia into Syria (excavated at Dura-Europos).
+- **Critical Boundaries (What It Does NOT Demonstrate)**: Minted c. 164 BC (Hellenistic period, prior to Roman Imperial 'Metropolis' issues) and preserved as a low-resolution excavation scan (480x360) suited for comparative grid/GIS pin rather than full-frame macro.
+
+## Silver Civic-Mint Coin of Tarsus Depicting Sandan on the Horned Winged Lion (BnF Gallica btv1b8574782r)
+- **Permanent Record ID**: `ART-BNF-TARSUS-TETRADRACHM-SANDAN` | **URL**: https://testamentarchive.org/artifacts/tarsus-sandan-silver-drachm/
+- **Holding Institution & Accession**: Cabinet des Médailles, Bibliothèque nationale de France (Paris) (BnF Département des Monnaies, médailles et antiques, ark:/12148/btv1b8574782r (2 of 2, Reverse))
+- **Dating**: Late 2nd century BC (128–123 BC, Alexander II Zabinas civic mint at Tarsus; iconographic type continued into 1st c. BC/AD) (NARROW_WINDOW) | **Tier**: `STRONGLY_SUPPORTED` (`ARCHAEOLOGICAL_EVIDENCE`)
+- **Original Language (Koine Greek)**: ΒΑΣΙΛΕΩΣ ΑΛΕΞΑΝΔΡΟΥ (with Tarsus civic monograms flanking Sandan standing on horned, winged lion)
+- **Scholarly Translation**: Of King Alexander [struck at Tarsus civic mint, depicting the Anatolian-Cilician deity Sandan standing upon a horned winged lion].
+- **What This Object Demonstrates**: Demonstrates Tarsus's deep-rooted monetary wealth, Hellenistic Greek epigraphy, and native Anatolian-Greek civic religion forming the pagan environment around Tarsus's Jewish minority.
+- **Critical Boundaries (What It Does NOT Demonstrate)**: Hellenistic Seleucid/civic silver drachm struck 128–123 BC (~130 years prior to Saul's lifetime); on-screen lower-third must explicitly state '128–123 BC Hellenistic Tarsus Silver Drachm' to illustrate enduring Tarsian Sandan iconography without implying a 1st-c. AD strike.
+
+## Hellenistic Silver Tetradrachm of Antiochus VIII Grypus Struck at Tarsus (Obverse Portrait)
+- **Permanent Record ID**: `ART-BNF-TARSUS-ANTIOCHUS-VIII-OBV` | **URL**: https://testamentarchive.org/artifacts/tarsus-antiochus-viii-tetradrachm/
+- **Holding Institution & Accession**: Cabinet des Médailles, Bibliothèque nationale de France (Paris) (BnF Cabinet des Médailles — Tarsus Royal/Civic Mint Obverse)
+- **Dating**: c. 121–96 BC (Late Hellenistic Seleucid mint at Tarsus) (CIRCA_RANGE) | **Tier**: `STRONGLY_SUPPORTED` (`ARCHAEOLOGICAL_EVIDENCE`)
+- **Original Language (Koine Greek)**: Diademed head of Antiochus VIII Grypus right within fillet border.
+- **Scholarly Translation**: Seleucid royal portrait obverse paired with Tarsus Sandan pyre reverse.
+- **What This Object Demonstrates**: Illustrates the late Seleucid monetary transition in Cilicia Pedias immediately prior to Pompey's 67–64 BC Roman reorganization.
+- **Critical Boundaries (What It Does NOT Demonstrate)**: Late 2nd-century BC Hellenistic royal obverse; must carry explicit '121–96 BC Hellenistic Tarsus Tetradrachm' dating.
+
+## Excavated Basalt-Paved Colonnaded Roman Street, Tarsus (Cumhuriyet Alanı)
+- **Permanent Record ID**: `ART-TARSUS-ROMAN-STREET` | **URL**: https://testamentarchive.org/artifacts/tarsus-basalt-colonnaded-street/
+- **Holding Institution & Accession**: Tarsus Museum / Turkish Ministry of Culture and Tourism (Tarsus Antik Yol (Ancient Road Open-Air Museum, Cumhuriyet Alanı))
+- **Dating**: Late 1st c. BC – 1st c. AD (with later Roman repairs) (BROAD_PERIOD) | **Tier**: `VERIFIED` (`ARCHAEOLOGICAL_EVIDENCE`)
+- **Original Language (Uninscribed)**: In-situ polygonal basalt paving stones, wheel ruts, drainage engineering, and column bases.
+- **Scholarly Translation**: Civic Roman street infrastructure of Tarsus in Cilicia Pedias.
+- **What This Object Demonstrates**: Demonstrates the monumental Late Hellenistic / Early Roman urban street grid of Tarsus (~6.5m-wide black polygonal basalt paving with central vaulted drainage sewer, curbstones, and colonnaded stylobates excavated in 1993 at Cumhuriyet Alanı).
+- **Critical Boundaries (What It Does NOT Demonstrate)**: Does not prove which specific residential block Saul's family inhabited; note also that the legacy vault trench photo was excluded during QA because it depicted an unpaved earthen cut rather than the Cumhuriyet Alanı basalt street (authentic Cumhuriyet Alanı plates remain URL-referenced on CC_BY_SA_ON_HOLD).
+
+## Second Temple Judean Carved Limestone Ossuary with Gabled Lid
+- **Permanent Record ID**: `ART-MET-JERUSALEM-OSSUARY-X248` | **URL**: https://testamentarchive.org/artifacts/jerusalem-chalkstone-ossuary-met/
+- **Holding Institution & Accession**: The Metropolitan Museum of Art, New York (Met Acc. X.248.11a, b (Limestone Ossuary with Rosette Reliefs and Lid))
+- **Dating**: 1st Century BC – AD 70 (BROAD_PERIOD) | **Tier**: `VERIFIED` (`ARCHAEOLOGICAL_EVIDENCE`)
+- **Original Language (Uninscribed)**: High-relief six-petalled rosettes with traces of red pigment and a one-line Greek inscription naming ΦΙΛΟΥΤΑΡΙΟΝ (Philoutarion) and ΑΝΝΙΟΣ (Annios).
+- **Scholarly Translation**: Greek burial inscription of Philoutarion and Annios (Hellenized Jewish secondary burial in Late Second Temple Judea) within aniconic rosette ornamentation.
+- **What This Object Demonstrates**: Illustrates Second Temple Judean limestone stonecraft (stone being unsusceptible to Levitical ritual impurity, John 2:6; m. Kelim 10:1) and Pharisaic-era individual bodily resurrection burial customs.
+- **Critical Boundaries (What It Does NOT Demonstrate)**: Comparative Jerusalem-region Hellenized Jewish limestone ossuary (naming Philoutarion and Annios, unrelated to Saul's family).
+
+## Herodian Jerusalem Temple Mount Warning Inscription (Soreg Balustrade Stone)
+- **Permanent Record ID**: `ART-JERUSALEM-TEMPLE-SOREG-OGIS598` | **URL**: https://testamentarchive.org/artifacts/temple-soreg-warning-inscription/
+- **Holding Institution & Accession**: Istanbul Archaeological Museum (Inv. 2419, excavated original) / The Israel Museum, Jerusalem (display replica shown in local photograph) (Istanbul Archaeological Museum Inv. 2419 / OGIS 598 / CIIP I.1 No. 2)
+- **Dating**: c. 20 BC – AD 70 (Herodian Temple Precinct) (BROAD_PERIOD) | **Tier**: `VERIFIED` (`ARCHAEOLOGICAL_EVIDENCE`)
+- **Original Language (Koine Greek)**: ΜΗΘΕΝΑ ΑΛΛΟΓΕΝΗ ΕΙΣΠΟΡΕΥΕΣΘΑΙ ΕΝΤΟΣ ΤΟΥ ΠΕΡΙ ΤΟ ΙΕΡΟΝ ΤΡΥΦΑΚΤΟΥ ΚΑΙ ΠΕΡΙΒΟΛΟΥ ΟΣ Δ ΑΝ ΛΗΦΘΗ ΕΑΥΤΩΙ ΑΙΤΙΟΣ ΕΣΤΑΙ ΔΙΑ ΤΟ ΕΞΑΚΟΛΟΥΘΕΙΝ ΘΑΝΑΤΟΝ
+- **Scholarly Translation**: No foreigner [Gentile] is to enter within the balustrade and forecourt around the sacred precinct. Whoever is caught will himself be responsible for his ensuing death.
+- **What This Object Demonstrates**: Physically confirms Josephus (BJ 5.193–194; 6.124–126), explaining both the lethal intensity surrounding perceived threats to the Temple (Acts 6:13–14; 21:28–31) and the sole documented arena where Rome delegated capital execution authority to Jerusalem Temple officials.
+- **Critical Boundaries (What It Does NOT Demonstrate)**: Does not prove that Roman governors relinquished general capital execution rights (ius gladii), though Josephus (BJ 6.124–126) states Rome permitted Jewish enforcement of this specific sanctuary boundary; note also that Tamar Hayardeni's local photograph depicts the Israel Museum exhibition replica (with modern red-painted rubrication) rather than the uncolored Istanbul limestone block.
+
+## Bronze Coin of King Aretas IV Philopatris (Dura-Europos Excavations)
+- **Permanent Record ID**: `ART-NAB-ARETAS-YALE-2092` | **URL**: https://testamentarchive.org/artifacts/aretas-iv-bronze-coin-yale/
+- **Holding Institution & Accession**: Yale University Art Gallery (YUAG inv. 1938.6000.2092 (cf. Meshorer Nabataean #94–114))
+- **Dating**: 9 BC – AD 40 (TERMINUS_ANTE_QUEM) | **Tier**: `VERIFIED` (`ARCHAEOLOGICAL_EVIDENCE`)
+- **Original Language (Nabataean Aramaic)**: Nabataean Aramaic legend naming Aretas, King of the Nabataeans, Lover of His People.
+- **Scholarly Translation**: Aretas, King of the Nabataeans, Lover of His People.
+- **What This Object Demonstrates**: Provides cleared CC0 excavated museum verification of King Aretas IV's titulature and northern Syrian circulation.
+- **Critical Boundaries (What It Does NOT Demonstrate)**: Does not establish Nabataean civic annexation of Damascus.
+
+## Roman Monumental Arch on the Via Recta ('Street Called Straight'), Damascus
+- **Permanent Record ID**: `ART-DAMASCUS-VIA-RECTA-ARCH` | **URL**: https://testamentarchive.org/artifacts/damascus-via-recta-roman-arch/
+- **Holding Institution & Accession**: Directorate-General of Antiquities and Museums (DGAM), Syria / UNESCO Ref. 20 (UNESCO World Heritage Site 20 — Roman Arch on Midhat Pasha / Bab Sharqi Axis)
+- **Dating**: 1st c. AD street axis with 2nd/3rd c. AD Severan arch superstructure (BROAD_PERIOD) | **Tier**: `STRONGLY_SUPPORTED` (`ARCHAEOLOGICAL_EVIDENCE`)
+- **Original Language (Uninscribed)**: In-situ monumental triple-passage Roman street arch foundations and colonnade axis.
+- **Scholarly Translation**: Architectural monument marking Damascus's east-west rhymē eutheia ('Straight Street', Acts 9:11).
+- **What This Object Demonstrates**: Confirms the physical urban corridor of Damascus's Roman East-West thoroughfare.
+- **Critical Boundaries (What It Does NOT Demonstrate)**: Upper standing arch masonry dates to Severan rebuilding, not AD 34; does not locate Judas's house.
+
+## Theodotos Synagogue Dedication Inscription (Pre-AD 70 Greek Diaspora Synagogue in Jerusalem)
+- **Permanent Record ID**: `ART-JERUSALEM-THEODOTOS-SYNAGOGUE-CIJ1404` | **URL**: https://testamentarchive.org/artifacts/theodotos-synagogue-inscription/
+- **Holding Institution & Accession**: Israel Antiquities Authority / Rockefeller Archaeological Museum & The Israel Museum, Jerusalem (IAA S-842 (CIJ II 1404 / CIIP I.1 No. 9))
+- **Dating**: Early-to-Mid 1st Century AD (strictly pre-AD 70 — exact contemporary of Saul and Stephen!) (BROAD_PERIOD) | **Tier**: `VERIFIED` (`ARCHAEOLOGICAL_EVIDENCE`)
+- **Original Language (Koine Greek)**: ΘΕΟΔΟΤΟΣ ΟΥΕΤΤΗΝΟΥ ΙΕΡΕΥΣ ΚΑΙ ΑΡΧΙΣΥΝΑΓΩΓΟΣ ΥΙΟΣ ΑΡΧΙΣΥΝΑΓΩΓΟΥ ΥΙΩΝΟΣ ΑΡΧΙΣΥΝΑΓΩΓΟΥ ΩΚΟΔΟΜΗΣΕ ΤΗΝ ΣΥΝΑΓΩΓΗΝ ΕΙΣ ΑΝΑΓΝΩΣΙΝ ΝΟΜΟΥ ΚΑΙ ΕΙΣ ΔΙΔΑΧΗΝ ΕΝΤΟΛΩΝ ΚΑΙ ΤΟΝ ΞΕΝΩΝΑ ΚΑΙ ΤΑ ΔΩΜΑΤΑ ΚΑΙ ΤΑ ΧΡΗΣΤΗΡΙΑ ΤΩΝ ΥΔΑΤΩΝ ΕΙΣ ΚΑΤΑΛΥΜΑ ΤΟΙΣ ΧΡΗΖΟΥΣΙΝ ΑΠΟ ΤΗΣ ΞΕΝΗΣ...
+- **Scholarly Translation**: Theodotos son of Vettenus, priest and synagogue-ruler, son of a synagogue-ruler, grandson of a synagogue-ruler, built the synagogue for the reading of the Law and for the teaching of the commandments, and the guest-house, rooms, and water installations [miqva'ot] as lodging for those needing them from abroad...
+- **What This Object Demonstrates**: Provides direct pre-AD 70 Jerusalem stone proof of: (1) a Greek-speaking Jerusalem synagogue serving Diaspora Jews 'from abroad', (2) Torah reading & commandment instruction as the core 1st-century synagogue function, and (3) a Jewish priestly family bearing the Latin Roman freedman gentilicium Vettenus (gens Vettia)—strongly illuminating the 'Synagogue of the Freedmen (Libertinoi)... and those from Cilicia' in Acts 6:9!
+- **Critical Boundaries (What It Does NOT Demonstrate)**: Cannot be proven beyond doubt to be the single physical building of Acts 6:9, nor does it name Saul or Stephen.
+
+## Ornate Inscribed Limestone Ossuary of Yehosef bar Qayafa (High Priest Caiaphas Family Tomb)
+- **Permanent Record ID**: `ART-JERUSALEM-CAIAPHAS-OSSUARY-IAA1990` | **URL**: https://testamentarchive.org/artifacts/caiaphas-ossuary/
+- **Holding Institution & Accession**: Israel Antiquities Authority / On Display at The Israel Museum, Jerusalem (IAA 1990-596 (CIIP I.1 No. 461))
+- **Dating**: Mid 1st Century AD (High Priest Joseph Caiaphas served AD 18–36/37) (NARROW_WINDOW) | **Tier**: `VERIFIED` (`ARCHAEOLOGICAL_EVIDENCE`)
+- **Original Language (Jewish Palestinian Aramaic)**: יהוסף בר קיפא / יהוסף בר קפא (inscribed twice in Aramaic script on back and narrow side)
+- **Scholarly Translation**: Joseph, son of Caiaphas.
+- **What This Object Demonstrates**: Grounds the Sadducean High Priest Joseph Caiaphas (who governed the Jerusalem Temple & Sanhedrin from AD 18 until Vitellius deposed him in AD 36/37—covering Jesus' trial, Stephen's trial, and likely Saul's Damascus mandate in Acts 9:1–2) in concrete 1st-century Jerusalem material culture.
+- **Critical Boundaries (What It Does NOT Demonstrate)**: Minority epigraphic reading (Qupha) is noted in scholarly literature, though majority consensus links the tomb to the high-priestly Caiaphas family.
+
+## Inscribed Limestone Dedicatory Block of Pontius Pilate from Caesarea Maritima ('The Pilate Stone')
+- **Permanent Record ID**: `ART-CAESAREA-PILATE-TIBERIEUM-IAA1961` | **URL**: https://testamentarchive.org/artifacts/pontius-pilate-tiberieum-inscription/
+- **Holding Institution & Accession**: Israel Antiquities Authority / Permanent Display at The Israel Museum, Jerusalem (IAA 1961-529 (CIIP II No. 1277; AE 1963 no. 104))
+- **Dating**: AD 26–36 (Prefecture of Pontius Pilate under Emperor Tiberius) (NARROW_WINDOW) | **Tier**: `STRONGLY_SUPPORTED` (`ARCHAEOLOGICAL_EVIDENCE`)
+- **Original Language (Classical Monumental Latin)**: [DIS AUGUSTI]S TIBERIEUM / [... PO]NTIUS PILATUS / [PRAEF]ECTUS IUDA[EA]E / [... FECIT D]E[DICAVIT]
+- **Scholarly Translation**: [To the Divine Augusti — or: For the Sailors, this] Tiberieum — [... Po]ntius Pilate, [Pref]ect of Juda[ea], [... built and d]e[dicated] (CIIP II 1277; letter heights 6.5–3.0 cm).
+- **What This Object Demonstrates**: Provides contemporary, in-situ first-century monumental Latin epigraphic proof of Pontius Pilate's historicity at his coastal capital Caesarea Maritima, establishing his exact pre-Claudian equestrian title praefectus Iudaeae ('Prefect of Judea') and materially anchoring the Roman prefectural administration co-terminous with High Priest Joseph bar Caiaphas (AD 18–36/37).
+- **Critical Boundaries (What It Does NOT Demonstrate)**: Does not mention Jesus of Nazareth or Jerusalem judicial proceedings, and because the left ~41% of the stone face was chiselled flat during 4th-century theater step reuse, the lost opening word(s) before TIBERIEUM remain debated between an imperial-cult structure ([Dis Augusti]s: Frova/Eck) and a harbor lighthouse tower ([nautis]: Alföldy).
+
+## Inscribed Rock-Cut Tomb of a Nabataean Prefect Family, Qasr al-Bint Tomb 21 (Hegra)
+- **Permanent Record ID**: `ART-HEGRA-TOMB21-NABATAEA` | **URL**: https://testamentarchive.org/artifacts/hegra-nabataean-prefect-tomb-21/
+- **Holding Institution & Accession**: UNESCO Hegra Archaeological Site (Al-Ula) (Hegra Monument IGN 21 — Nabataean Tomb Inscription CIS II 200 / JSNab 7 (Year 36 of Aretas IV = AD 27/28))
+- **Dating**: Reign of King Aretas IV (9 BC – AD 40) (EXACT_YEAR) | **Tier**: `VERIFIED` (`ARCHAEOLOGICAL_EVIDENCE`)
+- **Original Language (Nabataean Aramaic)**: Dated Nabataean Aramaic legal-funerary inscription naming Arus son of Farwan (prefect/strategos) and masons.
+- **Scholarly Translation**: Dated Nabataean legal tomb-facade inscription made for Arus son of Farwan (where Farwan, Arus's father, bears the military-administrative title hprk' = hipparch/prefect) in Year 36 of 'Aretas, King of the Nabataeans, Lover of His People' (AD 27/28).
+- **What This Object Demonstrates**: Demonstrates dated 1st-century Nabataean royal titulature ('Aretas, King of the Nabataeans, Lover of His People') and Nabataean military-governor administration (hprk' / hipparch, comparable to 2 Cor 11:32's ethnarchēs) during the exact decade preceding Saul's Damascus crisis.
+- **Critical Boundaries (What It Does NOT Demonstrate)**: Southern Nabataean monument; does not trace Paul's personal route.
+
+## Roman Bronze Military Diploma Conferring Hereditary Roman Citizenship (Civitas Romana)
+- **Permanent Record ID**: `ART-MET-ROMAN-MILITARY-DIPLOMA-23-160-32` | **URL**: https://testamentarchive.org/artifacts/roman-bronze-citizenship-diploma/
+- **Holding Institution & Accession**: The Metropolitan Museum of Art, New York (Met Acc. 23.160.32a, b (CIL XVI 97 — Issued July 5, AD 149 under Antoninus Pius))
+- **Dating**: July 5, AD 149 (Reign of Antoninus Pius — comparative 2nd-century specimen of Imperial Roman bronze citizenship diptych format) (EXACT_YEAR) | **Tier**: `STRONGLY_SUPPORTED` (`ARCHAEOLOGICAL_EVIDENCE`)
+- **Original Language (Latin)**: Imp(erator) Caes(ar) divi Hadriani f(ilius)... equitibus et peditibus... civitatem Romanam qui eorum non haberent dedit et conubium...
+- **Scholarly Translation**: The Emperor Caesar... has granted Roman citizenship (civitatem Romanam) to those cavalrymen and infantrymen who did not possess it, and legal marriage, passing citizen rights to their descendants.
+- **What This Object Demonstrates**: Illustrates the tangible bronze documentary mechanics by which non-citizen provincials earned hereditary civitas Romana—one of the primary comparative models for how an ancestor of Saul could acquire Roman citizenship.
+- **Critical Boundaries (What It Does NOT Demonstrate)**: Dates to July 5, AD 149 (2nd century AD) and documents an auxiliary infantryman's (ex pedite, Dasmenus son of Festus of the Azali) honesta missio in Pannonia Superior rather than a 1st-century BC/AD civilian manumission or viritane grant to Saul's family; on-screen provenance must explicitly label it 'Comparative Roman Bronze Citizenship Diploma (AD 149)'.
+
+## Eastern Mediterranean Woven Tunic Fragment with Tapestry Clavi Band
+- **Permanent Record ID**: `ART-CMA-TUNIC-CLAVI-1926-143` | **URL**: https://testamentarchive.org/artifacts/mediterranean-woven-tunic-clavi/
+- **Holding Institution & Accession**: The Cleveland Museum of Art (CMA 1926.143 (Gift of J. H. Wade))
+- **Dating**: Late Roman / Byzantine Comparative (c. AD 400–600; paired with 1st–2nd c. AD Judean Desert Cave of Letters corpus) (CIRCA_RANGE) | **Tier**: `STRONGLY_SUPPORTED` (`ARCHAEOLOGICAL_EVIDENCE`)
+- **Original Language (Uninscribed)**: Aniconic tapestry-woven vertical clavi stripe integrated directly on the loom into undyed linen tabby weave.
+- **Scholarly Translation**: Not inscribed (structural textile weave specimen).
+- **What This Object Demonstrates**: Illustrates the physical loom density, S-spun flax/wool fiber transition, and vertical clavi band geometry typical of Roman-era Eastern Mediterranean tunics.
+- **Critical Boundaries (What It Does NOT Demonstrate)**: Postdates Saul's first-century lifetime by roughly three to four centuries and originates from Egypt rather than Cilicia or Judea; displayed strictly as a cleared CC0 material weave analog alongside published Cave of Letters archaeological metrics.
+

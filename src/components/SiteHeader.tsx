@@ -3,15 +3,18 @@
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useState } from "react";
-import { Menu, X, ShieldCheck } from "lucide-react";
+import { Menu, X, ShieldCheck, Search } from "lucide-react";
 import { cn } from "@/lib/utils";
 
 const NAV_ITEMS = [
   { label: "Overview", href: "/" },
-  { label: "Episode 01 Dossier", href: "/episodes/before-paul/" },
-  { label: "Artifact Vault", href: "/vault/" },
-  { label: "For Scholars & Archives", href: "/scholars/" },
-  { label: "Contact & Masthead", href: "/contact/" },
+  { label: "Research Archive", href: "/research/" },
+  { label: "Artifact Vault", href: "/artifacts/" },
+  { label: "People & Places", href: "/people/" },
+  { label: "Atlas & Chronology", href: "/map/" },
+  { label: "Passages & Topics", href: "/topics/" },
+  { label: "Episodes", href: "/episodes/" },
+  { label: "Virtual Museum", href: "/museum/" },
 ];
 
 export function SiteHeader() {
@@ -20,27 +23,32 @@ export function SiteHeader() {
 
   const isActive = (href: string) => {
     if (href === "/") return pathname === "/";
-    return pathname?.startsWith(href.replace(/\/$/, ""));
+    const clean = href.replace(/\/$/, "");
+    if (clean === "/artifacts" && pathname?.startsWith("/vault")) return true;
+    if (clean === "/people" && pathname?.startsWith("/places")) return true;
+    if (clean === "/map" && (pathname?.startsWith("/timeline") || pathname?.startsWith("/events"))) return true;
+    if (clean === "/research" && pathname?.startsWith("/sources")) return true;
+    return pathname?.startsWith(clean);
   };
 
   return (
     <header className="sticky top-0 z-50 border-b border-bronze/20 bg-obsidian/92 backdrop-blur-md">
-      <div className="mx-auto flex max-w-7xl items-center justify-between px-6 py-4 lg:px-8">
-        <Link href="/" className="group flex items-center gap-3.5">
-          <div className="flex h-10 w-10 items-center justify-center border border-bronze/45 bg-bathymetry font-serif text-lg font-semibold tracking-widest text-bronze transition-colors group-hover:border-gold group-hover:text-gold">
+      <div className="mx-auto flex h-[74px] max-w-7xl items-center justify-between gap-3 px-6 lg:px-8">
+        <Link href="/" className="group flex shrink-0 items-center gap-3">
+          <div className="flex h-9 w-9 shrink-0 items-center justify-center border border-bronze/45 bg-bathymetry font-serif text-base font-semibold tracking-widest text-bronze transition-colors group-hover:border-gold group-hover:text-gold">
             TA
           </div>
-          <div>
-            <div className="font-serif text-lg font-semibold tracking-wide text-parchment sm:text-xl">
+          <div className="whitespace-nowrap">
+            <div className="font-serif text-base leading-tight font-semibold tracking-wide text-parchment sm:text-lg">
               THE TESTAMENT ARCHIVE
             </div>
-            <div className="font-mono text-[10px] tracking-[0.22em] text-parchment-muted uppercase">
-              Historical &amp; Archaeological Documentary Series
+            <div className="font-mono text-[9px] leading-tight tracking-[0.16em] text-parchment-muted uppercase">
+              Biblical &amp; Archaeological Research
             </div>
           </div>
         </Link>
 
-        <nav className="hidden items-center gap-0.5 xl:flex" aria-label="Primary">
+        <nav className="hidden shrink-0 items-center gap-0.5 xl:flex" aria-label="Primary">
           {NAV_ITEMS.map((item) => {
             const active = isActive(item.href);
             return (
@@ -48,9 +56,9 @@ export function SiteHeader() {
                 key={item.href}
                 href={item.href}
                 className={cn(
-                  "whitespace-nowrap px-3 py-2 text-[13px] font-medium transition-colors",
+                  "whitespace-nowrap px-2 py-1.5 text-[12.5px] font-medium transition-colors 2xl:px-2.5 2xl:text-[13px]",
                   active
-                    ? "text-gold"
+                    ? "border-b border-gold text-gold"
                     : "text-parchment-muted hover:text-parchment"
                 )}
               >
@@ -59,11 +67,22 @@ export function SiteHeader() {
             );
           })}
           <Link
+            href="/search/"
+            aria-label="Search the Testament Archive"
+            className={cn(
+              "ml-1 inline-flex shrink-0 items-center gap-1 border border-bronze/35 bg-bathymetry px-2 py-1.5 font-mono text-[10.5px] tracking-wider whitespace-nowrap uppercase transition-colors hover:border-gold hover:text-gold",
+              pathname?.startsWith("/search") ? "border-gold text-gold" : "text-parchment-muted"
+            )}
+          >
+            <Search className="h-3.5 w-3.5" />
+            Search
+          </Link>
+          <Link
             href="/scholars/"
-            className="ml-2.5 inline-flex items-center gap-1.5 whitespace-nowrap border border-bronze/50 bg-bronze/10 px-3.5 py-2 font-mono text-[11px] tracking-wider text-gold uppercase transition-colors hover:border-gold hover:bg-bronze/20"
+            className="ml-1.5 inline-flex shrink-0 items-center gap-1 whitespace-nowrap border border-bronze/50 bg-bronze/10 px-2.5 py-1.5 font-mono text-[10.5px] tracking-wider text-gold uppercase transition-colors hover:border-gold hover:bg-bronze/20"
           >
             <ShieldCheck className="h-3.5 w-3.5" />
-            Editorial Charter
+            Charter
           </Link>
         </nav>
 
@@ -96,6 +115,31 @@ export function SiteHeader() {
                 {item.label}
               </Link>
             ))}
+            <div className="flex flex-wrap gap-2 pt-2">
+              <Link
+                href="/search/"
+                onClick={() => setMobileOpen(false)}
+                className="inline-flex items-center gap-1.5 border border-bronze/40 bg-obsidian px-3.5 py-2 font-mono text-xs text-gold uppercase"
+              >
+                <Search className="h-3.5 w-3.5" />
+                Search Archive
+              </Link>
+              <Link
+                href="/scholars/"
+                onClick={() => setMobileOpen(false)}
+                className="inline-flex items-center gap-1.5 border border-bronze/50 bg-bronze/15 px-3.5 py-2 font-mono text-xs text-gold uppercase"
+              >
+                <ShieldCheck className="h-3.5 w-3.5" />
+                Editorial Charter
+              </Link>
+              <Link
+                href="/contact/"
+                onClick={() => setMobileOpen(false)}
+                className="inline-flex items-center border border-bronze/30 bg-obsidian px-3.5 py-2 font-mono text-xs text-parchment-muted uppercase"
+              >
+                Contact &amp; Masthead
+              </Link>
+            </div>
           </div>
         </div>
       )}

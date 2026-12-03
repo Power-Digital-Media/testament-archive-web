@@ -1,0 +1,1012 @@
+import type { Metadata } from "next";
+import type {
+  CanonicalArtifact,
+  CanonicalClaim,
+  CanonicalEvent,
+  CanonicalPerson,
+  CanonicalPlace,
+  CanonicalSource,
+  CanonicalTopic,
+} from "@/lib/archiveRepository";
+
+export const SITE_URL = "https://testamentarchive.org";
+export const PDM_URL = "https://powerdigitalmedia.org";
+export const DEFAULT_OG_IMAGE = `${SITE_URL}/media/og-testament-archive.jpg`;
+
+export interface CuratorialFaqItem {
+  question: string;
+  answer: string;
+}
+
+const WIKIDATA_AUTHORITY_TOPICS = [
+  {
+    "@type": "DefinedTerm",
+    name: "Biblical archaeology",
+    sameAs: "https://www.wikidata.org/wiki/Q794700",
+  },
+  {
+    "@type": "DefinedTerm",
+    name: "Second Temple Judaism",
+    sameAs: "https://www.wikidata.org/wiki/Q1266810",
+  },
+  {
+    "@type": "DefinedTerm",
+    name: "Epigraphy",
+    sameAs: "https://www.wikidata.org/wiki/Q181098",
+  },
+  {
+    "@type": "DefinedTerm",
+    name: "Papyrology",
+    sameAs: "https://www.wikidata.org/wiki/Q757214",
+  },
+  {
+    "@type": "DefinedTerm",
+    name: "Numismatics",
+    sameAs: "https://www.wikidata.org/wiki/Q631286",
+  },
+  {
+    "@type": "DefinedTerm",
+    name: "New Testament textual criticism",
+    sameAs: "https://www.wikidata.org/wiki/Q1979144",
+  },
+  {
+    "@type": "DefinedTerm",
+    name: "Koine Greek",
+    sameAs: "https://www.wikidata.org/wiki/Q107358",
+  },
+  {
+    "@type": "DefinedTerm",
+    name: "Roman Near East",
+    sameAs: "https://www.wikidata.org/wiki/Q3399982",
+  },
+];
+
+export function buildInstitutionalMetadata({
+  title,
+  description,
+  canonicalPath,
+  imageUrl,
+  keywords = [],
+  ogType = "article",
+}: {
+  title: string;
+  description: string;
+  canonicalPath: string;
+  imageUrl?: string | null;
+  keywords?: string[];
+  ogType?: "website" | "article" | "profile";
+}): Metadata {
+  const normalizedPath = canonicalPath.startsWith("/")
+    ? canonicalPath
+    : `/${canonicalPath}`;
+  const fullUrl = `${SITE_URL}${normalizedPath}`;
+  const ogImg = imageUrl
+    ? imageUrl.startsWith("http")
+      ? imageUrl
+      : `${SITE_URL}${imageUrl}`
+    : DEFAULT_OG_IMAGE;
+  const cleanDesc =
+    description.length > 160
+      ? `${description.slice(0, 157).replace(/\s+\S*$/, "").trim()}...`
+      : description;
+
+  return {
+    title,
+    description: cleanDesc,
+    keywords: [
+      "The Testament Archive",
+      "biblical archaeology",
+      "Second Temple Judaism",
+      "New Testament history",
+      "primary inscriptions",
+      "ancient manuscripts",
+      ...keywords,
+    ],
+    authors: [
+      { name: "The Testament Archive Research Institution", url: SITE_URL },
+      { name: "Power Digital Media LLC", url: PDM_URL },
+    ],
+    creator: "The Testament Archive",
+    publisher: "The Testament Archive (Power Digital Media LLC)",
+    alternates: {
+      canonical: fullUrl,
+    },
+    robots: {
+      index: true,
+      follow: true,
+      nocache: false,
+      googleBot: {
+        index: true,
+        follow: true,
+        "max-snippet": -1,
+        "max-image-preview": "large",
+        "max-video-preview": -1,
+      },
+    },
+    openGraph: {
+      title: `${title} | The Testament Archive`,
+      description: cleanDesc,
+      url: fullUrl,
+      siteName: "The Testament Archive",
+      locale: "en_US",
+      type: ogType,
+      images: [
+        {
+          url: ogImg,
+          alt: title,
+        },
+      ],
+    },
+    twitter: {
+      card: "summary_large_image",
+      title: `${title} | The Testament Archive`,
+      description: cleanDesc,
+      images: [ogImg],
+    },
+  };
+}
+
+export function buildBreadcrumbNode(
+  crumbs: { name: string; path: string }[]
+): Record<string, unknown> {
+  return {
+    "@type": "BreadcrumbList",
+    itemListElement: crumbs.map((c, idx) => ({
+      "@type": "ListItem",
+      position: idx + 1,
+      name: c.name,
+      item: `${SITE_URL}${c.path}`,
+    })),
+  };
+}
+
+/**
+ * Root Institutional Entity Graph (`layout.tsx`):
+ * Establishes Google-eligible Organization + ResearchOrganization + ArchiveOrganization,
+ * explicit bidirectional parentOrganization/subOrganization entity bridge to Power Digital Media LLC,
+ * Virtual Museum department, WebSite (Site Names), DefinedTermSet (5-Tier Epistemic Standard),
+ * and CreativeWorkSeries. Uses zero deprecated or restricted Google rich-result types.
+ */
+export function buildRootInstitutionGraph(): Record<string, unknown> {
+  return {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": ["Organization", "Corporation"],
+        "@id": `${PDM_URL}/#organization`,
+        name: "Power Digital Media LLC",
+        url: PDM_URL,
+        logo: DEFAULT_OG_IMAGE,
+        telephone: "+1-601-446-2393",
+        address: {
+          "@type": "PostalAddress",
+          addressLocality: "Jackson",
+          addressRegion: "MS",
+          addressCountry: "US",
+        },
+        contactPoint: {
+          "@type": "ContactPoint",
+          contactType: "executive production & digital infrastructure",
+          email: "damein@powerdigitalmedia.org",
+          telephone: "+1-601-446-2393",
+          url: PDM_URL,
+        },
+        founder: {
+          "@type": "Person",
+          "@id": `${PDM_URL}/#damein-donald`,
+          name: "Damein Donald",
+          jobTitle: "Executive Producer & Lead Infrastructure Architect",
+          worksFor: { "@id": `${PDM_URL}/#organization` },
+        },
+        subOrganization: { "@id": `${SITE_URL}/#organization` },
+        sameAs: [PDM_URL],
+      },
+      {
+        "@type": ["Organization", "ResearchOrganization", "ArchiveOrganization"],
+        "@id": `${SITE_URL}/#organization`,
+        name: "The Testament Archive",
+        alternateName: [
+          "Testament Archive",
+          "The Testament Archive Research Institution",
+        ],
+        url: SITE_URL,
+        logo: DEFAULT_OG_IMAGE,
+        description:
+          "Independent biblical, historical, and archaeological research institution uniting a five-tier epistemic knowledge base, primary epigraphy and papyrology catalog, Pleiades/Itiner-e GIS atlas, documentary series, and Unreal Engine 5.8 virtual museum.",
+        email: "damein@testamentarchive.org",
+        publishingPrinciples: `${SITE_URL}/scholars/`,
+        correctionsPolicy: `${SITE_URL}/scholars/`,
+        parentOrganization: { "@id": `${PDM_URL}/#organization` },
+        founder: { "@id": `${PDM_URL}/#damein-donald` },
+        department: { "@id": `${SITE_URL}/#virtual-museum` },
+        contactPoint: [
+          {
+            "@type": "ContactPoint",
+            contactType: "academic & scholarly outreach",
+            email: "outreach@testamentarchive.org",
+            url: `${SITE_URL}/scholars/`,
+          },
+          {
+            "@type": "ContactPoint",
+            contactType: "museum & archival permissions",
+            email: "permissions@testamentarchive.org",
+            url: `${SITE_URL}/contact/`,
+          },
+        ],
+        knowsAbout: WIKIDATA_AUTHORITY_TOPICS,
+        sameAs: [SITE_URL, PDM_URL],
+      },
+      {
+        "@type": "Museum",
+        "@id": `${SITE_URL}/#virtual-museum`,
+        name: "The Testament Archive Virtual Museum",
+        url: `${SITE_URL}/museum/`,
+        description:
+          "First-person Unreal Engine 5.8 and WebGL virtual archaeological museum synchronized directly with The Testament Archive Knowledge Base.",
+        parentOrganization: { "@id": `${SITE_URL}/#organization` },
+      },
+      {
+        "@type": "WebSite",
+        "@id": `${SITE_URL}/#website`,
+        url: SITE_URL,
+        name: "The Testament Archive",
+        alternateName: ["Testament Archive", "testamentarchive.org"],
+        publisher: { "@id": `${SITE_URL}/#organization` },
+        creator: { "@id": `${PDM_URL}/#organization` },
+        inLanguage: "en-US",
+      },
+      {
+        "@type": ["CreativeWorkSeries", "TVSeries"],
+        "@id": `${SITE_URL}/#series`,
+        name: "The Testament Archive Documentary Series",
+        url: `${SITE_URL}/episodes/`,
+        producer: { "@id": `${SITE_URL}/#organization` },
+        productionCompany: { "@id": `${PDM_URL}/#organization` },
+        genre: ["Historical Documentary", "Biblical Archaeology", "Ancient History"],
+      },
+    ],
+  };
+}
+
+/**
+ * Home & Open Research Dataset Graph (`page.tsx`):
+ * Eligible for Google Dataset Search + BreadcrumbList + DefinedTermSet.
+ */
+export function buildHomeDatasetGraph(asOfDate: string): Record<string, unknown> {
+  return {
+    "@context": "https://schema.org",
+    "@graph": [
+      buildBreadcrumbNode([{ name: "Home", path: "/" }]),
+      {
+        "@type": "Dataset",
+        "@id": `${SITE_URL}/#dataset`,
+        name: "The Testament Archive — Canonical Biblical, Epigraphic & Archaeological Knowledge Graph",
+        description:
+          "Structured, provenance-audited dataset of ancient Mediterranean and Second Temple Judean inscriptions, papyri, numismatics, prosopography, Pleiades GIS coordinates, and epistemic historical claims.",
+        url: `${SITE_URL}/`,
+        identifier: "testament-archive-kb-v3.0.1",
+        version: "3.0.1",
+        isAccessibleForFree: true,
+        license: `${SITE_URL}/scholars/`,
+        creator: { "@id": `${SITE_URL}/#organization` },
+        publisher: { "@id": `${SITE_URL}/#organization` },
+        producer: { "@id": `${PDM_URL}/#organization` },
+        dateModified: asOfDate,
+        temporalCoverage: "-0330/0600",
+        keywords: [
+          "biblical archaeology",
+          "Second Temple Judaism",
+          "New Testament epigraphy",
+          "Papyrus 46",
+          "Pontius Pilate inscription",
+          "Caiaphas ossuary",
+          "Saul of Tarsus",
+          "Pleiades ancient geography",
+        ],
+        distribution: [
+          {
+            "@type": "DataDownload",
+            name: "Schema.org Linked-Data Knowledge Graph (JSON-LD)",
+            encodingFormat: "application/ld+json",
+            contentUrl: `${SITE_URL}/api-static/ai-citation-graph.json`,
+          },
+          {
+            "@type": "DataDownload",
+            name: "Complete Scholarly Markdown Corpus (llms-full.txt)",
+            encodingFormat: "text/markdown",
+            contentUrl: `${SITE_URL}/llms-full.txt`,
+          },
+          {
+            "@type": "DataDownload",
+            name: "Unreal Engine 5.8 Museum Manifest (JSON)",
+            encodingFormat: "application/json",
+            contentUrl: `${SITE_URL}/api-static/museum_manifest_v1.json`,
+          },
+        ],
+      },
+      {
+        "@type": "DefinedTermSet",
+        "@id": `${SITE_URL}/scholars/#epistemic-taxonomy`,
+        name: "The Testament Archive Five-Tier Epistemic Historical Grading Standard",
+        url: `${SITE_URL}/scholars/`,
+        publisher: { "@id": `${SITE_URL}/#organization` },
+      },
+    ],
+  };
+}
+
+export function buildArtifactFaqAndGraph(
+  artifact: CanonicalArtifact,
+  asOfDate: string
+): { faqs: CuratorialFaqItem[]; jsonLd: Record<string, unknown> } {
+  const pagePath = `/artifacts/${artifact.slug}/`;
+  const faqs: CuratorialFaqItem[] = [
+    {
+      question: `What is ${artifact.title} and where is it preserved?`,
+      answer: `${artifact.title} (Permanent Record ID: ${artifact.id}; Accession: ${artifact.accession}) is a ${artifact.dateDisplay} ${artifact.artifactClass.toLowerCase().replace(/_/g, " ")} held by ${artifact.holdingInstitution}. Provenance: ${artifact.discoveryProvenance}`,
+    },
+    {
+      question: `What does the original ${artifact.originalLanguage} text or object detail on ${artifact.title} record?`,
+      answer: `Original ${artifact.originalLanguage} text/feature: "${artifact.inscriptionOrObjectText}" — Scholarly translation: "${artifact.scholarlyTranslation}"`,
+    },
+    {
+      question: `What does ${artifact.title} historically demonstrate for biblical and ancient research?`,
+      answer: `${artifact.whatItDemonstrates} (Classified by The Testament Archive as ${artifact.epistemicCategory.replace(/_/g, " ")}, Evidentiary Tier: ${artifact.confidenceLevel}).`,
+    },
+    {
+      question: `What are the critical evidentiary boundaries—what does ${artifact.title} NOT prove?`,
+      answer: artifact.whatItDoesNotDemonstrate,
+    },
+  ];
+
+  const primary3d = artifact.models3d.find((m) => m.allowBrowserWebgl && m.webglGlbUrl);
+  const imgUrl = artifact.imageUrl ? `${SITE_URL}${artifact.imageUrl}` : DEFAULT_OG_IMAGE;
+
+  const entityNode: Record<string, unknown> = {
+    "@type": ["ArchiveComponent", "VisualArtwork"],
+    "@id": `${SITE_URL}${pagePath}#artifact`,
+    identifier: [
+      { "@type": "PropertyValue", propertyID: "PermanentRecordID", value: artifact.id },
+      { "@type": "PropertyValue", propertyID: "MuseumAccession", value: artifact.accession },
+      { "@type": "PropertyValue", propertyID: "EpistemicCategory", value: artifact.epistemicCategory },
+      { "@type": "PropertyValue", propertyID: "ConfidenceTier", value: artifact.confidenceLevel },
+      { "@type": "PropertyValue", propertyID: "ObjectAuthenticity", value: artifact.objectAuthenticityClass },
+    ],
+    name: artifact.title,
+    description: artifact.whatItDemonstrates,
+    url: `${SITE_URL}${pagePath}`,
+    image: imgUrl,
+    temporalCoverage: artifact.dateDisplay,
+    inLanguage: artifact.originalLanguage,
+    material: artifact.materialAndDimensions,
+    creditText: artifact.attributionCredit || artifact.holdingInstitution,
+    holdingArchive: {
+      "@type": "ArchiveOrganization",
+      name: artifact.holdingInstitution,
+      url: artifact.institutionalUrl,
+    },
+    isPartOf: { "@id": `${SITE_URL}/#dataset` },
+  };
+  if (primary3d?.webglGlbUrl) {
+    entityNode.subjectOf = {
+      "@type": "3DModel",
+      name: primary3d.title,
+      description: primary3d.mandatoryDisclosure,
+      contentUrl: `${SITE_URL}${primary3d.webglGlbUrl}`,
+      encodingFormat: "model/gltf-binary",
+      encoding: {
+        "@type": "MediaObject",
+        contentUrl: `${SITE_URL}${primary3d.webglGlbUrl}`,
+        encodingFormat: "model/gltf-binary",
+      },
+    };
+  }
+
+  const articleNode: Record<string, unknown> = {
+    "@type": ["Article", "ScholarlyArticle"],
+    "@id": `${SITE_URL}${pagePath}#dossier`,
+    headline: `${artifact.title} — Archaeological & Epigraphic Catalog Dossier`,
+    abstract: artifact.whatItDemonstrates,
+    description: artifact.whatItDemonstrates,
+    image: imgUrl,
+    datePublished: asOfDate,
+    dateModified: asOfDate,
+    author: { "@id": `${SITE_URL}/#organization` },
+    publisher: { "@id": `${SITE_URL}/#organization` },
+    about: { "@id": `${SITE_URL}${pagePath}#artifact` },
+    mainEntityOfPage: `${SITE_URL}${pagePath}`,
+  };
+
+  return {
+    faqs,
+    jsonLd: {
+      "@context": "https://schema.org",
+      "@graph": [
+        buildBreadcrumbNode([
+          { name: "Home", path: "/" },
+          { name: "Artifact Vault", path: "/artifacts/" },
+          { name: artifact.title, path: pagePath },
+        ]),
+        entityNode,
+        articleNode,
+      ],
+    },
+  };
+}
+
+export function buildClaimFaqAndGraph(
+  claim: CanonicalClaim,
+  citationTitles: string[],
+  asOfDate: string
+): { faqs: CuratorialFaqItem[]; jsonLd: Record<string, unknown> } {
+  const pagePath = `/research/${claim.slug}/`;
+  const faqs: CuratorialFaqItem[] = [
+    {
+      question: `What does primary historical and biblical evidence show regarding: ${claim.subject}?`,
+      answer: `${claim.claimStatement} (Evidentiary Tier: ${claim.confidenceLevel}; Category: ${claim.epistemicCategory.replace(/_/g, " ")}; Record ID: ${claim.id}).`,
+    },
+    {
+      question: `What scholarly disagreements or competing interpretations exist on ${claim.subject}?`,
+      answer: claim.scholarlyDisagreements,
+    },
+    {
+      question: `What are the historical limitations and evidentiary boundaries of this research claim?`,
+      answer: `${claim.evidenceScope} Limitations: ${claim.historicalLimitations}`,
+    },
+  ];
+
+  return {
+    faqs,
+    jsonLd: {
+      "@context": "https://schema.org",
+      "@graph": [
+        buildBreadcrumbNode([
+          { name: "Home", path: "/" },
+          { name: "Research Archive", path: "/research/" },
+          { name: claim.subject, path: pagePath },
+        ]),
+        {
+          "@type": ["Article", "ScholarlyArticle", "Claim"],
+          "@id": `${SITE_URL}${pagePath}#article`,
+          identifier: [
+            { "@type": "PropertyValue", propertyID: "PermanentRecordID", value: claim.id },
+            { "@type": "PropertyValue", propertyID: "EpistemicCategory", value: claim.epistemicCategory },
+            { "@type": "PropertyValue", propertyID: "ConfidenceTier", value: claim.confidenceLevel },
+          ],
+          headline: claim.subject,
+          name: claim.subject,
+          abstract: claim.claimStatement,
+          description: claim.publicationSummary,
+          image: DEFAULT_OG_IMAGE,
+          datePublished: asOfDate,
+          dateModified: asOfDate,
+          author: { "@id": `${SITE_URL}/#organization` },
+          publisher: { "@id": `${SITE_URL}/#organization` },
+          citation: citationTitles,
+          isPartOf: { "@id": `${SITE_URL}/#dataset` },
+          mainEntityOfPage: `${SITE_URL}${pagePath}`,
+        },
+      ],
+    },
+  };
+}
+
+export function buildPersonFaqAndGraph(
+  person: CanonicalPerson,
+  asOfDate: string
+): { faqs: CuratorialFaqItem[]; jsonLd: Record<string, unknown> } {
+  const pagePath = `/people/${person.slug}/`;
+  const unknownsText =
+    person.explicitUnknowns.length > 0
+      ? `The Testament Archive explicitly stamps the following unattested details [UNKNOWN] rather than repeating later speculation: ${person.explicitUnknowns.join("; ")}.`
+      : "Surviving primary texts document the figure's attested public office while leaving private undocumented years unassumed.";
+
+  const faqs: CuratorialFaqItem[] = [
+    {
+      question: `Who was ${person.canonicalName} in ancient and biblical history?`,
+      answer: `${person.canonicalName} (${person.lifespanDisplay}; Record ID: ${person.id}) — ${person.historicalBiography}`,
+    },
+    {
+      question: `What archaeological and extrabiblical primary sources attest to ${person.canonicalName}?`,
+      answer: person.extrabiblicalAttestation,
+    },
+    {
+      question: `What biographical details about ${person.canonicalName} remain historically [UNKNOWN]?`,
+      answer: unknownsText,
+    },
+  ];
+
+  return {
+    faqs,
+    jsonLd: {
+      "@context": "https://schema.org",
+      "@graph": [
+        buildBreadcrumbNode([
+          { name: "Home", path: "/" },
+          { name: "Historical & Biblical Figures", path: "/people/" },
+          { name: person.canonicalName, path: pagePath },
+        ]),
+        {
+          "@type": "ProfilePage",
+          "@id": `${SITE_URL}${pagePath}#profile`,
+          name: `${person.canonicalName} — Historical & Prosopographical Dossier`,
+          dateModified: asOfDate,
+          url: `${SITE_URL}${pagePath}`,
+          mainEntity: {
+            "@type": "Person",
+            "@id": `${SITE_URL}${pagePath}#person`,
+            identifier: person.id,
+            name: person.canonicalName,
+            alternateName: person.alternativeNames,
+            jobTitle: person.rolesAndTitles,
+            description: person.historicalBiography,
+          },
+        },
+        {
+          "@type": ["Article", "ScholarlyArticle"],
+          "@id": `${SITE_URL}${pagePath}#dossier`,
+          headline: `${person.canonicalName} (${person.lifespanDisplay}) — Prosopographical & Biblical Dossier`,
+          description: person.historicalBiography,
+          image: DEFAULT_OG_IMAGE,
+          datePublished: asOfDate,
+          dateModified: asOfDate,
+          author: { "@id": `${SITE_URL}/#organization` },
+          publisher: { "@id": `${SITE_URL}/#organization` },
+          about: { "@id": `${SITE_URL}${pagePath}#person` },
+          mainEntityOfPage: `${SITE_URL}${pagePath}`,
+        },
+      ],
+    },
+  };
+}
+
+export function buildPlaceFaqAndGraph(
+  place: CanonicalPlace,
+  asOfDate: string
+): { faqs: CuratorialFaqItem[]; jsonLd: Record<string, unknown> } {
+  const pagePath = `/places/${place.slug}/`;
+  const faqs: CuratorialFaqItem[] = [
+    {
+      question: `Where was ancient ${place.ancientName} (${place.modernName}) located in the first century?`,
+      answer: `${place.ancientName} (modern ${place.modernName}, ${place.modernCountry}; Record ID: ${place.id}) lay within ${place.province1stC} at coordinates ${place.latitude.toFixed(4)}°N, ${place.longitude.toFixed(4)}°E${place.pleiadesId ? ` (Pleiades Gazetteer ID: ${place.pleiadesId})` : ""}.`,
+    },
+    {
+      question: `What have archaeological excavations uncovered at ${place.ancientName}?`,
+      answer: place.archaeologicalSummary,
+    },
+    {
+      question: `What chronological strata and route uncertainties apply to ${place.ancientName}?`,
+      answer: `${place.chronologicalChanges} Route & border precision: ${place.routeUncertainty}`,
+    },
+  ];
+
+  const placeNode: Record<string, unknown> = {
+    "@type": ["Place", "LandmarksOrHistoricalBuildings"],
+    "@id": `${SITE_URL}${pagePath}#place`,
+    identifier: place.id,
+    name: `${place.ancientName} (${place.modernName})`,
+    description: place.archaeologicalSummary,
+    url: `${SITE_URL}${pagePath}`,
+    geo: {
+      "@type": "GeoCoordinates",
+      latitude: place.latitude,
+      longitude: place.longitude,
+    },
+  };
+  if (place.pleiadesUri) {
+    placeNode.sameAs = [place.pleiadesUri];
+  }
+
+  return {
+    faqs,
+    jsonLd: {
+      "@context": "https://schema.org",
+      "@graph": [
+        buildBreadcrumbNode([
+          { name: "Home", path: "/" },
+          { name: "Archaeological Locations", path: "/places/" },
+          { name: place.ancientName, path: pagePath },
+        ]),
+        placeNode,
+        {
+          "@type": ["Article", "ScholarlyArticle"],
+          "@id": `${SITE_URL}${pagePath}#dossier`,
+          headline: `${place.ancientName} (${place.modernName}) — Archaeological & Historical Gazetteer`,
+          description: place.archaeologicalSummary,
+          image: DEFAULT_OG_IMAGE,
+          datePublished: asOfDate,
+          dateModified: asOfDate,
+          author: { "@id": `${SITE_URL}/#organization` },
+          publisher: { "@id": `${SITE_URL}/#organization` },
+          about: { "@id": `${SITE_URL}${pagePath}#place` },
+          spatialCoverage: { "@id": `${SITE_URL}${pagePath}#place` },
+          mainEntityOfPage: `${SITE_URL}${pagePath}`,
+        },
+      ],
+    },
+  };
+}
+
+export function buildEventFaqAndGraph(
+  event: CanonicalEvent,
+  asOfDate: string
+): { faqs: CuratorialFaqItem[]; jsonLd: Record<string, unknown> } {
+  const pagePath = `/events/${event.slug}/`;
+  const faqs: CuratorialFaqItem[] = [
+    {
+      question: `How do historians and archaeologists date "${event.title}"?`,
+      answer: `Dated to ${event.dateDisplay} (Precision: ${event.datePrecision}; Record ID: ${event.id}). Chronological anchor basis: ${event.chronologicalAnchorBasis}`,
+    },
+    {
+      question: `What happened during ${event.title} and why is it historically significant?`,
+      answer: `${event.eventSummary} ${event.historicalContext}`,
+    },
+    {
+      question: `What chronological uncertainties remain regarding ${event.title}?`,
+      answer: event.chronologicalUncertainties,
+    },
+  ];
+
+  return {
+    faqs,
+    jsonLd: {
+      "@context": "https://schema.org",
+      "@graph": [
+        buildBreadcrumbNode([
+          { name: "Home", path: "/" },
+          { name: "Chronological Events", path: "/events/" },
+          { name: event.title, path: pagePath },
+        ]),
+        {
+          "@type": ["Article", "ScholarlyArticle"],
+          "@id": `${SITE_URL}${pagePath}#event-dossier`,
+          identifier: [
+            { "@type": "PropertyValue", propertyID: "PermanentRecordID", value: event.id },
+            { "@type": "PropertyValue", propertyID: "DatePrecision", value: event.datePrecision },
+            { "@type": "PropertyValue", propertyID: "ConfidenceTier", value: event.confidenceLevel },
+          ],
+          headline: `${event.title} (${event.dateDisplay})`,
+          name: `${event.title} (${event.dateDisplay})`,
+          abstract: event.eventSummary,
+          description: event.eventSummary,
+          temporalCoverage: event.dateDisplay,
+          image: DEFAULT_OG_IMAGE,
+          datePublished: asOfDate,
+          dateModified: asOfDate,
+          author: { "@id": `${SITE_URL}/#organization` },
+          publisher: { "@id": `${SITE_URL}/#organization` },
+          mainEntityOfPage: `${SITE_URL}${pagePath}`,
+        },
+      ],
+    },
+  };
+}
+
+export function buildTopicFaqAndGraph(
+  topic: CanonicalTopic,
+  asOfDate: string
+): { faqs: CuratorialFaqItem[]; jsonLd: Record<string, unknown> } {
+  const pagePath = `/topics/${topic.slug}/`;
+  const faqs: CuratorialFaqItem[] = [
+    {
+      question: `What is the central biblical and philological thesis of "${topic.title}"?`,
+      answer: `${topic.thesisSummary} (Record ID: ${topic.id}; Category: ${topic.epistemicCategory.replace(/_/g, " ")}; Tier: ${topic.confidenceLevel}).`,
+    },
+    {
+      question: `What original-language scriptural and historical context governs this study?`,
+      answer: `${topic.scripturalFoundation} Historical context: ${topic.historicalContext}`,
+    },
+    {
+      question: `How do theological frameworks and scholarly debates address this topic?`,
+      answer: `${topic.dispensationalDistinctions} Scholarly perspectives: ${topic.scholarlyDebates}`,
+    },
+  ];
+
+  return {
+    faqs,
+    jsonLd: {
+      "@context": "https://schema.org",
+      "@graph": [
+        buildBreadcrumbNode([
+          { name: "Home", path: "/" },
+          { name: "Passages & Topics", path: "/topics/" },
+          { name: topic.title, path: pagePath },
+        ]),
+        {
+          "@type": ["Article", "ScholarlyArticle"],
+          "@id": `${SITE_URL}${pagePath}#topic`,
+          identifier: [
+            { "@type": "PropertyValue", propertyID: "PermanentRecordID", value: topic.id },
+            { "@type": "PropertyValue", propertyID: "EpistemicCategory", value: topic.epistemicCategory },
+            { "@type": "PropertyValue", propertyID: "ConfidenceTier", value: topic.confidenceLevel },
+          ],
+          headline: topic.title,
+          name: topic.title,
+          abstract: topic.thesisSummary,
+          description: topic.thesisSummary,
+          image: DEFAULT_OG_IMAGE,
+          datePublished: asOfDate,
+          dateModified: asOfDate,
+          author: { "@id": `${SITE_URL}/#organization` },
+          publisher: { "@id": `${SITE_URL}/#organization` },
+          mainEntityOfPage: `${SITE_URL}${pagePath}`,
+        },
+      ],
+    },
+  };
+}
+
+export function buildSourceGraphAndFaqs(
+  source: CanonicalSource,
+  asOfDate: string
+): { jsonLd: Record<string, unknown>; faqs: CuratorialFaqItem[] } {
+  const pagePath = `/sources/${source.slug}/`;
+  const faqs: CuratorialFaqItem[] = [
+    {
+      question: `What is the historical significance of ${source.authorOrInstitution}, ${source.title} (${source.locator})?`,
+      answer: `${source.historicalSignificance} Composed or redacted ${source.compositionDate} in ${source.originalLanguage} (Edition: ${source.editionOrPublication}).`,
+    },
+    {
+      question: `What are the redactional and evidentiary limits of ${source.title} (${source.locator})?`,
+      answer: source.historicalLimitations,
+    },
+  ];
+
+  return {
+    faqs,
+    jsonLd: {
+      "@context": "https://schema.org",
+      "@graph": [
+        buildBreadcrumbNode([
+          { name: "Home", path: "/" },
+          { name: "Primary Sources", path: "/sources/" },
+          { name: `${source.authorOrInstitution} — ${source.title}`, path: pagePath },
+        ]),
+        {
+          "@type": ["Article", "ScholarlyArticle"],
+          "@id": `${SITE_URL}${pagePath}#source`,
+          identifier: source.id,
+          headline: `${source.authorOrInstitution} — ${source.title} (${source.locator})`,
+          name: `${source.authorOrInstitution} — ${source.title}`,
+          abstract: source.historicalSignificance,
+          description: source.historicalSignificance,
+          inLanguage: source.originalLanguage,
+          image: DEFAULT_OG_IMAGE,
+          datePublished: asOfDate,
+          dateModified: asOfDate,
+          author: { "@id": `${SITE_URL}/#organization` },
+          publisher: { "@id": `${SITE_URL}/#organization` },
+          isPartOf: { "@id": `${SITE_URL}/#dataset` },
+          mainEntityOfPage: `${SITE_URL}${pagePath}`,
+        },
+      ],
+    },
+  };
+}
+
+export function buildCollectionHubGraph({
+  title,
+  description,
+  path,
+  items,
+  includeDataset = false,
+}: {
+  title: string;
+  description: string;
+  path: string;
+  items: { name: string; path: string }[];
+  includeDataset?: boolean;
+}): Record<string, unknown> {
+  const graph: Record<string, unknown>[] = [
+    buildBreadcrumbNode([
+      { name: "Home", path: "/" },
+      { name: title, path },
+    ]),
+    {
+      "@type": "CollectionPage",
+      "@id": `${SITE_URL}${path}#collection`,
+      name: title,
+      description,
+      url: `${SITE_URL}${path}`,
+      isPartOf: { "@id": `${SITE_URL}/#website` },
+      publisher: { "@id": `${SITE_URL}/#organization` },
+      mainEntity: {
+        "@type": "ItemList",
+        numberOfItems: items.length,
+        itemListElement: items.slice(0, 100).map((it, idx) => ({
+          "@type": "ListItem",
+          position: idx + 1,
+          name: it.name,
+          url: `${SITE_URL}${it.path}`,
+        })),
+      },
+    },
+  ];
+
+  if (includeDataset) {
+    graph.push({
+      "@type": "Dataset",
+      "@id": `${SITE_URL}${path}#dataset`,
+      name: `${title} — The Testament Archive Open Scholarly Dataset`,
+      description,
+      url: `${SITE_URL}${path}`,
+      isAccessibleForFree: true,
+      license: `${SITE_URL}/scholars/`,
+      creator: { "@id": `${SITE_URL}/#organization` },
+      publisher: { "@id": `${SITE_URL}/#organization` },
+      producer: { "@id": `${PDM_URL}/#organization` },
+    });
+  }
+
+  return {
+    "@context": "https://schema.org",
+    "@graph": graph,
+  };
+}
+
+function parseMmSsToSeconds(mmSs: string): number {
+  const parts = mmSs.trim().split(":").map((n) => parseInt(n, 10));
+  if (parts.length === 2 && parts.every((n) => Number.isFinite(n))) {
+    return parts[0] * 60 + parts[1];
+  }
+  if (parts.length === 3 && parts.every((n) => Number.isFinite(n))) {
+    return parts[0] * 3600 + parts[1] * 60 + parts[2];
+  }
+  return 0;
+}
+
+export interface DocumentaryChapterClipInput {
+  code: string;
+  anchorId: string;
+  timecode: string;
+  title: string;
+  summary: string;
+}
+
+/**
+ * Documentary Episode Dossier + YouTube VideoObject / Google Key Moments Graph:
+ * - Always emits BreadcrumbList + TVEpisode + ScholarlyArticle with deep-linked chapter parts.
+ * - As soon as `youtubeVideoId` is supplied on YouTube premiere, automatically emits a full
+ *   Google-eligible `VideoObject` with `hasPart: Clip[]` (`startOffset`, `endOffset`, `url`)
+ *   so Google Search & YouTube cross-index exact chapter Key Moments back to the dossier.
+ */
+export function buildEpisodeDossierGraph({
+  episodeId,
+  episodeNumber,
+  seasonNumber = 1,
+  slug,
+  title,
+  description,
+  asOfDate,
+  durationIso = "PT34M30S",
+  youtubeVideoId,
+  uploadDate,
+  thumbnailUrl,
+  chapters = [],
+  aboutArtifactPaths = [],
+}: {
+  episodeId: string;
+  episodeNumber: number;
+  seasonNumber?: number;
+  slug: string;
+  title: string;
+  description: string;
+  asOfDate: string;
+  durationIso?: string;
+  youtubeVideoId?: string | null;
+  uploadDate?: string | null;
+  thumbnailUrl?: string | null;
+  chapters?: DocumentaryChapterClipInput[];
+  aboutArtifactPaths?: { name: string; path: string }[];
+}): Record<string, unknown> {
+  const pagePath = `/episodes/${slug}/`;
+  const pageUrl = `${SITE_URL}${pagePath}`;
+  const thumb = thumbnailUrl || DEFAULT_OG_IMAGE;
+
+  const graph: Record<string, unknown>[] = [
+    buildBreadcrumbNode([
+      { name: "Home", path: "/" },
+      { name: "Documentary Episodes", path: "/episodes/" },
+      { name: `${episodeId}: ${title}`, path: pagePath },
+    ]),
+    {
+      "@type": "TVEpisode",
+      "@id": `${pageUrl}#episode`,
+      identifier: episodeId,
+      episodeNumber,
+      name: title,
+      description,
+      url: pageUrl,
+      image: thumb,
+      timeRequired: durationIso,
+      inLanguage: "en-US",
+      partOfSeason: {
+        "@type": "TVSeason",
+        "@id": `${SITE_URL}/episodes/#season-${seasonNumber}`,
+        seasonNumber,
+        name: `Season ${seasonNumber}: Paul — The Journeys That Changed the Ancient World`,
+        partOfSeries: { "@id": `${SITE_URL}/#series` },
+      },
+      partOfSeries: { "@id": `${SITE_URL}/#series` },
+      creator: { "@id": `${SITE_URL}/#organization` },
+      productionCompany: { "@id": `${PDM_URL}/#organization` },
+      ...(aboutArtifactPaths.length > 0
+        ? {
+            about: aboutArtifactPaths.map((a) => ({
+              "@type": "Thing",
+              name: a.name,
+              url: `${SITE_URL}${a.path}`,
+            })),
+          }
+        : {}),
+    },
+    {
+      "@type": ["Article", "ScholarlyArticle"],
+      "@id": `${pageUrl}#dossier`,
+      identifier: `${episodeId}-DOSSIER`,
+      headline: `${episodeId}: ${title} — Historical & Archaeological Production Dossier`,
+      name: `${title} — Production Research Dossier`,
+      description,
+      image: thumb,
+      datePublished: asOfDate,
+      dateModified: asOfDate,
+      author: { "@id": `${SITE_URL}/#organization` },
+      publisher: { "@id": `${SITE_URL}/#organization` },
+      about: { "@id": `${pageUrl}#episode` },
+      mainEntityOfPage: pageUrl,
+      ...(chapters.length > 0
+        ? {
+            hasPart: chapters.map((ch) => ({
+              "@type": "WebPageElement",
+              "@id": `${pageUrl}#${ch.anchorId}`,
+              name: `${ch.code}: ${ch.title}`,
+              description: ch.summary,
+              url: `${pageUrl}#${ch.anchorId}`,
+            })),
+          }
+        : {}),
+    },
+  ];
+
+  if (youtubeVideoId) {
+    const clipParts = chapters
+      .map((ch) => {
+        const [startRaw, endRaw] = ch.timecode.split(/[–-]/);
+        if (!startRaw || !endRaw) return null;
+        const startOffset = parseMmSsToSeconds(startRaw);
+        const endOffset = parseMmSsToSeconds(endRaw);
+        if (endOffset <= startOffset) return null;
+        return {
+          "@type": "Clip",
+          name: `${ch.code}: ${ch.title}`,
+          startOffset,
+          endOffset,
+          url: `https://www.youtube.com/watch?v=${youtubeVideoId}&t=${startOffset}s`,
+        };
+      })
+      .filter((c) => c !== null);
+
+    graph.push({
+      "@type": "VideoObject",
+      "@id": `${pageUrl}#video`,
+      name: `${title} | The Testament Archive (Season ${seasonNumber}, Episode ${episodeNumber})`,
+      description,
+      thumbnailUrl: [
+        `https://i.ytimg.com/vi/${youtubeVideoId}/maxresdefault.jpg`,
+        thumb,
+      ],
+      uploadDate: uploadDate || `${asOfDate}T12:00:00Z`,
+      duration: durationIso,
+      embedUrl: `https://www.youtube.com/embed/${youtubeVideoId}`,
+      contentUrl: `https://www.youtube.com/watch?v=${youtubeVideoId}`,
+      publisher: { "@id": `${SITE_URL}/#organization` },
+      encodesCreativeWork: { "@id": `${pageUrl}#episode` },
+      ...(clipParts.length > 0 ? { hasPart: clipParts } : {}),
+    });
+  }
+
+  return {
+    "@context": "https://schema.org",
+    "@graph": graph,
+  };
+}

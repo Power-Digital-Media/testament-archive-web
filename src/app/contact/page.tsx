@@ -1,15 +1,52 @@
 import type { Metadata } from "next";
 import { Mail, Phone, MapPin, ShieldCheck } from "lucide-react";
+import {
+  SITE_URL,
+  buildBreadcrumbNode,
+  buildInstitutionalMetadata,
+} from "@/lib/seoSchema";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = buildInstitutionalMetadata({
   title: "Production Masthead & Official Contact",
   description:
     "Official correspondence desks, executive producer masthead, and institutional verification details for The Testament Archive (testamentarchive.org).",
-};
+  canonicalPath: "/contact/",
+  ogType: "website",
+  keywords: [
+    "Contact The Testament Archive",
+    "Damein Donald Executive Producer",
+    "Power Digital Media LLC documentary",
+    "Testament Archive scholarly outreach",
+  ],
+});
 
 export default function ContactPage() {
+  const jsonLd = {
+    "@context": "https://schema.org",
+    "@graph": [
+      buildBreadcrumbNode([
+        { name: "Home", path: "/" },
+        { name: "Contact & Masthead", path: "/contact/" },
+      ]),
+      {
+        "@type": "ContactPage",
+        "@id": `${SITE_URL}/contact/#contact`,
+        name: "Contact & Institutional Masthead — The Testament Archive",
+        description:
+          "Official correspondence channels for academic specialists, archaeological missions, museum permissions desks, and press inquiries.",
+        url: `${SITE_URL}/contact/`,
+        isPartOf: { "@id": `${SITE_URL}/#website` },
+        mainEntity: { "@id": `${SITE_URL}/#organization` },
+      },
+    ],
+  };
+
   return (
     <div className="py-16 sm:py-20">
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
+      />
       <div className="mx-auto max-w-7xl px-6 lg:px-8">
         <div className="max-w-3xl border-b border-bronze/25 pb-10">
           <span className="font-mono text-xs tracking-[0.2em] text-bronze uppercase">
@@ -120,8 +157,8 @@ export default function ContactPage() {
               <a
                 href="https://powerdigitalmedia.org"
                 target="_blank"
-                rel="noopener noreferrer"
-                className="hover:text-parchment"
+                rel="noopener"
+                className="text-gold hover:underline"
               >
                 https://powerdigitalmedia.org
               </a>

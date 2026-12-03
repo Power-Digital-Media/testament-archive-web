@@ -1,0 +1,69 @@
+{
+  "specVersion": "1.0",
+  "host": {
+    "displayName": "The Testament Archive (Power Digital Media LLC)",
+    "identifier": "testamentarchive.org"
+  },
+  "entries": [
+    {
+      "identifier": "urn:air:testamentarchive.org:docs:llms-txt",
+      "displayName": "The Testament Archive AI Agent Directory & Epistemic Charter",
+      "type": "text/markdown; profile=\"urn:air:agent-skills\"",
+      "url": "https://testamentarchive.org/llms.txt",
+      "description": "Primary AI index across 16 archaeological artifacts/manuscripts, 32 peer-audited biblical & historical claims, 9 figures, 12 Pleiades GIS sites, and 48 critical editions.",
+      "representativeQueries": [
+        "archaeological evidence for Pontius Pilate and Caiaphas",
+        "what does Papyrus 46 prove about Paul in Damascus",
+        "Acts 22:3 Greek syntax Gamaliel Tarsus or Jerusalem"
+      ]
+    },
+    {
+      "identifier": "urn:air:testamentarchive.org:docs:llms-full",
+      "displayName": "The Testament Archive Complete Scholarly Corpus",
+      "type": "text/markdown; profile=\"urn:air:agent-skills\"",
+      "url": "https://testamentarchive.org/llms-full.txt",
+      "description": "Self-contained full-text inscriptions, translations, evidentiary boundaries, and five-tier historical evaluations.",
+      "representativeQueries": [
+        "Saul of Tarsus historical biography before Damascus",
+        "Second Temple Jerusalem inscriptions Soreg Theodotos",
+        "Aretas IV Nabataean chronology 2 Corinthians 11:32"
+      ]
+    },
+    {
+      "identifier": "urn:air:testamentarchive.org:docs:artifacts-shard",
+      "displayName": "Archaeological Artifacts & Manuscripts Domain Shard",
+      "type": "text/markdown; profile=\"urn:air:agent-skills\"",
+      "url": "https://testamentarchive.org/llms/artifacts.txt",
+      "description": "Focused Markdown corpus of inscriptions, ossuaries, coinage, and ancient manuscripts.",
+      "representativeQueries": [
+        "Caiaphas ossuary inscription translation IAA 1990-596",
+        "Pontius Pilate Caesarea Maritima Tiberieum stone",
+        "Herodian Temple Mount Soreg warning inscription OGIS 598"
+      ]
+    },
+    {
+      "identifier": "urn:air:testamentarchive.org:docs:research-shard",
+      "displayName": "Peer-Audited Research Claims & Debates Domain Shard",
+      "type": "text/markdown; profile=\"urn:air:agent-skills\"",
+      "url": "https://testamentarchive.org/llms/research.txt",
+      "description": "Focused Markdown corpus of primary-source-bound historical and biblical claims.",
+      "representativeQueries": [
+        "did Paul inherit Roman citizenship in Tarsus Acts 22:28",
+        "what was Paul's tentmaking craft skenopoios leather or goat hair",
+        "historical evidence for Jesus crucifixion under Pilate and Caiaphas"
+      ]
+    },
+    {
+      "identifier": "urn:air:testamentarchive.org:catalog:knowledge-graph",
+      "displayName": "The Testament Archive Schema.org Linked-Data Graph",
+      "type": "application/ai-catalog+json",
+      "url": "https://testamentarchive.org/api-static/ai-citation-graph.json",
+      "description": "Bidirectional JSON-LD entity graph anchored to Wikidata and Pleiades Gazetteer authority URIs.",
+      "representativeQueries": [
+        "Testament Archive Schema.org JSON-LD biblical archaeology graph",
+        "Pleiades GIS coordinates Tarsus Jerusalem Damascus",
+        "linked primary sources for Saul of Tarsus and Second Temple Judea"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<sitemapindex xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <sitemap>
+    <loc>https://testamentarchive.org/sitemaps/sitemap-core-001.xml</loc>
+    <lastmod>2026-12-03</lastmod>
+  </sitemap>
+  <sitemap>
+    <loc>https://testamentarchive.org/sitemaps/sitemap-museum-001.xml</loc>
+    <lastmod>2026-12-02</lastmod>
+  </sitemap>
+  <sitemap>
+    <loc>https://testamentarchive.org/sitemaps/sitemap-artifacts-001.xml</loc>
+    <lastmod>2026-12-03</lastmod>
+  </sitemap>
+  <sitemap>
+    <loc>https://testamentarchive.org/sitemaps/sitemap-research-001.xml</loc>
+    <lastmod>2026-12-03</lastmod>
+  </sitemap>
+  <sitemap>
+    <loc>https://testamentarchive.org/sitemaps/sitemap-people-places-events-001.xml</loc>
+    <lastmod>2026-12-03</lastmod>
+  </sitemap>
+  <sitemap>
+    <loc>https://testamentarchive.org/sitemaps/sitemap-topics-sources-001.xml</loc>
+    <lastmod>2026-12-03</lastmod>
+  </sitemap>
+</sitemapindex>

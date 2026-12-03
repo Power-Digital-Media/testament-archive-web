@@ -9,16 +9,53 @@ import {
   Mail,
 } from "lucide-react";
 import { EPISTEMIC_TIERS } from "@/data/archiveData";
+import {
+  SITE_URL,
+  buildBreadcrumbNode,
+  buildInstitutionalMetadata,
+} from "@/lib/seoSchema";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = buildInstitutionalMetadata({
   title: "For Scholars, Museums & Archives — Editorial & Rights Charter",
   description:
     "Official academic interview safeguards, non-endorsement guarantee, pre-release context review policy, and commercial archival licensing governance for The Testament Archive.",
-};
+  canonicalPath: "/scholars/",
+  ogType: "website",
+  keywords: [
+    "Testament Archive editorial charter",
+    "academic interview safeguards",
+    "museum licensing governance",
+    "five-tier epistemic historical methodology",
+  ],
+});
 
 export default function ScholarsCharterPage() {
+  const jsonLd = {
+    "@context": "https://schema.org",
+    "@graph": [
+      buildBreadcrumbNode([
+        { name: "Home", path: "/" },
+        { name: "Editorial & Rights Charter", path: "/scholars/" },
+      ]),
+      {
+        "@type": "AboutPage",
+        "@id": `${SITE_URL}/scholars/#charter`,
+        name: "Editorial, Epistemic & Archival Rights Charter — The Testament Archive",
+        description:
+          "Binding editorial methodology, academic interview safeguards, and museum permissions governance for The Testament Archive.",
+        url: `${SITE_URL}/scholars/`,
+        isPartOf: { "@id": `${SITE_URL}/#website` },
+        about: { "@id": `${SITE_URL}/#organization` },
+      },
+    ],
+  };
+
   return (
     <div className="py-16 sm:py-20">
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
+      />
       <div className="mx-auto max-w-7xl px-6 lg:px-8">
         {/* MASTHEAD */}
         <div className="max-w-4xl border-b border-bronze/25 pb-12">
@@ -236,7 +273,7 @@ export default function ScholarsCharterPage() {
                 <a
                   href="https://powerdigitalmedia.org"
                   target="_blank"
-                  rel="noopener noreferrer"
+                  rel="noopener"
                   className="text-gold hover:underline"
                 >
                   powerdigitalmedia.org

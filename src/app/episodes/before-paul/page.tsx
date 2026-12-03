@@ -2,12 +2,26 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { ArrowRight, CheckCircle2, FileText } from "lucide-react";
 import { EPISODE_01_MOVEMENTS, EPISTEMIC_TIERS } from "@/data/archiveData";
+import { ArchiveRepository } from "@/lib/archiveRepository";
+import {
+  buildEpisodeDossierGraph,
+  buildInstitutionalMetadata,
+} from "@/lib/seoSchema";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = buildInstitutionalMetadata({
   title: "Episode 01 Dossier — Before Paul: The Making of Saul of Tarsus",
   description:
     "Complete 8-movement historical and archaeological production dossier for Season 1, Episode 01 of The Testament Archive, concluding strictly prior to Acts 9:3.",
-};
+  canonicalPath: "/episodes/before-paul/",
+  ogType: "article",
+  keywords: [
+    "Before Paul Saul of Tarsus",
+    "Saul of Tarsus biography",
+    "Gamaliel the Elder Acts 22:3",
+    "Stephen martyrdom Acts 7",
+    "Paul Roman citizenship Tarsus",
+  ],
+});
 
 const UNKNOWN_SLOTS = [
   "Names of Saul's father and mother",
@@ -48,9 +62,41 @@ const AUDIT_GUARDRAILS = [
 export default function Episode01Page() {
   const getTierStyle = (id: string) =>
     EPISTEMIC_TIERS.find((t) => t.id === id)?.badgeStyle ?? "";
+  const asOfDate = ArchiveRepository.getAsOfDate();
+  const ep01Record = ArchiveRepository.getEpisodeBySlug("before-paul");
+  const linkedArtifacts = (ep01Record?.artifactIds ?? [])
+    .map((id) => ArchiveRepository.getArtifactById(id))
+    .filter((a) => a !== null);
+
+  const jsonLd = buildEpisodeDossierGraph({
+    episodeId: "S01E01",
+    episodeNumber: 1,
+    seasonNumber: 1,
+    slug: "before-paul",
+    title: "Before Paul: The Making of Saul of Tarsus",
+    description:
+      "Complete 8-movement historical and archaeological production dossier for Season 1, Episode 01 of The Testament Archive, concluding strictly prior to Acts 9:3.",
+    asOfDate,
+    durationIso: "PT34M30S",
+    chapters: EPISODE_01_MOVEMENTS.map((mov) => ({
+      code: mov.code,
+      anchorId: mov.code.toLowerCase().replace(/\s+/g, "-"),
+      timecode: mov.timecode,
+      title: mov.title,
+      summary: mov.summary,
+    })),
+    aboutArtifactPaths: linkedArtifacts.map((a) => ({
+      name: a.title,
+      path: `/artifacts/${a.slug}/`,
+    })),
+  });
 
   return (
     <div className="py-16 sm:py-20">
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
+      />
       <div className="mx-auto max-w-7xl px-6 lg:px-8">
         {/* HEADER */}
         <div className="max-w-4xl border-b border-bronze/25 pb-12">
@@ -88,7 +134,8 @@ export default function Episode01Page() {
             {EPISODE_01_MOVEMENTS.map((mov) => (
               <div
                 key={mov.code}
-                className="flex flex-col justify-between border border-bronze/25 bg-bathymetry p-6"
+                id={mov.code.toLowerCase().replace(/\s+/g, "-")}
+                className="scroll-mt-24 flex flex-col justify-between border border-bronze/25 bg-bathymetry p-6"
               >
                 <div>
                   <div className="flex flex-wrap items-center justify-between gap-2">
@@ -188,11 +235,23 @@ export default function Episode01Page() {
 
           <div className="mt-12 flex flex-wrap gap-4 border-t border-bronze/20 pt-8">
             <Link
-              href="/vault/"
+              href="/museum/world-of-saul/"
               className="inline-flex items-center gap-2 border border-gold bg-bronze/20 px-6 py-3 font-mono text-xs tracking-wider text-gold uppercase hover:bg-bronze/30"
             >
-              Inspect Cleared Episode 01 Artifacts
+              Enter Virtual Museum Wing (EXH-WORLD-OF-SAUL)
               <ArrowRight className="h-4 w-4" />
+            </Link>
+            <Link
+              href="/artifacts/"
+              className="inline-flex items-center gap-2 border border-bronze/40 bg-bathymetry px-6 py-3 font-mono text-xs tracking-wider text-parchment uppercase hover:border-gold hover:text-gold"
+            >
+              Artifact &amp; Manuscript Catalog
+            </Link>
+            <Link
+              href="/vault/"
+              className="inline-flex items-center gap-2 border border-bronze/35 bg-bathymetry px-6 py-3 font-mono text-xs tracking-wider text-parchment uppercase hover:border-gold hover:text-gold"
+            >
+              Inspect Cleared Episode 01 Vault
             </Link>
             <Link
               href="/scholars/"
