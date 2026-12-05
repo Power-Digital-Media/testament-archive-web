@@ -10,7 +10,7 @@
       "displayName": "The Testament Archive AI Agent Directory & Epistemic Charter",
       "type": "text/markdown; profile=\"urn:air:agent-skills\"",
       "url": "https://testamentarchive.org/llms.txt",
-      "description": "Primary AI index across 16 archaeological artifacts/manuscripts, 32 peer-audited biblical & historical claims, 9 figures, 12 Pleiades GIS sites, and 48 critical editions.",
+      "description": "Primary AI index across 25 archaeological artifacts/manuscripts, 32 peer-audited biblical & historical claims, 9 figures, 12 Pleiades GIS sites, and 48 critical editions.",
       "representativeQueries": [
         "archaeological evidence for Pontius Pilate and Caiaphas",
         "what does Papyrus 46 prove about Paul in Damascus",

@@ -46,6 +46,8 @@ export function ArtifactVitrineInspector({
   const rakingLightRef = useRef<THREE.DirectionalLight | null>(null);
   const cameraRef = useRef<THREE.PerspectiveCamera | null>(null);
   const controlsRef = useRef<OrbitControls | null>(null);
+  const defaultCamPosRef = useRef<THREE.Vector3>(new THREE.Vector3(0.12, -0.08, 1.35));
+  const isHorizontalDioramaRef = useRef<boolean>(false);
 
   // Sync mode when switching exhibits in Museum view
   useEffect(() => {
@@ -67,11 +69,19 @@ export function ArtifactVitrineInspector({
     const azRad = (rakingAzimuthDeg * Math.PI) / 180;
     const dist = 3.2;
     const horiz = dist * Math.cos(elRad);
-    light.position.set(
-      horiz * Math.cos(azRad),
-      horiz * Math.sin(azRad),
-      Math.max(0.22, dist * Math.sin(elRad))
-    );
+    if (isHorizontalDioramaRef.current) {
+      light.position.set(
+        horiz * Math.cos(azRad),
+        Math.max(0.25, dist * Math.sin(elRad)),
+        horiz * Math.sin(azRad)
+      );
+    } else {
+      light.position.set(
+        horiz * Math.cos(azRad),
+        horiz * Math.sin(azRad),
+        Math.max(0.22, dist * Math.sin(elRad))
+      );
+    }
   }, [rakingElevationDeg, rakingAzimuthDeg]);
 
   // Mount WebGL 3D Raking-Light Scene
@@ -101,12 +111,12 @@ export function ArtifactVitrineInspector({
     const controls = new OrbitControls(camera, renderer.domElement);
     controls.enableDamping = true;
     controls.dampingFactor = 0.08;
-    controls.minDistance = 0.28;
+    controls.minDistance = 0.16;
     controls.maxDistance = 4.2;
     controlsRef.current = controls;
 
     // Restrained warm museum gallery fill + controllable raking light
-    const ambient = new THREE.HemisphereLight(0xeae2d0, 0x0b121b, 0.42);
+    const ambient = new THREE.HemisphereLight(0xeae2d0, 0x0b121b, 0.46);
     scene.add(ambient);
 
     const raking = new THREE.DirectionalLight(0xffe6b8, 2.75);
@@ -133,9 +143,22 @@ export function ArtifactVitrineInspector({
       const center = box.getCenter(new THREE.Vector3());
       obj.position.sub(center);
       const maxDim = Math.max(size.x, size.y, size.z, 0.01);
-      const scale = 0.82 / maxDim;
+      const isHorizDiorama = size.y < Math.max(size.x, size.z) * 0.58;
+      isHorizontalDioramaRef.current = isHorizDiorama;
+      const scale = (isHorizDiorama ? 0.96 : 0.82) / maxDim;
       obj.scale.multiplyScalar(scale);
-      camera.position.set(0.12, -0.08, 1.35);
+      if (isHorizDiorama) {
+        defaultCamPosRef.current.set(-0.24, 0.62, 1.02);
+        const horiz = 3.2 * Math.cos(elRad);
+        raking.position.set(
+          horiz * Math.cos(azRad),
+          Math.max(0.25, 3.2 * Math.sin(elRad)),
+          horiz * Math.sin(azRad)
+        );
+      } else {
+        defaultCamPosRef.current.set(0.12, -0.08, 1.35);
+      }
+      camera.position.copy(defaultCamPosRef.current);
       controls.target.set(0, 0, 0);
       controls.update();
     };
@@ -216,7 +239,7 @@ export function ArtifactVitrineInspector({
     if (!cam || !ctrls) return;
     cam.position.multiplyScalar(factor);
     const len = cam.position.length();
-    if (len < 0.32) cam.position.setLength(0.32);
+    if (len < 0.16) cam.position.setLength(0.16);
     if (len > 3.8) cam.position.setLength(3.8);
     ctrls.update();
   };
@@ -227,7 +250,7 @@ export function ArtifactVitrineInspector({
     setRakingElevationDeg(initialRakingDeg);
     setRakingAzimuthDeg(38);
     if (cameraRef.current && controlsRef.current) {
-      cameraRef.current.position.set(0.12, -0.08, 1.35);
+      cameraRef.current.position.copy(defaultCamPosRef.current);
       controlsRef.current.target.set(0, 0, 0);
       controlsRef.current.update();
     }

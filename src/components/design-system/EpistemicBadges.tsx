@@ -58,6 +58,10 @@ const AUTHENTICITY_META: Record<string, { label: string; style: string }> = {
     label: "ARCHIVALLY ATTESTED OBJECT",
     style: "border-bronze/40 bg-bathymetry text-parchment-muted",
   },
+  HISTORICALLY_INFORMED_3D_RECONSTRUCTION: {
+    label: "3D HISTORICAL RECONSTRUCTION · PARALLEL ATTESTED",
+    style: "border-gold/55 bg-bronze/15 text-gold",
+  },
 };
 
 export function TierBadge({

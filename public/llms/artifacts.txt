@@ -287,6 +287,33 @@ Conversely, this public street excavation does not identify which residential in
 - Baydur, Nezahat, and Seçkinutaş, Niké. 'Tarsus Cumhuriyet Alanı Kazısı.' Kazı Sonuçları Toplantısı (Turkish Ministry of Culture Annual Excavation Reports, 1995–2001).
 - van Unnik, Willem Cornelis. Tarsus or Jerusalem: The City of Paul's Youth, trans. George Ogg. London: Epworth Press, 1962.
 
+## Vitruvian 1st-Century Roman Civic Basilica & Lex Julia Tribunal (3D Reconstruction)
+- **Permanent Record ID**: `ART-REC-3D-ROMAN-BASILICA-LEX-IVLIA` | **URL**: https://testamentarchive.org/artifacts/vitruvian-roman-civic-basilica-lex-julia-provocatio-tribunal-study/
+- **Holding Institution & Accession**: The Testament Archive Virtual Museum — Scholarly 3D Reconstruction (TA-MOD-VITRUVIAN-ROMAN-BASILICA-01)
+- **Dating**: First Century AD (-27 to 70) (CIRCA_RANGE) | **Tier**: `STRONGLY_SUPPORTED` (`ARCHAEOLOGICAL_EVIDENCE`)
+- **Original Language (Latin (Roman Statutory Law — Lex Julia de Vi Publica))**: SENATVS · POPVLVSQVE · ROMANVS · LEX · IVLIA · DE · VI · PVBLICA · CIVIS · ROMANVS · SVM · PROVOCATIO · AD · CAESAREM
+- **Scholarly Translation**: The Senate and People of Rome — Julian Law on Public Force: No magistrate may bind or scourge a Roman citizen in defiance of right of appeal (provocatio ad Caesarem).
+- **What This Object Demonstrates**: Vitruvius, De Architectura 5.1 & excavated 1st-century civic basilicas at Pompeii and Aphrodisias with two-tier colonnades and flat coffered timber roofs | Lex Julia de Vi Publica (Dig. 48.6.7; Paul, Sententiae 5.26.1; cf. Sherwin-White, Roman Society and Roman Law in the NT) protecting Roman citizens against summary scourging
+- **Critical Boundaries (What It Does NOT Demonstrate)**: Magistrate tribunal shrine bay and illustrative bronze statutory plaque summarizing Lex Julia protections invoked by Paul in Acts 16:37, 22:25, and 25:11
+
+## Eastern Roman Civic Agora & Bilingual PAVLVS / ΠΑΥΛΟϹ Honorific Monument (3D Reconstruction)
+- **Permanent Record ID**: `ART-REC-3D-TARSUS-PAVLVS-MONUMENT` | **URL**: https://testamentarchive.org/artifacts/tarsus-roman-civic-agora-bilingual-paulos-honorific-stele-study/
+- **Holding Institution & Accession**: The Testament Archive Virtual Museum — Scholarly 3D Reconstruction (TA-MOD-TARSUS-CIVIC-PAVLVS-STELE-01)
+- **Dating**: First Century AD (-27 to 100) (CIRCA_RANGE) | **Tier**: `STRONGLY_SUPPORTED` (`ARCHAEOLOGICAL_EVIDENCE`)
+- **Original Language (Latin & Koine Greek (Eastern Roman Municipal Epigraphy))**: CIVITAS · LIBERA · TARSI · PAVLVS · COGNOMEN · ROMANVM / ΠΑΥΛΟϹ · ΤΑΡϹЄΩΝ · ΤΗϹ · ΚΙΛΙΚΙΑϹ
+- **Scholarly Translation**: Free City of Tarsus — Paulus (Roman Cognomen) / Paulos of Tarsus in Cilicia, Roman Citizen.
+- **What This Object Demonstrates**: Excavated polygonal basalt Roman colonnaded street at Tarsus (Cumhuriyet Alanı, 6.5m carriageway with central stone drainage; Zoroğlu 1995) | Tarsus's status as a civitas libera under Antony and Augustus (Pliny NH 5.92; Dio Chrysostom Or. 34; Strabo 14.5.13) | Widespread bilingual Latin/Greek civic honorific pedestals across 1st-century Cilicia and Asia Minor
+- **Critical Boundaries (What It Does NOT Demonstrate)**: Illustrative bilingual civic pedestal highlighting the Latin cognomen Paulus / Greek Παῦλος within a reconstructed Tarsian stoa vista
+
+## First-Century Judean Scribal Study Desk, Wheel-Made Herodian Oil Lamp & Acts 9 Uncial Scroll (3D Reconstruction)
+- **Permanent Record ID**: `ART-REC-3D-HERODIAN-SCRIBAL-DESK-ACTS9` | **URL**: https://testamentarchive.org/artifacts/first-century-judean-scribal-desk-and-herodian-oil-lamp-study/
+- **Holding Institution & Accession**: The Testament Archive Virtual Museum — Scholarly 3D Reconstruction (Parallels: Israel Museum / Masada / Qumran Locus 30) (TA-MOD-HERODIAN-SCRIBAL-DESK-01 (Parallels: Barag & Hershkovitz Masada Class C Herodian Lamp; Qumran Locus 30 Ceramic Inkwell))
+- **Dating**: First Century AD (c. 25 BC – AD 70 Material Culture Parallels; Early Literary Uncial Script) (CIRCA_RANGE) | **Tier**: `STRONGLY_SUPPORTED` (`ARCHAEOLOGICAL_EVIDENCE`)
+- **Original Language (Koine Greek (Lunate Literary Bookhand, Scriptio Continua))**: Acts 9:4–5 in 1st/2nd-century Koine Greek lunate bookhand (scriptio continua + nomina sacra): ΗΚΟΥϹЄΝΦѠΝΗΝΛЄΓΟΥϹΑΝΑΥΤѠϹΑΟΥΛϹΑΟΥΛΤΙΜЄΔΙѠΚЄΙϹΟΔЄЄΙΠЄΝΤΙϹЄΙΚЄΟΔЄЄΓѠЄΙΜΙΙΗϹΟΝϹΥΔΙѠΚЄΙϹ
+- **Scholarly Translation**: He heard a voice saying to him, 'Saul, Saul [Σαούλ, Σαούλ], why are you persecuting me?' And he said, 'Who are you, Lord?' And he said, 'I am Jesus, whom you are persecuting.' (Acts 9:4–5, SBLGNT)
+- **What This Object Demonstrates**: Illustrates the physical mechanics of first-century Mediterranean literary roll production—woven Cyperus papyrus rekto/verso pith strips joined at kollesis seams, carbon-gum ink applied with a split reed kalamos, anti-spill Judean inkwells, wheel-made knife-pared Herodian clay oil lamps—and visually anchors Luke's preservation of the Aramaic/Hebrew vocative Σαούλ in Acts 9:4 without any Damascus 'name-change' statement.
+- **Critical Boundaries (What It Does NOT Demonstrate)**: This diorama is a historically informed 3D studio reconstruction, NOT an excavated surviving desk or a first-century autograph manuscript of the Book of Acts (whose earliest extant papyrus witnesses date from the late 2nd–3rd centuries AD).
+
 ## Second Temple Judean Carved Limestone Ossuary with Gabled Lid
 - **Permanent Record ID**: `ART-MET-JERUSALEM-OSSUARY-X248` | **URL**: https://testamentarchive.org/artifacts/jerusalem-chalkstone-ossuary-met/
 - **Holding Institution & Accession**: The Metropolitan Museum of Art, New York (Met Acc. X.248.11a, b (Limestone Ossuary with Rosette Reliefs and Lid))
@@ -333,6 +360,24 @@ In Magness's synthesis, Judean elites and stonecutters working on Herod the Grea
 - Magness, Jodi. Stone and Dung, Oil and Spit: Jewish Daily Life in the Time of Jesus. Grand Rapids: Eerdmans, 2011, pp. 145–180.
 - Fine, Steven. 'Why Bone Boxes? Splendor, Technology, and Meaning in Late Second Temple Jerusalem.' Biblical Archaeology Review 27, no. 5 (2001): 38–44, 57.
 - Magen, Yitzhak. The Stone Vessel Industry in the Second Temple Period: Excavations at Hizma and the Jerusalem Temple Mount. Jerusalem: Israel Exploration Society / IAA, 2002.
+
+## Pre-AD 70 Herodian Temple Soreg Balustrade, Mounted Warning Slab & 14-Step Hel Approach (3D Reconstruction)
+- **Permanent Record ID**: `ART-REC-3D-HERODIAN-SOREG-PRECINCT` | **URL**: https://testamentarchive.org/artifacts/pre-70-herodian-temple-soreg-balustrade-warning-slab-and-14-hel-steps/
+- **Holding Institution & Accession**: The Testament Archive Virtual Museum — Scholarly 3D Reconstruction (TA-MOD-HERODIAN-SOREG-PRECINCT-01)
+- **Dating**: First Century AD (-20 to 70) (CIRCA_RANGE) | **Tier**: `STRONGLY_SUPPORTED` (`ARCHAEOLOGICAL_EVIDENCE`)
+- **Original Language (Koine Greek (Istanbul Archaeology Museums Inv. 2419 Temple Warning Block))**: ΜΗΘΕΝΑ ΑΛΛΟΓΕΝΗ ΕΙΣΠΟΡΕΥΕΣΘΑΙ ΕΝΤΟΣ ΤΟΥ ΠΕΡΙ ΤΟ ΙΕΡΟΝ ΤΡΥΦΑΚΤΟΥ ΚΑΙ ΠΕΡΙΒΟΛΟΥ ... ΘΑΝΑΤΟΥ
+- **Scholarly Translation**: 'No foreigner is to enter within the balustrade [τρυφάκτου = Soreg] and embankment around the sanctuary. Whoever is caught will himself be responsible for his ensuing death.' (OGIS 598 / CIIP I.1 2).
+- **What This Object Demonstrates**: Two surviving Greek warning blocks from Herod's Temple (Istanbul Inv. 2419 complete block discovered by Clermont-Ganneau in 1871; Israel Museum fragmentary block with red-painted letters) | Josephus, Jewish War 5.193–194 & Antiquities 15.417 describing the 3-cubit (~1.48m) stone balustrade with Greek & Latin warning stelae at regular intervals | Mishnah Middot 2:3 specifying the Soreg lattice height (10 handbreadths / 3 cubits) and the 14 steps ascending to the Hel terrace
+- **Critical Boundaries (What It Does NOT Demonstrate)**: Specific diagonal stone latticework carving of the destroyed Soreg partition and exact mounting socket of Istanbul Inv. 2419 beside the gateway
+
+## Pre-AD 70 Second Temple Synagogue Dais, Magdala-Type Menorah Stone & Hebrew Sha'ul Scroll (3D Reconstruction)
+- **Permanent Record ID**: `ART-REC-3D-SYNAGOGUE-MAGDALA-SHAUL` | **URL**: https://testamentarchive.org/artifacts/first-century-judean-synagogue-magdala-reading-stone-shaul-study/
+- **Holding Institution & Accession**: The Testament Archive Virtual Museum — Scholarly 3D Reconstruction (TA-MOD-JUDEAN-SYNAGOGUE-MAGDALA-01)
+- **Dating**: First Century AD (-20 to 70) (CIRCA_RANGE) | **Tier**: `STRONGLY_SUPPORTED` (`ARCHAEOLOGICAL_EVIDENCE`)
+- **Original Language (Hebrew (Unvocalized Herodian Square Bookhand, 1 Samuel 9:1–4))**: ויהי איש מבן ימין ושמו קיש ... ולו היה בן ושמו שאול בחור וטוב
+- **Scholarly Translation**: 'There was a man of Benjamin whose name was Kish... and he had a son whose name was Sha'ul [שָׁאוּל]' (1 Samuel 9:1–2; cf. Philippians 3:5).
+- **What This Object Demonstrates**: Excavated pre-AD 70 Second Temple synagogues at Gamla, Magdala, Masada, and Herodium featuring inward-facing stepped perimeter stone benches and central reading floors (no post-70 fixed Torah apse) | The AD 1st-century Magdala Stone (excavated 2009) bearing an eyewitness Second Temple 7-branched menorah on a tripod base flanked by amphorae | Theodotos Synagogue Inscription from pre-70 Jerusalem (CIJ II 1404 / CIIP I.1 9) attesting synagogue Torah reading and hospitality | Paul's self-attestation in Philippians 3:5 & Romans 11:1 ('of the tribe of Benjamin, a Hebrew of Hebrews')
+- **Critical Boundaries (What It Does NOT Demonstrate)**: Specific synagogue hall bay proportions and unrolled calfskin gevil scroll of 1 Samuel 9:1–4 on plain turned olive-wood rollers
 
 ## Herodian Jerusalem Temple Mount Warning Inscription (Soreg Balustrade Stone)
 - **Permanent Record ID**: `ART-JERUSALEM-TEMPLE-SOREG-OGIS598` | **URL**: https://testamentarchive.org/artifacts/temple-soreg-warning-inscription/
@@ -522,6 +567,33 @@ Later rabbinic tradition exaggeratedly remembered hundreds of synagogues in pre-
 - Riesner, Rainer. 'Synagogues in Jerusalem.' In The Book of Acts in Its Palestinian Setting, ed. Richard Bauckham, pp. 179–211. Grand Rapids: Eerdmans, 1995.
 - Runesson, Anders, Donald D. Binder, and Birger Olsson. The Ancient Synagogue from Its Origins to 200 C.E.: A Source Book. Leiden: Brill, 2008, No. 26, pp. 52–54.
 
+## Roman Provincial Tabularium, Cedar Armaria & Bilingual Ο ΚΑΙ / QVI ET Stele (3D Reconstruction)
+- **Permanent Record ID**: `ART-REC-3D-ROMAN-TABULARIUM-HOKAI` | **URL**: https://testamentarchive.org/artifacts/roman-provincial-tabularium-bilingual-ho-kai-qui-et-archive-study/
+- **Holding Institution & Accession**: The Testament Archive Virtual Museum — Scholarly 3D Reconstruction (TA-MOD-ROMAN-TABULARIUM-ARCHIVE-01)
+- **Dating**: First Century AD (1 to 100) (CIRCA_RANGE) | **Tier**: `STRONGLY_SUPPORTED` (`ARCHAEOLOGICAL_EVIDENCE`)
+- **Original Language (Latin & Koine Greek (Bilingual Civic Double-Name Formula))**: SAVLVS · QVI · ET · PAVLVS / ϹΑΥΛΟϹ · Ο · ΚΑΙ · ΠΑΥΛΟϹ
+- **Scholarly Translation**: Saulus who is also called Paulus (Latin qui et = Greek ὁ καί), citizen of Tarsus in Cilicia.
+- **What This Object Demonstrates**: Hundreds of 1st–2nd century CE Eastern Roman papyri and civic inscriptions pairing a Semitic/indigenous name with a Greek/Latin name via ὁ καί / qui et (Keener, Acts Vol. 2, pp. 2018–2021; Deissmann, Bible Studies) | Roman provincial archival armaria wooden scroll pigeonholes with hanging parchment tituli tags and bronze citizenship diplomata (Met 23.160.32)
+- **Critical Boundaries (What It Does NOT Demonstrate)**: Illustrative Proconnesian marble didactic stele demonstrating the bilingual equivalence of ὁ καί and qui et (omitting Paul's unattested Roman praenomen and nomen gentile)
+
+## Tier V 'The Silent Record' — Un-Inscribed Limestone Pedestal & Empty Brass Mount (3D Epistemic Study)
+- **Permanent Record ID**: `ART-REC-3D-SILENT-RECORD-VAULT` | **URL**: https://testamentarchive.org/artifacts/tier-v-silent-record-empty-limestone-pedestal-epistemic-charter-study/
+- **Holding Institution & Accession**: The Testament Archive Virtual Museum — Scholarly 3D Reconstruction (TA-MOD-SILENT-RECORD-EMPTY-PEDESTAL-01)
+- **Dating**: First Century AD (1 to 70) (CIRCA_RANGE) | **Tier**: `STRONGLY_SUPPORTED` (`ARCHAEOLOGICAL_EVIDENCE`)
+- **Original Language (Un-Inscribed (Intentional Curatorial Silence Marking Unattested First-Century Gaps))**: [ SILENT RECORD — ZERO SURVIVING FIRST-CENTURY EYEWITNESS RECORD ]
+- **Scholarly Translation**: Where first-century manuscripts, inscriptions, and civic records fall silent—such as Paul's physical appearance, childhood years, or unrecorded decades—The Testament Archive leaves that silence intact rather than inventing legend.
+- **What This Object Demonstrates**: Complete absence of any 1st-century visual portrait of Saul/Paul (Acts of Paul and Thecla §3 dates c. AD 180) | Multi-year chronological silences in Galatians 1:17–21 (Arabia, Syria, and Cilicia) where no primary diary or chronicle survives
+- **Critical Boundaries (What It Does NOT Demonstrate)**: Symbolic museum pedestal and empty machined-brass specimen mount representing Tier V ('Strictly Unknown / Silent Record') in The Testament Archive's Five-Tier Evidentiary Charter
+
+## Paphos Proconsular Marble Tribunal, Ivory Sella Curulis & Sergius Paulus Bronze Decree (3D Reconstruction)
+- **Permanent Record ID**: `ART-REC-3D-PAPHOS-TRIBUNAL-ACTS13` | **URL**: https://testamentarchive.org/artifacts/paphos-proconsular-tribunal-sella-curulis-sergius-paulus-study/
+- **Holding Institution & Accession**: The Testament Archive Virtual Museum — Scholarly 3D Reconstruction (TA-MOD-PAPHOS-PROCONSULAR-TRIBUNAL-01)
+- **Dating**: First Century AD (14 to 70) (CIRCA_RANGE) | **Tier**: `STRONGLY_SUPPORTED` (`ARCHAEOLOGICAL_EVIDENCE`)
+- **Original Language (Latin & Koine Greek (Bilingual Provincial Proconsular Formula))**: TI · CLAVDIO · CAESARE · AVG · L · SERGIO · PAVLLO · PROCONSVLE · PROVINCIAE · CYPRI / ΕΠΙ ΛΟΥΚΙΟΥ ΣΕΡΓΙΟΥ ΠΑΥΛΟΥ ΑΝΘΥΠΑΤΟΥ ΚΥΠΡΙΩΝ
+- **Scholarly Translation**: Under Tiberius Claudius Caesar Augustus, when Lucius Sergius Paulus was Proconsul of the Senatorial Province of Cyprus (Acts 13:7; cf. IGR III 930 / Soloi & CIL VI 31545).
+- **What This Object Demonstrates**: Luke's exact title ἀνθύπατος (proconsul, Acts 13:7) for Cyprus—correctly reflecting Augustus's 22 BC transfer of Cyprus back to the Roman Senate (Cassius Dio 53.12; 54.4) | Epigraphic attestation of the Sergii Paulli family and proconsular office on Cyprus (IGR III 930 at Soloi; Pisidian Antioch L. Sergius Paullus stone; CIL VI 31545) | Pompeii & Herculaneum bronze/ivory folding sella curulis magistrate chairs and 12-rod senatorial proconsular lictor's fasces | Nea Paphos late-Hellenistic/early-Roman governor's palace geometric marble opus sectile pavements
+- **Critical Boundaries (What It Does NOT Demonstrate)**: Exact architectural layout of Sergius Paulus's audience dais at Nea Paphos and the illustrative bronze provincial tabula synthesizing attested Claudian titulature
+
 ## Ornate Inscribed Limestone Ossuary of Yehosef bar Qayafa (High Priest Caiaphas Family Tomb)
 - **Permanent Record ID**: `ART-JERUSALEM-CAIAPHAS-OSSUARY-IAA1990` | **URL**: https://testamentarchive.org/artifacts/caiaphas-ossuary/
 - **Holding Institution & Accession**: Israel Antiquities Authority / On Display at The Israel Museum, Jerusalem (IAA 1990-596 (CIIP I.1 No. 461))
@@ -662,6 +734,15 @@ Most historians observe that Nabataean 'Arabia' began immediately south and sout
 - Nehmé, Laila, François Villeneuve, et al. 'Report on the First Season of the Madā'in Sālih Archaeological Project, 2008.' Arabian Archaeology and Epigraphy 21 (2010): 96–133.
 - Graf, David F. 'The Nabataean Army and the Cohortes Ulpiae Petraeorum.' In The Roman and Byzantine Near East, ed. J. H. Humphrey, pp. 265–311. Ann Arbor: Journal of Roman Archaeology, 1994.
 - Hengel, Martin, and Anna Maria Schwemer. Paul Between Damascus and Antioch: The Unknown Years, trans. John Bowden. Louisville: Westminster John Knox, 1997, pp. 106–132.
+
+## Acts 13:9 Majuscule Papyrus & Chester Beatty P46 Raking-Light Conservation Stage (3D Study)
+- **Permanent Record ID**: `ART-REC-3D-ACTS139-CONSERVATION` | **URL**: https://testamentarchive.org/artifacts/acts-13-9-majuscule-papyrus-and-p46-raking-light-conservation-study/
+- **Holding Institution & Accession**: The Testament Archive Virtual Museum — Scholarly 3D Reconstruction (TA-MOD-ACTS139-RAKING-CONSERVATION-01)
+- **Dating**: First Century AD (50 to 225) (CIRCA_RANGE) | **Tier**: `STRONGLY_SUPPORTED` (`ARCHAEOLOGICAL_EVIDENCE`)
+- **Original Language (Koine Greek (Scriptio Continua Literary Majuscule))**: ϹΑΥΛΟϹΔЄΟΚΑΙΠΑΥΛΟϹΠΛΗϹΘЄΙϹΠΝϹΑΓΙΟΥ
+- **Scholarly Translation**: 'But Saul, who is also called Paul [Σαῦλος δέ, ὁ καὶ Παῦλος], filled with the Holy Spirit...' (Acts 13:9, SBLGNT).
+- **What This Object Demonstrates**: SBLGNT & earliest Greek majuscule text of Acts 13:9 introducing Paul's Roman cognomen via the standard Greek double-name formula ὁ καί | Chester Beatty Papyrus 46 (c. AD 200) single-quire codex leaf witness to Paul's undisputed letters | 12-degree museum raking-light conservation inspection revealing horizontal rekto Cyperus papyrus pith ridges
+- **Critical Boundaries (What It Does NOT Demonstrate)**: Modern basalt-and-brass museum conservation table, curatorial weights, and simulated early Greek lunate majuscule study roll of Acts 13:6–12
 
 ## Roman Bronze Military Diploma Conferring Hereditary Roman Citizenship (Civitas Romana)
 - **Permanent Record ID**: `ART-MET-ROMAN-MILITARY-DIPLOMA-23-160-32` | **URL**: https://testamentarchive.org/artifacts/roman-bronze-citizenship-diploma/
