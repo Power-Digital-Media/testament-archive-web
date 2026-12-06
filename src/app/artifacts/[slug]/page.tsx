@@ -97,7 +97,7 @@ export default async function ArtifactDetailPage({
         dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
       />
 
-      <div className="mx-auto max-w-7xl px-6 lg:px-8">
+      <div className="mx-auto max-w-7xl px-3.5 sm:px-6 lg:px-8">
         {/* TOP ARCHIVAL BREADCRUMB & CITATION EXPORT BAR (CANONICAL CONCEPT 02) */}
         <div className="flex flex-col justify-between gap-4 border-b border-bronze/20 pb-4 lg:flex-row lg:items-center">
           <nav

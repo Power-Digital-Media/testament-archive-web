@@ -141,12 +141,12 @@ export function ArtifactVitrineInspector({
       const box = new THREE.Box3().setFromObject(obj);
       const size = box.getSize(new THREE.Vector3());
       const center = box.getCenter(new THREE.Vector3());
-      obj.position.sub(center);
       const maxDim = Math.max(size.x, size.y, size.z, 0.01);
       const isHorizDiorama = size.y < Math.max(size.x, size.z) * 0.58;
       isHorizontalDioramaRef.current = isHorizDiorama;
       const scale = (isHorizDiorama ? 0.96 : 0.82) / maxDim;
       obj.scale.multiplyScalar(scale);
+      obj.position.sub(center.multiplyScalar(scale));
       if (isHorizDiorama) {
         defaultCamPosRef.current.set(-0.24, 0.62, 1.02);
         const horiz = 3.2 * Math.cos(elRad);
@@ -256,34 +256,39 @@ export function ArtifactVitrineInspector({
     }
   };
 
-  const stageHeightClass = compactHeight ? "h-[380px] sm:h-[440px]" : "h-[400px] sm:h-[470px]";
+  const stageHeightClass = compactHeight ? "h-[340px] sm:h-[440px]" : "h-[360px] sm:h-[470px]";
 
   return (
-    <div className="flex flex-col justify-between border border-bronze/35 bg-bathymetry p-4 sm:p-5">
+    <div className="flex flex-col justify-between border border-bronze/35 bg-bathymetry p-3 sm:p-5">
       {/* VITRINE HEADER BAR */}
-      <div className="flex flex-wrap items-center justify-between gap-3 border-b border-bronze/20 pb-3.5">
-        <div className="flex flex-wrap items-center gap-2.5">
+      <div className="flex flex-col gap-2.5 border-b border-bronze/20 pb-3 sm:flex-row sm:flex-wrap sm:items-center sm:justify-between sm:gap-3 sm:pb-3.5">
+        <div className="flex flex-wrap items-center justify-between gap-2 sm:justify-start sm:gap-2.5">
           <AuthenticityBadge authenticityClass={artifact.objectAuthenticityClass} />
-          <span className="font-mono text-[11px] text-slate-archival">
+          <span className="truncate font-mono text-[10.5px] text-slate-archival sm:text-[11px]">
             {artifact.accession.split("(")[0].trim()}
           </span>
         </div>
 
         {canInspect3d && (
-          <div className="flex flex-wrap gap-1.5" role="tablist" aria-label="Vitrine inspection mode">
+          <div
+            className="grid w-full grid-cols-2 gap-1.5 sm:flex sm:w-auto sm:flex-wrap"
+            role="tablist"
+            aria-label="Vitrine inspection mode"
+          >
             <button
               type="button"
               role="tab"
               aria-selected={mode === "PHOTOGRAPH"}
               onClick={() => setMode("PHOTOGRAPH")}
               className={cn(
-                "border px-3 py-1.5 font-mono text-[10px] tracking-wider uppercase transition-colors",
+                "border px-2.5 py-2 text-center font-mono text-[10px] tracking-wider uppercase transition-colors sm:px-3 sm:py-1.5",
                 mode === "PHOTOGRAPH"
                   ? "border-gold bg-bronze/20 text-gold"
                   : "border-bronze/25 bg-obsidian text-parchment-muted hover:text-parchment"
               )}
             >
-              I. Archival Photograph
+              <span className="sm:hidden">I. 2D Plate</span>
+              <span className="hidden sm:inline">I. Archival Photograph</span>
             </button>
             <button
               type="button"
@@ -291,23 +296,24 @@ export function ArtifactVitrineInspector({
               aria-selected={mode === "RAKING_3D"}
               onClick={() => setMode("RAKING_3D")}
               className={cn(
-                "inline-flex items-center gap-1.5 border px-3 py-1.5 font-mono text-[10px] tracking-wider uppercase transition-colors",
+                "inline-flex items-center justify-center gap-1.5 border px-2.5 py-2 font-mono text-[10px] tracking-wider uppercase transition-colors sm:px-3 sm:py-1.5",
                 mode === "RAKING_3D"
                   ? "border-gold bg-bronze/20 text-gold"
                   : "border-bronze/25 bg-obsidian text-parchment-muted hover:text-parchment"
               )}
             >
-              <Box className="h-3 w-3" />
-              II. Interactive 3D Raking-Light Study
+              <Box className="h-3 w-3 shrink-0" />
+              <span className="sm:hidden">II. 3D Raking Light</span>
+              <span className="hidden sm:inline">II. Interactive 3D Raking-Light Study</span>
             </button>
           </div>
         )}
       </div>
 
-      {/* RECESSED OBSIDIAN SPECIMEN STAGE */}
+      {/* RECESSED OBSIDIAN SPECIMEN STAGE (100% UNOBSTRUCTED CANVAS!) */}
       <div
         className={cn(
-          "relative my-4 overflow-hidden border border-bronze/20 bg-obsidian select-none",
+          "relative mt-3 mb-2.5 overflow-hidden border border-bronze/20 bg-obsidian select-none sm:my-4",
           stageHeightClass
         )}
       >
@@ -422,15 +428,8 @@ export function ArtifactVitrineInspector({
           <div className="relative h-full w-full">
             <div ref={mountRef} className="h-full w-full cursor-grab active:cursor-grabbing" />
 
-            {/* Mandatory Reconstruction / Study Disclosure Banner */}
-            <div className="pointer-events-none absolute top-3 left-3 right-28 border border-gold/40 bg-obsidian/90 px-3 py-1.5 font-mono text-[10px] leading-snug text-gold">
-              {primaryModel
-                ? primaryModel.mandatoryDisclosure
-                : "INTERACTIVE 2.5D GRAZING-LIGHT STUDY — Generated dynamically from cleared archival plate for raking-light relief examination."}
-            </div>
-
             {/* 3D Zoom & Reset Controls */}
-            <div className="absolute top-3 right-3 flex items-center gap-1 border border-bronze/35 bg-obsidian/92 p-1">
+            <div className="absolute top-2.5 right-2.5 flex items-center gap-1 border border-bronze/35 bg-obsidian/92 p-1 sm:top-3 sm:right-3">
               <button
                 type="button"
                 onClick={() => handle3dZoom(0.82)}
@@ -465,9 +464,9 @@ export function ArtifactVitrineInspector({
           </div>
         )}
 
-        {/* Bottom Vitrine Telemetry Strip */}
+        {/* Bottom Vitrine Telemetry Strip (Desktop Only inside 2D stage; moved below on mobile) */}
         {mode === "PHOTOGRAPH" && artifact.imageUrl && (
-          <div className="pointer-events-none absolute right-3 bottom-3 left-3 flex flex-wrap items-center justify-between gap-2">
+          <div className="pointer-events-none absolute right-3 bottom-3 left-3 hidden flex-wrap items-center justify-between gap-2 sm:flex">
             <span className="border border-bronze/25 bg-obsidian/90 px-2.5 py-1 font-mono text-[10px] text-slate-archival">
               {artifact.materialAndDimensions}
             </span>
@@ -478,6 +477,15 @@ export function ArtifactVitrineInspector({
           </div>
         )}
       </div>
+
+      {/* MANDATORY RECONSTRUCTION / STUDY DISCLOSURE BAR (MOUNTED CLEANLY BELOW CANVAS — ZERO RELIC OCCLUSION!) */}
+      {mode === "RAKING_3D" && (
+        <div className="mb-3 border-l-2 border-gold/70 bg-obsidian/90 px-3 py-2 font-mono text-[10px] leading-relaxed text-gold/95">
+          {primaryModel
+            ? primaryModel.mandatoryDisclosure
+            : "INTERACTIVE 2.5D GRAZING-LIGHT STUDY — Generated dynamically from cleared archival plate for raking-light relief examination."}
+        </div>
+      )}
 
       {/* INTERACTIVE RAKING-LIGHT CONTROLS (WHEN IN 3D MODE) OR PROVENANCE FOOTER */}
       {mode === "RAKING_3D" ? (

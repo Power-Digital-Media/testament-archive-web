@@ -61,12 +61,12 @@ export default async function MuseumExhibitionDetailPage({
   }
 
   return (
-    <div className="py-12 sm:py-16">
+    <div className="py-10 sm:py-16">
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
       />
-      <div className="mx-auto max-w-7xl px-6 lg:px-8">
+      <div className="mx-auto max-w-7xl px-3.5 sm:px-6 lg:px-8">
         <div className="border-b border-bronze/25 pb-8">
           <div className="flex flex-wrap items-center justify-between gap-2 font-mono text-[11px] tracking-wider text-bronze uppercase">
             <span>

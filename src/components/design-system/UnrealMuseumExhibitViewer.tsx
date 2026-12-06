@@ -109,37 +109,37 @@ export function UnrealMuseumExhibitViewer({
       {/* CANONICAL UNREAL ENGINE 5.8 VITRINE & CURATORIAL PLAQUE EXPERIENCE (PAPYRUS 46 REFERENCE) */}
       <div className="border border-bronze/45 bg-obsidian">
         {/* TOP ARCHITECTURAL MUSEUM SYNCHRONIZATION BAR */}
-        <div className="flex flex-wrap items-center justify-between gap-4 border-b border-bronze/25 bg-bathymetry px-6 py-4">
-          <div className="flex items-center gap-3.5">
+        <div className="flex flex-wrap items-center justify-between gap-3 border-b border-bronze/25 bg-bathymetry px-3.5 py-3.5 sm:gap-4 sm:px-6 sm:py-4">
+          <div className="flex min-w-0 items-center gap-3">
             <img
               src="/brand/testament-archive-crest.webp"
               alt="The Testament Archive Crest"
               width={42}
               height={42}
-              className="h-10.5 w-10.5 shrink-0 object-contain"
+              className="h-9 w-9 shrink-0 object-contain sm:h-10.5 sm:w-10.5"
             />
-            <div>
-              <div className="font-mono text-[10px] tracking-[0.2em] text-bronze uppercase">
+            <div className="min-w-0 flex-1">
+              <div className="truncate font-mono text-[9.5px] tracking-[0.16em] text-bronze uppercase sm:text-[10px] sm:tracking-[0.2em]">
                 WebGL Exhibition Vitrine · {exhibition.id}
               </div>
-              <div className="font-serif text-xl font-semibold text-parchment">
+              <div className="font-serif text-base leading-snug font-semibold text-parchment sm:text-xl">
                 {gallery.title}
               </div>
             </div>
           </div>
 
-          <div className="flex flex-wrap items-center gap-2 font-mono text-[10px]">
-            <span className="border border-tier-verified/40 bg-tier-verified/10 px-3 py-1.5 text-tier-verified uppercase">
+          <div className="flex flex-wrap items-center gap-2 font-mono text-[9.5px] sm:text-[10px]">
+            <span className="border border-tier-verified/40 bg-tier-verified/10 px-2.5 py-1 text-tier-verified uppercase sm:px-3 sm:py-1.5">
               WEBGL VITRINE LIVE
             </span>
-            <span className="border border-gold/45 bg-bronze/15 px-3 py-1.5 text-gold uppercase">
-              UE 5.8 WALKABLE HALLS: IN ACTIVE BUILD
+            <span className="border border-gold/45 bg-bronze/15 px-2.5 py-1 text-gold uppercase sm:px-3 sm:py-1.5">
+              UE 5.8 WALKABLE HALLS: IN BUILD
             </span>
           </div>
         </div>
 
         {/* MAIN 7:5 VITRINE + PLAQUE STAGE */}
-        <div className="grid items-start gap-8 p-6 lg:grid-cols-12 lg:p-8">
+        <div className="grid items-start gap-5 p-2.5 sm:gap-8 sm:p-6 lg:grid-cols-12 lg:p-8">
           <div className="min-w-0 lg:col-span-7">
             {targetArtifact && (
               <ArtifactVitrineInspector
@@ -150,7 +150,7 @@ export function UnrealMuseumExhibitViewer({
             )}
           </div>
 
-          <aside className="min-w-0 border border-bronze/45 bg-bathymetry p-6 sm:p-8 lg:col-span-5">
+          <aside className="min-w-0 border border-bronze/45 bg-bathymetry p-4 sm:p-8 lg:col-span-5">
             <div className="flex flex-wrap items-center justify-between gap-2 border-b border-bronze/20 pb-3.5">
               <span className="font-mono text-[11px] tracking-wider text-bronze uppercase">
                 {exhibit.targetRecordId} · {exhibit.mountType.replace(/_/g, " ")}
