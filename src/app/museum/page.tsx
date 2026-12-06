@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { ArrowRight, Landmark } from "lucide-react";
+import { WalkableWorldExplorer } from "@/components/design-system/WalkableWorldExplorer";
 import { ArchiveRepository } from "@/lib/archiveRepository";
 import { buildCollectionHubGraph, buildInstitutionalMetadata } from "@/lib/seoSchema";
 
@@ -48,37 +49,44 @@ export default function MuseumIndexPage() {
             The Testament Archive Virtual Museum
           </h1>
           <p className="mt-4 text-base leading-relaxed text-parchment-muted">
-            Synchronized via{" "}
-            <span className="font-mono text-xs text-parchment">museum_manifest_v1.json</span>{" "}
-            with our central Knowledge Base. Our browser-based{" "}
-            <strong className="text-parchment">Interactive WebGL Raking-Light Vitrines</strong>{" "}
-            are live today across all 11 exhibition cases below, while the walkable first-person{" "}
-            <strong className="text-parchment">Unreal Engine 5.8 Desktop &amp; Pixel-Streamed Museum Halls</strong>{" "}
-            are currently in active architectural construction and lighting calibration.
+            Step directly inside our{" "}
+            <strong className="text-parchment">
+              9 Full-Scale Walkable First-Person 3D Historical Worlds
+            </strong>{" "}
+            right in your browser using <strong className="text-parchment">W, A, S, D</strong>,{" "}
+            <strong className="text-parchment">Arrow Keys</strong>, mouse-look, or mobile touch
+            thumbsticks—or inspect all 20 individual specimen cases below under interactive{" "}
+            <strong className="text-parchment">AgX 3D Raking Light</strong>.
           </p>
         </div>
 
-        {/* TWO-TRACK BUILD & LIVE ACCESS STATUS LEDGER */}
+        {/* LIVE FIRST-PERSON WALKABLE 3D HISTORICAL WORLDS */}
+        <div className="mt-8">
+          <WalkableWorldExplorer initialWorldId="paphos-proconsular-hall" />
+        </div>
+
+        {/* TWO-MODE CURATORIAL ACCESS LEDGER */}
         <div className="mt-8 grid gap-4 md:grid-cols-2">
           <div className="border border-tier-verified/40 bg-tier-verified/10 p-5">
             <div className="font-mono text-[11px] tracking-wider text-tier-verified uppercase">
-              Live Today in Your Browser · WebGL 3D &amp; High-Res Plates
+              Mode I · Live First-Person Walkable 3D Rooms (9 Full-Scale Worlds Above)
             </div>
             <p className="mt-1.5 text-sm leading-relaxed text-parchment">
-              Inspect all 11 exhibition cases right now with interactive directional grazing
-              raking light, 3D orbit controls, high-magnification plate loupes, and full
-              epigraphic transcriptions.
+              Click or tap into any of the 9 reconstructed first-century environments above to
+              walk freely at human eye level, climb ancient temple and tribunal steps, zoom onto
+              carved Greek, Latin, and Hebrew inscriptions, and inspect primary dossiers.
             </p>
           </div>
           <div className="border border-gold/45 bg-bronze/10 p-5">
             <div className="font-mono text-[11px] tracking-wider text-gold uppercase">
-              In Active Studio Construction · Unreal Engine 5.8 First-Person Halls
+              Mode II · Interactive AgX 3D Raking-Light Specimen Vitrines
             </div>
             <p className="mt-1.5 text-sm leading-relaxed text-parchment-muted">
-              Our walkable first-person museum galleries (<em>Wing I: The World of Saul</em>)
-              are actively being built in Unreal Engine 5.8—consuming the exact same{" "}
+              Examine isolated archaeological specimens and manuscript witnesses below with
+              adjustable grazing raking light, 3D orbit controls, high-magnification plate
+              loupes, and synchronized{" "}
               <span className="font-mono text-xs text-parchment">museum_manifest_v1.json</span>{" "}
-              data contract with zero duplicate entry.
+              curatorial records.
             </p>
           </div>
         </div>

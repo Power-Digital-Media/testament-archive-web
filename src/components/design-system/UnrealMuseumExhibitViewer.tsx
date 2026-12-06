@@ -130,10 +130,10 @@ export function UnrealMuseumExhibitViewer({
 
           <div className="flex flex-wrap items-center gap-2 font-mono text-[9.5px] sm:text-[10px]">
             <span className="border border-tier-verified/40 bg-tier-verified/10 px-2.5 py-1 text-tier-verified uppercase sm:px-3 sm:py-1.5">
-              WEBGL VITRINE LIVE
+              AGX 3D VITRINE LIVE
             </span>
             <span className="border border-gold/45 bg-bronze/15 px-2.5 py-1 text-gold uppercase sm:px-3 sm:py-1.5">
-              UE 5.8 WALKABLE HALLS: IN BUILD
+              9 WALKABLE 3D WORLDS: LIVE ABOVE
             </span>
           </div>
         </div>

@@ -4,6 +4,7 @@ import { useEffect, useRef, useState } from "react";
 import { RotateCcw, Sun, ZoomIn, ZoomOut, ShieldCheck, Box } from "lucide-react";
 import * as THREE from "three";
 import { OrbitControls } from "three/examples/jsm/controls/OrbitControls.js";
+import { RoomEnvironment } from "three/examples/jsm/environments/RoomEnvironment.js";
 import { GLTFLoader } from "three/examples/jsm/loaders/GLTFLoader.js";
 import { AuthenticityBadge } from "@/components/design-system/EpistemicBadges";
 import type { CanonicalArtifact } from "@/lib/archiveRepository";
@@ -103,10 +104,18 @@ export function ArtifactVitrineInspector({
     const renderer = new THREE.WebGLRenderer({ antialias: true, powerPreference: "high-performance" });
     renderer.setPixelRatio(Math.min(window.devicePixelRatio || 1, 2));
     renderer.setSize(width, height);
-    renderer.toneMapping = THREE.ACESFilmicToneMapping;
-    renderer.toneMappingExposure = 1.12;
+    renderer.toneMapping = THREE.AgXToneMapping;
+    renderer.toneMappingExposure = 1.08;
+    renderer.shadowMap.enabled = true;
+    renderer.shadowMap.type = THREE.PCFSoftShadowMap;
     container.innerHTML = "";
     container.appendChild(renderer.domElement);
+
+    // Studio gallery PMREM environment so high-metallic bronze/silver/gold reflect warm light instead of black void
+    const pmrem = new THREE.PMREMGenerator(renderer);
+    const envTarget = pmrem.fromScene(new RoomEnvironment(), 0.04);
+    scene.environment = envTarget.texture;
+    scene.environmentIntensity = 0.62;
 
     const controls = new OrbitControls(camera, renderer.domElement);
     controls.enableDamping = true;
@@ -115,11 +124,20 @@ export function ArtifactVitrineInspector({
     controls.maxDistance = 4.2;
     controlsRef.current = controls;
 
-    // Restrained warm museum gallery fill + controllable raking light
-    const ambient = new THREE.HemisphereLight(0xeae2d0, 0x0b121b, 0.46);
+    // Restrained warm museum gallery fill + controllable raking light with soft shadows
+    const ambient = new THREE.HemisphereLight(0xeae2d0, 0x0b121b, 0.42);
     scene.add(ambient);
 
-    const raking = new THREE.DirectionalLight(0xffe6b8, 2.75);
+    const raking = new THREE.DirectionalLight(0xffe6b8, 2.55);
+    raking.castShadow = true;
+    raking.shadow.mapSize.set(1024, 1024);
+    raking.shadow.camera.near = 0.2;
+    raking.shadow.camera.far = 8.0;
+    raking.shadow.camera.left = -1.2;
+    raking.shadow.camera.right = 1.2;
+    raking.shadow.camera.top = 1.2;
+    raking.shadow.camera.bottom = -1.2;
+    raking.shadow.bias = -0.0004;
     const elRad = (rakingElevationDeg * Math.PI) / 180;
     const azRad = (rakingAzimuthDeg * Math.PI) / 180;
     raking.position.set(
@@ -169,6 +187,12 @@ export function ArtifactVitrineInspector({
         primaryModel.webglGlbUrl,
         (gltf) => {
           if (disposed) return;
+          gltf.scene.traverse((child) => {
+            if ((child as THREE.Mesh).isMesh) {
+              child.castShadow = true;
+              child.receiveShadow = true;
+            }
+          });
           fitObjectToCamera(gltf.scene);
           scene.add(gltf.scene);
           setModelLoaded(true);
@@ -229,6 +253,8 @@ export function ArtifactVitrineInspector({
       cancelAnimationFrame(animId);
       window.removeEventListener("resize", onResize);
       controls.dispose();
+      envTarget.dispose();
+      pmrem.dispose();
       renderer.dispose();
     };
   }, [mode, artifact.id, artifact.imageUrl, primaryModel]);

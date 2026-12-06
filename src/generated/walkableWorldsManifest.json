@@ -1,0 +1,1084 @@
+{
+  "schemaVersion": "1.0.0",
+  "episodeId": "S01E01",
+  "totalWalkableWorlds": 9,
+  "worlds": [
+    {
+      "id": "scribal-study-jerusalem",
+      "number": 1,
+      "title": "1st-Century Judean Scribal Study",
+      "subtitle": "Acts 9:4 Koine Greek Scroll & Wheel-Made Herodian Oil Lamp",
+      "eraAndPlace": "Jerusalem / Damascus Threshold · Early AD 30s",
+      "chapterTimestamp": "00:48 – 01:09",
+      "posterUrl": "/og/artifacts/first-century-judean-scribal-desk-and-herodian-oil-lamp-study.jpg",
+      "glbUrl": "/vault-media/worlds/world_01_scribal_study_jerusalem.glb",
+      "glbSizeMb": 9.23,
+      "triangles": 62749,
+      "lightingPreset": "LAMP_CHAMBER_NIGHT",
+      "spawnPos": [
+        0.0,
+        0.0,
+        1.85
+      ],
+      "spawnYawDeg": 0.0,
+      "eyeHeightM": 1.5,
+      "crouchHeightM": 0.96,
+      "walkBounds": {
+        "minX": -2.3,
+        "maxX": 2.3,
+        "minZ": -0.42,
+        "maxZ": 2.68,
+        "topY": 0.0
+      },
+      "obstacles": [
+        {
+          "minX": -1.1,
+          "maxX": 1.12,
+          "minZ": -0.68,
+          "maxZ": 0.76,
+          "topY": 0.95
+        }
+      ],
+      "steps": [],
+      "hotspots": [
+        {
+          "id": "W1-HS1",
+          "title": "Acts 9:4 — ϹΑΟΥΛ ϹΑΟΥΛ ('Saul, Saul')",
+          "tier": "VERIFIED",
+          "position": [
+            -0.02,
+            0.82,
+            0.02
+          ],
+          "lookFrom": [
+            0.0,
+            1.16,
+            0.82
+          ],
+          "originalText": "ϹΑΟΥΛ ϹΑΟΥΛ ΤΙ ΜЄ ΔΙѠΚЄΙϹ · Ο ΔЄ ЄΙΠЄΝ ΤΙϹ ЄΙ ΚЄ",
+          "translation": "“Saul, Saul, why are you persecuting me?” And he said, “Who are you, Lord?” (Acts 9:4–5)",
+          "note": "Written in 1st/2nd-century Greek lunate uncial scriptio continua on woven Cyperus papyrus. Luke records zero name change at Damascus—calling him Saul 24 more times through Acts 13:9.",
+          "dossierHref": "/artifacts/first-century-judean-scribal-desk-and-herodian-oil-lamp-study/"
+        },
+        {
+          "id": "W1-HS2",
+          "title": "Wheel-Made Knife-Pared Herodian Oil Lamp",
+          "tier": "VERIFIED",
+          "position": [
+            0.05,
+            0.84,
+            -0.14
+          ],
+          "lookFrom": [
+            0.36,
+            1.18,
+            0.68
+          ],
+          "originalText": "Masada Class C / Jerusalem Upper City Type (c. 25 BC – AD 70)",
+          "translation": "Unadorned wheel-turned Judean clay lamp with flared knife-pared spatulate nozzle.",
+          "note": "Reflects strict Second Temple Jewish stone-and-plainware purity sensibilities across pre-AD 70 Jerusalem and Judea.",
+          "dossierHref": "/artifacts/first-century-judean-scribal-desk-and-herodian-oil-lamp-study/"
+        },
+        {
+          "id": "W1-HS3",
+          "title": "Split-Nibbed Reed Kalamos & Qumran-Type Inkwell",
+          "tier": "VERIFIED",
+          "position": [
+            0.19,
+            0.82,
+            -0.02
+          ],
+          "lookFrom": [
+            0.52,
+            1.18,
+            0.72
+          ],
+          "originalText": "κάλαμος & μέλαν (2 John 12; Qumran Locus 30 Parallels)",
+          "translation": "Phragmites reed pen & inward-rimmed anti-spill ceramic atramentarium.",
+          "note": "Used to apply lampblack-and-gum carbon ink along horizontal rekto papyrus pith fibers.",
+          "dossierHref": "/artifacts/first-century-judean-scribal-desk-and-herodian-oil-lamp-study/"
+        }
+      ]
+    },
+    {
+      "id": "paphos-proconsular-hall",
+      "number": 2,
+      "title": "Proconsular Praetorium of Sergius Paulus",
+      "subtitle": "Nea Paphos Marble Tribunal, Ivory Sella Curulis & Cyprus Decree",
+      "eraAndPlace": "Nea Paphos, Cyprus · c. AD 46–48 (Acts 13:7–9)",
+      "chapterTimestamp": "01:17 – 01:22",
+      "posterUrl": "/og/artifacts/paphos-proconsular-tribunal-sella-curulis-sergius-paulus-study.jpg",
+      "glbUrl": "/vault-media/worlds/world_02_paphos_proconsular_hall.glb",
+      "glbSizeMb": 11.86,
+      "triangles": 92158,
+      "lightingPreset": "CYPRUS_SUN_COLONNADE",
+      "spawnPos": [
+        -0.25,
+        0.0,
+        3.15
+      ],
+      "spawnYawDeg": 0.0,
+      "eyeHeightM": 1.62,
+      "crouchHeightM": 1.05,
+      "walkBounds": {
+        "minX": -4.05,
+        "maxX": 2.55,
+        "minZ": -3.75,
+        "maxZ": 4.05,
+        "topY": 0.0
+      },
+      "obstacles": [
+        {
+          "minX": -0.62,
+          "maxX": 0.25,
+          "minZ": -1.08,
+          "maxZ": -0.28,
+          "topY": 1.45
+        },
+        {
+          "minX": 0.45,
+          "maxX": 1.32,
+          "minZ": -0.76,
+          "maxZ": -0.08,
+          "topY": 1.95
+        },
+        {
+          "minX": -1.72,
+          "maxX": -1.5,
+          "minZ": -1.72,
+          "maxZ": 0.38,
+          "topY": 1.3
+        },
+        {
+          "minX": -1.68,
+          "maxX": 1.68,
+          "minZ": -1.74,
+          "maxZ": -1.54,
+          "topY": 1.3
+        },
+        {
+          "minX": 1.5,
+          "maxX": 1.72,
+          "minZ": -1.72,
+          "maxZ": -0.22,
+          "topY": 1.3
+        }
+      ],
+      "steps": [
+        {
+          "minX": -1.52,
+          "maxX": -0.44,
+          "minZ": 0.35,
+          "maxZ": 1.25,
+          "topY": 0.44
+        },
+        {
+          "minX": -1.55,
+          "maxX": 1.52,
+          "minZ": -1.52,
+          "maxZ": 0.44,
+          "topY": 0.44
+        }
+      ],
+      "hotspots": [
+        {
+          "id": "W2-HS1",
+          "title": "Bilingual Sergius Paulus Proconsular Bronze Tabula",
+          "tier": "VERIFIED",
+          "position": [
+            0.82,
+            1.44,
+            -0.44
+          ],
+          "lookFrom": [
+            0.45,
+            1.62,
+            0.85
+          ],
+          "originalText": "L · SERGIO · PAVLLO · PROCONSVLE · PROVINCIAE · CYPRI / ΕΠΙ ΛΟΥΚΙΟΥ ΣΕΡΓΙΟΥ ΠΑΥΛΟΥ ΑΝΘΥΠΑΤΟΥ",
+          "translation": "“Under Lucius Sergius Paullus, Proconsul of the Province of Cyprus...”",
+          "note": "Luke's exact Greek title ἀνθύπατος (proconsul, Acts 13:7) reflects Cyprus's transfer to senatorial jurisdiction in 22 BC (Cassius Dio 53.12), corroborated by Cypriot & Pisidian inscriptions of the Sergii Paulli.",
+          "dossierHref": "/artifacts/paphos-proconsular-tribunal-sella-curulis-sergius-paulus-study/"
+        },
+        {
+          "id": "W2-HS2",
+          "title": "Ivory & Corinthian-Bronze Sella Curulis",
+          "tier": "STRONGLY_SUPPORTED",
+          "position": [
+            -0.18,
+            0.92,
+            -0.68
+          ],
+          "lookFrom": [
+            -0.35,
+            1.62,
+            0.95
+          ],
+          "originalText": "Sella Curulis & Suppedaneum (Roman Curule Magistrate Seat)",
+          "translation": "Folding ivory-veneered X-frame tribunal chair of a Roman proconsul.",
+          "note": "Modeled on surviving 1st-century bronze/ivory curule chairs from Pompeii and Herculaneum symbolizing formal Roman judicial imperium.",
+          "dossierHref": "/artifacts/paphos-proconsular-tribunal-sella-curulis-sergius-paulus-study/"
+        },
+        {
+          "id": "W2-HS3",
+          "title": "Senatorial Lictor's 12-Rod Fasces & Securis",
+          "tier": "STRONGLY_SUPPORTED",
+          "position": [
+            -1.44,
+            1.08,
+            0.18
+          ],
+          "lookFrom": [
+            -1.25,
+            1.62,
+            1.55
+          ],
+          "originalText": "Fasces Lictoriae (12 Elm Rods & Bronze Axe)",
+          "translation": "Insignia of a proconsul of praetorian/consular rank outside the pomerium of Rome.",
+          "note": "Carried by lictors attending provincial governors across the Roman East.",
+          "dossierHref": "/artifacts/paphos-proconsular-tribunal-sella-curulis-sergius-paulus-study/"
+        }
+      ]
+    },
+    {
+      "id": "roman-tabularium-archive",
+      "number": 3,
+      "title": "Roman Provincial Tabularium Archive",
+      "subtitle": "SAVLVS · QVI · ET · PAVLVS Marble Stele & Cedar Scroll Armaria",
+      "eraAndPlace": "Eastern Roman Provincial Registry · 1st Century AD",
+      "chapterTimestamp": "01:32 – 01:44",
+      "posterUrl": "/og/artifacts/roman-provincial-tabularium-bilingual-ho-kai-qui-et-archive-study.jpg",
+      "glbUrl": "/vault-media/worlds/world_03_roman_tabularium_archive.glb",
+      "glbSizeMb": 13.81,
+      "triangles": 23626,
+      "lightingPreset": "CLERESTORY_WARM_HALL",
+      "spawnPos": [
+        0.0,
+        0.0,
+        2.85
+      ],
+      "spawnYawDeg": 0.0,
+      "eyeHeightM": 1.62,
+      "crouchHeightM": 1.04,
+      "walkBounds": {
+        "minX": -2.85,
+        "maxX": 2.65,
+        "minZ": -2.25,
+        "maxZ": 3.45,
+        "topY": 0.0
+      },
+      "obstacles": [
+        {
+          "minX": -0.72,
+          "maxX": 0.72,
+          "minZ": -1.22,
+          "maxZ": -0.48,
+          "topY": 1.85
+        },
+        {
+          "minX": -2.15,
+          "maxX": -0.78,
+          "minZ": -1.68,
+          "maxZ": -0.85,
+          "topY": 2.2
+        },
+        {
+          "minX": 0.78,
+          "maxX": 2.15,
+          "minZ": -1.68,
+          "maxZ": -0.85,
+          "topY": 2.2
+        },
+        {
+          "minX": -1.08,
+          "maxX": -0.2,
+          "minZ": -0.12,
+          "maxZ": 0.48,
+          "topY": 0.9
+        }
+      ],
+      "steps": [],
+      "hotspots": [
+        {
+          "id": "W3-HS1",
+          "title": "Bilingual ὁ καί / qui et Dual-Name Formula",
+          "tier": "VERIFIED",
+          "position": [
+            0.0,
+            1.18,
+            -0.72
+          ],
+          "lookFrom": [
+            0.0,
+            1.62,
+            0.95
+          ],
+          "originalText": "SAVLVS · QVI · ET · PAVLVS / ϹΑΥΛΟϹ · Ο · ΚΑΙ · ΠΑΥΛΟϹ (Acts 13:9)",
+          "translation": "“Saul, who is also called Paul — Citizen of Tarsus & Roman Citizen”",
+          "note": "Across hundreds of 1st–2nd century Greek papyri and civic inscriptions, ὁ καί (= Latin qui et) identifies a person's existing second legal/civic name—never a religious conversion rename.",
+          "dossierHref": "/topics/saul-and-paul-roman-dual-naming-vs-the-damascus-name-change-myth/"
+        },
+        {
+          "id": "W3-HS2",
+          "title": "Cedar Armaria Cubbies & Tituli Index Tags",
+          "tier": "VERIFIED",
+          "position": [
+            1.35,
+            1.28,
+            -1.05
+          ],
+          "lookFrom": [
+            0.85,
+            1.62,
+            0.45
+          ],
+          "originalText": "Armaria Libraria & Tituli / Sillyboi",
+          "translation": "Numbered cedar archival cubbies storing rolled papyrus census & citizenship registers.",
+          "note": "Red parchment index tags (tituli) hung from scroll ends so Roman clerks could identify civic rolls without unrolling them.",
+          "dossierHref": "/artifacts/roman-provincial-tabularium-bilingual-ho-kai-qui-et-archive-study/"
+        },
+        {
+          "id": "W3-HS3",
+          "title": "Roman Bronze Diptych (Tabellae) & Sealed Charter",
+          "tier": "VERIFIED",
+          "position": [
+            -0.64,
+            0.84,
+            0.18
+          ],
+          "lookFrom": [
+            -0.64,
+            1.32,
+            1.15
+          ],
+          "originalText": "Tabulae Civitatis Romanae (Acts 22:28)",
+          "translation": "Twin-leaf bronze citizenship certificate & cinnabar-sealed papyrus birth extract.",
+          "note": "Illustrates how Roman citizens in eastern provinces maintained certified extracts (professiones) of inherited civic status.",
+          "dossierHref": "/artifacts/roman-provincial-tabularium-bilingual-ho-kai-qui-et-archive-study/"
+        }
+      ]
+    },
+    {
+      "id": "judean-synagogue-magdala",
+      "number": 4,
+      "title": "1st-Century Judean Synagogue Hall (SHA'UL)",
+      "subtitle": "Pre-AD 70 Stepped Assembly Hall, Magdala Menorah Stone & Hebrew Scroll",
+      "eraAndPlace": "Second Temple Judea / Galilee · Pre-AD 70",
+      "chapterTimestamp": "01:44 – 01:50",
+      "posterUrl": "/og/artifacts/first-century-judean-synagogue-magdala-reading-stone-shaul-study.jpg",
+      "glbUrl": "/vault-media/worlds/world_04_judean_synagogue_magdala.glb",
+      "glbSizeMb": 7.29,
+      "triangles": 22490,
+      "lightingPreset": "CLERESTORY_WARM_HALL",
+      "spawnPos": [
+        -0.25,
+        0.0,
+        2.35
+      ],
+      "spawnYawDeg": 8.0,
+      "eyeHeightM": 1.6,
+      "crouchHeightM": 1.02,
+      "walkBounds": {
+        "minX": -2.15,
+        "maxX": 2.15,
+        "minZ": -2.15,
+        "maxZ": 2.85,
+        "topY": 0.0
+      },
+      "obstacles": [
+        {
+          "minX": -0.16,
+          "maxX": 0.72,
+          "minZ": -0.94,
+          "maxZ": -0.16,
+          "topY": 0.92
+        },
+        {
+          "minX": -1.95,
+          "maxX": -1.35,
+          "minZ": 0.45,
+          "maxZ": 1.05,
+          "topY": 3.8
+        },
+        {
+          "minX": -1.95,
+          "maxX": -1.35,
+          "minZ": -2.15,
+          "maxZ": -1.55,
+          "topY": 3.8
+        },
+        {
+          "minX": 1.45,
+          "maxX": 2.05,
+          "minZ": 0.45,
+          "maxZ": 1.05,
+          "topY": 3.8
+        },
+        {
+          "minX": 1.45,
+          "maxX": 2.05,
+          "minZ": -2.15,
+          "maxZ": -1.55,
+          "topY": 3.8
+        }
+      ],
+      "steps": [
+        {
+          "minX": -0.68,
+          "maxX": 1.24,
+          "minZ": -1.31,
+          "maxZ": 0.21,
+          "topY": 0.14
+        }
+      ],
+      "hotspots": [
+        {
+          "id": "W4-HS1",
+          "title": "Magdala-Type Carved 7-Branched Temple Menorah Stone",
+          "tier": "VERIFIED",
+          "position": [
+            0.28,
+            0.36,
+            -0.26
+          ],
+          "lookFrom": [
+            0.28,
+            1.24,
+            1.05
+          ],
+          "originalText": "Second Temple 7-Branched Menorah Relief (Pre-AD 70 Magdala Parallel)",
+          "translation": "Carved limestone Torah-reading block created while the Jerusalem Temple still stood.",
+          "note": "Strictly 7-branched (never 9-branched!) flanked by oil amphorae beneath a sanctuary arch—modeled on the AD 2009 Migdal synagogue discovery.",
+          "dossierHref": "/artifacts/first-century-judean-synagogue-magdala-reading-stone-shaul-study/"
+        },
+        {
+          "id": "W4-HS2",
+          "title": "Herodian Hebrew Scroll of 1 Samuel 9:1–2 (שָׁאוּל / Sha'ul)",
+          "tier": "VERIFIED",
+          "position": [
+            0.28,
+            0.66,
+            -0.55
+          ],
+          "lookFrom": [
+            0.28,
+            1.36,
+            0.68
+          ],
+          "originalText": "וַיְהִי־אִישׁ מִבִּנְיָמִין... וְלוֹ הָיָה בֵן וּשְׁמוֹ שָׁאוּל (Phil. 3:5; Rom. 11:1)",
+          "translation": "“There was a man of Benjamin... and he had a son whose name was Sha'ul [Saul].”",
+          "note": "Paul explicitly highlights his Benjamite lineage (Rom 11:1; Phil 3:5), explaining his Hebrew birth name Sha'ul after Israel's first Benjamite king.",
+          "dossierHref": "/artifacts/first-century-judean-synagogue-magdala-reading-stone-shaul-study/"
+        },
+        {
+          "id": "W4-HS3",
+          "title": "Stepped Perimeter Limestone Benches (Safsalim)",
+          "tier": "VERIFIED",
+          "position": [
+            0.0,
+            0.55,
+            -2.55
+          ],
+          "lookFrom": [
+            0.0,
+            1.6,
+            -1.05
+          ],
+          "originalText": "Pre-AD 70 Communal Assembly Layout (Gamla, Masada, Herodium, Magdala)",
+          "translation": "Three-tiered stone benches lining the walls so the congregation faced the reader in the center.",
+          "note": "Unlike later late-antique basilical synagogues with fixed Torah shrines, pre-70 Judean synagogues centered communal Scripture reading in the middle of the hall.",
+          "dossierHref": "/artifacts/first-century-judean-synagogue-magdala-reading-stone-shaul-study/"
+        }
+      ]
+    },
+    {
+      "id": "tarsus-roman-civic-agora",
+      "number": 5,
+      "title": "Colonnaded Roman Street & Agora of Tarsus (PAULOS)",
+      "subtitle": "Basalt Carriageway, Proconnesian Colonnades & Paulus Honorific Stele",
+      "eraAndPlace": "Tarsus in Cilicia Pedias · Civitas Libera (1st Century AD)",
+      "chapterTimestamp": "01:50 – 02:00",
+      "posterUrl": "/og/artifacts/tarsus-roman-civic-agora-bilingual-paulos-honorific-stele-study.jpg",
+      "glbUrl": "/vault-media/worlds/world_05_tarsus_roman_civic_agora.glb",
+      "glbSizeMb": 6.96,
+      "triangles": 113574,
+      "lightingPreset": "MEDITERRANEAN_SUN_OUTDOOR",
+      "spawnPos": [
+        0.45,
+        0.0,
+        2.95
+      ],
+      "spawnYawDeg": 6.0,
+      "eyeHeightM": 1.65,
+      "crouchHeightM": 1.08,
+      "walkBounds": {
+        "minX": -2.45,
+        "maxX": 2.45,
+        "minZ": -13.8,
+        "maxZ": 3.75,
+        "topY": 0.0
+      },
+      "obstacles": [
+        {
+          "minX": -1.28,
+          "maxX": 0.52,
+          "minZ": -2.25,
+          "maxZ": -0.45,
+          "topY": 2.35
+        }
+      ],
+      "steps": [],
+      "hotspots": [
+        {
+          "id": "W5-HS1",
+          "title": "Bilingual PAVLVS / ΠΑΥΛΟϹ Civic Monument",
+          "tier": "VERIFIED",
+          "position": [
+            -0.38,
+            1.25,
+            -0.92
+          ],
+          "lookFrom": [
+            -0.05,
+            1.65,
+            0.85
+          ],
+          "originalText": "CIVITAS · LIBERA · TARSI · PAVLVS · COGNOMEN · ROMANVM / ΠΑΥΛΟϹ · ΤΑΡϹЄΩΝ",
+          "translation": "“Free City of Tarsus — Paulus, Roman Cognomen / Paulos, Citizen of Tarsus”",
+          "note": "Paullus ('small/modest') was a classic Latin cognomen phonetic to Sha'ul; we strictly leave Paul's unrecorded praenomen and gentilicium nomen blank per Tier V honesty.",
+          "dossierHref": "/artifacts/tarsus-roman-civic-agora-bilingual-paulos-honorific-stele-study/"
+        },
+        {
+          "id": "W5-HS2",
+          "title": "Polygonal Basalt Roman Street (Tarsus Cumhuriyet Alanı)",
+          "tier": "VERIFIED",
+          "position": [
+            0.85,
+            0.08,
+            -3.8
+          ],
+          "lookFrom": [
+            0.85,
+            1.65,
+            -1.5
+          ],
+          "originalText": "Excavated 6.5m Tarsus Basalt Street & Drainage Camber",
+          "translation": "1st-century polygonal basalt paving slabs & raised marble colonnade stylobates.",
+          "note": "Directly modeled on the excavated Roman colonnaded street in modern Tarsus (Mersin Province, Turkey).",
+          "dossierHref": "/places/tarsos-tarsus-mersin-province/"
+        },
+        {
+          "id": "W5-HS3",
+          "title": "Classical Civic Stoa & Bouleuterion Portico",
+          "tier": "STRONGLY_SUPPORTED",
+          "position": [
+            0.0,
+            2.8,
+            -14.8
+          ],
+          "lookFrom": [
+            0.35,
+            1.65,
+            -9.5
+          ],
+          "originalText": "Ταρσεὺς, οὐκ ἀσήμου πόλεως πολίτης (Acts 21:39; Strabo, Geogr. 14.5.13)",
+          "translation": "“A Tarsian, citizen of no obscure city” — renowned center of Stoic philosophy & rhetoric.",
+          "note": "Mark Antony confirmed Tarsus as a free, tax-exempt city (civitas libera et immunis) in 41 BC.",
+          "dossierHref": "/events/mark-antony-grants-tarsus-free-tax-exempt-civic-status-civitas-libera/"
+        }
+      ]
+    },
+    {
+      "id": "vitruvian-roman-basilica",
+      "number": 6,
+      "title": "Vitruvian Roman Civic Basilica & Law Court",
+      "subtitle": "Two-Story Marble Nave, Flat Coffered Ceiling & Lex Julia Statute",
+      "eraAndPlace": "Imperial Roman Provincial Jurisdiction · 1st Century AD",
+      "chapterTimestamp": "02:08 – 02:13",
+      "posterUrl": "/og/artifacts/vitruvian-roman-civic-basilica-lex-julia-provocatio-tribunal-study.jpg",
+      "glbUrl": "/vault-media/worlds/world_06_vitruvian_roman_basilica.glb",
+      "glbSizeMb": 8.04,
+      "triangles": 109622,
+      "lightingPreset": "CLERESTORY_WARM_HALL",
+      "spawnPos": [
+        0.0,
+        0.0,
+        2.45
+      ],
+      "spawnYawDeg": 0.0,
+      "eyeHeightM": 1.66,
+      "crouchHeightM": 1.08,
+      "walkBounds": {
+        "minX": -2.35,
+        "maxX": 2.35,
+        "minZ": -6.25,
+        "maxZ": 3.05,
+        "topY": 0.0
+      },
+      "obstacles": [
+        {
+          "minX": -1.05,
+          "maxX": 1.05,
+          "minZ": -6.55,
+          "maxZ": -5.75,
+          "topY": 3.2
+        },
+        {
+          "minX": -1.65,
+          "maxX": -1.05,
+          "minZ": -6.35,
+          "maxZ": -5.75,
+          "topY": 4.2
+        },
+        {
+          "minX": 1.05,
+          "maxX": 1.65,
+          "minZ": -6.35,
+          "maxZ": -5.75,
+          "topY": 4.2
+        }
+      ],
+      "steps": [
+        {
+          "minX": -0.95,
+          "maxX": 0.95,
+          "minZ": -4.45,
+          "maxZ": -3.35,
+          "topY": 0.56
+        },
+        {
+          "minX": -2.15,
+          "maxX": 2.15,
+          "minZ": -6.45,
+          "maxZ": -4.4,
+          "topY": 0.56
+        }
+      ],
+      "hotspots": [
+        {
+          "id": "W6-HS1",
+          "title": "Lex Julia de Vi Publica — Civis Romanus Sum",
+          "tier": "VERIFIED",
+          "position": [
+            0.0,
+            2.15,
+            -6.02
+          ],
+          "lookFrom": [
+            0.0,
+            2.22,
+            -4.55
+          ],
+          "originalText": "LEX · IVLIA · DE · VI · PVBLICA · CIVIS · ROMANVS · SVM · PROVOCATIO · AD · CAESAREM",
+          "translation": "“No magistrate may bind or scourge a Roman citizen uncondemned in defiance of appeal (provocatio).”",
+          "note": "Explains why Roman magistrates at Philippi (Acts 16:37–38) and the tribune Claudius Lysias in Jerusalem (Acts 22:25–29; 25:11) immediately halted proceedings upon learning Paul was a Roman citizen.",
+          "dossierHref": "/artifacts/vitruvian-roman-civic-basilica-lex-julia-provocatio-tribunal-study/"
+        },
+        {
+          "id": "W6-HS2",
+          "title": "Vitruvian Flat Coffered Timber Ceiling (Lacunaria)",
+          "tier": "VERIFIED",
+          "position": [
+            0.0,
+            7.35,
+            -2.5
+          ],
+          "lookFrom": [
+            0.0,
+            1.66,
+            -0.2
+          ],
+          "originalText": "Vitruvius, De Architectura 5.1 (1st-Century Civic Basilica Roof)",
+          "translation": "Two-story colonnaded nave spanned by flat timber-and-gilded-bronze coffers—never a Renaissance dome.",
+          "note": "Reconstructed strictly from Vitruvius and excavated 1st-century basilicas at Pompeii, Aphrodisias, and Cyrene.",
+          "dossierHref": "/artifacts/vitruvian-roman-civic-basilica-lex-julia-provocatio-tribunal-study/"
+        }
+      ]
+    },
+    {
+      "id": "herodian-temple-soreg-precinct",
+      "number": 7,
+      "title": "Herodian Temple Soreg & 14 Hel Steps",
+      "subtitle": "Jerusalem Meleke Balustrade, Greek Warning Slab & Sanctuary Wall",
+      "eraAndPlace": "Temple Mount, Jerusalem · Pre-AD 70 (Acts 21:28)",
+      "chapterTimestamp": "02:13 – 02:18",
+      "posterUrl": "/og/artifacts/pre-70-herodian-temple-soreg-balustrade-warning-slab-and-14-hel-steps.jpg",
+      "glbUrl": "/vault-media/worlds/world_07_herodian_temple_soreg_precinct.glb",
+      "glbSizeMb": 4.09,
+      "triangles": 8006,
+      "lightingPreset": "JERUSALEM_SUN_OUTDOOR",
+      "spawnPos": [
+        -0.55,
+        0.0,
+        3.65
+      ],
+      "spawnYawDeg": -8.0,
+      "eyeHeightM": 1.65,
+      "crouchHeightM": 1.06,
+      "walkBounds": {
+        "minX": -3.65,
+        "maxX": 3.85,
+        "minZ": -6.25,
+        "maxZ": 4.85,
+        "topY": 0.0
+      },
+      "obstacles": [
+        {
+          "minX": -3.95,
+          "maxX": -0.08,
+          "minZ": -0.32,
+          "maxZ": 0.35,
+          "topY": 1.65
+        },
+        {
+          "minX": 1.12,
+          "maxX": 4.25,
+          "minZ": -0.32,
+          "maxZ": 0.32,
+          "topY": 1.65
+        }
+      ],
+      "steps": [
+        {
+          "minX": -3.5,
+          "maxX": 3.8,
+          "minZ": -1.14,
+          "maxZ": -0.8,
+          "topY": 0.22
+        },
+        {
+          "minX": -3.5,
+          "maxX": 3.8,
+          "minZ": -1.48,
+          "maxZ": -1.14,
+          "topY": 0.44
+        },
+        {
+          "minX": -3.5,
+          "maxX": 3.8,
+          "minZ": -1.82,
+          "maxZ": -1.48,
+          "topY": 0.66
+        },
+        {
+          "minX": -3.5,
+          "maxX": 3.8,
+          "minZ": -2.16,
+          "maxZ": -1.82,
+          "topY": 0.88
+        },
+        {
+          "minX": -3.5,
+          "maxX": 3.8,
+          "minZ": -2.5,
+          "maxZ": -2.16,
+          "topY": 1.1
+        },
+        {
+          "minX": -3.5,
+          "maxX": 3.8,
+          "minZ": -2.84,
+          "maxZ": -2.5,
+          "topY": 1.32
+        },
+        {
+          "minX": -3.5,
+          "maxX": 3.8,
+          "minZ": -3.18,
+          "maxZ": -2.84,
+          "topY": 1.54
+        },
+        {
+          "minX": -3.5,
+          "maxX": 3.8,
+          "minZ": -3.52,
+          "maxZ": -3.18,
+          "topY": 1.76
+        },
+        {
+          "minX": -3.5,
+          "maxX": 3.8,
+          "minZ": -3.86,
+          "maxZ": -3.52,
+          "topY": 1.98
+        },
+        {
+          "minX": -3.5,
+          "maxX": 3.8,
+          "minZ": -4.2,
+          "maxZ": -3.86,
+          "topY": 2.2
+        },
+        {
+          "minX": -3.5,
+          "maxX": 3.8,
+          "minZ": -4.54,
+          "maxZ": -4.2,
+          "topY": 2.42
+        },
+        {
+          "minX": -3.5,
+          "maxX": 3.8,
+          "minZ": -4.88,
+          "maxZ": -4.54,
+          "topY": 2.64
+        },
+        {
+          "minX": -3.5,
+          "maxX": 3.8,
+          "minZ": -5.22,
+          "maxZ": -4.88,
+          "topY": 2.86
+        },
+        {
+          "minX": -3.5,
+          "maxX": 3.8,
+          "minZ": -5.56,
+          "maxZ": -5.22,
+          "topY": 3.08
+        },
+        {
+          "minX": -3.8,
+          "maxX": 3.9,
+          "minZ": -6.35,
+          "maxZ": -5.56,
+          "topY": 3.08
+        }
+      ],
+      "hotspots": [
+        {
+          "id": "W7-HS1",
+          "title": "Temple Soreg Greek Warning Inscription (Istanbul Inv. 2419)",
+          "tier": "VERIFIED",
+          "position": [
+            -0.68,
+            1.06,
+            0.22
+          ],
+          "lookFrom": [
+            -0.68,
+            1.48,
+            1.45
+          ],
+          "originalText": "ΜΗΘΕΝΑ ΑΛΛΟΓΕΝΗ ΕΙΣΠΟΡΕΥΕΣΘΑΙ ΕΝΤΟΣ ΤΟΥ ΠΕΡΙ ΤΟ ΙΕΡΟΝ ΤΡΥΦΑΚΤΟΥ... ΘΑΝΑΤΟΝ",
+          "translation": "“No foreigner may enter within the balustrade and enclosure around the sanctuary. Whoever is caught will himself be responsible for his ensuing death.”",
+          "note": "Excavated in Jerusalem by Charles Clermont-Ganneau in 1871 (CIIP I.1 no. 2)—the exact stone boundary behind Paul's arrest in Acts 21:28–29 (Eph. 2:14).",
+          "dossierHref": "/artifacts/pre-70-herodian-temple-soreg-balustrade-warning-slab-and-14-hel-steps/"
+        },
+        {
+          "id": "W7-HS2",
+          "title": "3-Cubit Carved Stone Soreg & 14 Steps to the Hel",
+          "tier": "VERIFIED",
+          "position": [
+            0.45,
+            1.15,
+            -2.25
+          ],
+          "lookFrom": [
+            0.45,
+            1.65,
+            0.85
+          ],
+          "originalText": "Josephus, Jewish War 5.193–194; Mishnah Middot 2:3",
+          "translation": "Walk straight through the gateway to ascend all 14 half-cubit steps onto the Hel terrace!",
+          "note": "Both Josephus and Mishnah Middot independently record the 3-cubit (~1.48m) stone lattice partition and the 14 steps ascending from the Court of the Gentiles.",
+          "dossierHref": "/artifacts/pre-70-herodian-temple-soreg-balustrade-warning-slab-and-14-hel-steps/"
+        },
+        {
+          "id": "W7-HS3",
+          "title": "Bossed-Margin Herodian Ashlar Sanctuary Wall",
+          "tier": "VERIFIED",
+          "position": [
+            0.45,
+            4.8,
+            -6.95
+          ],
+          "lookFrom": [
+            0.45,
+            4.72,
+            -5.75
+          ],
+          "originalText": "Dry-Laid Jerusalem Meleke Ashlar with Chiseled Drafted Margins",
+          "translation": "Signature monumental masonry of Herod the Great's Temple Mount expansion.",
+          "note": "Flat-chiseled perimeter margins surround smooth-dressed raised central bosses fitted without mortar.",
+          "dossierHref": "/artifacts/pre-70-herodian-temple-soreg-balustrade-warning-slab-and-14-hel-steps/"
+        }
+      ]
+    },
+    {
+      "id": "curatorial-evidentiary-gallery",
+      "number": 8,
+      "title": "Curatorial Evidentiary Conservation Table",
+      "subtitle": "Walk Around All Primary Witnesses: P46/Acts, Soreg, Sandan Coin & Cyprus Bronze",
+      "eraAndPlace": "The Testament Archive Conservation Hall",
+      "chapterTimestamp": "02:18 – 02:25",
+      "posterUrl": "/og/artifacts/acts-13-9-majuscule-papyrus-and-p46-raking-light-conservation-study.jpg",
+      "glbUrl": "/vault-media/worlds/world_08_curatorial_evidentiary_gallery.glb",
+      "glbSizeMb": 11.11,
+      "triangles": 3234,
+      "lightingPreset": "MUSEUM_SPOT_GALLERY",
+      "spawnPos": [
+        0.0,
+        0.0,
+        2.15
+      ],
+      "spawnYawDeg": 0.0,
+      "eyeHeightM": 1.56,
+      "crouchHeightM": 1.04,
+      "walkBounds": {
+        "minX": -3.65,
+        "maxX": 3.65,
+        "minZ": -2.55,
+        "maxZ": 2.85,
+        "topY": 0.0
+      },
+      "obstacles": [
+        {
+          "minX": -1.42,
+          "maxX": 1.42,
+          "minZ": -1.02,
+          "maxZ": 0.32,
+          "topY": 1.15
+        }
+      ],
+      "steps": [],
+      "hotspots": [
+        {
+          "id": "W8-HS1",
+          "title": "Acts 13:9 & Chester Beatty P46 Pauline Witness",
+          "tier": "VERIFIED",
+          "position": [
+            -0.78,
+            0.98,
+            -0.36
+          ],
+          "lookFrom": [
+            -0.78,
+            1.34,
+            0.78
+          ],
+          "originalText": "ϹΑΥΛΟϹ ΔЄ Ο ΚΑΙ ΠΑΥΛΟϹ · ΠΛΗϹΘЄΙϹ ΠΝϹ ΑΓΙΟΥ",
+          "translation": "Earliest surviving papyrus codex witness to Paul's letters (P46, c. AD 200) & Acts 13:9 dual-name formula.",
+          "note": "Crouch [C] or Scroll-Zoom right over the table to examine the woven papyrus fibers and carbon ink.",
+          "dossierHref": "/artifacts/papyrus-46-2-cor-11-33/"
+        },
+        {
+          "id": "W8-HS2",
+          "title": "Jerusalem Temple Soreg Slab & Tarsus Sandan Tetradrachm",
+          "tier": "VERIFIED",
+          "position": [
+            0.08,
+            1.04,
+            -0.24
+          ],
+          "lookFrom": [
+            0.08,
+            1.36,
+            0.82
+          ],
+          "originalText": "Istanbul Inv. 2419 Limestone & Tarsus Civic Silver Coinage",
+          "translation": "Excavated material witnesses anchoring Jerusalem's Temple courts and Tarsus's civic identity.",
+          "note": "Tier I material archaeology separating excavated fact from later legend.",
+          "dossierHref": "/artifacts/tarsus-civic-bronze-dura-europos/"
+        },
+        {
+          "id": "W8-HS3",
+          "title": "Sergius Paulus Cyprus Proconsular Bronze Decree",
+          "tier": "VERIFIED",
+          "position": [
+            0.64,
+            1.12,
+            -0.38
+          ],
+          "lookFrom": [
+            0.64,
+            1.38,
+            0.78
+          ],
+          "originalText": "L · SERGIO · PAVLLO · PROCONSVLE · PROVINCIAE · CYPRI",
+          "translation": "Epigraphic corroboration of Roman senatorial administration on Cyprus in Acts 13:7.",
+          "note": "Demonstrates precision in provincial Roman legal titles across Acts.",
+          "dossierHref": "/artifacts/paphos-proconsular-tribunal-sella-curulis-sergius-paulus-study/"
+        }
+      ]
+    },
+    {
+      "id": "silent-record-subterranean-vault",
+      "number": 9,
+      "title": "Tier V 'Silent Record' Subterranean Vault",
+      "subtitle": "Empty Un-Inscribed Limestone Pedestal & Epistemic Honesty Charter",
+      "eraAndPlace": "The Testament Archive · Five-Tier Evidentiary Vault",
+      "chapterTimestamp": "02:25 – 02:42",
+      "posterUrl": "/og/artifacts/tier-v-silent-record-empty-limestone-pedestal-epistemic-charter-study.jpg",
+      "glbUrl": "/vault-media/worlds/world_09_silent_record_subterranean_vault.glb",
+      "glbSizeMb": 4.02,
+      "triangles": 28318,
+      "lightingPreset": "SUBTERRANEAN_OCULUS_VAULT",
+      "spawnPos": [
+        0.0,
+        0.0,
+        2.35
+      ],
+      "spawnYawDeg": 0.0,
+      "eyeHeightM": 1.62,
+      "crouchHeightM": 1.05,
+      "walkBounds": {
+        "minX": -2.45,
+        "maxX": 2.45,
+        "minZ": -6.85,
+        "maxZ": 2.85,
+        "topY": 0.0
+      },
+      "obstacles": [
+        {
+          "minX": -0.92,
+          "maxX": 0.92,
+          "minZ": -2.58,
+          "maxZ": -0.72,
+          "topY": 1.45
+        }
+      ],
+      "steps": [],
+      "hotspots": [
+        {
+          "id": "W9-HS1",
+          "title": "Tier V: The Silent Record — Intentionally Empty Mount",
+          "tier": "UNKNOWN",
+          "position": [
+            0.0,
+            1.35,
+            -1.65
+          ],
+          "lookFrom": [
+            0.0,
+            1.56,
+            0.25
+          ],
+          "originalText": "[ NO SURVIVING 1ST-CENTURY WITNESS — SILENCE PRESERVED ]",
+          "translation": "Paul's exact birth year, childhood face, full Roman praenomen/nomen, and unwritten decades remain unattested.",
+          "note": "Our foundational rule: where the ancient record falls silent, we mark that silence openly and never invent lore to fill it.",
+          "dossierHref": "/artifacts/tier-v-silent-record-empty-limestone-pedestal-epistemic-charter-study/"
+        },
+        {
+          "id": "W9-HS2",
+          "title": "Empty Subterranean Archive Loculi Niches",
+          "tier": "UNKNOWN",
+          "position": [
+            0.0,
+            1.45,
+            -7.45
+          ],
+          "lookFrom": [
+            0.0,
+            1.62,
+            -4.85
+          ],
+          "originalText": "Lost Rolls of First-Century Antiquity",
+          "translation": "Walk behind the pedestal to explore the three un-inscribed stone archive shrines.",
+          "note": "Over 99% of everyday 1st-century papyri perished outside arid microclimates like Egypt and the Judean Desert.",
+          "dossierHref": "/research/"
+        }
+      ]
+    }
+  ]
+}

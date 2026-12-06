@@ -3,6 +3,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { UnrealMuseumExhibitViewer } from "@/components/design-system/UnrealMuseumExhibitViewer";
+import { WalkableWorldExplorer } from "@/components/design-system/WalkableWorldExplorer";
 import { ArchiveRepository } from "@/lib/archiveRepository";
 import { buildCollectionHubGraph, buildInstitutionalMetadata } from "@/lib/seoSchema";
 
@@ -92,15 +93,28 @@ export default async function MuseumExhibitionDetailPage({
             {exhibition.curatorialThesis}
           </p>
           <div className="mt-5 border-l-2 border-gold bg-bathymetry px-4 py-3 font-mono text-xs leading-relaxed text-parchment-muted">
-            <strong className="text-gold uppercase">Exhibition Build Status:</strong>{" "}
-            Browser WebGL 3D Raking-Light Study Vitrines &amp; Archival Plates are{" "}
-            <strong className="text-tier-verified">LIVE BELOW</strong> · Walkable First-Person{" "}
-            <strong className="text-parchment">Unreal Engine 5.8 Gallery Halls</strong> are{" "}
-            <strong className="text-gold">IN ACTIVE ARCHITECTURAL BUILD</strong>.
+            <strong className="text-gold uppercase">Live Interactive 3D Exhibition:</strong>{" "}
+            9 Full-Scale Walkable First-Person 3D Historical Worlds (<strong className="text-parchment">WASD / Arrow Keys / Touch</strong>) &amp;{" "}
+            20 AgX Raking-Light Specimen Vitrines are{" "}
+            <strong className="text-tier-verified">LIVE IN YOUR BROWSER BELOW</strong>.
           </div>
         </div>
 
-        <div className="mt-10">
+        {/* MODE I: 9 FULL-SCALE WALKABLE FIRST-PERSON 3D HISTORICAL WORLDS */}
+        <div className="mt-8">
+          <WalkableWorldExplorer initialWorldId="herodian-temple-soreg-precinct" />
+        </div>
+
+        {/* MODE II: INDIVIDUAL AGX RAKING-LIGHT SPECIMEN VITRINES */}
+        <div className="mt-12">
+          <div className="mb-5 border-b border-bronze/25 pb-3">
+            <div className="font-mono text-[11px] tracking-[0.18em] text-gold uppercase">
+              Mode II · Close-Up Raking-Light Specimen Vitrines
+            </div>
+            <h2 className="mt-1 font-serif text-2xl font-semibold text-parchment sm:text-3xl">
+              Individual Artifact &amp; Manuscript Case Inspection
+            </h2>
+          </div>
           <Suspense
             fallback={
               <div className="border border-bronze/30 bg-bathymetry p-12 text-center font-mono text-xs text-gold uppercase">
