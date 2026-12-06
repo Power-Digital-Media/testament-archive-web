@@ -109,8 +109,8 @@
       "chapterTimestamp": "01:17 – 01:22",
       "posterUrl": "/og/artifacts/paphos-proconsular-tribunal-sella-curulis-sergius-paulus-study.jpg",
       "glbUrl": "/vault-media/worlds/world_02_paphos_proconsular_hall.glb",
-      "glbSizeMb": 25.13,
-      "triangles": 350488,
+      "glbSizeMb": 28.48,
+      "triangles": 383980,
       "lightingPreset": "MEDITERRANEAN_SUN_OUTDOOR",
       "spawnPos": [
         -3.15,
@@ -272,26 +272,26 @@
         },
         {
           "id": "W2-HS2",
-          "title": "Elevated Proconsular Bema, Throne (Solium) & Lictor's Fasces",
-          "tier": "STRONGLY_SUPPORTED",
+          "title": "Ivory & Bronze Sella Curulis, Suppedaneum & 6 Praetorian Fasces",
+          "tier": "VERIFIED",
           "position": [
-            3.25,
-            2.32,
-            0.35
+            3.22,
+            2.15,
+            0.32
           ],
           "lookFrom": [
             2.15,
             3.12,
-            -0.85
+            -0.72
           ],
-          "originalText": "Tribunal Proconsulare (Suggestus / Βῆμα, Acts 13:7–12)",
-          "translation": "Walk up the 8 stone portico steps to stand directly beside the Proconsul's throne!",
-          "note": "Roman provincial governors heard formal petitions outdoors from an elevated stone bema fronting the praetorium portico, flanked by consilium benches, clerk's mensa, and 12-rod senatorial fasces.",
+          "originalText": "Sella Curulis & Sex Fasces Proconsulares (Ius Sellae, Acts 13:7)",
+          "translation": "Backless folding ivory curule chair, footstool, and 6 axed fasces of a praetorian proconsul.",
+          "note": "Roman magistrates rejected high-backed royal thrones; legal imperium resided in sitting pro tribunali upon the backless X-framed sella curulis, flanked by backless subsellia and 6 praetorian lictors' fasces.",
           "dossierHref": "/artifacts/paphos-proconsular-tribunal-sella-curulis-sergius-paulus-study/"
         },
         {
           "id": "W2-HS3",
-          "title": "Nea Paphos Civic Forum Arch, Subsellia & Archival Scrinia",
+          "title": "Augusta Paphos Agora Arch, Lattice Cancelli & Wax Tabulae",
           "tier": "STRONGLY_SUPPORTED",
           "position": [
             -2.45,
@@ -303,9 +303,9 @@
             1.66,
             -9.2
           ],
-          "originalText": "SENATVS · POPVLVSQVE · PAPHIORVM · PROVINCIA · CYPRVS",
-          "translation": "Open-air civic forum with wooden court benches, advocate's cancelli bar, and Roman triumphal gateway.",
-          "note": "Nea Paphos served as the Roman provincial capital of Cyprus throughout the 1st century AD.",
+          "originalText": "AVGVSTA · PAPHOS · SACRA · METROPOLIS / ΑΥΓΟΥΣΤΑ · ΠΑΦΟΣ · ΙΕΡΑ · ΜΗΤΡΟΠΟΛΙΣ",
+          "translation": "Attested 1st-century civic title of Nea Paphos after Augustus's 15 BC restoration (Cassius Dio 54.23; IGR III 937).",
+          "note": "Dressed with authentic pre-codex leather scroll canisters (capsae), recessed beeswax diptychs (tabulae ceratae), open-lattice wooden cancelli, and backless court subsellia.",
           "dossierHref": "/artifacts/paphos-proconsular-tribunal-sella-curulis-sergius-paulus-study/"
         }
       ]

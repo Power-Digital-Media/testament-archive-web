@@ -1585,10 +1585,10 @@
         "VisualArtwork"
       ],
       "@id": "https://testamentarchive.org/artifacts/paphos-proconsular-tribunal-sella-curulis-sergius-paulus-study/#entity",
-      "headline": "Open-Air Proconsular Forum, Elevated Stone Bema & Sergius Paulus Dedication at Nea Paphos (3D Reconstruction) (TA-MOD-PAPHOS-PROCONSULAR-TRIBUNAL-01)",
-      "name": "Open-Air Proconsular Forum, Elevated Stone Bema & Sergius Paulus Dedication at Nea Paphos (3D Reconstruction)",
+      "headline": "Open-Air Proconsular Forum, Elevated Stone Bema, Ivory Sella Curulis & Sergius Paulus Dedication at Nea Paphos (3D Reconstruction) (TA-MOD-PAPHOS-PROCONSULAR-TRIBUNAL-01)",
+      "name": "Open-Air Proconsular Forum, Elevated Stone Bema, Ivory Sella Curulis & Sergius Paulus Dedication at Nea Paphos (3D Reconstruction)",
       "url": "https://testamentarchive.org/artifacts/paphos-proconsular-tribunal-sella-curulis-sergius-paulus-study/",
-      "image": "https://testamentarchive.org/vault-media/plates/paphos-proconsular-tribunal-sella-curulis-sergius-paulus-study-235875e8.webp",
+      "image": "https://testamentarchive.org/vault-media/plates/paphos-proconsular-tribunal-sella-curulis-sergius-paulus-study-b1191ee4.webp",
       "datePublished": "2026-12-05",
       "dateModified": "2026-12-05",
       "author": {
@@ -1619,7 +1619,7 @@
           "value": "STRONGLY_SUPPORTED"
         }
       ],
-      "description": "Luke's exact title ἀνθύπατος (proconsul, Acts 13:7) for Cyprus—correctly reflecting Augustus's 22 BC transfer of Cyprus back to the Roman Senate (Cassius Dio 53.12; 54.4) | Epigraphic attestation of the Sergii Paulli family and proconsular office on Cyprus (IGR III 930 at Soloi; Pisidian Antioch L. Sergius Paullus stone; CIL VI 31545) | Open-air Roman provincial forum hearing courts with elevated stone bemata (tribunalia), classical praetorium porticoes, wooden subsellia benches, archival scrinia chests, and 12-rod proconsular lictor's fasces | Nea Paphos Roman Agora & governor's praetorium limestone ashlar masonry and geometric marble opus sectile pavements",
+      "description": "Luke's exact title ἀνθύπατος (proconsul, Acts 13:7) for Cyprus—correctly reflecting Augustus's 22 BC transfer of Cyprus back to the Roman Senate (Cassius Dio 53.12; 54.4) and Paphos's Augustan civic title Augusta Paphos Sacra Metropolis (IGR III 937) | Epigraphic attestation of the Sergii Paulli family and proconsular office on Cyprus (IGR III 930 at Soloi; Pisidian Antioch L. Sergius Paullus stone; CIL VI 31545) | Backless folding ivory-and-bronze sella curulis (curule chair of imperium), suppedaneum footstool, 6 praetorian lictor's fasces with axes, backless wooden subsellia benches, open-lattice cancelli, cylindrical leather capsae scroll canisters, and recessed wax tabulae ceratae | Nea Paphos Roman Agora & governor's praetorium limestone ashlar masonry, classical porticoes, linen velaria sun-awnings, and geometric marble opus sectile pavements",
       "temporalCoverage": "First Century AD (14 to 70)",
       "inLanguage": "Latin & Koine Greek (Bilingual Provincial Proconsular Formula)",
       "material": "3D metric reconstruction (3.588 × 3.06 × 1.85 m; 27,556 triangles)",
@@ -1641,9 +1641,9 @@
       ],
       "workExample": {
         "@type": "3DModel",
-        "name": "Interactive 3D Inspection Mesh — Open-Air Proconsular Forum, Elevated Stone Bema & Sergius Paulus Dedication at Nea Paphos (3D Reconstruction)",
+        "name": "Interactive 3D Inspection Mesh — Open-Air Proconsular Forum, Elevated Stone Bema, Ivory Sella Curulis & Sergius Paulus Dedication at Nea Paphos (3D Reconstruction)",
         "encodingFormat": "model/gltf-binary",
-        "contentUrl": "https://testamentarchive.org/vault-media/models/paphos-proconsular-tribunal-sella-curulis-sergius-paulus-study-3d-a80dc7d0.glb"
+        "contentUrl": "https://testamentarchive.org/vault-media/models/paphos-proconsular-tribunal-sella-curulis-sergius-paulus-study-3d-5556702f.glb"
       }
     },
     {
