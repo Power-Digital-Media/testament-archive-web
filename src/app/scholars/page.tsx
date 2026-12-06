@@ -9,10 +9,12 @@ import {
   Mail,
 } from "lucide-react";
 import { EPISTEMIC_TIERS } from "@/data/archiveData";
+import { ChannelTrailerShowcase } from "@/components/design-system/ChannelTrailerShowcase";
 import {
   SITE_URL,
   buildBreadcrumbNode,
   buildInstitutionalMetadata,
+  buildOfficialTrailerVideoNode,
 } from "@/lib/seoSchema";
 
 export const metadata: Metadata = buildInstitutionalMetadata({
@@ -37,6 +39,7 @@ export default function ScholarsCharterPage() {
         { name: "Home", path: "/" },
         { name: "Editorial & Rights Charter", path: "/scholars/" },
       ]),
+      buildOfficialTrailerVideoNode(),
       {
         "@type": "AboutPage",
         "@id": `${SITE_URL}/scholars/#charter`,
@@ -84,6 +87,14 @@ export default function ScholarsCharterPage() {
             className="h-44 w-44 shrink-0 object-contain"
           />
         </div>
+
+        {/* OFFICIAL SERIES TRAILER FOR INVITED SCHOLARS & ARCHIVISTS */}
+        <section className="mt-12">
+          <ChannelTrailerShowcase
+            kicker="For Invited Scholars & Museum Curators · Official Series Preview (0:55)"
+            heading="Visual & Reconstruction Preview — Season 01"
+          />
+        </section>
 
         {/* SECTION 1: ACADEMIC INTERVIEW SAFEGUARDS */}
         <section className="mt-14 grid gap-10 lg:grid-cols-12">

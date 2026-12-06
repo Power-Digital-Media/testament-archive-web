@@ -132,8 +132,30 @@
       ],
       "sameAs": [
         "https://testamentarchive.org",
+        "https://www.youtube.com/@TheTestamentArchive",
         "https://powerdigitalmedia.org"
       ]
+    },
+    {
+      "@type": "VideoObject",
+      "@id": "https://testamentarchive.org/#official-channel-trailer",
+      "name": "The Testament Archive | Explore the Ancient World — Official Channel Trailer",
+      "description": "Official channel and Season 01 introduction trailer for The Testament Archive documentary series.",
+      "thumbnailUrl": [
+        "https://i.ytimg.com/vi/2aJBiW4cyPA/hqdefault.jpg",
+        "https://testamentarchive.org/media/og-testament-archive.jpg"
+      ],
+      "uploadDate": "2026-12-05T16:53:35-08:00",
+      "duration": "PT55S",
+      "embedUrl": "https://www.youtube.com/embed/2aJBiW4cyPA",
+      "contentUrl": "https://www.youtube.com/watch?v=2aJBiW4cyPA",
+      "inLanguage": "en-US",
+      "publisher": {
+        "@id": "https://testamentarchive.org/#organization"
+      },
+      "productionCompany": {
+        "@id": "https://powerdigitalmedia.org/#organization"
+      }
     },
     {
       "@type": "Museum",
@@ -181,7 +203,7 @@
       "producer": {
         "@id": "https://powerdigitalmedia.org/#organization"
       },
-      "dateModified": "2026-12-05",
+      "dateModified": "2026-12-06",
       "temporalCoverage": "-0330/0600",
       "keywords": [
         "biblical archaeology",

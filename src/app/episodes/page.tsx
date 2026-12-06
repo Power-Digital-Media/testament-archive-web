@@ -3,7 +3,12 @@ import Link from "next/link";
 import { ArrowRight } from "lucide-react";
 import { ArchiveRepository } from "@/lib/archiveRepository";
 import { SEASON_01_SLATE } from "@/data/archiveData";
-import { buildCollectionHubGraph, buildInstitutionalMetadata } from "@/lib/seoSchema";
+import { ChannelTrailerShowcase } from "@/components/design-system/ChannelTrailerShowcase";
+import {
+  buildCollectionHubGraph,
+  buildInstitutionalMetadata,
+  buildOfficialTrailerVideoNode,
+} from "@/lib/seoSchema";
 
 export const metadata: Metadata = buildInstitutionalMetadata({
   title: "Documentary Episodes & Production Dossiers — Season 01",
@@ -21,7 +26,7 @@ export const metadata: Metadata = buildInstitutionalMetadata({
 
 export default function EpisodesIndexPage() {
   const kbEpisodes = ArchiveRepository.listEpisodes();
-  const jsonLd = buildCollectionHubGraph({
+  const baseHubGraph = buildCollectionHubGraph({
     title: "Season One Documentary Production Dossiers",
     description:
       "Season 1 documentary companion dossiers linking every chapter directly to primary inscriptions, manuscripts, and scholarly sources.",
@@ -31,6 +36,13 @@ export default function EpisodesIndexPage() {
       path: `/episodes/${ep.slug}/`,
     })),
   });
+  const jsonLd = {
+    "@context": "https://schema.org",
+    "@graph": [
+      ...((baseHubGraph["@graph"] as Record<string, unknown>[]) ?? []),
+      buildOfficialTrailerVideoNode(),
+    ],
+  };
 
   return (
     <div className="py-16 sm:py-20">
@@ -75,6 +87,13 @@ export default function EpisodesIndexPage() {
               synchronized chapter timecodes unlock inside each dossier upon premiere.
             </p>
           </div>
+        </div>
+
+        <div className="mt-10">
+          <ChannelTrailerShowcase
+            kicker="Official Series Trailer · Season 01 Preview (0:55)"
+            heading="Watch the Official Introduction to Season One"
+          />
         </div>
 
         <div className="mt-10 grid gap-6 md:grid-cols-2">

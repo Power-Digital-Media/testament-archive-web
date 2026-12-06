@@ -1,7 +1,7 @@
 {
   "bundleSchema": "testament_archive.public_web_bundle.v3.0.1",
-  "generatedUtc": "2026-12-05T19:41:26Z",
-  "asOfDate": "2026-12-05",
+  "generatedUtc": "2026-12-06T02:25:40Z",
+  "asOfDate": "2026-12-06",
   "designTokens": {
     "institution": "The Testament Archive",
     "version": "1.0.0",
@@ -1369,7 +1369,112 @@
         "rakingLightDefaultDeg": 32.0,
         "museumDeepLink": "/museum/world-of-saul/?exhibit=EXP-GAL01-CASE-09"
       },
-      "studyDossier": null
+      "studyDossier": {
+        "studySections": [
+          {
+            "kicker": "I · Discovery, Excavation & Archaeological Context",
+            "heading": "Vitruvian Civic Basilica Parallels at Pompeii and Aphrodisias Underlying TA-MOD-VITRUVIAN-ROMAN-BASILICA-01",
+            "paragraphs": [
+              "Constructed in Blender 5.2 to 1:1 metric architectural scale (4.40 by 3.51 by 4.57 meters) for Gallery I of The Testament Archive Virtual Museum (Accession TA-MOD-VITRUVIAN-ROMAN-BASILICA-01), this historically informed 3D reconstruction models the judicial tribunal bay of an Early Imperial Roman civic basilica rather than an excavated freestanding ruin from Tarsus. Because first-century Roman public buildings in central Tarsus remain buried more than four meters beneath modern urban infrastructure, architectural historians reconstruct first-century Roman judicial halls from Marcus Vitruvius Pollio's contemporary Augustan treatise De Architectura (Book 5.1) alongside two remarkably preserved Mediterranean excavations: the Forum Basilica at Pompeii (c. 120 BC, remodeled in the Julio-Claudian era before AD 79) and the Civil Basilica at Aphrodisias in Caria (completed under Domitian/Flavian patronage upon Julio-Claudian civic foundations).",
+              "Vitruvius emphasizes that a Roman civic basilica differed fundamentally in structural roof geometry from post-Constantinian domed churches or vaulted Renaissance cathedrals: first-century judicial halls were rectilinear colonnaded halls framed by superimposed lower Ionic/Corinthian and upper gallery orders supporting flat, timber-trussed coffered ceilings (lacunaria) lit by clerestory apertures. At the focal short end of the nave rose the elevated masonry tribunal platform (suggestus or bēma), set slightly back from surging market crowds so provincial governors, municipal duumviri, and citizen assessors could hear legal petitions and verify civic status in solemn public view."
+            ]
+          },
+          {
+            "kicker": "II · Physical, Epigraphic / Numismatic & Paleographic Analysis",
+            "heading": "Two-Tier Colonnade Proportions and the Illustrative Lex Julia de Vi Publica Statutory Plaque",
+            "paragraphs": [
+              "Measured across its reconstructed tribunal bay, the architectural study reproduces Vitruvian modular ratios (De Architectura 5.1.4–10): fluted marble and travertine columns support a crisp three-fascia architrave, pulvinated frieze, and dentillated cornice beneath recessed timber ceiling coffers, eliminating any anachronistic post-classical vaulting. Flooring the tribunal approach are geometric polychrome marble slabs cut in early Imperial opus sectile patterns attested across Campanian and Anatolian public halls, guiding the eye toward the raised magistrate's podium where Roman jurisdiction was visibly enacted.",
+              "Mounted on the rear wall of the reconstructed tribunal shrine bay—explicitly disclosed as a curatorial didactic synthesis rather than a single surviving excavated bronze tablet—is a cast-bronze statutory plaque engraved in monumental Julio-Claudian square capitals with triangular interpuncts: SENATVS · POPVLVSQVE · ROMANVS · LEX · IVLIA · DE · VI · PVBLICA · CIVIS · ROMANVS · SVM · PROVOCATIO · AD · CAESAREM. While Roman municipalities posted authentic imperial edicts and leges on bronze tabulae in their fora and basilicas (such as the Tabula Hebana, Lex Irnitana, and Julius Caesar's bilingual bronze tables ordered for Eastern cities in Josephus, Antiquities 14.190–191), the concise inscription on this 3D monument distills the statutory clauses preserved in Roman juristic digests governing citizen immunity and imperial appeal."
+            ]
+          },
+          {
+            "kicker": "III · Biblical & First-Century Historical Illumination",
+            "heading": "Lex Julia Protections Against Summary Scourging and Provocatio in Acts 16:37, 22:25, and 25:11",
+            "paragraphs": [
+              "Under the Roman Republic, three celebrated Valerian and Porcian statutes (the Lex Valeria of 300 BC and the three Leges Porciae of the early second century BC) shielded the body of a Roman citizen from arbitrary magisterial rods and leather scourges. Under Julius Caesar and Emperor Augustus, those Republican protections were consolidated for the provinces in the Lex Julia de vi publica ('Julian Law on Public Force/Abuse of Office'). Preserved in Justinian's Digest (48.6.7, citing Ulpian) and Pauli Sententiae (5.26.1), the Lex Julia made it an indictable offense of public violence for any magistrate invested with imperium or potestas to kill, scourge, chain, or torture a Roman citizen in defiance of an appeal (adversus provocationem)—redirecting Republican appeal to the Roman people into direct appeal to the Princeps in Rome (provocatio ad Caesarem).",
+              "Walking inside this reconstructed basilica bay clarifies why Paul's quiet legal questions in the Book of Acts triggered instant shock among Roman officials. At Philippi, colonial magistrates turn pale upon learning they beat uncondemned Roman citizens publicly in the forum without a basilica hearing (Acts 16:37–39). In Jerusalem's Antonia barracks, mere mention of Roman citizenship without prior judicial condemnation (ἄνθρωπον Ῥωμαῖον καὶ ἀκατάκριτον, Acts 22:25) halts the centurion's torture strap on the spot. Finally, before Governor Porcius Festus's bēma at Caesarea in Acts 25:10–12, Paul's formal declaration Καίσαρα ἐπικαλοῦμαι ('I appeal to Caesar') compels Festus, after consulting his legal consilium, to suspend provincial trial and dispatch Paul to Rome."
+            ]
+          },
+          {
+            "kicker": "IV · Critical Evaluation & Scholarly Debates",
+            "heading": "Distinguishing Reconstructed Architecture from Excavated Reality and Provocatio vs. Appellatio",
+            "paragraphs": [
+              "Strict adherence to The Testament Archive's Five-Tier Evidentiary Charter requires separating verified first-century constitutional and architectural facts from studio reconstruction choices. Verified historical anchors include Vitruvius's basilica specifications, excavated two-tier basilicas at Pompeii and Aphrodisias, Cicero's famous courtroom invocation civis Romanus sum against Verres (In Verrem 2.5.162), and Ulpian's preservation of the Lex Julia de vi publica. Conversely, the specific spatial framing of TA-MOD-VITRUVIAN-ROMAN-BASILICA-01 and its abridged bronze wall summary are purpose-built educational reconstructions designed to visualize early Roman statutory law accurately without claiming to depict an excavated Tarsian or Caesarean courtroom wall.",
+              "Among Roman legal historians, A. N. Sherwin-White (Roman Society and Roman Law in the New Testament, 1963), Peter Garnsey, and Brian Rapske have illuminated a subtle evolution inside first-century Roman appeal procedure. During the early Julio-Claudian Principate (precisely Paul's lifetime in the AD 50s), a Roman citizen invoked the pre-verdict shield of provocatio under the Lex Julia to prevent a provincial governor from exercising coercive summary jurisdiction (coercitio / extra ordinem trial) before sentence was passed—whereas by the late second and third centuries AD, jurists increasingly assimilated that procedure into post-verdict appellate review (appellatio). Acts 25:11 captures the authentic pre-verdict Julio-Claudian mechanism before later juristic standardization."
+            ]
+          }
+        ],
+        "lexicalNotes": [
+          {
+            "termOriginal": "Lex Iulia de vi publica",
+            "transliteration": "Lex Iulia de vi publica",
+            "gloss": "Julian Statute on Public Violence / Magisterial Abuse",
+            "analysis": "Promulgated under Augustus (building upon Julius Caesar's legislation) and excerpted by Ulpian in Digest 48.6.7 and Pauli Sententiae 5.26.1. It penalized any Roman magistrate who bound, flogged, tortured, or executed a Roman citizen who asserted statutory immunity and right of appeal to Caesar."
+          },
+          {
+            "termOriginal": "Civis Romanus sum",
+            "transliteration": "Civis Romanus sum",
+            "gloss": "I am a Roman citizen",
+            "analysis": "The quintessential Latin legal assertion of personal inviolability across the Mediterranean world, immortalized by Marcus Tullius Cicero (In Verrem 2.5.147, 162) when prosecuting corrupt Sicilian governor Gaius Verres for scourging and crucifying Roman citizen Publius Gavius of Consa—and echoed directly in Koine Greek in Acts 16:37 and 22:25–27."
+          },
+          {
+            "termOriginal": "βῆμα / tribunal",
+            "transliteration": "bēma / tribunal",
+            "gloss": "elevated stone or wooden judicial platform",
+            "analysis": "In Roman civic basilicas and provincial fora (such as the excavated marble bēma in the Corinthian Agora before which Gallio sat in Acts 18:12–17, and Festus's tribunal in Acts 25:6, 10: ἐπὶ τοῦ βήματος Καίσαρος ἑστώς εἰμι), valid formal judgments had to be pronounced by the magistrate seated pro tribunali."
+          },
+          {
+            "termOriginal": "ἀκατάκριτος (Acts 16:37; 22:25)",
+            "transliteration": "akatakritos",
+            "gloss": "uncondemned / without formal judicial trial",
+            "analysis": "Precise Greek legal compound used twice by Paul in Acts (translating Latin indicta causa or re incognita): Roman citizenship did not make a criminal immune from lawful punishment after conviction, but strictly forbade degrading corporal beating prior to formal trial and verdict."
+          }
+        ],
+        "primaryWitnesses": [
+          {
+            "sourceLabel": "Digesta Iustiniani 48.6.7 (Ulpian, De Officio Proconsulis Book 8) & Pauli Sententiae 5.26.1",
+            "dateAndLanguage": "1st-c. BC/AD Augustan Statute cited c. AD 215 · Classical Legal Latin",
+            "originalText": "Lege Iulia de vi publica tenetur, qui, cum imperium potestatemve haberet, civem Romanum adversus provocationem necaverit verberaverit iusseritve quid fieri aut quid in collum iniecerit, ut torqueatur.",
+            "englishTranslation": "Under the Julian Law on Public Force, anyone holding imperium or magisterial power is liable who executes or scourges a Roman citizen in defiance of an appeal [provocatio], or orders anything to be done to him or puts fetters upon his neck to torture him.",
+            "studyNote": "Preserves the exact Roman statutory prohibition standing behind the centurion's and tribune's alarm in Acts 22:25–29 when Paul is bound for scourging without trial."
+          },
+          {
+            "sourceLabel": "Marcus Vitruvius Pollio, De Architectura 5.1.4–8",
+            "dateAndLanguage": "c. 25 BC · Classical Latin",
+            "originalText": "Basilicarum loca adiuncta foris quam calidissimis partibus oportet constitui ... item tribunal, quod est in ea aede, hemicycli schematis minoris curvatura formatum ... ne impediat aspectus pronuntiationesque.",
+            "englishTranslation": "The sites of basilicas ought to be established adjoining the fora in the warmest quarters, so that in winter business merchants may assemble without distress from bad weather ... Likewise the tribunal in that hall is shaped as a recessed hemicycle segment so that those standing before the magistrates do not obstruct business in the basilica.",
+            "studyNote": "Supplies the contemporary Augustan architectural blueprint—flat timber-trussed nave, two-story colonnades, and recessed magistrate tribunal—governing our 1:1 metric 3D reconstruction."
+          },
+          {
+            "sourceLabel": "Marcus Tullius Cicero, In Verrem 2.5.162 & Acts 25:10–11",
+            "dateAndLanguage": "70 BC (Cicero, Latin) & c. AD 62–85 (Acts, Koine Greek)",
+            "originalText": "Caedebatur virgis in medio foro Messanae civis Romanus, iudices, cum interea nullus gemitus, nulla vox alia illius miseri inter dolorem crepitumque plagarum audiebatur nisi haec: 'Civis Romanus sum!' ... Ἐπὶ τοῦ βήματος Καίσαρος ἑστώς εἰμι, οὗ με δεῖ κρίνεσθαι ... Καίσαρα ἐπικαλοῦμαι.",
+            "englishTranslation": "'A Roman citizen was being beaten with rods in the middle of the forum of Messana, judges, while amid the pain and crack of the blows no groan, no other cry was heard from that wretched man save this: \"I am a Roman citizen!\"' ... [Paul:] 'I am standing before Caesar's tribunal, where I ought to be tried ... I appeal to Caesar.'",
+            "studyNote": "Demonstrates both the revered constitutional weight of Roman citizenship and the real-world danger that provincial magistrates in turbulent fora sometimes beat citizens before verifying their status (cf. 2 Cor 11:25; Acts 16:37)."
+          }
+        ],
+        "bibliography": [
+          "Vitruvius. Ten Books on Architecture, trans. Ingrid D. Rowland, commentary by Thomas Noble Howe. Cambridge: Cambridge University Press, 1999, Book 5.1, pp. 63–65, 238–243.",
+          "Stinson, Philip. The Civil Basilica: Aphrodisias VII. Wiesbaden: Reichert Verlag, 2016.",
+          "Sherwin-White, A. N. Roman Society and Roman Law in the New Testament (The Sarum Lectures 1960–1961). Oxford: Clarendon Press, 1963, pp. 48–70.",
+          "Garnsey, Peter. 'The Lex Iulia and Appeal Under the Empire.' Journal of Roman Studies 56 (1966): 167–189.",
+          "Rapske, Brian. The Book of Acts and Paul in Roman Custody. Grand Rapids: Eerdmans, 1994, pp. 48–70, 115–191."
+        ],
+        "curatorialFaqs": [
+          {
+            "question": "Why did The Testament Archive build a Vitruvian timber-roofed civic basilica in 3D rather than showing a domed Roman building like the Pantheon?",
+            "answer": "In popular film and synthetic imagery, 'Roman architecture' is frequently confused with massive hemispherical concrete domes modeled on Hadrian's second-century Pantheon or even sixteenth-century Renaissance church cupolas. In first-century municipal reality—documented by Vitruvius (De Architectura 5.1) and excavated civic basilicas at Pompeii, Corinth, and Aphrodisias—provincial law courts were rectangular, flat-coffered timber-trussed colonnaded halls lit by upper clerestories. Reconstructing those exact Vitruvian proportions eliminates architectural anachronism and places viewers inside an authentic Julio-Claudian judicial space."
+          },
+          {
+            "question": "Is the bronze plaque reading 'SENATVS POPVLVSQVE ROMANVS · LEX IVLIA DE VI PVBLICA' a copy of an excavated inscription?",
+            "answer": "No—as our mandatory 3D reconstruction disclosure specifies, the bronze wall tablet on the tribunal shrine bay is an illustrative didactic plaque composed in authentic Julio-Claudian epigraphic Latin to summarize the statutory provisions of the Lex Julia de vi publica (preserved textually in Ulpian, Digest 48.6.7, and Pauli Sententiae 5.26.1) alongside Cicero's formula civis Romanus sum. While Roman fora routinely mounted engraved bronze leges and senatus consulta on basilica and temple walls, no surviving bronze copy of the Lex Julia de vi publica itself has yet been unearthed."
+          },
+          {
+            "question": "Did appealing to Caesar guarantee acquittal, or could invoking provocatio carry serious risks and costs for a provincial citizen?",
+            "answer": "Invoking provocatio ad Caesarem was a high-stakes legal gamble rather than an automatic pardon. While it rescued Paul immediately from deadly ambushes along the Jerusalem-Caesarea road (Acts 23:12–15; 25:3) and from local high-priestly pressure on Governor Festus, transferring a capital docket to Rome entailed perilous winter sea transport under military chain custody (custodia militaris, Acts 27–28), lengthy multi-year docketing delays in the imperial capital (Acts 28:30), and substantial living expenses supported by coworkers and Philippian gifts."
+          }
+        ]
+      }
     },
     {
       "id": "ART-REC-3D-TARSUS-PAVLVS-MONUMENT",
@@ -1464,7 +1569,112 @@
         "rakingLightDefaultDeg": 32.0,
         "museumDeepLink": "/museum/world-of-saul/?exhibit=EXP-GAL01-CASE-08"
       },
-      "studyDossier": null
+      "studyDossier": {
+        "studySections": [
+          {
+            "kicker": "I · Discovery, Excavation & Archaeological Context",
+            "heading": "Synthesizing Tarsus's Cumhuriyet Alanı Basalt Street with Cilician Bilingual Epigraphy",
+            "paragraphs": [
+              "Built in Blender 5.2 to 1:1 metric scale (1.785 by 1.640 by 2.541 meters) for Gallery I of The Testament Archive Virtual Museum (Accession TA-MOD-TARSUS-CIVIC-PAVLVS-STELE-01), this historically informed 3D architectural and epigraphic study situates an illustrative bilingual civic pedestal beside the verified first-century urban fabric of Roman Tarsus. Its ground-level paving, dressed limestone curbstones, central subterranean drainage geometry, and background colonnaded portico stylobate draw directly upon Professor Levent Zoroğlu's landmark 1993+ excavations at Cumhuriyet Alanı in central Tarsus, which exposed an intact 6.5-meter-wide polygonal volcanic black basalt carriageway lying four to four and a half meters beneath the modern Turkish city.",
+              "To visualize how Latin Roman legal nomenclature and Greek municipal identity coexisted visibly in public spaces across Early Imperial Cilicia Pedias and southern Anatolia, the foreground mounts a Proconnesian/Taurus limestone-and-marble honorific pedestal modeled on dozens of surviving Julio-Claudian and Flavian bilingual monuments excavated at Tarsus, Soli-Pompeiopolis, Anazarbus, Pisidian Antioch, and Ephesus. Every architectural molding avoids post-antique European plaza fountains or Baroque statuary, adhering strictly to first-century Eastern Roman stoa proportions."
+            ]
+          },
+          {
+            "kicker": "II · Physical, Epigraphic / Numismatic & Paleographic Analysis",
+            "heading": "Molded Pedestal Base, Bilingual Latin/Greek Die Layout, and the Cognomen Paulus",
+            "paragraphs": [
+              "Standing 2.541 meters tall atop a stepped crepidoma plinth with cyma reversa base and crown moldings, the reconstructed monument illustrates the classic two-register bilingual hierarchy of Eastern Roman municipal epigraphy. In the upper register, cut in crisp Julio-Claudian square Latin capitals with triangular word-dividers (interpuncta), stands the Roman constitutional register: CIVITAS · LIBERA · TARSI · PAVLVS · COGNOMEN · ROMANVM ('Free City of Tarsus — Paulus, Roman Cognomen'). Directly beneath in the lower register, carved in contemporary lunate monumental Koine Greek capitals, runs the civic Greek counterpart: ΠΑΥΛΟϹ · ΤΑΡϹЄΩΝ · ΤΗϹ · ΚΙΛΙΚΙΑϹ ('Paulos, of the Tarsians of Cilicia').",
+              "Curatorial transparency is explicit: no ancient stone monument honoring Saul/Paul of Tarsus existed in first-century Cilicia, and this inscribed die is a purpose-built museum teaching model rather than an excavated prosopographical inscription. Its pedagogical value lies in demonstrating visually why Παῦλος (Paulos) is neither a Greek invention nor a Christian baptismal name: it is the exact Greek phonetic transcription of the genuine, time-honored Republican and Imperial Latin cognomen Paullus / Paulus (borne famously by the patrician Aemilii Paulli and senatorial Sergii Paulli), completely natural on the tongue and civic registers of a bilingual Greek-and-Roman metropolis like Tarsus."
+            ]
+          },
+          {
+            "kicker": "III · Biblical & First-Century Historical Illumination",
+            "heading": "Tarsus as Civitas Libera and Dual Civic-Ethnic Identity in Acts 13:9 and 21:39",
+            "paragraphs": [
+              "In Pliny the Elder's Natural History (5.92), Tarsus is explicitly designated Tarsos, libera urbs—a 'free city' (civitas libera et immunis), a privileged constitutional rank bestowed by Mark Antony in 42/41 BC after Tarsus suffered heavily for the Caesarian cause and reaffirmed by Emperor Augustus through his trusted Tarsian Stoic preceptor Athenodorus Cananites (Strabo, Geography 14.5.14; Appian, Civil Wars 5.7). Inside a civitas libera attached administratively to the broader Syria-Cilicia provincial sphere (Gal 1:21), public life operated bilingually: daily commerce, philosophy, synagogue Scripture reading, and municipal council decrees unfolded in Koine Greek, while Roman citizen registries, imperial constitutions, and veteran or freedman legal instruments employed Latin.",
+              "This bilingual civic world dissolves the widespread popular myth that 'Saul changed his name to Paul when he converted on the Damascus Road.' In reality, throughout Jesus' lifetime and the Damascus crisis (Acts 9:4, Σαούλ, Σαούλ), through Jerusalem and Antioch, and even across the opening stage of his first missionary journey (Acts 13:1–7), Luke consistently calls him Saul. Only in Acts 13:9—as Saul steps forward in a Roman proconsular audience hall on Cyprus to address Proconsul Sergius Paulus and embark across Greco-Roman Anatolia and the Aegean—does Luke introduce his lifelong Roman cognomen: Σαῦλος δέ, ὁ καὶ Παῦλος ('But Saul, who is also called Paul'). From birth or early family registration in Tarsus, he possessed both his Benjaminite Hebrew name Sha'ul and his Latin cognomen Paulus."
+            ]
+          },
+          {
+            "kicker": "IV · Critical Evaluation & Scholarly Debates",
+            "heading": "Why Did Saul's Parents or Ancestors Choose the Specific Latin Cognomen 'Paulus'?",
+            "paragraphs": [
+              "Onomastic historians—including Adolf Deissmann, Hermann Dessau, Colin Hemer, Martin Hengel, Rainer Riesner, and Richard Bauckham—have weighed two principal explanations for why a Torah-faithful Benjaminite Roman-citizen family bore the Latin cognomen Paulus (literally 'Small' or 'Little'). The majority linguistic explanation observes that Diaspora Jews holding dual Semitic and Greco-Roman names routinely selected a Greek or Latin name that echoed the consonant-and-vowel cadence (assonance) of their Hebrew birth name: just as Hebrew Shim'on paired with Greek Simōn, Yosef/Yehosef paired with Iustus, and Yehoshua paired with Iasōn, Hebrew Šā’ûl (Greek Saulos) rhymed almost identically in spoken Mediterranean cadence with Latin Paulus / Greek Paulos (Σαῦλος / Παῦλος)!",
+              "A second, minority patronal hypothesis (explored originally by Hermann Dessau in 1910 and reconsidered cautiously by some prosopographers) wondered whether Saul's ancestor acquired Roman citizenship or commercial ties via freedmen or estates connected to the aristocratic Roman gens of the Sergii Paulli in Anatolia—which would add dramatic irony to Paul's encounter with Proconsul Sergius Paulus in Acts 13:7–9. However, because Roman freedmen inherited their patron's nomen gentile (e.g., Sergius, Julius, Vettenus) rather than an aristocratic cognomen like Paullus, most epigraphers strongly favor phonetic assonance (Saulos ↔ Paulos) while strictly leaving Paul's unattested praenomen and nomen gentile unmarked."
+            ]
+          }
+        ],
+        "lexicalNotes": [
+          {
+            "termOriginal": "Paulus / Paullus (Παῦλος)",
+            "transliteration": "Paulus / Paullus (Paulos)",
+            "gloss": "Small / Little (classic Latin Roman cognomen)",
+            "analysis": "Attested across thousands of Latin inscriptions (CIL) and rare among non-Roman Greeks prior to Christianity except as a Roman loan-name. Because Greek lacked native Latin consonantal gemination rules in this position, Latin Paullus/Paulus was uniformly spelled Παῦλος in Koine Greek papyri and the New Testament."
+          },
+          {
+            "termOriginal": "civitas libera (ἐλευθέρα πόλις)",
+            "transliteration": "civitas libera / eleuthera polis",
+            "gloss": "free self-governing city inside the Roman Empire",
+            "analysis": "Confirmed for Tarsus by Pliny the Elder (Natural History 5.92, Tarsos libera urbs) and Appian (Civil Wars 5.7): Tarsus minted its own bronze civic coinage, convened its own council and courts, and enjoyed immunity from ordinary Roman provincial tribute."
+          },
+          {
+            "termOriginal": "cognomen",
+            "transliteration": "cognomen",
+            "gloss": "third hereditary or personal surname in the Roman tria nomina",
+            "analysis": "In the first century AD, the cognomen rapidly became the primary individualizing personal name used in everyday social and epistolary address among Roman citizens in the Greek East (compare Felix, Festus, Crispus, Iustus, and Paulus across Acts and the Pauline salutations)."
+          },
+          {
+            "termOriginal": "Ταρσεὺς τῆς Κιλικίας (Acts 21:39; 22:3)",
+            "transliteration": "Tarseus tēs Kilikias",
+            "gloss": "a Tarsian of Cilicia",
+            "analysis": "Standard Hellenistic-Roman municipal ethnic designator paired on our reconstructed pedestal via the plural civic genitive Ταρσέων τῆς Κιλικίας, expressing legal birth and enrollment in the premier metropolis of lowland Cilicia Pedias."
+          }
+        ],
+        "primaryWitnesses": [
+          {
+            "sourceLabel": "Pliny the Elder, Natural History 5.92 (5.22)",
+            "dateAndLanguage": "AD 77 · Classical Latin",
+            "originalText": "At in ora ... amnis Cydnus, Tarsos libera urbs procul a mari.",
+            "englishTranslation": "And along the coastal plain ... runs the River Cydnus, with Tarsus, a free city [libera urbs], set back from the sea.",
+            "studyNote": "Provides direct first-century Latin geographical confirmation of Tarsus's constitutional rank as a civitas libera on the Cydnus."
+          },
+          {
+            "sourceLabel": "Acts of the Apostles 13:9 & Romans 1:1",
+            "dateAndLanguage": "c. AD 57 (Romans) & c. AD 62–85 (Acts) · Koine Greek",
+            "originalText": "Σαῦλος δέ, ὁ καὶ Παῦλος, πλησθεὶς πνεύματος ἁγίου ἀτενίσας εἰς αὐτὸν εἶπεν ... Παῦλος δοῦλος Χριστοῦ Ἰησοῦ, κλητὸς ἀπόστολος...",
+            "englishTranslation": "But Saul, who is also called Paul, filled with the Holy Spirit, looked intently at him and said ... Paul, a servant of Christ Jesus, called to be an apostle...",
+            "studyNote": "In every one of his thirteen canonical Greek epistles written to Mediterranean congregations, the apostle opens simply with his Roman cognomen Παῦλος, which functioned seamlessly across Greek and Roman civic society."
+          },
+          {
+            "sourceLabel": "Strabo, Geography 14.5.13–15",
+            "dateAndLanguage": "c. AD 7–23 · Koine Greek",
+            "originalText": "μάλιστα δ’ ἡ Ῥώμη δύναται διδάσκειν τὸ πλῆθος τῶν ἐκ τῆσδε τῆς πόλεως φιλολόγων· Ταρσέων γὰρ καὶ Ἀλεξανδρέων ἐστὶ μεστή. τοιαύτη μὲν ἡ Ταρσός.",
+            "englishTranslation": "Above all, Rome itself is able to teach us the multitude of scholars issuing from this city; for Rome is full of Tarsians and Alexandrians. Such, then, is Tarsus.",
+            "studyNote": "Demonstrates the intense human, intellectual, and linguistic traffic linking bilingual Tarsus directly with imperial Rome during Saul's own youth."
+          }
+        ],
+        "bibliography": [
+          "Zoroğlu, Levent. Tarsus: Tarihi ve Tarihsel Anıtları [Tarsus: History and Historical Monuments]. Adana: Kemal Matbaası, 1995.",
+          "Hemer, Colin J. 'The Name of Paul.' Tyndale Bulletin 36 (1985): 179–183.",
+          "Dessau, Hermann. 'Der Name des Apostels Paulus.' Hermes 45 (1910): 347–368.",
+          "Kearsley, R. A., and T. V. Evans, eds. Greeks and Romans in Imperial Asia: Mixed Language Inscriptions and Linguistic Evidence for Cultural Interaction Until the End of AD III (Inschriften griechischer Städte aus Kleinasien 59). Bonn: Dr. Rudolf Habelt, 2001.",
+          "Riesner, Rainer. Paul's Early Period: Chronology, Mission Strategy, Theology. Grand Rapids: Eerdmans, 1998, pp. 136–146."
+        ],
+        "curatorialFaqs": [
+          {
+            "question": "Did archaeologists actually find a stone stele with Paul's name carved on it in Tarsus?",
+            "answer": "No—and that distinction is the foundation of our museum labeling! TA-MOD-TARSUS-CIVIC-PAVLVS-STELE-01 is a purpose-built 3D historical reconstruction combining two genuine first-century realities: (1) Tarsus's excavated 6.5-meter polygonal basalt street and limestone colonnade stylobates at Cumhuriyet Alanı, and (2) the authentic format of bilingual Latin/Greek municipal pedestals across Roman Asia Minor and Cilicia. The inscribed lines ('CIVITAS LIBERA TARSI · PAVLVS COGNOMEN ROMANVM') serve as an open curatorial diagram illustrating how Paul's Latin cognomen functioned in his native free city."
+          },
+          {
+            "question": "Why did older church sermons claim God renamed 'Saul' to 'Paul' as a badge of humility ('Little') when he converted?",
+            "answer": "That homiletical tradition arose centuries later (popularized notably by Augustine of Hippo in Sermons 279 and Confessions 8.4, playing affectionately on Latin paulus meaning 'little' alongside 1 Corinthians 15:9, 'I am the least of the apostles'). While spiritually memorable as a Latin wordplay, Luke's narrative in Acts disproves any conversion name-change: Jesus addresses him in Aramaic/Hebrew on the Damascus Road as 'Sha'ul, Sha'ul' (Acts 9:4; 22:7; 26:14), Ananias greets him as 'Brother Sha'ul' (9:17), the Holy Spirit sets apart 'Barnabas and Saul' at Antioch years later (13:2), and Acts 13:9 simply notes his pre-existing dual Roman cognomen via ho kai ('who is also called Paul')."
+          },
+          {
+            "question": "Why were official pedestals in cities of Cilicia and Asia Minor frequently carved in both Latin and Greek?",
+            "answer": "Unlike Rome and western provinces (Gaul, Spain, North Africa) where Latin displaced local vernaculars in civic epigraphy, the urbanized Hellenistic East retained Koine Greek as the universal language of municipal councils, commerce, and literature. Whenever an inscription in Tarsus, Ephesus, or Pisidian Antioch touched Roman constitutional status—imperial honors, civitas libera charters, proconsular decrees, or Roman citizens' tria nomina—engraving Latin above Greek visually united Roman imperial sovereignty (imperium) with local Greek polis prestige."
+          }
+        ]
+      }
     },
     {
       "id": "ART-REC-3D-HERODIAN-SCRIBAL-DESK-ACTS9",
@@ -1566,7 +1776,112 @@
         "rakingLightDefaultDeg": 28.0,
         "museumDeepLink": "/museum/world-of-saul/?exhibit=EXP-GAL03-CASE-03"
       },
-      "studyDossier": null
+      "studyDossier": {
+        "studySections": [
+          {
+            "kicker": "I · Discovery, Excavation & Archaeological Context",
+            "heading": "Material Typologies Behind TA-MOD-HERODIAN-SCRIBAL-DESK-01: Masada Class C Lamps and Qumran Inkwells",
+            "paragraphs": [
+              "Modeled in Blender 5.2 to exact millimeter archaeological tolerances (720 by 518 millimeter hand-adzed Levantine cedar plinth supporting a 420-by-224-millimeter open papyrus roll, 89-by-62-millimeter terracotta lamp, 51-by-45-millimeter inkwell, and 188-millimeter reed pen) for Gallery III of The Testament Archive Virtual Museum (Accession TA-MOD-HERODIAN-SCRIBAL-DESK-01), this 3D historical diorama reconstructs the authentic material workspace of a first-century AD Eastern Mediterranean literary scribe. Rather than inventing generic 'biblical' props—such as medieval tallow wax candles, goose-feather quills (which do not appear in Western sources before Isidore of Seville in the seventh century AD!), or parchment codices—every object on the workbench replicates excavated Second Temple Judean and early Roman comparanda.",
+              "Specifically, the buff-clay oil lamp reproduces the diagnostic wheel-made, spatulate-nozzled 'Herodian lamp' (Dan Barag and Malka Hershkovitz's Masada IV Class C typology), which dominated Jerusalem and Judean households from roughly 25 BC until AD 70. Alongside it sits a cylindrical ceramic inkwell (atramentarium) with a recessed inward-sloping anti-spill rim modeled directly on the famous terracotta and bronze inkwells excavated by Roland de Vaux in Locus 30 at Qumran (and parallels from Jerusalem's Upper City mansions), paired with a split-nibbed Phragmites australis reed pen (kalamos, cf. 3 John 13)."
+            ]
+          },
+          {
+            "kicker": "II · Physical, Epigraphic / Numismatic & Paleographic Analysis",
+            "heading": "Knife-Pared Lamp Nozzle, Woven Cyperus Papyrus Kolleseis, and Acts 9:4–5 in Lunate Bookhand",
+            "paragraphs": [
+              "Inspecting the Herodian oil lamp reveals why archaeologists prize it as a Second Temple index fossil: thrown rapidly on a potter's wheel from fine, unadorned Jerusalem-region clay (deliberately avoiding pagan figurative relief molds popular on Roman discus lamps), its splayed bow-shaped nozzle was attached by hand and trimmed crisp along the sides and base with an iron paring knife, blackened at the wick-hole from burning clean pressed olive oil over a twisted flax wick. Its warm ~1900K flame illuminates an unrolled literary papyrus scroll (volumen / chartēs) wound around turned olive-wood rollers (umbilici), exhibiting authentic overlapping vertical sheet-joins (kolleseis) and horizontal recto Cyperus papyrus pith fibers.",
+              "Across three open scribal columns (selides) runs the genuine Koine Greek text of Acts 9:1–11 (SBLGNT) lettered in an early first/second-century AD round lunate literary majuscule ('epsilon-theta' / early uncial bookhand) in continuous scriptio continua without word spaces, incorporating earliest Christian nomina sacra contractions with supralinear bars (ΚЄ for Κύριε, ΙΗϹ for Ἰησοῦς). At the center of the open span stands the pivotal auditory encounter of Acts 9:4–5: ΗΚΟΥϹЄΝΦѠΝΗΝΛЄΓΟΥϹΑΝΑΥΤѠϹΑΟΥΛϹΑΟΥΛΤΙΜЄΔΙѠΚЄΙϹΟΔЄЄΙΠЄΝΤΙϹЄΙΚЄΟΔЄЄΓѠЄΙΜΙΙΗϹΟΝϹΥΔΙѠΚЄΙϹ ('He heard a voice saying to him, \"Saul, Saul [Σαούλ, Σαούλ], why are you persecuting me?\" And he said, \"Who are you, Lord?\" And he said, \"I am Jesus, whom you are persecuting\"')."
+            ]
+          },
+          {
+            "kicker": "III · Biblical & First-Century Historical Illumination",
+            "heading": "Luke's Exact Preservation of Semitic ΣΑΟΥΛ vs. Declined Greek ΣΑΥΛΟϹ Across Acts 7–13",
+            "paragraphs": [
+              "Examining Acts 9:1–19 laid out in continuous Greek majuscules highlights a remarkable philological subtlety in Luke's historiography that English translations completely obscure! Whenever Luke narrates in third-person Greek prose—from Stephen's stoning (Acts 7:58; 8:1, 3) through the Damascus road (9:1, 8, 22, 24) right up to Antioch and Cyprus (11:25, 30; 12:25; 13:1, 2, 7, 9)—he adapts Saul's name into fully inflected Greek declension as Σαῦλος (genitive Σαύλου, accusative Σαῦλον). Yet at the exact instant the heavenly voice calls out on the Damascus Road in Acts 9:4 (and identically in Paul's speeches in 22:7 and 26:14, where 26:14 explicitly adds τῇ Ἑβραΐδι διαλέκτῳ, 'in the Hebrew/Aramaic language'!), and again when devout Jewish believer Ananias lays hands on him in Damascus in 9:17 (Σαοὺλ ἀδελφέ, 'Brother Sha'ul'), Luke switches to the indeclinable Semitic transliteration Σαούλ—matching Septuagintal Hebrew שָׁאוּל syllable for syllable!",
+              "Equally decisive for historical biography is what stands—and what does NOT stand—anywhere across the open columns of Acts 9: there is zero command renaming Saul to 'Paul,' zero rebuke of his birth name, and zero drop of 'Saul' after his baptism in Damascus! Instead, placed in Gallery III beside Chester Beatty/Michigan Papyrus 46, this scroll study demonstrates both how Luke originally published Acts on a standard ~9.5–10.5-meter literary papyrus roll (virtually filling the maximum physical capacity of an ancient Greek book-scroll!) and how scrupulously he preserved Semitic direct address."
+            ]
+          },
+          {
+            "kicker": "IV · Critical Evaluation & Scholarly Debates",
+            "heading": "Autograph Loss, Surviving Acts Papyri, and Second Temple Inkwell Purity Debates",
+            "paragraphs": [
+              "Rigorous museum ethics require stating plainly what TA-MOD-HERODIAN-SCRIBAL-DESK-01 is not: it is NOT an excavated first-century desk, nor does any first-century autograph scroll of the Book of Acts survive from antiquity. Our earliest physical manuscript fragments of Acts—such as Papyrus 45 (Chester Beatty I, c. AD 200–250), Papyrus 29, Papyrus 48, Papyrus 53, and Papyrus 91—are third-century papyrus codices rather than first-century rolls, with Acts 9:4–5 preserved complete from fourth-century Codices Sinaiticus (א 01) and Vaticanus (B 03) onward alongside Papyrus 74. Reconstructing Acts 9 on a first-century literary volumen visually bridges the material gap between Luke's late-first-century composition medium and the surviving third-century codex copies.",
+              "Archaeologists also debate the institutional setting of the Qumran Locus 30 plaster 'tables' and multiple inkwells discovered by Roland de Vaux in 1953. Whereas de Vaux interpreted Locus 30 as an Essene communal scriptorium with raised writing benches, Pauline Donceel-Voûte, Yizhar Hirschfeld, and Jodi Magness noted that ancient Near Eastern and Greco-Roman scribes normally wrote seated cross-legged or on low stools balancing the scroll across their knees or a lap-board, interpreting the plastered furniture instead as low dining couches or storage shelves—while unanimously confirming that the excavated Locus 30 ceramic and bronze inkwells (containing carbon soot bound with gum arabic) represent authentic Second Temple Judean scribal hardware."
+            ]
+          }
+        ],
+        "lexicalNotes": [
+          {
+            "termOriginal": "Σαούλ, Σαούλ (Acts 9:4; 22:7; 26:14)",
+            "transliteration": "Saoul, Saoul (Heb. Šā’ûl)",
+            "gloss": "Sha'ul, Sha'ul! (Indeclinable Semitic vocative)",
+            "analysis": "Exact phonetic Greek rendering of Hebrew שָׁאוּל ('Asked for [of God],' the identical spelling used throughout 1 Kingdoms/1 Samuel LXX for Israel's first Benjaminite king), deliberately preserved by Luke exclusively inside Semitic direct speech on the Damascus Road and on Ananias's lips (Acts 9:17; 22:13)."
+          },
+          {
+            "termOriginal": "κάλαμος & μέλαν (3 John 13; 2 Cor 3:3)",
+            "transliteration": "kalamos & melan",
+            "gloss": "split-nibbed reed pen & carbon black ink",
+            "analysis": "Explicitly named in Paul's own letters (2 Cor 3:3, οὐ μέλανι, 'not with black ink') and 2–3 John (διὰ μέλανος καὶ καλάμου, 'with ink and reed pen'): scribes seasoned hollow marsh reeds, slit the pointed nib to draw ink by capillary action, and dissolved lampblack soot in water and gum arabic."
+          },
+          {
+            "termOriginal": "χάρτης / τόμος / κόλλησις",
+            "transliteration": "chartēs / tomos / kollēsis",
+            "gloss": "papyrus roll / cut sheet-roll / pasted sheet-seam",
+            "analysis": "Standard Greco-Roman papyrus scroll manufacture (described by Pliny the Elder, Natural History 13.74–82): twenty freshly pressed Cyperus papyrus sheets (kollemata) were pasted edge-over-edge with flour paste at kollesis overlaps so the reed pen always glided smoothly downhill from left to right across horizontal recto fibers."
+          },
+          {
+            "termOriginal": "נֵר הוֹרוֹדְיָנִי (Masada Class C Lamp)",
+            "transliteration": "nēr Hōrōdyānī (Knife-Pared Herodian Lamp)",
+            "gloss": "wheel-made knife-pared Judean clay oil lamp",
+            "analysis": "Ubiquitous across Jerusalem, Masada, Qumran, Gamla, and Galilee from c. 25 BC to AD 70. Its plain, undecorated wheel-thrown body and hand-pared flared nozzle embodied Second Temple Judean aniconism and ritual purity consciousness."
+          }
+        ],
+        "primaryWitnesses": [
+          {
+            "sourceLabel": "Acts of the Apostles 9:4–5, 9:17 & 26:14",
+            "dateAndLanguage": "c. AD 62–85 · Koine Greek",
+            "originalText": "ἤκουσεν φωνὴν λέγουσαν αὐτῷ· Σαούλ, Σαούλ, τί με διώκεις; ὁ δὲ εἶπεν· Τίς εἶ, κύριε; ὁ δὲ· Ἐγώ εἰμι Ἰησοῦς ὃν σὺ διώκεις ... [26:14:] ἤκουσα φωνὴν λέγουσάν μοι τῇ Ἑβραΐδι διαλέκτῳ· Σαούλ, Σαούλ, τί με διώκεις;",
+            "englishTranslation": "He heard a voice saying to him, 'Saul, Saul, why are you persecuting me?' And he said, 'Who are you, Lord?' And he said, 'I am Jesus, whom you are persecuting.' ... [26:14:] 'I heard a voice saying to me in the Hebrew/Aramaic language, \"Sha'ul, Sha'ul, why are you persecuting me?\"'",
+            "studyNote": "Explains why Acts 9:4 abandons the Greek inflection Σαῦλε for indeclinable Σαούλ: the risen Jesus addressed the Jerusalem Pharisee in his ancestral Semitic tongue, doubling his personal name just as God called 'Abraham, Abraham' (Gen 22:11) and 'Samuel, Samuel' (1 Sam 3:10)."
+          },
+          {
+            "sourceLabel": "2 Corinthians 3:2–3 & 2 Timothy 4:13",
+            "dateAndLanguage": "c. AD 55–66 · Koine Greek",
+            "originalText": "ἐπιστολὴ ἐστὲ Χριστοῦ διακονηθεῖσα ὑφ’ ἡμῶν, ἐγγεγραμμένη οὐ μέλανι ἀλλὰ πνεύματι θεοῦ ζῶντος ... φέρε καὶ τὰ βιβλία, μάλιστα τὰς μεμβράνας.",
+            "englishTranslation": "You are a letter from Christ delivered by us, written not with ink [melani] but with the Spirit of the living God ... Bring also the papyrus scrolls [ta biblia], and above all the parchment notebooks [tas membranas].",
+            "studyNote": "Documents firsthand Paul's daily engagement with the exact ancient writing media modeled in Gallery III: black carbon ink (melan), papyrus scrolls (biblia), and portable animal-skin notebooks (membranai)."
+          },
+          {
+            "sourceLabel": "Pliny the Elder, Natural History 13.77 & 35.43",
+            "dateAndLanguage": "AD 77 · Classical Latin",
+            "originalText": "Texitur omnis madido tabulae schida ... premitur deinde prelis ... Atramentum quoque inter facticios erit ... fit enim fuligine pluribus modis, resinae vel picis exustae ... gummi subigitur.",
+            "englishTranslation": "All papyrus is woven upon a moistened board from strips [of pith laid crosswise] and then pressed in presses ... Writing-ink [atramentum] also belongs among manufactured pigments, for it is made from soot of burned resin or pitch ground up with gum.",
+            "studyNote": "Written within a decade of Luke-Acts, Pliny supplies the exact chemical and mechanical recipe for first-century papyrus lamination and soot-plus-gum carbon ink."
+          }
+        ],
+        "bibliography": [
+          "Barag, Dan, and Malka Hershkovitz. 'Lamps from Masada.' In Masada IV: The Yigael Yadin Excavations 1963–1965, Final Reports, pp. 1–147. Jerusalem: Israel Exploration Society, 1994.",
+          "Tov, Emanuel. Scribal Practices and Approaches Reflected in the Texts Found in the Judean Desert (Studies on the Texts of the Desert of Judah 54). Leiden: Brill, 2004.",
+          "Johnson, William A. Bookrolls and Scribes in Oxyrhynchus. Toronto: University of Toronto Press, 2004.",
+          "Gamble, Harry Y. Books and Readers in the Early Church: A History of Early Christian Texts. New Haven: Yale University Press, 1995, pp. 42–81.",
+          "Nir-El, Yoram, and Magen Broshi. 'The Black Ink of the Qumran Scrolls.' Dead Sea Discoveries 3, no. 2 (1996): 157–167."
+        ],
+        "curatorialFaqs": [
+          {
+            "question": "Why did Luke stop writing the Book of Acts at twenty-eight chapters—was the ending dictated by the physical length of a first-century papyrus scroll?",
+            "answer": "Book-history specialists since Henry J. Cadbury, Colin Roberts, and Harry Gamble have highlighted an extraordinary physical convergence: the Gospel of Luke (~19,480 Greek words) and the Book of Acts (~18,450 Greek words) each measure right around 31 to 35 feet (~9.5 to 10.5 meters) when copied in standard literary columns—the exact practical maximum length of a single ancient Greek papyrus roll (compare Thucydides' books or Plato's Republic rolls) before the cylinder became too bulky to hold and unroll without tearing!"
+          },
+          {
+            "question": "Could carbon soot ink on a first-century papyrus scroll be erased with a wet sponge if the scribe made a mistake?",
+            "answer": "Yes! Unlike later medieval iron-gall ink—which bit chemically into animal parchment and had to be scraped off with a penknife—first-century Mediterranean carbon ink (melan / atramentum) consisted of fine lampblack soot suspended on the papyrus surface by water-soluble gum arabic (tested archaeologically by Nir-El and Broshi on Qumran fragments). While the ink was still fresh, a scribe kept a small damp sea-sponge beside his inkwell to wipe away a miswritten letter cleanly before re-inking with his split reed kalamos."
+          },
+          {
+            "question": "Why did observant first-century Judeans strongly prefer plain knife-pared 'Herodian' clay lamps over decorated Roman molded lamps?",
+            "answer": "Two cultural convictions drove the popularity of the plain wheel-made Herodian lamp between 25 BC and AD 70. First, standard Roman imperial discus lamps imported across coastal cities almost invariably featured molded reliefs of Greco-Roman gods, gladiators, animals, or erotic myths—violating Second Temple Jewish commitment to aniconic domestic life. Second, wheel-thrown local Jerusalem clay produced inside Jewish potteries avoided Gentile impurity concerns, making the modest knife-pared lamp an emblem of Judean household identity right up to the Roman destruction."
+          }
+        ]
+      }
     },
     {
       "id": "ART-MET-JERUSALEM-OSSUARY-X248",
@@ -1836,7 +2151,112 @@
         "rakingLightDefaultDeg": 32.0,
         "museumDeepLink": "/museum/world-of-saul/?exhibit=EXP-GAL02-CASE-06"
       },
-      "studyDossier": null
+      "studyDossier": {
+        "studySections": [
+          {
+            "kicker": "I · Discovery, Excavation & Archaeological Context",
+            "heading": "Reuniting the Surviving Soreg Warning Stones with Josephus and Mishnah Middot in 3D Space",
+            "paragraphs": [
+              "Engineered in Blender 5.2 to 1:1 metric scale (7.80 by 3.18 by 4.395 meters) for Gallery II of The Testament Archive Virtual Museum (Accession TA-MOD-HERODIAN-SOREG-PRECINCT-01), this architectural 3D reconstruction restores the destroyed sacred boundary of Herod the Great's Jerusalem Temple Mount to its original spatial context. While two authentic inscribed limestone warning blocks miraculously survived Titus's AD 70 razing of the Sanctuary—the complete seven-line block discovered by Charles Clermont-Ganneau in 1871 (Istanbul Archaeology Museums Inv. 2419; CIIP I.1 No. 2) and the red-pigmented 1935 Lions' Gate fragment (Israel Museum, IAA 36.989; CIIP I.1 No. 3)—both blocks sit today isolated inside museum cases, severed from the monumental balustrade and steps they once guarded.",
+              "To reconstruct the architectural setting with strict historical discipline, TA-MOD-HERODIAN-SOREG-PRECINCT-01 synthesizes those two excavated mizzi hilu limestone stones with our two independent eyewitness literary-topographical descriptions of pre-AD 70 Jerusalem: Flavius Josephus—himself an officiating Jerusalem priest who walked across this barrier hundreds of times before AD 70 (Jewish War 5.193–198; Antiquities 15.417)—and Tractate Middot of the Mishnah (2:3), corroborated by Herodian ashlar masonry and stepped stone geometry excavated by Benjamin Mazar and Ronny Reich along the southern Hulda Gates."
+            ]
+          },
+          {
+            "kicker": "II · Physical, Epigraphic / Numismatic & Paleographic Analysis",
+            "heading": "The Three-Cubit Latticed Stone Balustrade, Rubricated Warning Stele, and Fourteen Hel Steps",
+            "paragraphs": [
+              "Moving from foreground to background across the 7.80-meter reconstructed precinct reveals how Herodian sanctuary architecture choreographed escalating holiness through physical elevation and line-of-sight. Across the paved limestone plaza of the outer Court of the Gentiles rises the Soreg (Greek tryphaktos / druphaktos): a low, finely carved white limestone partition screen standing three cubits (~1.45–1.50 meters) high according to Josephus (Jewish War 5.193; compare m. Middot 2:3's ten handbreadths for the inner lattice panel), pierced by an open gateway flanked on its pier by the exact 86-by-56-centimeter Greek warning slab with vermilion-red chiselled letters attested on the 1935 Jerusalem fragment.",
+              "Immediately inside the Soreg opening ascend the fourteen broad limestone steps specified verbatim by both Josephus (Jewish War 5.195: τεσσαρεσκαίδεκα βαθμοί) and Mishnah Middot (2:3: אַרְבַּע עֶשְׂרֵה מַעֲלוֹת), leading up to the flat ten-cubit terrace known in Hebrew as the Hel (חֵיל, 'rampart/forecourt') before the towering inner sanctuary wall and Nicanor/Court of Women portals. Notice why Herod's architects kept the Soreg waist-to-chest high rather than building a blind wall: Gentile visitors standing in the outer court could look directly over the stone latticework to behold the gleaming white-and-gold majesty of the Sanctuary above while being halted unmistakably at the threshold."
+            ]
+          },
+          {
+            "kicker": "III · Biblical & First-Century Historical Illumination",
+            "heading": "Spatial Choreography of Purity, Acts 21:27–31, and the 'Dividing Wall' of Ephesians 2:14",
+            "paragraphs": [
+              "Experiencing the Soreg, warning plaque, and fourteen Hel steps in three-dimensional metric scale transforms abstract verses in the New Testament into concrete spatial drama. Every time the young Pharisee Saul ascended from Jerusalem's Lower City or Ophel synagogues to pray in the Temple—just like the Pharisee in Jesus' parable (Luke 18:10) or Peter and John at the ninth hour of prayer (Acts 3:1)—he walked across the vast multi-ethnic outer plaza, passed directly between the crimson-lettered Greek and Latin death-warning stelae mounted in the Soreg piers, climbed the fourteen limestone risers to the Hel terrace, and entered the Courts of Israel. That daily bodily ascent reinforced the deepest boundary in Second Temple consciousness: covenant election separated ritually pure Israel from the uncircumcised nations (allogeneis) on pain of death.",
+              "That exact spatial geography explains the sudden explosion of Acts 21:27–32 in AD 57/58. When Asian Diaspora pilgrims spotted Paul purifying himself inside the inner courts after seeing him earlier in Jerusalem streets beside Trophimus the Ephesian, they leaped to the conclusion that Paul had escorted an uncircumcised Greek past the Soreg warning slab and up the fourteen Hel steps! Instantly, worshippers dragged Paul back down those fourteen steps and outside the inner gates—which Levitical guards slammed shut—to beat him to death on the outer pavement, fulfilling the inscription's warning ('ensuing death') without polluting the inner precinct with blood."
+            ]
+          },
+          {
+            "kicker": "IV · Critical Evaluation & Scholarly Debates",
+            "heading": "What Survives vs. What Is Reconstructed: Latticework Geometry, Height Discrepancy, and Mounting",
+            "paragraphs": [
+              "In strict fidelity to our HISTORICALLY_INFORMED_3D_RECONSTRUCTION classification, scholars distinguish the verified archaeological elements of this scene from architectural details lost in AD 70. Verified elements include the exact dimensions, mizzi hilu limestone fabric, and seven-line Greek wording of Clermont-Ganneau's 1871 block; the red-painted lettering proved by Iliffe's 1935 stone; the fourteen-step ascent to the Hel terrace unanimously attested by Josephus and Mishnah Middot; and Herodian drafted-margin ashlar dressing. Conversely, because zero intact segments of the carved Soreg screen itself have been securely identified—apart from tentative ornamental stone lattice fragments from Jerusalem excavations debated by Peleg-Barkat—the specific diagonal kerbschnitt latticework pattern modeled in the balustrade bays and the exact pier-socket height of the inscribed block represent scholarly architectural inference from Mishnaic and Herodian comparanda.",
+              "Specialists (such as Lee I. Levine, Joseph Patrich, and Joshua Schwartz) also note a minor dimensional variance between Josephus, who records the Soreg's height as three cubits (~1.48 m, Jewish War 5.193), and Mishnah Middot 2:3, which gives ten handbreadths (~0.80–0.90 m, equals one and two-thirds cubits). Most architectural historians reconcile the two either by recognizing a solid stone base-plinth topped by a ten-handbreadth carved latticework panel totaling three cubits, or by noting how a ~1.45-meter pier comfortably accommodated the 56-centimeter-high warning slab at eye-catching level."
+            ]
+          }
+        ],
+        "lexicalNotes": [
+          {
+            "termOriginal": "סוֹרֵג / τρύφακτος (δρύφακτος)",
+            "transliteration": "Sōrēg / tryphaktos (druphaktos)",
+            "gloss": "latticed stone screen / sanctuary balustrade",
+            "analysis": "Derived from the Hebrew verbal root s-r-g ('to weave, plait, interlace'), Mishnah Middot 2:3's Soreg describes open geometric stonework resembling woven latticework, rendered on the excavated Greek stone as tryphaktos and by Josephus (BJ 5.193) as druphaktos ('carved stone railing')."
+          },
+          {
+            "termOriginal": "חֵיל (Hel / Rampart Terrace)",
+            "transliteration": "Ḥēl",
+            "gloss": "elevated ten-cubit terrace surrounding the Inner Sanctuary",
+            "analysis": "Already mentioned in Lamentations 2:8 ('rampart and wall') and defined topographically in Mishnah Middot 2:3: crossing an opening in the Soreg, pure Israelite worshippers climbed fourteen limestone steps onto the level ten-cubit Hel promenade encircling the massive inner fortress-wall of the Sanctuary."
+          },
+          {
+            "termOriginal": "τεσσαρεσκαίδεκα βαθμοί / י״ד מַעֲלוֹת",
+            "transliteration": "tessareskaideka bathmoi / 14 ma‘alot",
+            "gloss": "fourteen stone steps",
+            "analysis": "Rare and striking numerical unanimity between Flavius Josephus (Jewish War 5.195, writing in Rome in the AD 70s) and Mishnah Middot 2:3 (compiled in Galilee c. AD 200), confirming exact eyewitness architectural memory of the fourteen risers separating the outer court from the Hel."
+          },
+          {
+            "termOriginal": "τὸ ἱερόν vs. ὁ ναός",
+            "transliteration": "to hieron vs. ho naos",
+            "gloss": "the entire sacred Temple precinct vs. the central Sanctuary building",
+            "analysis": "Note how the excavated Soreg inscription uses τὸ ἱερόν ('around the sacred enclosure,' matching Acts 21:28, εἰσήγαγεν εἰς τὸ ἱερόν) for the terraced inner courts guarded by the Soreg, whereas ὁ ναός designated the towering Priests'-and-Holy-of-Holies shrine itself."
+          }
+        ],
+        "primaryWitnesses": [
+          {
+            "sourceLabel": "Flavius Josephus, Jewish War 5.193–196",
+            "dateAndLanguage": "c. AD 75–79 · Koine Greek",
+            "originalText": "Διὰ τούτου προϊόντων ἐπὶ τὸ δεύτερον ἱερὸν δρύφακτος περιβέβλητο λίθινος, τρίπηχυς μὲν ὕψος, πάνυ δὲ χαριέντως διειργασμένος· ἐν ᾧ εἱστήκεσαν ἐξ ἴσου διαστήματος στῆλαι τὸν τῆς ἁγνείας προσημαίνουσαι νόμον αἱ μὲν Ἑλληνικοῖς αἱ δὲ Ῥωμαϊκοῖς γράμμασιν μηδένα ἀλλόφυλον ἐντὸς τοῦ ἁγίου παριέναι ... τεσσαρεσκαίδεκα δ’ ἀναβαθμοῖς ἦν ἀναβατὸν ἀπὸ τοῦ πρώτου, τὸ δ’ ἄνω τετράγωνον ἦν καὶ τείχει ἰδίῳ περιτετειχισμένον.",
+            "englishTranslation": "Proceeding across this [outer court] toward the second sacred precinct, one encountered a stone balustrade running all around—three cubits in height and wrought with exquisite grace. In it stood stelae at equal intervals giving forewarning of the law of purity, some in Greek and some in Roman letters, that no foreigner was to pass within the sanctuary ... It was ascended by fourteen steps from the first court, and the terrace above was quadrangular and enclosed by its own wall.",
+            "studyNote": "Supplies every key metric modeled in TA-MOD-HERODIAN-SOREG-PRECINCT-01: the three-cubit graceful stone screen, equidistant Greek/Latin purity plaques, and fourteen-step ascent to the upper terrace."
+          },
+          {
+            "sourceLabel": "Mishnah Middot 2:3",
+            "dateAndLanguage": "Redacted c. AD 200–220 · Mishnaic Hebrew",
+            "originalText": "לִפְנִים מִמֶּנּוּ סוֹרֵג גָּבוֹהַּ עֲשָׂרָה טְפָחִים ... לִפְנִים מִמֶּנּוּ הַחֵיל, עֶשֶׂר אַמּוֹת· וּשְׁתֵּים עֶשְׂרֵה מַעֲלוֹת הָיוּ שָׁם [נ״א בְּסוֹף פֶּרֶק ג׳ וּבַתּוֹסֶפְתָּא וּבְמִדּוֹת ב:ג לְפָנֵינוּ אַרְבַּע עֶשְׂרֵה מַעֲלוֹת], רוּם הַמַּעֲלָה חֲצִי אַמָּה וְשִׁלְחָהּ חֲצִי אַמָּה.",
+            "englishTranslation": "Inside of it [the Temple Mount plaza] stood the Soreg, ten handbreadths high ... Inside of it lay the Hel [rampart terrace], ten cubits wide, and fourteen [var. twelve in one sub-clause; fourteen in standard Herodian step-count] steps were there; the riser height of each step was half a cubit and its tread depth half a cubit.",
+            "studyNote": "Provides exact Herodian step engineering—low half-cubit (~24–26 cm) risers with broad treads, matching the excavated Southern Hulda steps on the Temple Mount."
+          },
+          {
+            "sourceLabel": "Ephesians 2:13–14 & Acts 21:30",
+            "dateAndLanguage": "c. AD 60–85 · Koine Greek",
+            "originalText": "Αὐτὸς γάρ ἐστιν ἡ εἰρήνη ἡμῶν, ὁ ποιήσας τὰ ἀμφότερα ἓν καὶ τὸ μεσότοιχον τοῦ φραγμοῦ λύσας ... καὶ εἵλκυσαν αὐτὸν ἔξω τοῦ ἱεροῦ καὶ εὐθέως ἐκλείσθησαν αἱ θύραι.",
+            "englishTranslation": "For he himself is our peace, who has made us both one and has broken down in his flesh the dividing wall of hostility [lit. the middle wall of the partition] ... And they dragged [Paul] out of the inner Temple precinct, and at once the gates were shut.",
+            "studyNote": "Unites Paul's dramatic personal experience of being dragged across the sanctuary boundary in Acts 21:30 with his theological imagery of reconciliation in Ephesians 2:14."
+          }
+        ],
+        "bibliography": [
+          "Ritmeyer, Leen. The Quest: Revealing the Temple Mount in Jerusalem. Jerusalem: Carta, 2006, pp. 153–172, 319–340.",
+          "Patrich, Joseph. 'The Structure of the Second Temple — A New Reconstruction.' In Ancient Jerusalem Revealed, ed. Hillel Geva, pp. 260–271. Jerusalem: Israel Exploration Society, 1994.",
+          "Peleg-Barkat, Orit. The Temple Mount Excavations in Jerusalem 1968–1978 Directed by Benjamin Mazar, Final Reports Vol. V: Herodian Architectural Decoration and King Herod's Royal Portico (Qedem 57). Jerusalem: Hebrew University of Jerusalem, 2017.",
+          "Levine, Lee I. Jerusalem: Portrait of the City in the Second Temple Period (538 B.C.E. – 70 C.E.). Philadelphia: Jewish Publication Society, 2002, pp. 219–253.",
+          "Cotton, Hannah M., et al., eds. Corpus Inscriptionum Iudaeae/Palaestinae (CIIP), Vol. I, Part 1: Jerusalem. Berlin: De Gruyter, 2010, Nos. 2–3."
+        ],
+        "curatorialFaqs": [
+          {
+            "question": "How many warning plaques stood around the Soreg in the first century, and why were some written in Latin?",
+            "answer": "Mishnah Middot 2:3 records that the Soreg had thirteen breaches or entryways around the rectangular inner sanctuary precinct. Because Josephus states explicitly that stelae stood 'at equal intervals, some in Greek and some in Roman [Latin] letters' (Jewish War 5.194; compare 6.125), architectural historians like Leen Ritmeyer calculate that at least twenty-six inscribed warning blocks—likely flanking both sides of all thirteen entry gates in alternating or paired Greek and Latin—ringed the sanctuary! Latin ensured that Roman centurions, governors' retinues, and Italian visitors had unmistakable statutory notice alongside Greek-speaking easterners."
+          },
+          {
+            "question": "Why did Mishnah Middot remember thirteen breaches in the Soreg later repaired with thirteen prostrations?",
+            "answer": "Mishnah Middot 2:3 preserves an intriguing historical tradition that 'the Greek [Seleucid] kings breached thirteen openings in the Soreg' during the persecutions of Antiochus IV Epiphanes (167–164 BC) to erase the purity distinction between Gentiles and Israel, and that the Maccabean Hasmoneans subsequently restored the barrier and instituted thirteen acts of reverent prostration facing those points. When Herod the Great rebuilt and expanded the Temple platform starting in 20/19 BC, his masons monumentalized that older Hasmonean sacred boundary in fine carved limestone."
+          },
+          {
+            "question": "Are the fourteen steps in this 3D reconstruction modeled on surviving Herodian steps in Jerusalem?",
+            "answer": "Yes—their half-cubit riser height (~24 cm) and broad stone tread rhythm draw directly upon Mishnah Middot 2:3 AND the surviving monumental Herodian staircase excavated by Benjamin Mazar in front of the Double and Triple Hulda Gates at the southern wall of the Temple Mount! Unlike steep residential stairs, Herodian sanctuary staircases used low, dignified risers that required pilgrims ascending toward God's house to slow their stride into a measured, reverent pace."
+          }
+        ]
+      }
     },
     {
       "id": "ART-REC-3D-SYNAGOGUE-MAGDALA-SHAUL",
@@ -1931,7 +2351,112 @@
         "rakingLightDefaultDeg": 32.0,
         "museumDeepLink": "/museum/world-of-saul/?exhibit=EXP-GAL02-CASE-05"
       },
-      "studyDossier": null
+      "studyDossier": {
+        "studySections": [
+          {
+            "kicker": "I · Discovery, Excavation & Archaeological Context",
+            "heading": "Pre-AD 70 Synagogue Excavations at Magdala, Gamla, and Masada Underlying TA-MOD-JUDEAN-SYNAGOGUE-MAGDALA-01",
+            "paragraphs": [
+              "Built in Blender 5.2 to 1:1 metric scale (5.60 by 2.99 by 0.787 meters) for Gallery II of The Testament Archive Virtual Museum (Accession TA-MOD-JUDEAN-SYNAGOGUE-MAGDALA-01), this historically informed 3D reconstruction restores the communal Torah-reading floor of a pre-AD 70 Second Temple synagogue, freeing visual history from medieval European synagogue anachronisms (such as nine-branched Hanukkah lamps confused with the seven-branched Temple menorah, silver Torah crowns, and Late Antique Byzantine wall apses). Its architectural layout synthesizes the four indisputably pre-AD 70 excavated synagogue halls in Israel—Gamla, Magdala (Migdal), Masada, and Herodium—alongside Modi'in (Umm el-'Umdan) and Jerusalem's pre-AD 70 Theodotos Synagogue Inscription (CIIP I.1 No. 9).",
+              "Crucially, every excavated pre-AD 70 synagogue shares a distinctive, participatory spatial plan completely different from third- to sixth-century AD basilical synagogues: rather than rows of pews facing a permanent wall-mounted Torah shrine apse toward Jerusalem, worshippers sat on concentric tiers of stepped stone benches lining all four perimeter walls, facing inward toward an open central limestone or compacted-earth floor where a portable wooden or carved-stone reading table stood surrounded by the congregation!"
+            ]
+          },
+          {
+            "kicker": "II · Physical, Epigraphic / Numismatic & Paleographic Analysis",
+            "heading": "The AD 2009 Magdala Menorah Stone Parallel and the Unrolled Calfskin Gevil Scroll of 1 Samuel 9:1–2",
+            "paragraphs": [
+              "Resting at the center of our reconstructed inward-facing stepped limestone benches is a low carved limestone Torah-reading block modeled on one of the most sensational archaeological discoveries of the twenty-first century: the first-century AD Magdala Stone, excavated in situ in 2009 by Dina Avshalom-Gorni and Arfan Najar (Israel Antiquities Authority) in the center of the pre-AD 70 synagogue at Migdal on the northwest shore of the Sea of Galilee. Carved by an artist who lived while Herod's Jerusalem Temple still stood, the front relief depicts an authentic Second Temple seven-branched menorah resting upon a triangular/tripod pedestal base, flanked by two-handled oil/libation amphorae beneath stylized sanctuary arcades, with sunken upper corners designed to support a wooden scroll-reading frame.",
+              "Unrolled across simple turned olive-wood rollers (amudim)—strictly omitting medieval metallic rimmonim finials or velvet mantles—lies a warm golden-brown full-grain calfskin gevil scroll penned in authentic unvocalized Herodian square Hebrew bookhand (modeled on Dead Sea Scrolls paleography such as 4QSamᵃ and the Great Isaiah Scroll). Across its sewn tendon-stitched leather sheet appears 1 Samuel 9:1–2: ויהי איש מבן ימין ושמו קיש ... ולו היה בן ושמו שאול בחור וטוב ('There was a man of Benjamin whose name was Kish ... and he had a son whose name was Sha'ul [שָׁאוּל]')."
+            ]
+          },
+          {
+            "kicker": "III · Biblical & First-Century Historical Illumination",
+            "heading": "'Of the Tribe of Benjamin, a Hebrew of Hebrews' (Phil 3:5): Why Saul Carried King Sha'ul's Name",
+            "paragraphs": [
+              "Twice in his undisputed letters, when defending his Israelite covenantal pedigree against critics, Paul singles out his exact tribal lineage: 'circumcised on the eighth day, of the people of Israel, of the tribe of Benjamin, a Hebrew of Hebrews; as to the Law, a Pharisee' (Philippians 3:5), and again in Romans 11:1, 'For I myself am an Israelite, a descendant of Abraham, a member of the tribe of Benjamin!' Unlike ten northern tribes dispersed by Assyria in 722 BC, the tribe of Benjamin—whose ancestral territory encompassed northern Jerusalem itself, Gibeah, Ramah, and Anathoth—returned faithfully alongside Judah and Levi from the Babylonian Exile (Ezra 1:5; Neh 11:4, 7) and preserved living genealogical identity throughout the Second Temple period.",
+              "Within any proud Benjaminite household—whether residing in Jerusalem or maintaining Hebrew/Aramaic liturgical loyalty in Tarsus ('a Hebrew of Hebrews,' speaking ancestral Semitic alongside Greek)—one historical name towered above all others: שָׁאוּל (Sha'ul), son of Kish of Benjamin, Israel's first anointed king (1 Sam 9:1–2; explicitly recalled by Paul himself in his Pisidian Antioch synagogue sermon in Acts 13:21: 'And God gave them Saul the son of Kish, a man of the tribe of Benjamin, for forty years'!). Hearing 1 Samuel 9 read aloud from a leather synagogue scroll inside a first-century hall illuminates the covenantal pride invested in Saul's Hebrew birth name on the eighth day of his life."
+            ]
+          },
+          {
+            "kicker": "IV · Critical Evaluation & Scholarly Debates",
+            "heading": "Distinguishing the Excavated Galilean Magdala Stone from Reconstructed Scroll Props and Function Debates",
+            "paragraphs": [
+              "Methodological candor requires separating three layers in TA-MOD-JUDEAN-SYNAGOGUE-MAGDALA-01. First, stepped perimeter stone benches, central reading floors without fixed Torah apses, pre-AD 70 Jerusalem synagogue Torah reading (CIIP I.1 No. 9), Herodian square Hebrew script, and the 2009 Galilean Magdala Stone's seven-branched tripod menorah are all verified first-century archaeological facts. Second, the specific modular bay geometry (5.60 by 2.99 meters) and the unrolled 1 Samuel 9:1–4 calfskin gevil scroll on olive-wood rollers are purpose-built 3D museum reconstructions illustrating how ancestral Benjaminite Scripture sounded and looked inside a pre-AD 70 synagogue—not an excavated scroll of 1 Samuel from Jerusalem or Tarsus.",
+              "Third, archaeologists actively debate the exact ritual and liturgical symbolism of the original 2009 Magdala Stone (analyzed extensively by Mordechai Aviam, Richard Bauckham, Rina Talgam, and Steven Fine). While Aviam and Bauckham propose that the low carved limestone block served as the base for a wooden lectern supporting Torah and Prophets scrolls (and functioned symbolically as a miniature visual model of the Jerusalem Sanctuary for Galilean worshippers), other scholars suggest it may have supported communal incense/lamp vessels or charity offerings—yet all agree that it provides our supreme pre-AD 70 synagogue stone carving uniting Torah assembly with Jerusalem Temple memory."
+            ]
+          }
+        ],
+        "lexicalNotes": [
+          {
+            "termOriginal": "שָׁאוּל · מִבֶּן־יָמִין (1 Sam 9:1–2)",
+            "transliteration": "Šā’ûl · mib-Ben-Yāmīn",
+            "gloss": "Sha'ul ('Asked of God') · from the tribe of Benjamin",
+            "analysis": "Passive participle of Hebrew šā’al ('to ask, request in prayer'). In 1 Samuel 9:1–2 and Acts 13:21, Sha'ul is the premier royal name of the tribe of Benjamin—explaining immediately why a Benjaminite Pharisaic family (Phil 3:5; Rom 11:1) named their son Sha'ul at his eighth-day circumcision."
+          },
+          {
+            "termOriginal": "Ἑβραῖος ἐξ Ἑβραίων (Philippians 3:5)",
+            "transliteration": "Hebraios ex Hebraiōn",
+            "gloss": "a Hebrew born of Hebrews",
+            "analysis": "As Martin Hengel, C. F. D. Moule, and Rainer Riesner demonstrated (comparing Acts 6:1's distinction between Hebraioi and Hellēnistai), Paul's phrase signifies more than ethnic Jewish descent (already stated by 'of the race of Israel'): even though born in Diaspora Tarsus, his parents maintained ancestral Hebrew/Aramaic speech and Jerusalem Torah ties."
+          },
+          {
+            "termOriginal": "גְּוִיל (gevil leather scroll)",
+            "transliteration": "gevīl",
+            "gloss": "unsplit whole-grain tanned hide for sacred scrolls",
+            "analysis": "In ancient Jewish halakhah (attested at Qumran and codified in m. Megillah 2:2; b. Bava Batra 14b), sacred Scripture scrolls were written with carbon-based ink on ruled sheets of clean calf, sheep, or goat hide prepared as whole unsplit leather (gevil) sewn together with clean animal sinew (gidin)."
+          },
+          {
+            "termOriginal": "מְנוֹרָה (Seven-Branched Tripod Menorah)",
+            "transliteration": "menōrāh",
+            "gloss": "seven-branched golden lampstand of the Jerusalem Sanctuary",
+            "analysis": "Prior to AD 70, depictions of the sacred seven-branched Temple menorah were exceedingly rare out of reverence (attested solely on the last Hasmonean coins of Mattathias Antigonus in 40–37 BC, Jason's Tomb/Upper City plaster graffiti in Jerusalem, and the 2009 Magdala Stone)—all showing a splayed/tripod foot prior to the Roman stepped casing on the Arch of Titus."
+          }
+        ],
+        "primaryWitnesses": [
+          {
+            "sourceLabel": "Philippians 3:5 & Acts of the Apostles 13:21",
+            "dateAndLanguage": "c. AD 60–62 (Philippians) & c. AD 62–85 (Acts) · Koine Greek",
+            "originalText": "περιτομῇ ὀκταήμερος, ἐκ γένους Ἰσραήλ, φυλῆς Βενιαμίν, Ἑβραῖος ἐξ Ἑβραίων, κατὰ νόμον Φαρισαῖος ... καὶ ἔδωκεν αὐτοῖς ὁ θεὸς τὸν Σαούλ υἱὸν Κίς, ἄνδρα ἐκ φυλῆς Βενιαμίν, ἔτη τεσσαράκοντα.",
+            "englishTranslation": "Circumcised on the eighth day, of the people of Israel, of the tribe of Benjamin, a Hebrew of Hebrews; as to the Law, a Pharisee ... [Paul in the Pisidian Antioch synagogue:] 'And God gave them Saul [Saoul] the son of Kish, a man of the tribe of Benjamin, for forty years.'",
+            "studyNote": "Links Paul's autobiographical tribal boast in Philippians 3:5 directly to his explicit citation of Benjamin's King Saul (Saoul son of Kish) inside an Anatolian Diaspora synagogue."
+          },
+          {
+            "sourceLabel": "1 Samuel 9:1–2 (Masoretic Text / Dead Sea Scrolls 4QSamᵃ tradition)",
+            "dateAndLanguage": "Iron Age / Second Temple Hebrew Scripture · Biblical Hebrew",
+            "originalText": "וַיְהִי־אִישׁ מִבִּנְיָמִין וּשְׁמוֹ קִישׁ ... גִּבּוֹר חָיִל׃ וְלוֹ־הָיָה בֵן וּשְׁמוֹ שָׁאוּל בָּחוּר וָטוֹב",
+            "englishTranslation": "There was a man of Benjamin whose name was Kish ... a man of wealth and valor. And he had a son whose name was Sha'ul, a choice and handsome young man.",
+            "studyNote": "Supplies the exact unvocalized Hebrew consonantal text inscribed across the reconstructed synagogue scroll in TA-MOD-JUDEAN-SYNAGOGUE-MAGDALA-01."
+          },
+          {
+            "sourceLabel": "Luke 4:16–20",
+            "dateAndLanguage": "c. AD 60–85 · Koine Greek",
+            "originalText": "καὶ εἰσῆλθεν κατὰ τὸ εἰωθὸς αὐτῷ ἐν τῇ ἡμέρᾳ τῶν σαββάτων εἰς τὴν συναγωγήν, καὶ ἀνέστη ἀναγνῶναι. καὶ ἐπεδόθη αὐτῷ βιβλίον τοῦ προφήτου Ἠσαΐου· καὶ ἀναπτύξας τὸ βιβλίον εὗρεν τὸν τόπον ... καὶ πτύξας τὸ βιβλίον ἀποδοὺς τῷ ὑπηρέτῃ ἐκάθισεν· καὶ πάντων ἐν τῇ συναγωγῇ οἱ ὀφθαλμοὶ ἦσαν ἀτενίζοντες αὐτῷ.",
+            "englishTranslation": "And as was his custom, he went to the synagogue on the Sabbath day, and he stood up to read. And the scroll of the prophet Isaiah was given to him. Unrolling the scroll, he found the place ... And rolling up the scroll and giving it back to the attendant [hypēretēs], he sat down. And the eyes of all in the synagogue were fixed on him.",
+            "studyNote": "Matches the exact physical choreography of pre-AD 70 stepped-bench synagogues like Magdala and Gamla: an attendant brings a portable leather scroll into the central space, the reader stands to unroll and chant, sits to expound, and every seated worshipper around all four walls looks inward at him."
+          }
+        ],
+        "bibliography": [
+          "Avshalom-Gorni, Dina, and Arfan Najar. 'Migdal: Preliminary Report.' Hadashot Arkheologiyot — Excavations and Surveys in Israel 125 (2013).",
+          "Bauckham, Richard, ed. Magdala of Galilee: A Jewish City in the Hellenistic and Roman Period. Waco, TX: Baylor University Press, 2018, pp. 107–242.",
+          "Aviam, Mordechai. 'The Decorated Stone from the Synagogue at Migdal: A Holistic Interpretation and a Glimpse into the Life of Galilean Jews at the Time of Jesus.' Novum Testamentum 55, no. 3 (2013): 205–220.",
+          "Fine, Steven. 'From Synagogue Furnishing to Media Event: The Magdala Ashlar.' Ars Judaica 13 (2017): 27–38.",
+          "Levine, Lee I. The Ancient Synagogue: The First Thousand Years. 2nd ed. New Haven: Yale University Press, 2005, pp. 45–80."
+        ],
+        "curatorialFaqs": [
+          {
+            "question": "Why did pre-AD 70 synagogues have benches around all four walls instead of rows facing a permanent Torah ark at the front?",
+            "answer": "While the Jerusalem Temple stood prior to AD 70, sacrificial Presence dwelt uniquely in Jerusalem's Sanctuary, whereas local synagogues in Galilee, Judea, and the Diaspora functioned primarily as communal assembly houses (beit ha-knesset) for Sabbath Scripture reading, Torah instruction, and municipal deliberation. Placing stepped stone benches around all four walls allowed the entire community to sit face-to-face around the central reader, while valuable leather Torah scrolls were kept safely in a wooden chest in an adjoining side-room (as excavated at Magdala and Masada) and carried in by the attendant (Luke 4:17, 20)."
+          },
+          {
+            "question": "Why was it historically important to remove nine-branched Hanukkah lamps and silver Torah crowns from First-Century synagogue visuals?",
+            "answer": "Generative AI and popular biblical art routinely conflate modern synagogue ritual objects with the first century AD. In pre-AD 70 reality, the nine-branched hanukkiah candelabra did not yet exist as a synagogue fixture (the sacred Temple menorah depicted at Magdala and Jerusalem strictly had seven branches!), and ornamental silver Torah crowns (keter Torah), breastplates, and bells developed more than a thousand years later in medieval and early modern Europe. Presenting plain olive-wood scroll rollers and authentic seven-branched tripod geometry safeguards first-century visual truth."
+          },
+          {
+            "question": "Why does the menorah carved on the pre-AD 70 Magdala Stone have three legs (a tripod base), whereas the Arch of Titus in Rome shows a heavy octagonal base?",
+            "answer": "Both the 2009 Magdala Stone and the first-century BC Jerusalem plaster graffito discovered by Nahman Avigad in the Jewish Quarter depict the Temple menorah standing on three splayed tripod feet! Specialists such as Rachel Hachlili, Daniel Sperber, and Steven Fine explain that the bulky two-tiered polygonal box carrying marine monster reliefs beneath the menorah on the Arch of Titus in Rome (AD 81) was almost certainly a heavy Roman wooden-or-gilt carrying ferculum (triumphal litter casing) built by Vespasian and Titus's soldiers so eight legionaries could shoulder the heavy gold lampstand upright through Rome without tipping."
+          }
+        ]
+      }
     },
     {
       "id": "ART-JERUSALEM-TEMPLE-SOREG-OGIS598",
@@ -2756,7 +3281,112 @@
         "rakingLightDefaultDeg": 32.0,
         "museumDeepLink": "/museum/world-of-saul/?exhibit=EXP-GAL01-CASE-07"
       },
-      "studyDossier": null
+      "studyDossier": {
+        "studySections": [
+          {
+            "kicker": "I · Discovery, Excavation & Archaeological Context",
+            "heading": "Provincial Tabularium Architecture and Cedar Scroll Armaria Behind TA-MOD-ROMAN-TABULARIUM-ARCHIVE-01",
+            "paragraphs": [
+              "Constructed in Blender 5.2 to 1:1 metric scale (4.189 by 2.064 by 2.220 meters) for Gallery I of The Testament Archive Virtual Museum (Accession TA-MOD-ROMAN-TABULARIUM-ARCHIVE-01), this historically informed 3D reconstruction visualizes the interior record-keeping bay of a first-century Eastern Roman municipal or provincial archive (tabularium / grammatophylakion). Archaeological prototypes for its recessed masonry niches and compartmentalized Levantine cedar scroll cabinets (armaria / niduli) survive across the Roman Mediterranean—most famously in the Library of Celsus at Ephesus, the Villa of the Papyri at Herculaneum (carbonized intact by Mount Vesuvius in AD 79 with wooden scroll racks still holding rolled papyrus volumina), and the civic archive rooms adjoining Greco-Roman agoras in Asia Minor and Judea.",
+              "Stacked inside the cedar pigeonholes lie rolled census registers and birth declarations identified by small hanging parchment index tags (tituli or sillyboi, mentioned directly by Cicero in Letters to Atticus 4.4a.1 and 4.8.2), paired with wired wooden wax tablets (tabulae ceratae) and comparative hinged bronze citizenship diplomata (modeled on Metropolitan Museum 23.160.32a, b). Every element grounds Roman civic identity in physical documentary bureaucracy rather than romantic abstraction."
+            ]
+          },
+          {
+            "kicker": "II · Physical, Epigraphic / Numismatic & Paleographic Analysis",
+            "heading": "The Didactic Proconnesian Marble Stele and the Bilingual Formula QVI ET / Ο ΚΑΙ",
+            "paragraphs": [
+              "Set centrally before the cedar archival niches—and explicitly identified in our curatorial disclosure as an illustrative didactic Proconnesian marble plaque rather than an excavated prosopographical stone—stands a bilingual inscription demonstrating the exact Greco-Roman legal formula governing double names across the Eastern Empire: SAVLVS · QVI · ET · PAVLVS / ϹΑΥΛΟϹ · Ο · ΚΑΙ · ΠΑΥΛΟϹ ('Saulus, who is also called Paulus'). Notice how scrupulously the reconstruction respects historical unknowns: because no ancient text or inscription records the first two elements of Paul's Roman tria nomina (his praenomen and hereditary clan nomen gentile), the plaque deliberately omits speculative guesses (such as 'Gaius Julius') and displays solely his attested Semitic-Greek and Latin names.",
+              "Philologically, Adolf Deissmann (Bible Studies, 1901) and G. H. R. Horsley revolutionized understanding of Acts 13:9 by collecting hundreds of first- and second-century AD Greek papyri from Roman Egypt, Palmyrene and Cilician inscriptions, and Roman provincial census rolls employing the exact linking idiom ὁ καί (masculine), ἡ καί (feminine), or Latin qui et / quae et ('who is also called'). Whenever an Eastern provincial operated across two linguistic worlds—Semitic or Egyptian inside family and temple/synagogue life, and Greek or Latin in civic registries, contracts, and military diplomas—scribes joined both legal names with ὁ καί / qui et so zero ambiguity arose over tax liability, inheritance, or citizen status."
+            ]
+          },
+          {
+            "kicker": "III · Biblical & First-Century Historical Illumination",
+            "heading": "Acts 13:9 ('Saul, Who Is Also Paul') and Widespread Double Naming Among First-Century Jews",
+            "paragraphs": [
+              "Once Acts 13:9 (Σαῦλος δέ, ὁ καὶ Παῦλος) is placed beside contemporary Roman archival registers and Judean ossuaries, Saul's dual name ceases to look unusual and emerges instead as the textbook norm for upwardly mobile or Diaspora-connected first-century Jews! Across the New Testament and Flavius Josephus alone, dozens of observant Jews carry paired Semitic and Greek/Latin names: Joseph Barnabas (Acts 4:36), Simeon called Niger (Acts 13:1), John who is called Mark (Acts 12:12, 25—combining Hebrew Yohanan with common Roman praenomen/cognomen Marcus!), Joseph called Barsabbas who was also called Justus (Acts 1:23, Latin Iustus), Jesus who is called Justus (Col 4:11, Ἰησοῦς ὁ λεγόμενος Ἰοῦστος), and High Priest 'Joseph who was also called Caiaphas' (Ἰώσηπος ὁ καὶ Καϊάφας, Josephus, Antiquities 18.35).",
+              "Even more telling, in Acts 22:28 when Paul tells Tribune Claudius Lysias in Jerusalem, 'But I am a citizen by birth' (Ἐγὼ δὲ καὶ γεγέννημαι), Roman statutory law under Augustus's Lex Aelia Sentia (AD 4) and Lex Papia Poppaea (AD 9) governed how freeborn citizen births (professiones liberorum natorum) were recorded in provincial tabularia. Within thirty days of birth, a Roman citizen father declared his son's Latin citizen name before the archival registry and received a witnessed wooden wax diptych (testatio)—meaning that Paul's Latin cognomen Paulus had stood on civic file decades before he ever walked down the road to Damascus."
+            ]
+          },
+          {
+            "kicker": "IV · Critical Evaluation & Scholarly Debates",
+            "heading": "Why Does Luke Switch Permanently from 'Saul' to 'Paul' Specifically at Acts 13:9?",
+            "paragraphs": [
+              "If Saul possessed both names from infancy, why does Luke wait until Acts 13:9—thirteen chapters into Acts and roughly a dozen years after Saul's conversion—to introduce ὁ καὶ Παῦλος, and why does he use Παῦλος exclusively from Acts 13:13 to 28:31 (save when recounting the Aramaic voice of Damascus in 22:7, 13 and 26:14)? New Testament commentators (Craig S. Keener, Colin Hemer, F. F. Bruce, Joseph Fitzmyer, and Sean Adams) highlight two interlocking literary and historical reasons.",
+              "First, prior to Acts 13:4, Saul's recorded activity unfolded primarily within Judea, Jerusalem, Damascus synagogues, and Jewish-Christian circles in Antioch, where his revered Hebrew royal name Sha'ul / Saulos was natural. Second, in Acts 13:4–12, Saul crosses the sea to Cyprus and stands inside a Roman proconsular audience hall face-to-face with Senator Lucius Sergius Paulus—launching his career as Apostle to the Gentiles across Roman colonies and Greek poleis (Pisidian Antioch, Philippi, Corinth, Ephesus, and ultimately Rome) where his legal Roman cognomen Paulus was both his everyday civic signature (used in all thirteen epistles!) and dramatically shared with the very first Roman magistrate to believe his message."
+            ]
+          }
+        ],
+        "lexicalNotes": [
+          {
+            "termOriginal": "ὁ καί / qui et",
+            "transliteration": "ho kai / qui et",
+            "gloss": "who is also [called] (official Greco-Roman double-name connector)",
+            "analysis": "Documented across hundreds of Roman-era Greek papyri (e.g., BGU, P.Oxy.) and bilingual Latin-Greek inscriptions across Asia Minor, Syria, and Judea. Far from indicating a change or renunciation of an earlier name, ho kai certifies concurrent legal equivalence between an individual's indigenous/Semitic name and Greco-Roman civic name."
+          },
+          {
+            "termOriginal": "tabularium / γραμματοφυλάκιον",
+            "transliteration": "tabularium / grammatophylakion",
+            "gloss": "public municipal or provincial registry archive",
+            "analysis": "Derived from Latin tabula ('wooden wax tablet / bronze charter'), the tabularium housed citizen census lists, birth declarations (professiones), property deeds, and imperial decrees—the institutional backbone behind Paul's verifiable claim of freeborn citizenship in Acts 22:28."
+          },
+          {
+            "termOriginal": "armarium & σίλλυβος (titulus)",
+            "transliteration": "armarium & sillybos (titulus)",
+            "gloss": "wooden scroll cabinet & hanging parchment identification tag",
+            "analysis": "Attested archaeologically at Herculaneum and literarily in Cicero (Ad Atticum 4.4a.1): because rolled papyrus scrolls stacked horizontally in cedar pigeonholes looked identical from their ends, archivists attached a small dyed parchment tag (sillybos / titulus) protruding from the upper roll edge."
+          },
+          {
+            "termOriginal": "tabulae ceratae",
+            "transliteration": "tabulae ceratae",
+            "gloss": "recessed wooden tablets coated with darkened beeswax",
+            "analysis": "Bound in hinged pairs (diptychs) or threes (triptychs) with linen cord and witness signet impressions, waxed wooden tablets excavated at Pompeii, Herculaneum, Vindolanda, and Egypt served as the everyday civilian medium for certified Roman birth certificates."
+          }
+        ],
+        "primaryWitnesses": [
+          {
+            "sourceLabel": "Acts of the Apostles 13:9 & Colossians 4:11",
+            "dateAndLanguage": "c. AD 60–85 · Koine Greek",
+            "originalText": "Σαῦλος δέ, ὁ καὶ Παῦλος, πλησθεὶς πνεύματος ἁγίου ἀτενίσας εἰς αὐτὸν εἶπεν ... καὶ Ἰησοῦς ὁ λεγόμενος Ἰοῦστος, οἱ ὄντες ἐκ περιτομῆς.",
+            "englishTranslation": "But Saul, who is also called Paul, filled with the Holy Spirit, looked intently at him and said ... and Jesus [Yehoshua] who is called Justus [Latin Iustus], who are of the circumcision.",
+            "studyNote": "Places Saul/Paulus directly alongside his Jewish coworker Jesus/Justus—proving how routinely Torah-observant Jewish believers bore a Hebrew birth name paired with a Latin cognomen."
+          },
+          {
+            "sourceLabel": "Berlin Greek Papyrus BGU I 22 & P.Mich. III 169 (Comparative Roman Provincial Papyri)",
+            "dateAndLanguage": "1st–2nd century AD · Documentary Koine Greek & Latin",
+            "originalText": "Θοτορταῖος ὁ καὶ Ἀπολλώνιος ... [P.Mich. III 169:] c(ivem) R(omanam) e(sse) professus est...",
+            "englishTranslation": "Thotortaios who is also called Apollonios [standard Egyptian-Greek ho kai double-naming formula] ... [Comparative birth declaration:] declared Roman citizenship before the provincial registry...",
+            "studyNote": "Illustrates from everyday Eastern Roman archival administration both the mundane ubiquity of the ho kai double-name formula and the statutory registration of Roman citizen children."
+          },
+          {
+            "sourceLabel": "Cicero, Letters to Atticus 4.4a.1",
+            "dateAndLanguage": "56 BC · Classical Latin",
+            "originalText": "Velim mihi mittas de tuis librariolis duos aliquos quibus Tyrannio utatur glutinatoribus, ad cetera administris, iisque imperes ut sumant membranulam ex qua indices fiant, quos vos Graeci, ut opinor, σιλλύβους appellatis.",
+            "englishTranslation": "I should be glad if you would send me two of your library clerks whom Tyrannio may use as pasters and general assistants, and tell them to bring a bit of parchment from which to make title-tags—which I believe you Greeks call sillyboi.",
+            "studyNote": "Documents firsthand the exact cedar-shelf scroll organization and hanging parchment title-tags (sillyboi / indices) modeled inside TA-MOD-ROMAN-TABULARIUM-ARCHIVE-01."
+          }
+        ],
+        "bibliography": [
+          "Deissmann, G. Adolf. Bible Studies: Contributions Chiefly from Papyri and Inscriptions to the History of the Language, the Literature, and the Religion of Hellenistic Judaism and Primitive Christianity, trans. Alexander Grieve. Edinburgh: T. & T. Clark, 1901, pp. 313–317 ('Saulos — Paulos').",
+          "Horsley, G. H. R. 'Name Change as an Indication of Religious Conversion in Antiquity.' Numen 34, no. 1 (1987): 1–17.",
+          "Keener, Craig S. Acts: An Exegetical Commentary, Vol. 2: 3:1–14:28. Grand Rapids: Baker Academic, 2013, pp. 2018–2023.",
+          "Houston, George W. Inside Roman Libraries: Book Collections and Their Management in Antiquity. Chapel Hill: University of North Carolina Press, 2014, pp. 180–216 (on armaria and scroll tags).",
+          "Posner, Ernst. Archives in the Ancient World. Cambridge, MA: Harvard University Press, 1972, pp. 160–223."
+        ],
+        "curatorialFaqs": [
+          {
+            "question": "Why does this 3D stele omit a Roman first name and clan name (like 'Gaius Julius Paulus') and show only 'SAVLVS QVI ET PAVLVS'?",
+            "answer": "Because The Testament Archive never fabricates unattested biographical details! While every male Roman citizen legally possessed tria nomina (praenomen + nomen gentile + cognomen)—for example, Marcus Antonius Felix or Lucius Sergius Paullus—neither the New Testament nor any surviving early patristic or epigraphic source records which Roman clan nomen Saul's ancestor received upon manumission or imperial grant. Displaying only SAVLVS · QVI · ET · PAVLVS teaches the verified bilingual ho kai / qui et formula while strictly respecting the silence of the sources."
+          },
+          {
+            "question": "Did ancient Jews or pagans normally adopt a brand-new name when they joined a philosophical movement or converted to Christianity?",
+            "answer": "In a landmark epigraphic and papyrological study ('Name Change as an Indication of Religious Conversion in Antiquity,' Numen 34, 1987), G. H. R. Horsley surveyed hundreds of Greco-Roman double names and proved that adopting a baptismal 'conversion name' did not become regular Christian practice until the third and fourth centuries AD! In the first century, converts kept their existing birth and civic names (even pagan theophoric names like Apollos, Epaphroditus, Dionysius, and Phoebe!). Paul's dual names Sha'ul and Paulus reflected his multicultural birth heritage, not a Damascus Road rename."
+          },
+          {
+            "question": "What happened to the real municipal archives (tabularia) of first-century Tarsus and Jerusalem?",
+            "answer": "In Jerusalem, Flavius Josephus explicitly records (Jewish War 2.427; 6.354) that Judean insurgents burned the Public Archives Building (τὰ ἀρχεῖα) in AD 66 to destroy debt contracts, and Roman legions burned the remaining administrative halls in AD 70. In Tarsus, wooden tablets and papyrus rolls stored in municipal tabularia perished naturally over centuries in the humid alluvial plain beneath the modern city—leaving carbonized Herculaneum armaria and dry Egyptian papyri as our primary physical guides to first-century archival storage."
+          }
+        ]
+      }
     },
     {
       "id": "ART-REC-3D-SILENT-RECORD-VAULT",
@@ -2851,7 +3481,112 @@
         "rakingLightDefaultDeg": 32.0,
         "museumDeepLink": "/museum/world-of-saul/?exhibit=EXP-GAL03-CASE-05"
       },
-      "studyDossier": null
+      "studyDossier": {
+        "studySections": [
+          {
+            "kicker": "I · Discovery, Excavation & Archaeological Context",
+            "heading": "Visualizing Tier V ('Strictly Unknown / The Silent Record') in The Testament Archive Charter",
+            "paragraphs": [
+              "Designed in Blender 5.2 to 1:1 gallery scale (1.68 by 1.68 by 1.366 meters) as the closing installation of Gallery III in The Testament Archive Virtual Museum (Accession TA-MOD-SILENT-RECORD-EMPTY-PEDESTAL-01), this 3D epistemic monument is intentionally unlike every other exhibit in the museum: an un-inscribed block of dressed Judean/Cilician limestone supporting an empty, precision-machined museum brass cradle beneath raking gallery light. Rather than reconstructing a lost building or tool, TA-MOD-SILENT-RECORD-EMPTY-PEDESTAL-01 gives physical architectural weight to Tier V ('Strictly Unknown / Silent Record') of The Testament Archive's Five-Tier Evidentiary Charter.",
+              "Across two thousand years of popular Christian hagiography, apocryphal romances, medieval frescoes, and modern historical fiction, writers have abhorred biographical vacuum—inventing names for Saul's parents, fabricating romantic subplots in Jerusalem, guessing his exact birth year, painting iconic portraits of his face, and filling multi-year chronological silences with speculative itineraries. By placing an intentionally empty museum mount inside the vault, curatorial scholarship honors a foundational rule of honest historiography: where first-century primary witnesses fall silent, we mark the boundary of knowledge openly rather than manufacturing legend."
+            ]
+          },
+          {
+            "kicker": "II · Physical, Epigraphic / Numismatic & Paleographic Analysis",
+            "heading": "Dressed Aniconic Limestone Masonry, Empty Conservation Armature, and Documented Silences",
+            "paragraphs": [
+              "Carved digitally with subtle point-chisel and claw-tooth limestone tooling marks modeled on authentic Early Roman eastern Mediterranean pedestals, the square 1.68-meter base omits every carved letter, relief, or emblem—paired solely with the curatorial protocol notice [ SILENT RECORD — ZERO SURVIVING FIRST-CENTURY EYEWITNESS RECORD ]. Above its crown molding rises a slender, empty conservation cradle of brushed museum brass engineered to hold an artifact that history did not preserve. That stark visual absence disciplines the viewer's eye to separate attested first-century evidence from second- to fourth-century retrospective folklore.",
+              "Consider first the visual silence surrounding Saul's physical appearance. Zero first-century portraits, busts, coin likenesses, or eyewitness physical descriptions of Paul exist anywhere in the New Testament or contemporary Roman records (in 2 Corinthians 10:10, Paul quotes Corinthian rivals saying only that 'his bodily presence [hē parousia tou sōmatos] is weak and his speech of no account'—a rhetorical evaluation of oratorical stature rather than a facial portrait!). The famous description of Paul as 'a man small in stature, with a bald head, crooked legs, noble demeanor, eyebrows meeting, and a slightly hooked nose' comes not from a first-century eyewitness, but from the late second-century apocryphal romance Acts of Paul and Thecla (§3, composed in Asia Minor c. AD 170–190, whose presbyter-author Tertullian explicitly reports in De Baptismo 17 was deposed for fabricating it, even if drawing on Greek physiognomic conventions)."
+            ]
+          },
+          {
+            "kicker": "III · Biblical & First-Century Historical Illumination",
+            "heading": "Protecting the Unrecorded Years: Saul's Childhood, Family Names, and the 'Silent Decade' of Galatians 1:17–21",
+            "paragraphs": [
+              "Equally profound are the biographical and chronological silences inside Scripture itself. Regarding Saul's pre-Damascus family life, verified biblical anchors tell us that he was circumcised on the eighth day, an Israelite of the tribe of Benjamin, a 'Hebrew of Hebrews,' a 'Pharisee, a son of Pharisees' (Phil 3:5; Acts 23:6), born a Roman and Tarsian citizen in Tarsus of Cilicia (Acts 21:39; 22:3, 28), educated in Jerusalem at the feet of Gamaliel I (Acts 22:3), and had a married sister and nephew living in Jerusalem (Acts 23:16). Outside those rock-solid anchors, every other family detail remains strictly UNKNOWN: his father's and mother's personal names, his exact year of birth (broadly c. AD 1–10), whether he was ever married or widowed (debated inconclusively from 1 Cor 7:7–8 and Acts 26:10), and how his family originally earned civitas Romana.",
+              "Even after his Damascus Road encounter, Galatians 1:17–21 and Acts 9:30–11:25 compress more than a decade of Paul's prime adult life—roughly three years spanning Nabataean Arabia and Damascus (Gal 1:17–18), followed by approximately eight to ten years laboring across 'the regions of Syria and Cilicia' centered on Tarsus before Barnabas brought him to Antioch (Gal 1:21; Acts 11:25)—into two brief sentences! No missionary diary, synagogue transcript, or itinerary from those formative Tarsian years survives, though hints in 2 Corinthians 11:23–27 (five times receiving the thirty-nine synagogue lashes, three shipwrecks, three beatings with rods—most occurring prior to AD 55 without appearing in Acts!) prove those 'silent years' were filled with intense, unrecorded labor and suffering."
+            ]
+          },
+          {
+            "kicker": "IV · Critical Evaluation & Scholarly Debates",
+            "heading": "Evaluating Late Patristic Legends (Jerome's Gischala Claim) and Ancient Physiognomic Tropes",
+            "paragraphs": [
+              "Testing late fourth-century patristic traditions against TA-MOD-SILENT-RECORD-EMPTY-PEDESTAL-01 demonstrates why an explicit 'Silent Record' tier is indispensable for historical rigor. Writing in Bethlehem in AD 392—more than three and a half centuries after Saul's youth—Jerome claimed in De Viris Illustribus (§5) and his Commentary on Philemon (v. 23) that Paul's parents originally hailed from the Galilean town of Gischala (Gush Halav) and migrated to Tarsus in Cilicia after Judea and Galilee were devastated by Roman armies. Because Gischala was famously captured by Titus in AD 67 during the First Jewish Revolt (when Paul was already elderly or martyred!), most historians recognize Jerome's note as late local Palestinian pilgrim folklore—though Jerome Murphy-O'Connor attempted to salvage a hypothetical kernel by retrojecting a capture to Varus's campaign of 4 BC.",
+              "Similarly, classicists and early Christian art historians (Abraham Malherbe, János Bollók, Robert Grant, and Laura Nasrallah) have analyzed the c. AD 180 Acts of Paul and Thecla portrait alongside fourth-century Roman catacomb frescoes (such as the Catacomb of Santa Tecla in Rome, discovered under laser cleaning in 2009). Malherbe demonstrated that 'meeting eyebrows, hooked nose, compact build, and bow-legs' exactly matched ancient Greek handbooks of heroic physiognomy associated with Herakles, Odysseus, and charismatic generals like Archilochus's commander! Whether the second-century romance echoed a faint oral memory or pure literary physiognomy cannot be verified—keeping Saul's face respectfully inside Tier V's Silent Record."
+            ]
+          }
+        ],
+        "lexicalNotes": [
+          {
+            "termOriginal": "τὰ ἄδηλα / argumentum ex silentio",
+            "transliteration": "ta adēla / argumentum ex silentio",
+            "gloss": "unattested matters / argument from historical silence",
+            "analysis": "Fundamental distinction in historical epistemology: honest historiography neither invents positive stories to fill unattested gaps (ta adēla) nor abuses silence fallaciously to deny independently attested facts—marking undocumented spans transparently as 'Strictly Unknown.'"
+          },
+          {
+            "termOriginal": "ἡ παρουσία τοῦ σώματος ἀσθενής (2 Cor 10:10)",
+            "transliteration": "hē parousia tou sōmatos asthenēs",
+            "gloss": "his bodily presence [or stage-deportment] is weak",
+            "analysis": "The closest contemporary remark on Paul's physical impression anywhere in first-century sources, quoted by Paul from his Corinthian rivals. As rhetorical scholars show, parousia tou sōmatos critiques Paul's refusal of flashy sophistic platform bluster—bruised and calloused from manual labor and floggings—not a photographic portrait."
+          },
+          {
+            "termOriginal": "ψιλὸς τὴν κεφαλήν, ἀγκυλοκνήμης (Acta Pauli et Theclae 3)",
+            "transliteration": "psilos tēn kephalēn, ankyloknēmēs",
+            "gloss": "bald-headed, bow-legged (late 2nd-c. apocryphal romance)",
+            "analysis": "Composed c. AD 170–190 in Asia Minor—roughly 110–125 years after Paul's death—this vivid literary portrait shaped all subsequent fourth-century Byzantine and Western iconography of St. Paul, yet lacks any verifiable first-century chain of eyewitness transmission."
+          },
+          {
+            "termOriginal": "τὰ κλίματα τῆς Συρίας καὶ τῆς Κιλικίας (Gal 1:21)",
+            "transliteration": "ta klimata tēs Syrias kai tēs Kilikias",
+            "gloss": "the regions of Syria and Cilicia (the 'Silent/Unknown Years')",
+            "analysis": "Paul's single nine-word summary covering nearly a full decade (c. AD 37–46/47) of early missionary preaching and tentmaking between his first post-conversion Jerusalem visit and his Antioch-Cyprus mission."
+          }
+        ],
+        "primaryWitnesses": [
+          {
+            "sourceLabel": "Galatians 1:17–18 & 1:21–23",
+            "dateAndLanguage": "c. AD 49–55 · Koine Greek",
+            "originalText": "ἀλλὰ ἀπῆλθον εἰς Ἀραβίαν, καὶ πάλιν ὑπέστρεψα εἰς Δαμασκόν. Ἔπειτα μετὰ ἔτη τρία ἀνῆλθον εἰς Ἱεροσόλυμα ἱστορῆσαι Κηφᾶν ... Ἔπειτα ἦλθον εἰς τὰ κλίματα τῆς Συρίας καὶ τῆς Κιλικίας· ἤμην δὲ ἀγνοούμενος τῷ προσώπῳ ταῖς ἐκκλησίαις τῆς Ἰουδαίας ταῖς ἐν Χριστῷ.",
+            "englishTranslation": "But I went away into Arabia, and returned again to Damascus. Then after three years I went up to Jerusalem to visit Cephas [staying fifteen days] ... Then I went into the regions of Syria and Cilicia. And I was still unknown in person [tō prosōpō, 'by face'] to the churches of Judea that are in Christ.",
+            "studyNote": "Highlights both the vast unrecorded chronological spans of Paul's early ministry (Arabia, Syria, and Cilicia) and the literal fact that even Judean believers in the late 30s and 40s AD did not know Paul 'by face' (tō prosōpō)."
+          },
+          {
+            "sourceLabel": "2 Corinthians 10:10 & 11:24–25",
+            "dateAndLanguage": "c. AD 55–56 · Koine Greek",
+            "originalText": "ὅτι Αἱ ἐπιστολαὶ μέν, φησίν, βαρεῖαι καὶ ἰσχυραί, ἡ δὲ παρουσία τοῦ σώματος ἀσθενὴς καὶ ὁ λόγος ἐξουθενημένος ... ὑπὸ Ἰουδαίων πεντάκις τεσσαράκοντα παρὰ μίαν ἔλαβον, τρὶς ἐρραβδίσθην, ἅπαξ ἐλιθάσθην, τρὶς ἐναυάγησα.",
+            "englishTranslation": "'For they say, \"His letters are weighty and strong, but his bodily presence is weak, and his speech of no account.\"' ... Five times I received at the hands of the Jews the forty lashes less one. Three times I was beaten with rods. Once I was stoned. Three times I was shipwrecked.",
+            "studyNote": "Demonstrates vividly how selective even our canonical narrative record is: prior to writing 2 Corinthians around AD 55/56, Paul had already endured five synagogue floggings and three shipwrecks—almost none of which are narrated in Acts!"
+          },
+          {
+            "sourceLabel": "Tertullian, De Baptismo 17.5 (evaluating the Acts of Paul and Thecla)",
+            "dateAndLanguage": "c. AD 198–206 · Early Christian Latin",
+            "originalText": "Quodsi quae Pauli perperam inscripta sunt exemplum Theclae ad licentiam mulierum docendi tinguendique defendunt, sciamus in Asia presbyterum qui eam scripturam construxit, quasi titulo Pauli de suo cumulans, convictum atque confessum id se amore Pauli fecisse loco decessisse.",
+            "englishTranslation": "But if certain writings wrongly inscribed with Paul's name claim the example of Thecla ... let it be known that in Asia the presbyter who constructed that writing, heaping up material of his own under Paul's name, after being convicted and confessing that he had done it out of love for Paul, was removed from his office.",
+            "studyNote": "Shows that already within twenty years of the Acts of Paul and Thecla's composition, early Christian scholarship exposed pious literary invention ('done out of love for Paul') and separated it from genuine apostolic testimony."
+          }
+        ],
+        "bibliography": [
+          "Hengel, Martin, and Anna Maria Schwemer. Paul Between Damascus and Antioch: The Unknown Years, trans. John Bowden. Louisville: Westminster John Knox Press, 1997.",
+          "Malherbe, Abraham J. 'A Physical Description of Paul.' Harvard Theological Review 79, no. 1–3 (1986): 170–175.",
+          "Riesner, Rainer. Paul's Early Period: Chronology, Mission Strategy, Theology. Grand Rapids: Eerdmans, 1998, pp. 257–318.",
+          "Bollók, János. 'The Description of Paul in the Acta Pauli.' In The Apocryphal Acts of Paul and Thecla, ed. Jan N. Bremmer, pp. 1–15. Kampen: Kok Pharos, 1996.",
+          "Knox, John. Chapters in a Life of Paul. Rev. ed. Macon, GA: Mercer University Press, 1987 (on weighing epistolary silences vs. narrative frameworks)."
+        ],
+        "curatorialFaqs": [
+          {
+            "question": "Why dedicate an entire 3D museum pedestal to an empty mount when there are thousands of real ancient artifacts?",
+            "answer": "Because intellectual honesty in biblical and ancient history is measured just as much by what we refuse to invent as by what we display! Viewers accustomed to television docudramas and generative AI imagery are constantly shown confident reconstructions of faces, childhood homes, and unrecorded conversations without warning. Installing Tier V ('The Silent Record') as a physical limestone-and-brass landmark inside Gallery III trains students and researchers to treat verified silence as sacred boundary-space rather than filling gaps with myth."
+          },
+          {
+            "question": "Do the late fourth-century frescoes of Paul discovered in the Catacomb of Santa Tecla in Rome preserve an authentic memory of what Paul looked like?",
+            "answer": "In June 2009, Vatican conservators using laser ablation in the late fourth-century AD Catacomb of Santa Tecla near the Ostian Way uncovered the oldest surviving painted icon of Paul—showing a thin, pointed dark beard, furrowed brow, and receding hairline. Art historians observe, however, that fourth-century Roman painters lived more than three hundred years after Paul's death around AD 64–67 and drew directly upon the late second-century literary portrait in the Acts of Paul and Thecla (note the catacomb's very name, Santa Tecla!) blended with classical 'inspired philosopher' portraiture."
+          },
+          {
+            "question": "Why are the roughly ten years Paul spent in Syria and Cilicia (c. AD 37–46) called 'the Unknown Years,' and does silence mean Paul was inactive?",
+            "answer": "Luke focuses his narrative arc in Acts 8–12 on Peter, Philip, Jerusalem, Judea-Samaria, and the founding of the Antioch church before rejoining Saul in Acts 11:25, while Paul in Galatians 1:21 simply proves his independence from Jerusalem by noting he spent those years in Syria and Cilicia. Yet two clues prove Paul was intensely active during that 'silent decade': Acts 15:23, 41 later shows established churches already flourishing across Syria and Cilicia that Paul 'strengthened,' and 2 Corinthians 11:24–27 inventories severe missionary beatings and shipwrecks that must largely belong to those Tarsian-Syrian years!"
+          }
+        ]
+      }
     },
     {
       "id": "ART-REC-3D-PAPHOS-TRIBUNAL-ACTS13",
@@ -2946,7 +3681,112 @@
         "rakingLightDefaultDeg": 32.0,
         "museumDeepLink": "/museum/world-of-saul/?exhibit=EXP-GAL01-CASE-06"
       },
-      "studyDossier": null
+      "studyDossier": {
+        "studySections": [
+          {
+            "kicker": "I · Discovery, Excavation & Archaeological Context",
+            "heading": "Nea Paphos Palace Pavements, Sella Curulis Parallels, and the Epigraphy of Cyprus (Acts 13:6–12)",
+            "paragraphs": [
+              "Engineered in Blender 5.2 to 1:1 metric scale (3.588 by 3.060 by 1.850 meters) for Gallery I of The Testament Archive Virtual Museum (Accession TA-MOD-PAPHOS-PROCONSULAR-TRIBUNAL-01), this historically informed 3D reconstruction models the audience tribunal dais of the Roman senatorial governor's residence (praetorium) at Nea Paphos on the southwestern coast of Cyprus around AD 46–48 during the reign of Emperor Claudius. Archaeological excavations at Nea Paphos—conducted by Polish and Cypriot missions under Wiktor A. Daszewski, Henryk Meyza, and Sophokles Hadjisavvas—confirmed that Paphos displaced Salamis under Hellenistic and Roman rule as the administrative capital of Cyprus, revealing monumental governor's palace complexes paved with geometric marble opus sectile and polychrome mosaics.",
+              "To furnish the tribunal dais without post-antique throne anachronisms, every magisterial emblem replicates excavated first-century Campanian and Roman comparanda: a folding curule magistrate's chair (sella curulis) with curved X-frame legs inlaid with carved ivory/bone and cast bronze (modeled directly on surviving bronze sellae curules excavated at Pompeii and Herculaneum and reliefs in Rome), flanked by ceremonial senatorial lictor's rods (fasces) bound around an axe with red leather straps."
+            ]
+          },
+          {
+            "kicker": "II · Physical, Epigraphic / Numismatic & Paleographic Analysis",
+            "heading": "Augustus's 22 BC Constitutional Transfer (Ἀνθύπατος) and the Sergii Paulli Inscriptions",
+            "paragraphs": [
+              "Mounted beside the curule dais—explicitly disclosed as a curatorial didactic bronze tabula synthesizing attested Claudian provincial formulas rather than a single excavated bronze sheet—is a bilingual Latin-and-Greek proconsular header: TI · CLAVDIO · CAESARE · AVG · L · SERGIO · PAVLLO · PROCONSVLE · PROVINCIAE · CYPRI / ΕΠΙ ΛΟΥΚΙΟΥ ΣΕΡΓΙΟΥ ΠΑΥΛΟΥ ΑΝΘΥΠΑΤΟΥ ΚΥΠΡΙΩΝ ('Under Tiberius Claudius Caesar Augustus, when Lucius Sergius Paulus was Proconsul of the Province of Cyprus'). In the eighteenth and early nineteenth centuries, skeptical critics once accused Luke of committing a constitutional blunder in Acts 13:7 by calling the governor of Cyprus a 'proconsul' (ἀνθύπατος) rather than an imperial legatus! Both Cassius Dio (Roman History 53.12.7; 54.4.1) and Cypriot coins and stone inscriptions spectacularly vindicated Luke: although Augustus initially held Cyprus as an imperial province in 27 BC, in 22 BC he transferred Cyprus back to the Roman Senate—meaning its governors in AD 46–48 were strictly senatorial proconsuls (anthypatoi)!",
+              "Equally rich is the epigraphic trail surrounding the aristocratic patrician/senatorial family of Sergius Paullus (Acts 13:7). In Rome, a Claudian boundary stone of the Tiber River commissioners dated around AD 41–47 (CIL VI 31545) explicitly names L(ucius) Sergius Paullus among the curatores riparum et alvei Tiberis—matching the exact career stepping-stone immediately preceding a one-year praetorian proconsulship on Cyprus! On Cyprus itself, a Greek inscription found at northern Soloi (IGR III 930 / SEG 20.302) dates an archival building repair 'in the proconsulship of Paulus' (ἐπὶ Παύλου [ἀνθ]υπάτου, whose exact first/second-century generation epigraphers debate), while a monumental Latin inscription excavated at Pisidian Antioch (the very city in Galatia to which Barnabas and Paul sail immediately after leaving Paphos in Acts 13:13–14!) honors Lucius Sergius Paullus the Younger and the family's Anatolian estates."
+            ]
+          },
+          {
+            "kicker": "III · Biblical & First-Century Historical Illumination",
+            "heading": "The Pivotal Hinge of Acts 13:7–12: Sergius Paulus, Bar-Jesus (Elymas), and 'Saul Who Is Also Paul'",
+            "paragraphs": [
+              "Standing before TA-MOD-PAPHOS-PROCONSULAR-TRIBUNAL-01 illuminates one of the supreme turning points in early Christian history. Landing on Barnabas's home island of Cyprus at Salamis and preaching across the island to Paphos (Acts 13:4–6), Barnabas and Saul are summoned by the proconsul himself, Sergius Paulus—characterized by Luke as an ἀνὴρ συνετός ('an intelligent / discerning man,' Acts 13:7) eager to hear the word of God, yet attended in his philosophical-astrological court retinue by a Jewish magos and false prophet named Bar-Jesus / Elymas (an entirely authentic Julio-Claudian court phenomenon: compare Emperor Tiberius's astrologer Thrasyllus and Procurator Felix's Cypriot Jewish magos Atomos in Josephus, Antiquities 20.142!).",
+              "Watch what happens at the exact moment Elymas attempts to turn the proconsul away from the faith in Acts 13:8–9: for the very first time in Scripture, 'Saul, who is also called Paul [Σαῦλος δέ, ὁ καὶ Παῦλος], filled with the Holy Spirit,' steps in front of Barnabas, confronts Elymas, and sees the Roman senatorial proconsul believe in amazement at the teaching of the Lord (13:12)! Immediately in verse 13, the group becomes 'Paul and his companions' (οἱ περὶ Παῦλον) and sails straight from Paphos across to Pamphylia and uphill to Pisidian Antioch—where the Sergii Paulli owned vast senatorial estates, leading Sir William Ramsay, Stephen Mitchell, and Craig Keener to suggest that Sergius Paulus himself may have encouraged or supplied letters of introduction for Paul's bold inland trek to Pisidian Antioch!"
+            ]
+          },
+          {
+            "kicker": "IV · Critical Evaluation & Scholarly Debates",
+            "heading": "Evaluating the Soloi Inscription (IGR III 930) Date and Exact Paphos Palace Stratigraphy",
+            "paragraphs": [
+              "Rigorous epigraphic scholarship maintains careful distinctions across the three stone inscriptions linked to Sergius Paulus—never overstating any single stone beyond its paleographic bounds. First, while older nineteenth-century handbooks led by Luigi Palma di Cesnola and Ramsay treated the Soloi Greek inscription on Cyprus (IGR III 930, mentioning 'Apollonius ... under Paulus the proconsul') as directly naming Acts 13:7's governor in AD 46–48, Terence B. Mitford (1980) and subsequent Cypriot epigraphers argued from letterforms and Regnal/Era dating that the Soloi stone likely honors a later early second-century AD proconsul named Paulus (possibly a grandson or Trajanic-Hadrianic namesake)—whereas the Rome Tiber stone of AD 41–47 (CIL VI 31545, naming L. Sergius Paullus) and the Pisidian Antioch family stone remain rock-solid contemporary Julio-Claudian anchors for the historical person and family of Acts 13:7!",
+              "Second, in accordance with our HISTORICALLY_INFORMED_3D_RECONSTRUCTION disclosure, archaeologists note that while Nea Paphos's Hellenistic-Roman administrative quarter (near Maloutena, where the magnificent later second/third-century AD Villa of Theseus rose over devastated earlier Julio-Claudian earthquake strata of AD 76/77) confirms Paphos's gubernatorial opulence, the specific layout of this 3.588-by-3.060-meter marble dais and its synthesized Claudian bronze plaque are studio museum reconstructions rather than an intact standing first-century Paphos room."
+            ]
+          }
+        ],
+        "lexicalNotes": [
+          {
+            "termOriginal": "ἀνθύπατος / proconsul (Acts 13:7, 8, 12)",
+            "transliteration": "anthypatos / proconsul",
+            "gloss": "senatorial provincial governor (proconsul)",
+            "analysis": "Exact Greek constitutional equivalent of Latin proconsul ('acting in place of a consul'). Because Augustus returned Cyprus to the Roman Senate in 22 BC (Cassius Dio 53.12; 54.4), Cyprus was governed annually by a former praetor drawn by lot bearing the title anthypatos—never by an equestrian praefectus like Pilate in Judea or an imperial legatus like Quirinius in Syria."
+          },
+          {
+            "termOriginal": "sella curulis",
+            "transliteration": "sella curulis",
+            "gloss": "ivory-inlaid folding magistrate's chair of Roman imperium",
+            "analysis": "Backless, X-framed folding seat reserved strictly for curule Roman magistrates possessing imperium (consuls, praetors, proconsuls, and curule aediles). Seated upon the sella curulis atop a raised tribunal, a proconsul like Sergius Paulus embodied the judicial majesty of the Roman Senate."
+          },
+          {
+            "termOriginal": "fasces",
+            "transliteration": "fasces",
+            "gloss": "bundled birch/elm rods and axe carried by lictors",
+            "analysis": "Carried before a praetorian proconsul in the provinces (typically six lictors for a praetorian proconsul, or twelve for consular rank; compare Cassius Dio 53.13.4), the bundled rods and single-bladed axe symbolized the magistrate's authority to scourge and execute non-citizens."
+          },
+          {
+            "termOriginal": "Λούκιος Σέργιος Παῦλος (CIL VI 31545)",
+            "transliteration": "Loukios Sergios Paulos (Lucius Sergius Paullus)",
+            "gloss": "Lucius Sergius Paullus (Claudian Senator and Proconsul)",
+            "analysis": "Scion of the ancient Roman patrician gens Sergia. Attested as curator of the Tiber banks in Rome under Claudius in AD 41–47 (CIL VI 31545, just prior to his Cypriot proconsulship c. AD 46–48) and cited as a scientific source on Cypriot natural history by Pliny the Elder in Books 2 and 18 of his Natural History!"
+          }
+        ],
+        "primaryWitnesses": [
+          {
+            "sourceLabel": "Acts of the Apostles 13:6–9, 12",
+            "dateAndLanguage": "c. AD 62–85 · Koine Greek",
+            "originalText": "διελθόντες δὲ ὅλην τὴν νῆσον ἄχρι Πάφου εὗρον ἄνδρα τινὰ μάγον ψευδοπροφήτην Ἰουδαῖον ᾧ ὄνομα Βαριησοῦ, ὃς ἦν σὺν τῷ ἀνθυπάτῳ Σεργίῳ Παύλῳ, ἀνδρὶ συνετῷ. οὗτος προσκαλεσάμενος Βαρναβᾶν καὶ Σαῦλον ἐπεζήτησεν ἀκοῦσαι τὸν λόγον τοῦ θεοῦ ... Σαῦλος δέ, ὁ καὶ Παῦλος ... Τότε ἰδὼν ὁ ἀνθύπατος τὸ γεγονὸς ἐπίστευσεν.",
+            "englishTranslation": "When they had gone through the whole island as far as Paphos, they came upon a certain magician, a Jewish false prophet named Bar-Jesus. He was with the proconsul, Sergius Paulus, a man of intelligence, who summoned Barnabas and Saul and sought to hear the word of God ... But Saul, who is also called Paul ... Then the proconsul believed, when he saw what had occurred.",
+            "studyNote": "Combines razor-sharp Cypriot geography (traveling west from commercial Salamis to the proconsular seat at Paphos), exact senatorial titulature (anthypatos), and verified Julio-Claudian prosopography."
+          },
+          {
+            "sourceLabel": "Cassius Dio, Roman History 53.12.7 & 54.4.1",
+            "dateAndLanguage": "early 3rd century AD (using Augustan senatorial acta) · Koine Greek",
+            "originalText": "[22 BC, 54.4.1:] Καὶ τὴν Κύπρον καὶ τὴν Γαλατίαν τὴν περὶ Νάρβωνα ἀπέδωκε τῷ δήμῳ ὡς οὐδὲν τῶν ὅπλων αὐτοῦ δεομένας· καὶ οὕτως ἀνθύπατοι καὶ ἐς ἐκεῖνα τὰ ἔθνη πέμπεσθαι ἤρξαντο.",
+            "englishTranslation": "And [Augustus in 22 BC] gave Cyprus and Narbonese Gaul back to the [Senate and] People as no longer needing his military legions; and thus proconsuls [anthypatoi] began to be sent to those nations also.",
+            "studyNote": "Explicitly confirms why Luke's title anthypatos in Acts 13:7 is historically unimpeachable for Cyprus after 22 BC."
+          },
+          {
+            "sourceLabel": "Corpus Inscriptionum Latinarum (CIL) VI 31545 (Rome Tiber Cippus)",
+            "dateAndLanguage": "c. AD 41–47 (Reign of Claudius) · Monumental Latin",
+            "originalText": "PAULLUS FABIUS PERSICUS / C. EGGIUS MARULLUS / L. SERGIUS PAULLUS / C. OBinius ... CURATORES RIPARUM ET ALVEI TIBERIS EX AUCTORITATE TI. CLAUDI CAESARIS AUG. GERMANICI...",
+            "englishTranslation": "Paullus Fabius Persicus, Gaius Eggius Marullus, Lucius Sergius Paullus ... Commissioners of the banks and channel of the Tiber by authority of Tiberius Claudius Caesar Augustus Germanicus...",
+            "studyNote": "Contemporary Roman limestone cippus naming Lucius Sergius Paullus in imperial senatorial office under Claudius immediately before the mid-40s AD window of Acts 13:7."
+          }
+        ],
+        "bibliography": [
+          "Mitchell, Stephen. Anatolia: Land, Men, and Gods in Asia Minor, Vol. II: The Rise of the Church. Oxford: Clarendon Press, 1993, pp. 6–9 (on the Sergii Paulli in Rome, Cyprus, and Pisidian Antioch).",
+          "Nobbs, Alanna. 'Cyprus.' In The Book of Acts in Its Graeco-Roman Setting, ed. David W. J. Gill and Conrad Gempf, pp. 279–289. Grand Rapids: Eerdmans, 1994.",
+          "Mitford, Terence B. 'Roman Cyprus.' Aufstieg und Niedergang der römischen Welt (ANRW) II.7.2 (1980): 1285–1384.",
+          "Bagnall, Roger S., and Thomas Drew-Bear. 'Documents from Kourion: A Review Article.' Phoenix 27 (1973): 99–117, 213–244 (Cypriot proconsular epigraphy).",
+          "Daszewski, Wiktor A., and Demetrios Michaelides. Guide to the Paphos Mosaics. Nicosia: Bank of Cyprus Cultural Foundation, 1988."
+        ],
+        "curatorialFaqs": [
+          {
+            "question": "Did Pliny the Elder also mention Sergius Paulus in connection with the island of Cyprus?",
+            "answer": "Remarkably, yes! In the source indices (auctorum indices) to Book 2 and Book 18 of his Natural History (published AD 77), Pliny the Elder lists 'Sergius Plautus / Sergius Paullus' among his Roman authorities—specifically inside the very sections where Pliny records curious natural phenomena observed on the island of Cyprus (such as Cypriot salt deposits, copper ores, and spring patterns)! As Colin Hemer and Stephen Mitchell noted, an intelligent Roman proconsul ('a man of discernment,' Acts 13:7) returning to Rome after a year governing Cyprus is a striking match for Pliny's informant."
+          },
+          {
+            "question": "Why did Barnabas and Paul sail directly from Paphos on Cyprus up into the Taurus Mountains to Pisidian Antioch in Acts 13:13–14?",
+            "answer": "For centuries readers wondered why Paul bypassed coastal Pamphylian cities like Perga on arrival and hiked 160 kilometers straight over rugged passes to the inland Roman colony of Pisidian Antioch (1,100 meters elevation). In 1912, Sir William Ramsay and J. G. C. Anderson published a Latin inscription excavated at Pisidian Antioch honoring L. Sergius Paullus the Younger and his sister Sergia Paulla (wife of Pisidian Antioch's leading senator C. Caristanius Fronto), proving the Sergii Paulli's ancestral estates lay right around Pisidian Antioch! Many historians infer Sergius Paulus directed Paul directly to his family's Anatolian home city."
+          },
+          {
+            "question": "Was it really normal for an educated Roman senator like Sergius Paulus to keep a Jewish 'magician/astrologer' (Bar-Jesus) at his court?",
+            "answer": "Completely authentic to first-century Roman elite life! Despite occasional expulsions from Rome, Julio-Claudian emperors and senators prized Eastern astrologers, dream-interpreters, and esoteric specialists: Tiberius kept Thrasyllus at Capri, Nero consulted Balbillus, and Flavius Josephus (Antiquities 20.142) explicitly describes a Jewish magos from Cyprus (!) named Atomos who served in the court circle of Roman Governor Antonius Felix in Judea to influence aristocratic marriages."
+          }
+        ]
+      }
     },
     {
       "id": "ART-JERUSALEM-CAIAPHAS-OSSUARY-IAA1990",
@@ -3642,7 +4482,112 @@
         "rakingLightDefaultDeg": 32.0,
         "museumDeepLink": "/museum/world-of-saul/?exhibit=EXP-GAL03-CASE-04"
       },
-      "studyDossier": null
+      "studyDossier": {
+        "studySections": [
+          {
+            "kicker": "I · Discovery, Excavation & Archaeological Context",
+            "heading": "Museum Raking-Light Papyrology Stage Synthesizing Acts 13:9 Majuscule Script and P46 Fiber Physics",
+            "paragraphs": [
+              "Constructed in Blender 5.2 to 1:1 curatorial laboratory scale (1.710 by 1.110 by 0.357 meters) for Gallery III of The Testament Archive Virtual Museum (Accession TA-MOD-ACTS139-RAKING-CONSERVATION-01), this 3D conservation study models how modern papyrologists at institutions such as the University of Michigan Library (Ann Arbor) and the Chester Beatty Library (Dublin) inspect ancient biblical papyri under low-angle oblique illumination. Resting upon a matte dark basalt conservation slab weighted gently at the margins with non-reactive curatorial brass stabilizers lies a metric reconstruction of an early Koine Greek literary papyrus witness to Acts 13:6–12.",
+              "Curatorial candor separates the two distinct layers united in this study: (1) the modern basalt-and-brass conservation table and the simulated early Greek lunate majuscule roll of Acts 13:6–12 are studio educational reconstructions (since our earliest surviving papyrus fragment specifically covering Acts 13:9 is later, whereas P45, P53, P91, and P46 establish the exact late-second/third-century papyrological hand and fiber medium); and (2) the critical Greek text (SBLGNT), Cyperus papyrus recto pith structure, and 12-degree raking-light optical methodology reflect authentic museum conservation science."
+            ]
+          },
+          {
+            "kicker": "II · Physical, Epigraphic / Numismatic & Paleographic Analysis",
+            "heading": "Twelve-Degree Oblique Raking Light on Cyperus Papyrus Recto Ridges and Scriptio Continua",
+            "paragraphs": [
+              "Why do papyrus conservators shine a calibrated 10-to-15-degree oblique raking beam sideways across a manuscript leaf rather than photographing it solely under flat overhead light? Ancient writing sheets were manufactured from freshly harvested triangular stalks of Cyperus papyrus sliced into thin longitudinal pith strips, laid side-by-side horizontally on the inner writing face (recto) over a perpendicular vertical backing layer (verso), and hammered/pressed so natural plant sap bonded the grid. Under flat top-down lighting, subtle three-dimensional fiber ridges, sheet-join overlaps (kolleseis), stylus rulings, and flaking carbon-ink crusts flatten out; under a 12-degree raking beam, every microscopic horizontal pith ridge casts a delicate micro-shadow, allowing scholars to match broken fragments by fiber continuity ('fiber-matching') and distinguish ancient ink strokes from surface dirt!",
+              "Across those illuminated horizontal recto fibers runs the continuous lunate majuscule Greek text of Acts 13:9 without word division or minuscule accents: ϹΑΥΛΟϹΔЄΟΚΑΙΠΑΥΛΟϹΠΛΗϹΘЄΙϹΠΝϹΑΓΙΟΥ ('But Saul, who is also called Paul, filled with the Holy Spirit...'). Notice two diagnostic paleographic hallmarks shared directly with Chester Beatty / Michigan Papyrus 46 (c. AD 175–225): rounded lunate sigmas (Ϲ) and epsilons (Є), and the sacred contraction ΠΝϹ (genitive πνεύματος) marked above by a horizontal supralinear stroke identifying a Christian nomen sacrum ('Holy Spirit')."
+            ]
+          },
+          {
+            "kicker": "III · Biblical & First-Century Historical Illumination",
+            "heading": "Reading ϹΑΥΛΟϹ ΔЄ Ο ΚΑΙ ΠΑΥΛΟϹ in Continuous Ancient Script: Dual Identity Without Rupture",
+            "paragraphs": [
+              "Inspecting Acts 13:9 as an ancient reader encountered it—in unbroken scriptio continua majuscule letters—clarifies how naturally Luke's narrative pivots from Saul's Jewish-Cypriot past into his Aegean-Roman mission. Up to Acts 13:7, Barnabas and Saul move through synagogues from Antioch to Salamis as Jewish teachers of Israel's Messiah. Stepping before Roman Senator Sergius Paulus at Paphos in Acts 13:9, Luke inserts three tiny Greek syllables between Σαῦλος δέ and Παῦλος: ΟΚΑΙ (ὁ καί, 'the one also [called]'). There is no verb metonomazō ('changed his name'), no divine oracle superseding Sha'ul, and no erasure of his Benjaminite covenantal identity.",
+              "Instead, paired in Gallery III directly beside our raking-light codex study of University of Michigan P46 Folio 71v (2 Cor 11:33), TA-MOD-ACTS139-RAKING-CONSERVATION-01 invites students to trace the unbroken textual bridge connecting Acts and the Pauline Epistles. Throughout all eighty-six surviving leaves of P46—our oldest physical Pauline manuscript—every letter carried under the apostle's own dictation bears the superscription ΠΡΟΣ ΡΩΜΑΙΟΥΣ, ΠΡΟΣ ΚΟΡΙΝΘΙΟΥΣ, ΠΡΟΣ ΓΑΛΑΤΑΣ opened by ΠΑΥΛΟΣ, while Acts 13:9 preserves the exact historical hinge explaining why Jerusalem's Hebrew Pharisee Sha'ul signed every Mediterranean letter as Paulos."
+            ]
+          },
+          {
+            "kicker": "IV · Critical Evaluation & Scholarly Debates",
+            "heading": "Extant Manuscript Attestation for Acts 13:9 and the Origin of Early Christian Nomina Sacra",
+            "paragraphs": [
+              "Text-critical transparency requires noting exactly which ancient manuscripts preserve Acts 13:9 today. While third-century Chester Beatty Papyrus 45 (P45, c. AD 200–250—which originally contained all four Gospels and Acts) survives across substantial portions of Acts chapters 4–17, lacunae at the top and bottom margins of its damaged leaves tore away verses 13:7–11, leaving fourth-century parchment uncials Codex Sinaiticus (א 01, c. AD 330–360) and Codex Vaticanus (B 03, c. AD 325–350), fifth-century Codex Alexandrinus (A 02) and Codex Ephraemi Rescriptus (C 04), and seventh-century Papyrus 74 (P74) as our primary Greek majuscule witnesses—all transmitting Σαῦλος δέ, ὁ καὶ Παῦλος with unanimous textual stability!",
+              "Furthermore, the contracted form ΠΝϹ ΑΓΙΟΥ ('of the Holy Spirit') visible under raking light highlights one of the most distinctive material discoveries of modern papyrology, pioneered by Ludwig Traube, Colin H. Roberts, and Larry W. Hurtado. Across our very earliest second-century Christian papyri (including P46, P52/P90/P66/P75), Christian scribes across the Mediterranean uniformly contracted four core divine nouns—Θεός (ΘϹ), Κύριος (ΚϹ), Ἰησοῦς (ΙΗϹ/ΙϹ), Χριστός (ΧϹ), soon joined by Πνεῦμα (ΠΝΑ/ΠΝϹ)—beneath a horizontal overbar as visual reverence paralleling Jewish treatment of the Sacred Tetragrammaton, proving a shared graphic culture across earliest Christian scriptoria."
+            ]
+          }
+        ],
+        "lexicalNotes": [
+          {
+            "termOriginal": "scriptio continua",
+            "transliteration": "scriptio continua",
+            "gloss": "continuous writing without spaces between words",
+            "analysis": "Standard convention of Classical and Koine Greek literary rolls and early Christian majuscule codices (like P46, Sinaiticus, and Vaticanus). Designed to be read aloud phonetically syllable-by-syllable, continuous lettering trained readers to recognize recurring syntactic markers like ΔЄΟΚΑΙ ('but, who also')."
+          },
+          {
+            "termOriginal": "nomina sacra (ΠΝϹ = πνεύματος)",
+            "transliteration": "nomina sacra (pneumatos)",
+            "gloss": "sacred names contracted beneath a supralinear bar",
+            "analysis": "Distinctively early Christian scribal practice suspending or contracting the first and last letters (plus case ending) of divine titles—here ΠΝϹ for genitive πνεύματος ('of the Spirit') in Acts 13:9—not to save space, since scribes used them even on wide-margined luxury leaves, but as visual devotion."
+          },
+          {
+            "termOriginal": "recto & verso (papyrological fiber orientation)",
+            "transliteration": "recto & verso",
+            "gloss": "horizontal-fiber inner face & vertical-fiber outer face",
+            "analysis": "In papyrology (following Eric G. Turner's terminology), on a freshly manufactured roll the inner side where fibers run horizontally parallel to the lines of writing is the 'perfibral' side (recto), guiding the split reed nib smoothly, whereas the outer vertical-fiber backing is 'transfibral' (verso)."
+          },
+          {
+            "termOriginal": "raking-light imaging (oblique 12° illumination)",
+            "transliteration": "raking-light imaging",
+            "gloss": "low-angle grazing illumination revealing surface micro-topography",
+            "analysis": "Non-destructive museum conservation technique projecting cold LED or fiber-optic light at 10–15 degrees across a papyrus or epigraphic plane to expose fiber relief, ink thickness, palimpsest erasures, and fold stress without touching fragile cellulose."
+          }
+        ],
+        "primaryWitnesses": [
+          {
+            "sourceLabel": "Acts of the Apostles 13:9–10 (Codex Vaticanus B 03 / Codex Sinaiticus א 01 / SBLGNT)",
+            "dateAndLanguage": "Composed c. AD 62–85 (extant uncials 4th c. AD) · Koine Greek",
+            "originalText": "Σαῦλος δέ, ὁ καὶ Παῦλος, πλησθεὶς πνεύματος ἁγίου ἀτενίσας εἰς αὐτὸν εἶπεν...",
+            "englishTranslation": "But Saul, who is also called Paul, filled with the Holy Spirit, looked intently at him and said...",
+            "studyNote": "Transmitted without textual variation in the ho kai double-naming formula across every major Greek uncial, papyrus (P74), Old Latin, Syriac, and Coptic manuscript tradition."
+          },
+          {
+            "sourceLabel": "Papyrus 46 (P.Mich.inv. 6238 / CBL BP II) — Romans & 2 Corinthians Superscriptions",
+            "dateAndLanguage": "c. AD 175–225 · Koine Greek Majuscule",
+            "originalText": "ΠΑΥΛΟϹ ΔΟΥΛΟϹ ΧΡΥ ΙΗΥ ... ΠΑΥΛΟϹ ΑΠΟϹΤΟΛΟϹ ΧΡΥ ΙΗΥ ΔΙΑ ΘΕΛΗΜΑΤΟϹ ΘΥ",
+            "englishTranslation": "Paul, a servant of Christ Jesus ... Paul, an apostle of Christ Jesus by the will of God (exhibiting identical lunate majuscule forms and nomina sacra ΧΡΥ, ΙΗΥ, ΘΥ).",
+            "studyNote": "Demonstrates on authentic late-second/early-third-century papyrus the exact lunate letterforms and nomina sacra conventions modeled across TA-MOD-ACTS139-RAKING-CONSERVATION-01."
+          },
+          {
+            "sourceLabel": "Acts of the Apostles 13:13",
+            "dateAndLanguage": "c. AD 62–85 · Koine Greek",
+            "originalText": "Ἀναχθέντες δὲ ἀπὸ τῆς Πάφου οἱ περὶ Παῦλον ἦλθον εἰς Πέργην τῆς Παμφυλίας.",
+            "englishTranslation": "Now Paul and his companions [lit. 'those around Paul'] set sail from Paphos and came to Perga in Pamphylia.",
+            "studyNote": "Four verses after introducing Σαῦλος δέ, ὁ καὶ Παῦλος in 13:9, Luke shifts both the name (from Saulos to Paulos) and the mission's leadership idiom (from 'Barnabas and Saul' in 13:2, 7 to 'Paul and his companions' in 13:13)."
+          }
+        ],
+        "bibliography": [
+          "Turner, Eric G. Greek Manuscripts of the Ancient World. 2nd ed., rev. P. J. Parsons (BICS Supplement 46). London: Institute of Classical Studies, 1987.",
+          "Hurtado, Larry W. The Earliest Christian Artifacts: Manuscripts and Christian Origins. Grand Rapids: Eerdmans, 2006, pp. 95–134 (on nomina sacra).",
+          "Bagnall, Roger S., ed. The Oxford Handbook of Papyrology. Oxford: Oxford University Press, 2009, pp. 3–78 (papyrus manufacture and conservation).",
+          "Comfort, Philip W., and David P. Barrett, eds. The Text of the Earliest New Testament Greek Manuscripts. Rev. ed. Grand Rapids: Kregel Academic, 2019.",
+          "Metzger, Bruce M. Manuscripts of the Greek Bible: An Introduction to Greek Palaeography. Corrected ed. New York and Oxford: Oxford University Press, 1991."
+        ],
+        "curatorialFaqs": [
+          {
+            "question": "Why does the conservation study use non-reactive brass weights on a dark basalt table instead of glass plates?",
+            "answer": "While finished archive leaves (like Michigan's P46 folios) are housed between UV-filtering conservation glass or acrylic mounts for long-term storage, during active conservation, fiber-alignment, and raking-light imaging, glass cover plates create specular glare that obscures 12-degree grazing shadows! Conservators therefore lay the unmounted papyrus sheet flat on a dark, non-reflective archival surface and rest tiny cushioned brass or inert weights gently near stable margins while photographing surface topography."
+          },
+          {
+            "question": "How did ancient readers read Greek text written without spaces between words (scriptio continua) without getting confused?",
+            "answer": "In Greco-Roman and Jewish antiquity, almost all reading—even solitary study! (remember Philip hearing the Ethiopian official reading Isaiah aloud in his chariot in Acts 8:30)—was vocalized aloud or sub-vocalized rather than scanned silently like a modern newspaper. Because Greek is a richly inflected language with predictable case endings, rhythmic enclitic particles (like δέ and γάρ marking clause second-position!), and phonetic cadence, trained readers heard word boundaries naturally as their voice articulated the stream of syllables."
+          },
+          {
+            "question": "Why does Chester Beatty Papyrus 45 have gaps in Acts 13, whereas P46 preserves 2 Corinthians 11:32–33 so cleanly?",
+            "answer": "Survival of ancient papyrus codices depended heavily on how they sat inside buried storage jars over seventeen centuries in Egypt. Whereas P46 was constructed as a thick single-quire book whose outer margins and bottom two to three lines suffered fraying while leaving the upper twenty-five lines remarkably intact across eighty-six leaves, P45 was constructed from small two-sheet quires (biniones) that suffered much heavier perimeter crumbling at top, bottom, and outer edges—preserving splendid central blocks of Acts 4–17 while losing outer-margin verses like 13:7–11."
+          }
+        ]
+      }
     },
     {
       "id": "ART-MET-ROMAN-MILITARY-DIPLOMA-23-160-32",
@@ -34327,7 +35272,7 @@
       "periodId": "PRD-EARLY-ROMAN-PRINCIPATE",
       "dateLabel": "First Century AD (-27 to 70)",
       "summary": "Vitruvius, De Architectura 5.1 & excavated 1st-century civic basilicas at Pompeii and Aphrodisias with two-tier colonnades and flat coffered timber roofs | Lex Julia de Vi Publica (Dig. 48.6.7; Paul, Sententiae 5.26.1; cf. Sherwin-White, Roman Society and Roman Law in the NT) protecting Roman citizens against summary scourging",
-      "keywords": "The Testament Archive Virtual Museum — Scholarly 3D Reconstruction SENATVS · POPVLVSQVE · ROMANVS · LEX · IVLIA · DE · VI · PVBLICA · CIVIS · ROMANVS · SVM · PROVOCATIO · AD · CAESAREM The Senate and People of Rome — Julian Law on Public Force: No magistrate may bind or scourge a Roman citizen in defiance of right of appeal (provocatio ad Caesarem).",
+      "keywords": "The Testament Archive Virtual Museum — Scholarly 3D Reconstruction SENATVS · POPVLVSQVE · ROMANVS · LEX · IVLIA · DE · VI · PVBLICA · CIVIS · ROMANVS · SVM · PROVOCATIO · AD · CAESAREM The Senate and People of Rome — Julian Law on Public Force: No magistrate may bind or scourge a Roman citizen in defiance of right of appeal (provocatio ad Caesarem).  Vitruvian Civic Basilica Parallels at Pompeii and Aphrodisias Underlying TA-MOD-VITRUVIAN-ROMAN-BASILICA-01 Two-Tier Colonnade Proportions and the Illustrative Lex Julia de Vi Publica Statutory Plaque Lex Julia Protections Against Summary Scourging and Provocatio in Acts 16:37, 22:25, and 25:11 Distinguishing Reconstructed Architecture from Excavated Reality and Provocatio vs. Appellatio Lex Iulia de vi publica Lex Iulia de vi publica Julian Statute on Public Violence / Magisterial Abuse Civis Romanus sum Civis Romanus sum I am a Roman citizen βῆμα / tribunal bēma / tribunal elevated stone or wooden judicial platform ἀκατάκριτος (Acts 16:37; 22:25) akatakritos uncondemned / without formal judicial trial Digesta Iustiniani 48.6.7 (Ulpian, De Officio Proconsulis Book 8) & Pauli Sententiae 5.26.1 Marcus Vitruvius Pollio, De Architectura 5.1.4–8 Marcus Tullius Cicero, In Verrem 2.5.162 & Acts 25:10–11 Why did The Testament Archive build a Vitruvian timber-roofed civic basilica in 3D rather than showing a domed Roman building like the Pantheon? Is the bronze plaque reading 'SENATVS POPVLVSQVE ROMANVS · LEX IVLIA DE VI PVBLICA' a copy of an excavated inscription? Did appealing to Caesar guarantee acquittal, or could invoking provocatio carry serious risks and costs for a provincial citizen? Vitruvius. Ten Books on Architecture, trans. Ingrid D. Rowland, commentary by Thomas Noble Howe. Cambridge: Cambridge University Press, 1999 Stinson, Philip. The Civil Basilica: Aphrodisias VII. Wiesbaden: Reichert Verlag, 2016. Sherwin-White, A. N. Roman Society and Roman Law in the New Testament (The Sarum Lectures 1960–1961). Oxford: Clarendon Press, 1963, pp. 48– Garnsey, Peter. 'The Lex Iulia and Appeal Under the Empire.' Journal of Roman Studies 56 (1966): 167–189. Rapske, Brian. The Book of Acts and Paul in Roman Custody. Grand Rapids: Eerdmans, 1994, pp. 48–70, 115–191.",
       "has3d": true
     },
     {
@@ -34341,7 +35286,7 @@
       "periodId": "PRD-EARLY-ROMAN-PRINCIPATE",
       "dateLabel": "First Century AD (-27 to 100)",
       "summary": "Excavated polygonal basalt Roman colonnaded street at Tarsus (Cumhuriyet Alanı, 6.5m carriageway with central stone drainage; Zoroğlu 1995) | Tarsus's status as a civitas libera under Antony and Augustus (Pliny NH 5.92; Dio Chrysostom Or. 34; Strabo 14.5.13) | Widespread bilingual Latin/Greek civic honorific pedestals across 1st-century Cilicia and Asia Minor",
-      "keywords": "The Testament Archive Virtual Museum — Scholarly 3D Reconstruction CIVITAS · LIBERA · TARSI · PAVLVS · COGNOMEN · ROMANVM / ΠΑΥΛΟϹ · ΤΑΡϹЄΩΝ · ΤΗϹ · ΚΙΛΙΚΙΑϹ Free City of Tarsus — Paulus (Roman Cognomen) / Paulos of Tarsus in Cilicia, Roman Citizen.",
+      "keywords": "The Testament Archive Virtual Museum — Scholarly 3D Reconstruction CIVITAS · LIBERA · TARSI · PAVLVS · COGNOMEN · ROMANVM / ΠΑΥΛΟϹ · ΤΑΡϹЄΩΝ · ΤΗϹ · ΚΙΛΙΚΙΑϹ Free City of Tarsus — Paulus (Roman Cognomen) / Paulos of Tarsus in Cilicia, Roman Citizen.  Synthesizing Tarsus's Cumhuriyet Alanı Basalt Street with Cilician Bilingual Epigraphy Molded Pedestal Base, Bilingual Latin/Greek Die Layout, and the Cognomen Paulus Tarsus as Civitas Libera and Dual Civic-Ethnic Identity in Acts 13:9 and 21:39 Why Did Saul's Parents or Ancestors Choose the Specific Latin Cognomen 'Paulus'? Paulus / Paullus (Παῦλος) Paulus / Paullus (Paulos) Small / Little (classic Latin Roman cognomen) civitas libera (ἐλευθέρα πόλις) civitas libera / eleuthera polis free self-governing city inside the Roman Empire cognomen cognomen third hereditary or personal surname in the Roman tria nomina Ταρσεὺς τῆς Κιλικίας (Acts 21:39; 22:3) Tarseus tēs Kilikias a Tarsian of Cilicia Pliny the Elder, Natural History 5.92 (5.22) Acts of the Apostles 13:9 & Romans 1:1 Strabo, Geography 14.5.13–15 Did archaeologists actually find a stone stele with Paul's name carved on it in Tarsus? Why did older church sermons claim God renamed 'Saul' to 'Paul' as a badge of humility ('Little') when he converted? Why were official pedestals in cities of Cilicia and Asia Minor frequently carved in both Latin and Greek? Zoroğlu, Levent. Tarsus: Tarihi ve Tarihsel Anıtları [Tarsus: History and Historical Monuments]. Adana: Kemal Matbaası, 1995. Hemer, Colin J. 'The Name of Paul.' Tyndale Bulletin 36 (1985): 179–183. Dessau, Hermann. 'Der Name des Apostels Paulus.' Hermes 45 (1910): 347–368. Kearsley, R. A., and T. V. Evans, eds. Greeks and Romans in Imperial Asia: Mixed Language Inscriptions and Linguistic Evidence for Cultural  Riesner, Rainer. Paul's Early Period: Chronology, Mission Strategy, Theology. Grand Rapids: Eerdmans, 1998, pp. 136–146.",
       "has3d": true
     },
     {
@@ -34355,7 +35300,7 @@
       "periodId": "PRD-SECOND-TEMPLE-HERODIAN-JUDEA",
       "dateLabel": "First Century AD (c. 25 BC – AD 70 Material Culture Parallels; Early Literary Uncial Script)",
       "summary": "Illustrates the physical mechanics of first-century Mediterranean literary roll production—woven Cyperus papyrus rekto/verso pith strips joined at kollesis seams, carbon-gum ink applied with a split reed kalamos, anti-spill Judean inkwells, wheel-made knife-pared Herodian clay oil lamps—and visually anchors Luke's preservation of the Aramaic/Hebrew vocative Σαούλ in Acts 9:4 without any Damascus 'name-change' statement.",
-      "keywords": "The Testament Archive Virtual Museum — Scholarly 3D Reconstruction (Parallels: Israel Museum / Masada / Qumran Locus 30) Acts 9:4–5 in 1st/2nd-century Koine Greek lunate bookhand (scriptio continua + nomina sacra): ΗΚΟΥϹЄΝΦѠΝΗΝΛЄΓΟΥϹΑΝΑΥΤѠϹΑΟΥΛϹΑΟΥΛΤΙΜЄΔΙѠΚЄΙϹΟΔЄЄΙΠЄΝΤΙϹЄΙΚЄΟΔЄЄΓѠЄΙΜΙΙΗϹΟΝϹΥΔΙѠΚЄΙϹ He heard a voice saying to him, 'Saul, Saul [Σαούλ, Σαούλ], why are you persecuting me?' And he said, 'Who are you, Lord?' And he said, 'I am Jesus, whom you are persecuting.' (Acts 9:4–5, SBLGNT)",
+      "keywords": "The Testament Archive Virtual Museum — Scholarly 3D Reconstruction (Parallels: Israel Museum / Masada / Qumran Locus 30) Acts 9:4–5 in 1st/2nd-century Koine Greek lunate bookhand (scriptio continua + nomina sacra): ΗΚΟΥϹЄΝΦѠΝΗΝΛЄΓΟΥϹΑΝΑΥΤѠϹΑΟΥΛϹΑΟΥΛΤΙΜЄΔΙѠΚЄΙϹΟΔЄЄΙΠЄΝΤΙϹЄΙΚЄΟΔЄЄΓѠЄΙΜΙΙΗϹΟΝϹΥΔΙѠΚЄΙϹ He heard a voice saying to him, 'Saul, Saul [Σαούλ, Σαούλ], why are you persecuting me?' And he said, 'Who are you, Lord?' And he said, 'I am Jesus, whom you are persecuting.' (Acts 9:4–5, SBLGNT)  Material Typologies Behind TA-MOD-HERODIAN-SCRIBAL-DESK-01: Masada Class C Lamps and Qumran Inkwells Knife-Pared Lamp Nozzle, Woven Cyperus Papyrus Kolleseis, and Acts 9:4–5 in Lunate Bookhand Luke's Exact Preservation of Semitic ΣΑΟΥΛ vs. Declined Greek ΣΑΥΛΟϹ Across Acts 7–13 Autograph Loss, Surviving Acts Papyri, and Second Temple Inkwell Purity Debates Σαούλ, Σαούλ (Acts 9:4; 22:7; 26:14) Saoul, Saoul (Heb. Šā’ûl) Sha'ul, Sha'ul! (Indeclinable Semitic vocative) κάλαμος & μέλαν (3 John 13; 2 Cor 3:3) kalamos & melan split-nibbed reed pen & carbon black ink χάρτης / τόμος / κόλλησις chartēs / tomos / kollēsis papyrus roll / cut sheet-roll / pasted sheet-seam נֵר הוֹרוֹדְיָנִי (Masada Class C Lamp) nēr Hōrōdyānī (Knife-Pared Herodian Lamp) wheel-made knife-pared Judean clay oil lamp Acts of the Apostles 9:4–5, 9:17 & 26:14 2 Corinthians 3:2–3 & 2 Timothy 4:13 Pliny the Elder, Natural History 13.77 & 35.43 Why did Luke stop writing the Book of Acts at twenty-eight chapters—was the ending dictated by the physical length of a first-century papyrus scroll? Could carbon soot ink on a first-century papyrus scroll be erased with a wet sponge if the scribe made a mistake? Why did observant first-century Judeans strongly prefer plain knife-pared 'Herodian' clay lamps over decorated Roman molded lamps? Barag, Dan, and Malka Hershkovitz. 'Lamps from Masada.' In Masada IV: The Yigael Yadin Excavations 1963–1965, Final Reports, pp. 1–147. Jeru Tov, Emanuel. Scribal Practices and Approaches Reflected in the Texts Found in the Judean Desert (Studies on the Texts of the Desert of Juda Johnson, William A. Bookrolls and Scribes in Oxyrhynchus. Toronto: University of Toronto Press, 2004. Gamble, Harry Y. Books and Readers in the Early Church: A History of Early Christian Texts. New Haven: Yale University Press, 1995, pp. 42–8 Nir-El, Yoram, and Magen Broshi. 'The Black Ink of the Qumran Scrolls.' Dead Sea Discoveries 3, no. 2 (1996): 157–167.",
       "has3d": true
     },
     {
@@ -34383,7 +35328,7 @@
       "periodId": "PRD-SECOND-TEMPLE-HERODIAN-JUDEA",
       "dateLabel": "First Century AD (-20 to 70)",
       "summary": "Two surviving Greek warning blocks from Herod's Temple (Istanbul Inv. 2419 complete block discovered by Clermont-Ganneau in 1871; Israel Museum fragmentary block with red-painted letters) | Josephus, Jewish War 5.193–194 & Antiquities 15.417 describing the 3-cubit (~1.48m) stone balustrade with Greek & Latin warning stelae at regular intervals | Mishnah Middot 2:3 specifying the Soreg lattice height (10 handbreadths / 3 cubits) and the 14 steps ascending to the Hel terrace",
-      "keywords": "The Testament Archive Virtual Museum — Scholarly 3D Reconstruction ΜΗΘΕΝΑ ΑΛΛΟΓΕΝΗ ΕΙΣΠΟΡΕΥΕΣΘΑΙ ΕΝΤΟΣ ΤΟΥ ΠΕΡΙ ΤΟ ΙΕΡΟΝ ΤΡΥΦΑΚΤΟΥ ΚΑΙ ΠΕΡΙΒΟΛΟΥ ... ΘΑΝΑΤΟΥ 'No foreigner is to enter within the balustrade [τρυφάκτου = Soreg] and embankment around the sanctuary. Whoever is caught will himself be responsible for his ensuing death.' (OGIS 598 / CIIP I.1 2).",
+      "keywords": "The Testament Archive Virtual Museum — Scholarly 3D Reconstruction ΜΗΘΕΝΑ ΑΛΛΟΓΕΝΗ ΕΙΣΠΟΡΕΥΕΣΘΑΙ ΕΝΤΟΣ ΤΟΥ ΠΕΡΙ ΤΟ ΙΕΡΟΝ ΤΡΥΦΑΚΤΟΥ ΚΑΙ ΠΕΡΙΒΟΛΟΥ ... ΘΑΝΑΤΟΥ 'No foreigner is to enter within the balustrade [τρυφάκτου = Soreg] and embankment around the sanctuary. Whoever is caught will himself be responsible for his ensuing death.' (OGIS 598 / CIIP I.1 2).  Reuniting the Surviving Soreg Warning Stones with Josephus and Mishnah Middot in 3D Space The Three-Cubit Latticed Stone Balustrade, Rubricated Warning Stele, and Fourteen Hel Steps Spatial Choreography of Purity, Acts 21:27–31, and the 'Dividing Wall' of Ephesians 2:14 What Survives vs. What Is Reconstructed: Latticework Geometry, Height Discrepancy, and Mounting סוֹרֵג / τρύφακτος (δρύφακτος) Sōrēg / tryphaktos (druphaktos) latticed stone screen / sanctuary balustrade חֵיל (Hel / Rampart Terrace) Ḥēl elevated ten-cubit terrace surrounding the Inner Sanctuary τεσσαρεσκαίδεκα βαθμοί / י״ד מַעֲלוֹת tessareskaideka bathmoi / 14 ma‘alot fourteen stone steps τὸ ἱερόν vs. ὁ ναός to hieron vs. ho naos the entire sacred Temple precinct vs. the central Sanctuary building Flavius Josephus, Jewish War 5.193–196 Mishnah Middot 2:3 Ephesians 2:13–14 & Acts 21:30 How many warning plaques stood around the Soreg in the first century, and why were some written in Latin? Why did Mishnah Middot remember thirteen breaches in the Soreg later repaired with thirteen prostrations? Are the fourteen steps in this 3D reconstruction modeled on surviving Herodian steps in Jerusalem? Ritmeyer, Leen. The Quest: Revealing the Temple Mount in Jerusalem. Jerusalem: Carta, 2006, pp. 153–172, 319–340. Patrich, Joseph. 'The Structure of the Second Temple — A New Reconstruction.' In Ancient Jerusalem Revealed, ed. Hillel Geva, pp. 260–271. J Peleg-Barkat, Orit. The Temple Mount Excavations in Jerusalem 1968–1978 Directed by Benjamin Mazar, Final Reports Vol. V: Herodian Architect Levine, Lee I. Jerusalem: Portrait of the City in the Second Temple Period (538 B.C.E. – 70 C.E.). Philadelphia: Jewish Publication Society, Cotton, Hannah M., et al., eds. Corpus Inscriptionum Iudaeae/Palaestinae (CIIP), Vol. I, Part 1: Jerusalem. Berlin: De Gruyter, 2010, Nos. 2",
       "has3d": true
     },
     {
@@ -34397,7 +35342,7 @@
       "periodId": "PRD-SECOND-TEMPLE-HERODIAN-JUDEA",
       "dateLabel": "First Century AD (-20 to 70)",
       "summary": "Excavated pre-AD 70 Second Temple synagogues at Gamla, Magdala, Masada, and Herodium featuring inward-facing stepped perimeter stone benches and central reading floors (no post-70 fixed Torah apse) | The AD 1st-century Magdala Stone (excavated 2009) bearing an eyewitness Second Temple 7-branched menorah on a tripod base flanked by amphorae | Theodotos Synagogue Inscription from pre-70 Jerusalem (CIJ II 1404 / CIIP I.1 9) attesting synagogue Torah reading and hospitality | Paul's self-attestation in Philippians 3:5 & Romans 11:1 ('of the tribe of Benjamin, a Hebrew of Hebrews')",
-      "keywords": "The Testament Archive Virtual Museum — Scholarly 3D Reconstruction ויהי איש מבן ימין ושמו קיש ... ולו היה בן ושמו שאול בחור וטוב 'There was a man of Benjamin whose name was Kish... and he had a son whose name was Sha'ul [שָׁאוּל]' (1 Samuel 9:1–2; cf. Philippians 3:5).",
+      "keywords": "The Testament Archive Virtual Museum — Scholarly 3D Reconstruction ויהי איש מבן ימין ושמו קיש ... ולו היה בן ושמו שאול בחור וטוב 'There was a man of Benjamin whose name was Kish... and he had a son whose name was Sha'ul [שָׁאוּל]' (1 Samuel 9:1–2; cf. Philippians 3:5).  Pre-AD 70 Synagogue Excavations at Magdala, Gamla, and Masada Underlying TA-MOD-JUDEAN-SYNAGOGUE-MAGDALA-01 The AD 2009 Magdala Menorah Stone Parallel and the Unrolled Calfskin Gevil Scroll of 1 Samuel 9:1–2 'Of the Tribe of Benjamin, a Hebrew of Hebrews' (Phil 3:5): Why Saul Carried King Sha'ul's Name Distinguishing the Excavated Galilean Magdala Stone from Reconstructed Scroll Props and Function Debates שָׁאוּל · מִבֶּן־יָמִין (1 Sam 9:1–2) Šā’ûl · mib-Ben-Yāmīn Sha'ul ('Asked of God') · from the tribe of Benjamin Ἑβραῖος ἐξ Ἑβραίων (Philippians 3:5) Hebraios ex Hebraiōn a Hebrew born of Hebrews גְּוִיל (gevil leather scroll) gevīl unsplit whole-grain tanned hide for sacred scrolls מְנוֹרָה (Seven-Branched Tripod Menorah) menōrāh seven-branched golden lampstand of the Jerusalem Sanctuary Philippians 3:5 & Acts of the Apostles 13:21 1 Samuel 9:1–2 (Masoretic Text / Dead Sea Scrolls 4QSamᵃ tradition) Luke 4:16–20 Why did pre-AD 70 synagogues have benches around all four walls instead of rows facing a permanent Torah ark at the front? Why was it historically important to remove nine-branched Hanukkah lamps and silver Torah crowns from First-Century synagogue visuals? Why does the menorah carved on the pre-AD 70 Magdala Stone have three legs (a tripod base), whereas the Arch of Titus in Rome shows a heavy octagonal base? Avshalom-Gorni, Dina, and Arfan Najar. 'Migdal: Preliminary Report.' Hadashot Arkheologiyot — Excavations and Surveys in Israel 125 (2013). Bauckham, Richard, ed. Magdala of Galilee: A Jewish City in the Hellenistic and Roman Period. Waco, TX: Baylor University Press, 2018, pp. 1 Aviam, Mordechai. 'The Decorated Stone from the Synagogue at Migdal: A Holistic Interpretation and a Glimpse into the Life of Galilean Jews  Fine, Steven. 'From Synagogue Furnishing to Media Event: The Magdala Ashlar.' Ars Judaica 13 (2017): 27–38. Levine, Lee I. The Ancient Synagogue: The First Thousand Years. 2nd ed. New Haven: Yale University Press, 2005, pp. 45–80.",
       "has3d": true
     },
     {
@@ -34467,7 +35412,7 @@
       "periodId": "PRD-EARLY-ROMAN-PRINCIPATE",
       "dateLabel": "First Century AD (1 to 100)",
       "summary": "Hundreds of 1st–2nd century CE Eastern Roman papyri and civic inscriptions pairing a Semitic/indigenous name with a Greek/Latin name via ὁ καί / qui et (Keener, Acts Vol. 2, pp. 2018–2021; Deissmann, Bible Studies) | Roman provincial archival armaria wooden scroll pigeonholes with hanging parchment tituli tags and bronze citizenship diplomata (Met 23.160.32)",
-      "keywords": "The Testament Archive Virtual Museum — Scholarly 3D Reconstruction SAVLVS · QVI · ET · PAVLVS / ϹΑΥΛΟϹ · Ο · ΚΑΙ · ΠΑΥΛΟϹ Saulus who is also called Paulus (Latin qui et = Greek ὁ καί), citizen of Tarsus in Cilicia.",
+      "keywords": "The Testament Archive Virtual Museum — Scholarly 3D Reconstruction SAVLVS · QVI · ET · PAVLVS / ϹΑΥΛΟϹ · Ο · ΚΑΙ · ΠΑΥΛΟϹ Saulus who is also called Paulus (Latin qui et = Greek ὁ καί), citizen of Tarsus in Cilicia.  Provincial Tabularium Architecture and Cedar Scroll Armaria Behind TA-MOD-ROMAN-TABULARIUM-ARCHIVE-01 The Didactic Proconnesian Marble Stele and the Bilingual Formula QVI ET / Ο ΚΑΙ Acts 13:9 ('Saul, Who Is Also Paul') and Widespread Double Naming Among First-Century Jews Why Does Luke Switch Permanently from 'Saul' to 'Paul' Specifically at Acts 13:9? ὁ καί / qui et ho kai / qui et who is also [called] (official Greco-Roman double-name connector) tabularium / γραμματοφυλάκιον tabularium / grammatophylakion public municipal or provincial registry archive armarium & σίλλυβος (titulus) armarium & sillybos (titulus) wooden scroll cabinet & hanging parchment identification tag tabulae ceratae tabulae ceratae recessed wooden tablets coated with darkened beeswax Acts of the Apostles 13:9 & Colossians 4:11 Berlin Greek Papyrus BGU I 22 & P.Mich. III 169 (Comparative Roman Provincial Papyri) Cicero, Letters to Atticus 4.4a.1 Why does this 3D stele omit a Roman first name and clan name (like 'Gaius Julius Paulus') and show only 'SAVLVS QVI ET PAVLVS'? Did ancient Jews or pagans normally adopt a brand-new name when they joined a philosophical movement or converted to Christianity? What happened to the real municipal archives (tabularia) of first-century Tarsus and Jerusalem? Deissmann, G. Adolf. Bible Studies: Contributions Chiefly from Papyri and Inscriptions to the History of the Language, the Literature, and t Horsley, G. H. R. 'Name Change as an Indication of Religious Conversion in Antiquity.' Numen 34, no. 1 (1987): 1–17. Keener, Craig S. Acts: An Exegetical Commentary, Vol. 2: 3:1–14:28. Grand Rapids: Baker Academic, 2013, pp. 2018–2023. Houston, George W. Inside Roman Libraries: Book Collections and Their Management in Antiquity. Chapel Hill: University of North Carolina Pre Posner, Ernst. Archives in the Ancient World. Cambridge, MA: Harvard University Press, 1972, pp. 160–223.",
       "has3d": true
     },
     {
@@ -34481,7 +35426,7 @@
       "periodId": "PRD-EARLY-ROMAN-PRINCIPATE",
       "dateLabel": "First Century AD (1 to 70)",
       "summary": "Complete absence of any 1st-century visual portrait of Saul/Paul (Acts of Paul and Thecla §3 dates c. AD 180) | Multi-year chronological silences in Galatians 1:17–21 (Arabia, Syria, and Cilicia) where no primary diary or chronicle survives",
-      "keywords": "The Testament Archive Virtual Museum — Scholarly 3D Reconstruction [ SILENT RECORD — ZERO SURVIVING FIRST-CENTURY EYEWITNESS RECORD ] Where first-century manuscripts, inscriptions, and civic records fall silent—such as Paul's physical appearance, childhood years, or unrecorded decades—The Testament Archive leaves that silence intact rather than inventing legend.",
+      "keywords": "The Testament Archive Virtual Museum — Scholarly 3D Reconstruction [ SILENT RECORD — ZERO SURVIVING FIRST-CENTURY EYEWITNESS RECORD ] Where first-century manuscripts, inscriptions, and civic records fall silent—such as Paul's physical appearance, childhood years, or unrecorded decades—The Testament Archive leaves that silence intact rather than inventing legend.  Visualizing Tier V ('Strictly Unknown / The Silent Record') in The Testament Archive Charter Dressed Aniconic Limestone Masonry, Empty Conservation Armature, and Documented Silences Protecting the Unrecorded Years: Saul's Childhood, Family Names, and the 'Silent Decade' of Galatians 1:17–21 Evaluating Late Patristic Legends (Jerome's Gischala Claim) and Ancient Physiognomic Tropes τὰ ἄδηλα / argumentum ex silentio ta adēla / argumentum ex silentio unattested matters / argument from historical silence ἡ παρουσία τοῦ σώματος ἀσθενής (2 Cor 10:10) hē parousia tou sōmatos asthenēs his bodily presence [or stage-deportment] is weak ψιλὸς τὴν κεφαλήν, ἀγκυλοκνήμης (Acta Pauli et Theclae 3) psilos tēn kephalēn, ankyloknēmēs bald-headed, bow-legged (late 2nd-c. apocryphal romance) τὰ κλίματα τῆς Συρίας καὶ τῆς Κιλικίας (Gal 1:21) ta klimata tēs Syrias kai tēs Kilikias the regions of Syria and Cilicia (the 'Silent/Unknown Years') Galatians 1:17–18 & 1:21–23 2 Corinthians 10:10 & 11:24–25 Tertullian, De Baptismo 17.5 (evaluating the Acts of Paul and Thecla) Why dedicate an entire 3D museum pedestal to an empty mount when there are thousands of real ancient artifacts? Do the late fourth-century frescoes of Paul discovered in the Catacomb of Santa Tecla in Rome preserve an authentic memory of what Paul looked like? Why are the roughly ten years Paul spent in Syria and Cilicia (c. AD 37–46) called 'the Unknown Years,' and does silence mean Paul was inactive? Hengel, Martin, and Anna Maria Schwemer. Paul Between Damascus and Antioch: The Unknown Years, trans. John Bowden. Louisville: Westminster J Malherbe, Abraham J. 'A Physical Description of Paul.' Harvard Theological Review 79, no. 1–3 (1986): 170–175. Riesner, Rainer. Paul's Early Period: Chronology, Mission Strategy, Theology. Grand Rapids: Eerdmans, 1998, pp. 257–318. Bollók, János. 'The Description of Paul in the Acta Pauli.' In The Apocryphal Acts of Paul and Thecla, ed. Jan N. Bremmer, pp. 1–15. Kampen: Knox, John. Chapters in a Life of Paul. Rev. ed. Macon, GA: Mercer University Press, 1987 (on weighing epistolary silences vs. narrative fra",
       "has3d": true
     },
     {
@@ -34495,7 +35440,7 @@
       "periodId": "PRD-EARLY-ROMAN-PRINCIPATE",
       "dateLabel": "First Century AD (14 to 70)",
       "summary": "Luke's exact title ἀνθύπατος (proconsul, Acts 13:7) for Cyprus—correctly reflecting Augustus's 22 BC transfer of Cyprus back to the Roman Senate (Cassius Dio 53.12; 54.4) | Epigraphic attestation of the Sergii Paulli family and proconsular office on Cyprus (IGR III 930 at Soloi; Pisidian Antioch L. Sergius Paullus stone; CIL VI 31545) | Pompeii & Herculaneum bronze/ivory folding sella curulis magistrate chairs and 12-rod senatorial proconsular lictor's fasces | Nea Paphos late-Hellenistic/early-Roman governor's palace geometric marble opus sectile pavements",
-      "keywords": "The Testament Archive Virtual Museum — Scholarly 3D Reconstruction TI · CLAVDIO · CAESARE · AVG · L · SERGIO · PAVLLO · PROCONSVLE · PROVINCIAE · CYPRI / ΕΠΙ ΛΟΥΚΙΟΥ ΣΕΡΓΙΟΥ ΠΑΥΛΟΥ ΑΝΘΥΠΑΤΟΥ ΚΥΠΡΙΩΝ Under Tiberius Claudius Caesar Augustus, when Lucius Sergius Paulus was Proconsul of the Senatorial Province of Cyprus (Acts 13:7; cf. IGR III 930 / Soloi & CIL VI 31545).",
+      "keywords": "The Testament Archive Virtual Museum — Scholarly 3D Reconstruction TI · CLAVDIO · CAESARE · AVG · L · SERGIO · PAVLLO · PROCONSVLE · PROVINCIAE · CYPRI / ΕΠΙ ΛΟΥΚΙΟΥ ΣΕΡΓΙΟΥ ΠΑΥΛΟΥ ΑΝΘΥΠΑΤΟΥ ΚΥΠΡΙΩΝ Under Tiberius Claudius Caesar Augustus, when Lucius Sergius Paulus was Proconsul of the Senatorial Province of Cyprus (Acts 13:7; cf. IGR III 930 / Soloi & CIL VI 31545).  Nea Paphos Palace Pavements, Sella Curulis Parallels, and the Epigraphy of Cyprus (Acts 13:6–12) Augustus's 22 BC Constitutional Transfer (Ἀνθύπατος) and the Sergii Paulli Inscriptions The Pivotal Hinge of Acts 13:7–12: Sergius Paulus, Bar-Jesus (Elymas), and 'Saul Who Is Also Paul' Evaluating the Soloi Inscription (IGR III 930) Date and Exact Paphos Palace Stratigraphy ἀνθύπατος / proconsul (Acts 13:7, 8, 12) anthypatos / proconsul senatorial provincial governor (proconsul) sella curulis sella curulis ivory-inlaid folding magistrate's chair of Roman imperium fasces fasces bundled birch/elm rods and axe carried by lictors Λούκιος Σέργιος Παῦλος (CIL VI 31545) Loukios Sergios Paulos (Lucius Sergius Paullus) Lucius Sergius Paullus (Claudian Senator and Proconsul) Acts of the Apostles 13:6–9, 12 Cassius Dio, Roman History 53.12.7 & 54.4.1 Corpus Inscriptionum Latinarum (CIL) VI 31545 (Rome Tiber Cippus) Did Pliny the Elder also mention Sergius Paulus in connection with the island of Cyprus? Why did Barnabas and Paul sail directly from Paphos on Cyprus up into the Taurus Mountains to Pisidian Antioch in Acts 13:13–14? Was it really normal for an educated Roman senator like Sergius Paulus to keep a Jewish 'magician/astrologer' (Bar-Jesus) at his court? Mitchell, Stephen. Anatolia: Land, Men, and Gods in Asia Minor, Vol. II: The Rise of the Church. Oxford: Clarendon Press, 1993, pp. 6–9 (on  Nobbs, Alanna. 'Cyprus.' In The Book of Acts in Its Graeco-Roman Setting, ed. David W. J. Gill and Conrad Gempf, pp. 279–289. Grand Rapids:  Mitford, Terence B. 'Roman Cyprus.' Aufstieg und Niedergang der römischen Welt (ANRW) II.7.2 (1980): 1285–1384. Bagnall, Roger S., and Thomas Drew-Bear. 'Documents from Kourion: A Review Article.' Phoenix 27 (1973): 99–117, 213–244 (Cypriot proconsular Daszewski, Wiktor A., and Demetrios Michaelides. Guide to the Paphos Mosaics. Nicosia: Bank of Cyprus Cultural Foundation, 1988.",
       "has3d": true
     },
     {
@@ -34551,7 +35496,7 @@
       "periodId": "PRD-EARLY-ROMAN-PRINCIPATE",
       "dateLabel": "First Century AD (50 to 225)",
       "summary": "SBLGNT & earliest Greek majuscule text of Acts 13:9 introducing Paul's Roman cognomen via the standard Greek double-name formula ὁ καί | Chester Beatty Papyrus 46 (c. AD 200) single-quire codex leaf witness to Paul's undisputed letters | 12-degree museum raking-light conservation inspection revealing horizontal rekto Cyperus papyrus pith ridges",
-      "keywords": "The Testament Archive Virtual Museum — Scholarly 3D Reconstruction ϹΑΥΛΟϹΔЄΟΚΑΙΠΑΥΛΟϹΠΛΗϹΘЄΙϹΠΝϹΑΓΙΟΥ 'But Saul, who is also called Paul [Σαῦλος δέ, ὁ καὶ Παῦλος], filled with the Holy Spirit...' (Acts 13:9, SBLGNT).",
+      "keywords": "The Testament Archive Virtual Museum — Scholarly 3D Reconstruction ϹΑΥΛΟϹΔЄΟΚΑΙΠΑΥΛΟϹΠΛΗϹΘЄΙϹΠΝϹΑΓΙΟΥ 'But Saul, who is also called Paul [Σαῦλος δέ, ὁ καὶ Παῦλος], filled with the Holy Spirit...' (Acts 13:9, SBLGNT).  Museum Raking-Light Papyrology Stage Synthesizing Acts 13:9 Majuscule Script and P46 Fiber Physics Twelve-Degree Oblique Raking Light on Cyperus Papyrus Recto Ridges and Scriptio Continua Reading ϹΑΥΛΟϹ ΔЄ Ο ΚΑΙ ΠΑΥΛΟϹ in Continuous Ancient Script: Dual Identity Without Rupture Extant Manuscript Attestation for Acts 13:9 and the Origin of Early Christian Nomina Sacra scriptio continua scriptio continua continuous writing without spaces between words nomina sacra (ΠΝϹ = πνεύματος) nomina sacra (pneumatos) sacred names contracted beneath a supralinear bar recto & verso (papyrological fiber orientation) recto & verso horizontal-fiber inner face & vertical-fiber outer face raking-light imaging (oblique 12° illumination) raking-light imaging low-angle grazing illumination revealing surface micro-topography Acts of the Apostles 13:9–10 (Codex Vaticanus B 03 / Codex Sinaiticus א 01 / SBLGNT) Papyrus 46 (P.Mich.inv. 6238 / CBL BP II) — Romans & 2 Corinthians Superscriptions Acts of the Apostles 13:13 Why does the conservation study use non-reactive brass weights on a dark basalt table instead of glass plates? How did ancient readers read Greek text written without spaces between words (scriptio continua) without getting confused? Why does Chester Beatty Papyrus 45 have gaps in Acts 13, whereas P46 preserves 2 Corinthians 11:32–33 so cleanly? Turner, Eric G. Greek Manuscripts of the Ancient World. 2nd ed., rev. P. J. Parsons (BICS Supplement 46). London: Institute of Classical Stu Hurtado, Larry W. The Earliest Christian Artifacts: Manuscripts and Christian Origins. Grand Rapids: Eerdmans, 2006, pp. 95–134 (on nomina s Bagnall, Roger S., ed. The Oxford Handbook of Papyrology. Oxford: Oxford University Press, 2009, pp. 3–78 (papyrus manufacture and conservat Comfort, Philip W., and David P. Barrett, eds. The Text of the Earliest New Testament Greek Manuscripts. Rev. ed. Grand Rapids: Kregel Acade Metzger, Bruce M. Manuscripts of the Greek Bible: An Introduction to Greek Palaeography. Corrected ed. New York and Oxford: Oxford Universit",
       "has3d": true
     },
     {

@@ -14,6 +14,7 @@ import {
 } from "@/data/archiveData";
 import { ArchiveRepository } from "@/lib/archiveRepository";
 import { ActsCommaWidget } from "@/components/ActsCommaWidget";
+import { ChannelTrailerShowcase } from "@/components/design-system/ChannelTrailerShowcase";
 import { CuratorialFaqLedger } from "@/components/design-system/CuratorialFaqLedger";
 import { buildHomeDatasetGraph, type CuratorialFaqItem } from "@/lib/seoSchema";
 
@@ -235,6 +236,13 @@ export default function HomePage() {
               </p>
             </div>
           </div>
+        </div>
+      </section>
+
+      {/* OFFICIAL CHANNEL TRAILER VITRINE */}
+      <section className="border-b border-bronze/20 py-14">
+        <div className="mx-auto max-w-7xl px-6 lg:px-8">
+          <ChannelTrailerShowcase />
         </div>
       </section>
 

@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { ArrowRight, CheckCircle2, FileText } from "lucide-react";
 import { EPISODE_01_MOVEMENTS, EPISTEMIC_TIERS } from "@/data/archiveData";
+import { ChannelTrailerShowcase } from "@/components/design-system/ChannelTrailerShowcase";
 import { ArchiveRepository } from "@/lib/archiveRepository";
 import {
   buildEpisodeDossierGraph,
@@ -133,6 +134,14 @@ export default function Episode01Page() {
             </p>
           </div>
         </div>
+
+        {/* OFFICIAL SERIES & EPISODE 01 TRAILER */}
+        <section className="mt-12">
+          <ChannelTrailerShowcase
+            kicker="Official Channel Trailer · Introducing Episode 01 (0:55)"
+            heading="Preview the Visual World Behind Episode 01"
+          />
+        </section>
 
         {/* 8-MOVEMENT CHAPTER ARCHITECTURE */}
         <section className="mt-14">

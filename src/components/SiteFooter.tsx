@@ -100,6 +100,16 @@ export function SiteFooter() {
                 </Link>
               </li>
               <li>
+                <a
+                  href="https://www.youtube.com/@TheTestamentArchive"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="text-gold hover:underline"
+                >
+                  Official YouTube (@TheTestamentArchive) ↗
+                </a>
+              </li>
+              <li>
                 <Link href="/scholars/" className="hover:text-parchment">
                   For Scholars, Museums &amp; Archives
                 </Link>

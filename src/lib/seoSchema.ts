@@ -12,9 +12,35 @@ import type {
 
 export const SITE_URL = "https://testamentarchive.org";
 export const PDM_URL = "https://powerdigitalmedia.org";
+export const OFFICIAL_YOUTUBE_CHANNEL_URL =
+  "https://www.youtube.com/@TheTestamentArchive";
+export const OFFICIAL_TRAILER_VIDEO_ID = "2aJBiW4cyPA";
+export const OFFICIAL_TRAILER_URL = "https://www.youtube.com/watch?v=2aJBiW4cyPA";
 export const DEFAULT_OG_IMAGE = `${SITE_URL}/media/og-testament-archive.jpg`;
 export const OFFICIAL_LOGO_IMAGE = `${SITE_URL}/brand/testament-archive-logo-1000x1000.png`;
 export const PDM_LOGO_IMAGE = `${PDM_URL}/logo-512x512.png`;
+
+export function buildOfficialTrailerVideoNode(): Record<string, unknown> {
+  return {
+    "@type": "VideoObject",
+    "@id": `${SITE_URL}/#official-channel-trailer`,
+    name: "The Testament Archive | Explore the Ancient World — Official Channel Trailer",
+    description:
+      "Official channel and Season 01 introduction trailer for The Testament Archive—an independent historical and biblical archaeology documentary series investigating the ancient world through excavated inscriptions, papyri, numismatics, and primary texts.",
+    thumbnailUrl: [
+      `https://i.ytimg.com/vi/${OFFICIAL_TRAILER_VIDEO_ID}/hqdefault.jpg`,
+      DEFAULT_OG_IMAGE,
+    ],
+    uploadDate: "2026-12-05T16:53:35-08:00",
+    duration: "PT55S",
+    embedUrl: `https://www.youtube.com/embed/${OFFICIAL_TRAILER_VIDEO_ID}`,
+    contentUrl: OFFICIAL_TRAILER_URL,
+    inLanguage: "en-US",
+    publisher: { "@id": `${SITE_URL}/#organization` },
+    creator: { "@id": `${SITE_URL}/#organization` },
+    productionCompany: { "@id": `${PDM_URL}/#organization` },
+  };
+}
 
 export interface CuratorialFaqItem {
   question: string;
@@ -499,7 +525,7 @@ export function buildRootInstitutionGraph(): Record<string, unknown> {
           },
         ],
         knowsAbout: WIKIDATA_AUTHORITY_TOPICS,
-        sameAs: [SITE_URL, PDM_URL],
+        sameAs: [SITE_URL, OFFICIAL_YOUTUBE_CHANNEL_URL, PDM_URL],
       },
       {
         "@type": "Museum",
@@ -525,6 +551,8 @@ export function buildRootInstitutionGraph(): Record<string, unknown> {
         "@id": `${SITE_URL}/#series`,
         name: "The Testament Archive Documentary Series",
         url: `${SITE_URL}/episodes/`,
+        sameAs: [OFFICIAL_YOUTUBE_CHANNEL_URL],
+        trailer: { "@id": `${SITE_URL}/#official-channel-trailer` },
         producer: { "@id": `${SITE_URL}/#organization` },
         productionCompany: { "@id": `${PDM_URL}/#organization` },
         genre: ["Historical Documentary", "Biblical Archaeology", "Ancient History"],
@@ -535,13 +563,14 @@ export function buildRootInstitutionGraph(): Record<string, unknown> {
 
 /**
  * Home & Open Research Dataset Graph (`page.tsx`):
- * Eligible for Google Dataset Search + BreadcrumbList + DefinedTermSet.
+ * Eligible for Google Dataset Search + VideoObject + BreadcrumbList + DefinedTermSet.
  */
 export function buildHomeDatasetGraph(asOfDate: string): Record<string, unknown> {
   return {
     "@context": "https://schema.org",
     "@graph": [
       buildBreadcrumbNode([{ name: "Home", path: "/" }]),
+      buildOfficialTrailerVideoNode(),
       {
         "@type": "Dataset",
         "@id": `${SITE_URL}/#dataset`,
@@ -1260,6 +1289,7 @@ export function buildEpisodeDossierGraph({
         partOfSeries: { "@id": `${SITE_URL}/#series` },
       },
       partOfSeries: { "@id": `${SITE_URL}/#series` },
+      trailer: buildOfficialTrailerVideoNode(),
       creator: { "@id": `${SITE_URL}/#organization` },
       productionCompany: { "@id": `${PDM_URL}/#organization` },
       ...(aboutArtifactPaths.length > 0

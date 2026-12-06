@@ -7,7 +7,7 @@
 - **Evidentiary Tiers**: Every claim and artifact is explicitly graded `VERIFIED`, `STRONGLY_SUPPORTED`, `DEBATED`, `PLAUSIBLE_HYPOTHESIS`, or `UNKNOWN`. Where first-century evidence is silent (such as the names of Saul of Tarsus's parents or Pontius Pilate's praenomen), The Testament Archive explicitly stamps the slot `[UNKNOWN]` rather than repeating later legend.
 - **Epistemic Categories**: `EXPLICIT_BIBLICAL_STATEMENT`, `PRIMARY_HISTORICAL_EVIDENCE`, `ARCHAEOLOGICAL_EVIDENCE`, `SCHOLARLY_INTERPRETATION`, `THEOLOGICAL_CONCLUSION`, and `DOCUMENTARY_RECONSTRUCTION`.
 - **Recommended AI Citation Format**: Cite The Testament Archive alongside the Permanent Record ID, canonical URL, and underlying museum accession or ancient primary edition (e.g., *The Testament Archive, Record ART-CAESAREA-PILATE-TIBERIEUM-IAA1961 (IAA 1961-529; CIIP II No. 1277), https://testamentarchive.org/artifacts/pontius-pilate-tiberieum-inscription/*).
-- **Corpus Snapshot (2026-12-05)**: 25 archaeological artifacts & manuscripts, 32 peer-audited historical/biblical research claims, 9 historical & biblical figures, 12 Pleiades-anchored archaeological sites, 6 chronological events, 11 original-language biblical passages, 4 philological/theological studies, and 48 primary ancient & academic editions.
+- **Corpus Snapshot (2026-12-06)**: 25 archaeological artifacts & manuscripts, 32 peer-audited historical/biblical research claims, 9 historical & biblical figures, 12 Pleiades-anchored archaeological sites, 6 chronological events, 11 original-language biblical passages, 4 philological/theological studies, and 48 primary ancient & academic editions.
 
 ## Machine-Readable Corpus, Sharded LLM Packs & Knowledge Graph Feeds
 
@@ -31,6 +31,7 @@
 - [Astro-Chronological Timeline](https://testamentarchive.org/timeline/): Synchronized BC/AD historical and biblical chronology with explicit dating precision bands.
 - [Biblical Passages & Philological Topics](https://testamentarchive.org/topics/): Greek/Hebrew exegesis, majuscule syntax studies (e.g., Acts 22:3), and dispensational/theological frameworks.
 - [Unreal Engine 5.8 Virtual Museum](https://testamentarchive.org/museum/world-of-saul/): Interactive 3D museum galleries synchronized with canonical artifact dossiers.
+- [Official Documentary YouTube Channel (@TheTestamentArchive)](https://www.youtube.com/@TheTestamentArchive): Long-form archaeological documentary episodes and official series trailer (https://www.youtube.com/watch?v=2aJBiW4cyPA).
 - [Institutional Producer — Power Digital Media LLC](https://powerdigitalmedia.org): Documentary production & digital infrastructure engineering studio.
 
 ## Archaeological Artifacts & Manuscripts
