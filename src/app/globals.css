@@ -27,6 +27,7 @@
     background-color: var(--color-obsidian);
     color: var(--color-parchment);
     scroll-behavior: smooth;
+    overflow-x: clip;
   }
 
   body {
@@ -35,6 +36,7 @@
     font-family: var(--font-sans);
     -webkit-font-smoothing: antialiased;
     text-rendering: optimizeLegibility;
+    overflow-x: clip;
   }
 
   ::selection {
@@ -43,10 +45,41 @@
   }
 }
 
+.grid > * {
+  min-width: 0;
+}
+
 .museum-grid-bg {
   background-image:
-    radial-gradient(circle at 50% 0%, rgba(200, 155, 84, 0.08), transparent 62%),
-    linear-gradient(to right, rgba(200, 155, 84, 0.04) 1px, transparent 1px),
-    linear-gradient(to bottom, rgba(200, 155, 84, 0.04) 1px, transparent 1px);
-  background-size: 100% 100%, 64px 64px, 64px 64px;
+    radial-gradient(circle at 50% 0%, rgba(200, 155, 84, 0.12), transparent 64%),
+    radial-gradient(circle at 85% 35%, rgba(229, 180, 91, 0.06), transparent 48%),
+    linear-gradient(to right, rgba(200, 155, 84, 0.045) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(200, 155, 84, 0.045) 1px, transparent 1px);
+  background-size: 100% 100%, 100% 100%, 64px 64px, 64px 64px;
+}
+
+.museum-spotlight-stage {
+  background:
+    radial-gradient(circle at 50% 46%, rgba(200, 155, 84, 0.14) 0%, rgba(17, 27, 39, 0.68) 48%, rgba(7, 10, 15, 0.98) 100%);
+}
+
+.museum-card-sheen {
+  background-image: linear-gradient(
+    155deg,
+    rgba(200, 155, 84, 0.055) 0%,
+    rgba(11, 18, 27, 0) 38%,
+    rgba(7, 10, 15, 0.35) 100%
+  );
+}
+
+.editorial-dropcap::first-letter {
+  float: left;
+  font-family: var(--font-serif);
+  font-size: 3.35rem;
+  line-height: 0.84;
+  padding-top: 0.18rem;
+  padding-right: 0.65rem;
+  padding-bottom: 0.1rem;
+  font-weight: 600;
+  color: var(--color-gold);
 }

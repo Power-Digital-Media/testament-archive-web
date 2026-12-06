@@ -33,20 +33,20 @@ export function SiteHeader() {
 
   return (
     <header className="sticky top-0 z-50 border-b border-bronze/20 bg-obsidian/92 backdrop-blur-md">
-      <div className="mx-auto flex h-[74px] max-w-7xl items-center justify-between gap-3 px-6 lg:px-8">
-        <Link href="/" className="group flex shrink-0 items-center gap-3">
+      <div className="mx-auto flex h-[68px] max-w-7xl items-center justify-between gap-2.5 px-4 sm:h-[74px] sm:gap-3 sm:px-6 lg:px-8">
+        <Link href="/" className="group flex min-w-0 items-center gap-2.5 sm:gap-3 xl:shrink-0">
           <img
             src="/brand/testament-archive-crest.webp"
             alt="The Testament Archive Institutional Crest"
             width={44}
             height={44}
-            className="h-11 w-11 shrink-0 object-contain transition-transform duration-200 group-hover:scale-105"
+            className="h-9 w-9 shrink-0 object-contain transition-transform duration-200 group-hover:scale-105 sm:h-11 sm:w-11"
           />
-          <div className="whitespace-nowrap">
-            <div className="font-serif text-base leading-tight font-semibold tracking-wide text-parchment transition-colors group-hover:text-gold sm:text-lg">
+          <div className="min-w-0 xl:shrink-0">
+            <div className="truncate font-serif text-[15px] leading-tight font-semibold tracking-wide text-parchment transition-colors group-hover:text-gold sm:text-lg xl:overflow-visible xl:whitespace-nowrap">
               THE TESTAMENT ARCHIVE
             </div>
-            <div className="font-mono text-[9px] leading-tight tracking-[0.16em] text-parchment-muted uppercase">
+            <div className="truncate font-mono text-[8px] leading-tight tracking-[0.1em] text-parchment-muted uppercase sm:text-[9px] sm:tracking-[0.16em] xl:overflow-visible xl:whitespace-nowrap">
               Biblical &amp; Archaeological Research
             </div>
           </div>
@@ -93,7 +93,7 @@ export function SiteHeader() {
         <button
           type="button"
           onClick={() => setMobileOpen((prev) => !prev)}
-          className="inline-flex items-center justify-center border border-bronze/30 p-2 text-parchment xl:hidden"
+          className="inline-flex shrink-0 items-center justify-center border border-bronze/30 p-2 text-parchment xl:hidden"
           aria-label="Toggle navigation menu"
           aria-expanded={mobileOpen}
         >

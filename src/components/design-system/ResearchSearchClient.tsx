@@ -12,6 +12,7 @@ import type {
   ConfidenceTierId,
   SearchDocument,
 } from "@/lib/archiveRepository";
+import type { CuratedVisualPlate } from "@/lib/visualCurator";
 import { cn } from "@/lib/utils";
 
 const KIND_TABS = [
@@ -28,10 +29,12 @@ export function ResearchSearchClient({
   documents,
   featuredArtifacts,
   paulUnknowns,
+  visualMap,
 }: {
   documents: SearchDocument[];
   featuredArtifacts: CanonicalArtifact[];
   paulUnknowns: string[];
+  visualMap?: Record<string, CuratedVisualPlate>;
 }) {
   const [query, setQuery] = useState("");
   const [activeTab, setActiveTab] = useState<string>("ALL");
@@ -178,51 +181,76 @@ export function ResearchSearchClient({
               </button>
             </div>
           ) : (
-            matches.slice(0, 32).map((doc) => (
-              <article
-                key={`${doc.kind}-${doc.id}`}
-                className="border border-bronze/25 bg-bathymetry p-6 transition-colors hover:border-bronze/60"
-              >
-                <div className="flex flex-wrap items-center justify-between gap-2">
-                  <div className="flex flex-wrap items-center gap-2 font-mono text-[11px] tracking-wider text-bronze uppercase">
-                    <span>{doc.kind.replace(/_/g, " ")}</span>
-                    <span>·</span>
-                    <span className="text-slate-archival">{doc.id}</span>
+            matches.slice(0, 32).map((doc) => {
+              const plate = visualMap?.[doc.id];
+              return (
+                <article
+                  key={`${doc.kind}-${doc.id}`}
+                  className="museum-card-sheen overflow-hidden border border-bronze/25 bg-bathymetry transition-colors hover:border-gold/60"
+                >
+                  <div className="grid sm:grid-cols-12">
+                    {plate && (
+                      <Link
+                        href={doc.href}
+                        className="museum-spotlight-stage group relative flex aspect-[16/9] items-center justify-center overflow-hidden border-b border-bronze/20 sm:col-span-4 sm:aspect-auto sm:border-r sm:border-b-0"
+                      >
+                        <img
+                          src={plate.imageUrl}
+                          alt={plate.alt}
+                          loading="lazy"
+                          className={cn(
+                            "h-full w-full transition-transform duration-500 group-hover:scale-105",
+                            plate.isSceneCover ? "object-cover" : "object-contain p-3.5"
+                          )}
+                        />
+                        <div className="pointer-events-none absolute inset-0 shadow-[inset_0_0_28px_rgba(7,10,15,0.68)]" />
+                      </Link>
+                    )}
+
+                    <div className={cn("p-6", plate ? "sm:col-span-8" : "sm:col-span-12")}>
+                      <div className="flex flex-wrap items-center justify-between gap-2">
+                        <div className="flex flex-wrap items-center gap-2 font-mono text-[11px] tracking-wider text-bronze uppercase">
+                          <span>{doc.kind.replace(/_/g, " ")}</span>
+                          <span>·</span>
+                          <span className="text-slate-archival">{doc.id}</span>
+                        </div>
+                        <div className="flex flex-wrap items-center gap-2">
+                          <EpistemicCategoryBadge category={doc.epistemic} />
+                          <TierBadge tier={doc.tier as ConfidenceTierId} />
+                        </div>
+                      </div>
+
+                      <h2 className="mt-3 font-serif text-2xl font-semibold text-parchment sm:text-3xl">
+                        <Link href={doc.href} className="hover:text-gold">
+                          {doc.title}
+                        </Link>
+                      </h2>
+
+                      <p className="mt-1 font-mono text-xs text-slate-archival">
+                        {doc.subtitle}
+                      </p>
+
+                      <p className="mt-3 line-clamp-3 text-sm leading-relaxed text-parchment-muted">
+                        {doc.summary}
+                      </p>
+
+                      <div className="mt-4 flex flex-wrap items-center justify-between gap-3 border-t border-bronze/15 pt-3.5 font-mono text-xs">
+                        <span className="text-slate-archival">
+                          {doc.has3d ? "3D Raking-Light Study Available" : doc.dateLabel}
+                        </span>
+                        <Link
+                          href={doc.href}
+                          className="inline-flex items-center gap-1.5 text-gold hover:underline"
+                        >
+                          Open Record Dossier
+                          <ArrowRight className="h-3.5 w-3.5" />
+                        </Link>
+                      </div>
+                    </div>
                   </div>
-                  <div className="flex flex-wrap items-center gap-2">
-                    <EpistemicCategoryBadge category={doc.epistemic} />
-                    <TierBadge tier={doc.tier as ConfidenceTierId} />
-                  </div>
-                </div>
-
-                <h2 className="mt-3 font-serif text-2xl font-semibold text-parchment sm:text-3xl">
-                  <Link href={doc.href} className="hover:text-gold">
-                    {doc.title}
-                  </Link>
-                </h2>
-
-                <p className="mt-1 font-mono text-xs text-slate-archival">
-                  {doc.subtitle}
-                </p>
-
-                <p className="mt-3 text-sm leading-relaxed text-parchment-muted">
-                  {doc.summary}
-                </p>
-
-                <div className="mt-4 flex flex-wrap items-center justify-between gap-3 border-t border-bronze/15 pt-3.5 font-mono text-xs">
-                  <span className="text-slate-archival">
-                    {doc.has3d ? "3D Raking-Light Study Available" : doc.dateLabel}
-                  </span>
-                  <Link
-                    href={doc.href}
-                    className="inline-flex items-center gap-1.5 text-gold hover:underline"
-                  >
-                    Open Record Dossier
-                    <ArrowRight className="h-3.5 w-3.5" />
-                  </Link>
-                </div>
-              </article>
-            ))
+                </article>
+              );
+            })
           )}
         </div>
 

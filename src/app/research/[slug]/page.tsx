@@ -7,6 +7,7 @@ import {
   EpistemicCategoryBadge,
   TierBadge,
 } from "@/components/design-system/EpistemicBadges";
+import { MuseumPlateStage } from "@/components/design-system/MuseumPlateStage";
 import { ScholarlyStudyMonograph } from "@/components/design-system/ScholarlyStudyMonograph";
 import { ArchiveRepository } from "@/lib/archiveRepository";
 import {
@@ -15,6 +16,7 @@ import {
   extractDossierKeywords,
   extractDossierLeadAbstract,
 } from "@/lib/seoSchema";
+import { resolveClaimVisual } from "@/lib/visualCurator";
 
 export function generateStaticParams() {
   return ArchiveRepository.listClaims().map((c) => ({ slug: c.slug }));
@@ -71,6 +73,7 @@ export default async function ResearchClaimDetailPage({
     return s ? `${s.authorOrInstitution}, ${s.title} (${sc.locator})` : sc.sourceId;
   });
   const { faqs, jsonLd } = buildClaimFaqAndGraph(claim, citationTitles, asOfDate);
+  const heroPlate = resolveClaimVisual(claim);
 
   return (
     <div className="py-12 sm:py-16">
@@ -96,27 +99,40 @@ export default async function ResearchClaimDetailPage({
           />
         </div>
 
-        <header className="mt-8 max-w-4xl border-b border-bronze/25 pb-10">
-          <div className="flex flex-wrap items-center gap-2.5">
-            <EpistemicCategoryBadge category={claim.epistemicCategory} />
-            <TierBadge tier={claim.confidenceLevel} />
-            <span className="font-mono text-xs text-bronze">
-              {claim.historicalPeriodOrDate}
-            </span>
+        <header className="mt-8 grid items-center gap-8 border-b border-bronze/25 pb-10 lg:grid-cols-12">
+          <div className={heroPlate ? "lg:col-span-7" : "lg:col-span-12"}>
+            <div className="flex flex-wrap items-center gap-2.5">
+              <EpistemicCategoryBadge category={claim.epistemicCategory} />
+              <TierBadge tier={claim.confidenceLevel} />
+              <span className="font-mono text-xs text-bronze">
+                {claim.historicalPeriodOrDate}
+              </span>
+            </div>
+
+            <h1 className="mt-4 font-serif text-4xl leading-tight font-semibold text-parchment sm:text-5xl">
+              {claim.subject}
+            </h1>
+
+            <p className="mt-5 text-base leading-relaxed text-parchment sm:text-lg">
+              {claim.claimStatement}
+            </p>
+
+            <div className="mt-4 border-l-2 border-gold bg-bathymetry px-4 py-3 font-mono text-xs text-parchment-muted">
+              <strong className="text-parchment">Evidentiary Scope:</strong>{" "}
+              {claim.evidenceScope}
+            </div>
           </div>
 
-          <h1 className="mt-4 font-serif text-4xl leading-tight font-semibold text-parchment sm:text-5xl">
-            {claim.subject}
-          </h1>
-
-          <p className="mt-5 text-base leading-relaxed text-parchment sm:text-lg">
-            {claim.claimStatement}
-          </p>
-
-          <div className="mt-4 border-l-2 border-gold bg-bathymetry px-4 py-3 font-mono text-xs text-parchment-muted">
-            <strong className="text-parchment">Evidentiary Scope:</strong>{" "}
-            {claim.evidenceScope}
-          </div>
+          {heroPlate && (
+            <div className="lg:col-span-5">
+              <MuseumPlateStage
+                plate={heroPlate}
+                href={heroPlate.artifactSlug ? `/artifacts/${heroPlate.artifactSlug}/` : undefined}
+                aspectClass="aspect-[16/10]"
+                showCaptionBar
+              />
+            </div>
+          )}
         </header>
 
         <div className="mt-12 grid gap-10 lg:grid-cols-12">
@@ -209,7 +225,7 @@ export default async function ResearchClaimDetailPage({
             {linkedArtifacts.length > 0 && (
               <div className="border border-bronze/30 bg-bathymetry p-6">
                 <div className="font-mono text-xs tracking-[0.18em] text-bronze uppercase">
-                  Material &amp; Manuscript Witnesses
+                  Material &amp; Manuscript Witnesses ({linkedArtifacts.length})
                 </div>
                 <ul className="mt-4 space-y-3">
                   {linkedArtifacts.map(
@@ -218,13 +234,25 @@ export default async function ResearchClaimDetailPage({
                         <li key={art.id}>
                           <Link
                             href={`/artifacts/${art.slug}/`}
-                            className="block border border-bronze/20 bg-obsidian p-3 hover:border-gold"
+                            className="group flex items-center gap-3.5 border border-bronze/20 bg-obsidian p-3 transition-colors hover:border-gold"
                           >
-                            <div className="font-mono text-[10px] text-gold">
-                              {art.id}
-                            </div>
-                            <div className="mt-0.5 font-serif text-lg font-semibold text-parchment">
-                              {art.title}
+                            {art.imageUrl && (
+                              <div className="museum-spotlight-stage h-16 w-20 shrink-0 overflow-hidden border border-bronze/25">
+                                <img
+                                  src={art.imageUrl}
+                                  alt={art.title}
+                                  loading="lazy"
+                                  className="h-full w-full object-cover transition-transform duration-300 group-hover:scale-105"
+                                />
+                              </div>
+                            )}
+                            <div className="min-w-0 flex-1">
+                              <div className="truncate font-mono text-[10px] text-gold">
+                                {art.accession}
+                              </div>
+                              <div className="mt-0.5 line-clamp-2 font-serif text-base leading-snug font-semibold text-parchment group-hover:text-gold">
+                                {art.title}
+                              </div>
                             </div>
                           </Link>
                         </li>

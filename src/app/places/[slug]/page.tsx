@@ -5,6 +5,8 @@ import { ExternalLink } from "lucide-react";
 import { CitationExportDrawer } from "@/components/design-system/CitationExportDrawer";
 import { CuratorialFaqLedger } from "@/components/design-system/CuratorialFaqLedger";
 import { TierBadge } from "@/components/design-system/EpistemicBadges";
+import { MuseumPlateStage } from "@/components/design-system/MuseumPlateStage";
+import { PleiadesMiniAtlas } from "@/components/design-system/PleiadesMiniAtlas";
 import { ScholarlyStudyMonograph } from "@/components/design-system/ScholarlyStudyMonograph";
 import { ArchiveRepository } from "@/lib/archiveRepository";
 import {
@@ -13,6 +15,7 @@ import {
   extractDossierKeywords,
   extractDossierLeadAbstract,
 } from "@/lib/seoSchema";
+import { resolvePlaceVisual } from "@/lib/visualCurator";
 
 export function generateStaticParams() {
   return ArchiveRepository.listPlaces().map((p) => ({ slug: p.slug }));
@@ -64,6 +67,7 @@ export default async function PlaceDetailPage({
   const people = ArchiveRepository.getPeopleForPlace(place.id);
   const asOfDate = ArchiveRepository.getAsOfDate();
   const { faqs, jsonLd } = buildPlaceFaqAndGraph(place, asOfDate);
+  const heroPlate = resolvePlaceVisual(place);
 
   return (
     <div className="py-12 sm:py-16">
@@ -88,25 +92,46 @@ export default async function PlaceDetailPage({
           />
         </div>
 
-        <header className="mt-8 max-w-4xl border-b border-bronze/25 pb-10">
-          <div className="flex flex-wrap items-center gap-3">
-            <span className="font-mono text-xs tracking-wider text-bronze uppercase">
-              {place.placeType.replace(/_/g, " ")} · {place.province1stC}
-            </span>
-            <TierBadge tier={place.coordinateConfidence} />
+        <header className="mt-8 grid items-center gap-8 border-b border-bronze/25 pb-10 lg:grid-cols-12">
+          <div className="lg:col-span-7">
+            <div className="flex flex-wrap items-center gap-3">
+              <span className="font-mono text-xs tracking-wider text-bronze uppercase">
+                {place.placeType.replace(/_/g, " ")} · {place.province1stC}
+              </span>
+              <TierBadge tier={place.coordinateConfidence} />
+            </div>
+
+            <h1 className="mt-4 font-serif text-4xl font-semibold text-parchment sm:text-5xl">
+              {place.ancientName}
+            </h1>
+            <p className="mt-2 font-mono text-xs text-slate-archival">
+              Modern Location: {place.modernName}, {place.modernCountry} ·{" "}
+              {place.latitude.toFixed(4)}°N, {place.longitude.toFixed(4)}°E
+            </p>
+
+            <p className="mt-5 text-base leading-relaxed text-parchment-muted sm:text-lg">
+              {place.archaeologicalSummary}
+            </p>
           </div>
 
-          <h1 className="mt-4 font-serif text-4xl font-semibold text-parchment sm:text-5xl">
-            {place.ancientName}
-          </h1>
-          <p className="mt-2 font-mono text-xs text-slate-archival">
-            Modern Location: {place.modernName}, {place.modernCountry} ·{" "}
-            {place.latitude.toFixed(4)}°N, {place.longitude.toFixed(4)}°E
-          </p>
-
-          <p className="mt-5 text-base leading-relaxed text-parchment-muted sm:text-lg">
-            {place.archaeologicalSummary}
-          </p>
+          <div className="space-y-4 lg:col-span-5">
+            {heroPlate ? (
+              <MuseumPlateStage
+                plate={heroPlate}
+                href={heroPlate.artifactSlug ? `/artifacts/${heroPlate.artifactSlug}/` : undefined}
+                aspectClass="aspect-[16/10]"
+                showCaptionBar
+              />
+            ) : (
+              <PleiadesMiniAtlas
+                latitude={place.latitude}
+                longitude={place.longitude}
+                siteLabel={place.ancientName}
+                pleiadesId={place.pleiadesId}
+                className="aspect-[16/10]"
+              />
+            )}
+          </div>
         </header>
 
         <div className="mt-12 grid gap-10 lg:grid-cols-12">
@@ -134,6 +159,16 @@ export default async function PlaceDetailPage({
           </div>
 
           <aside className="space-y-6 lg:col-span-4">
+            {heroPlate && (
+              <PleiadesMiniAtlas
+                latitude={place.latitude}
+                longitude={place.longitude}
+                siteLabel={place.ancientName}
+                pleiadesId={place.pleiadesId}
+                className="aspect-[16/10]"
+              />
+            )}
+
             {place.pleiadesUri && (
               <a
                 href={place.pleiadesUri}
@@ -156,13 +191,25 @@ export default async function PlaceDetailPage({
                     <li key={art.id}>
                       <Link
                         href={`/artifacts/${art.slug}/`}
-                        className="block border border-bronze/20 bg-obsidian p-3 hover:border-gold"
+                        className="group flex items-center gap-3.5 border border-bronze/20 bg-obsidian p-3 transition-colors hover:border-gold"
                       >
-                        <div className="font-mono text-[10px] text-gold">
-                          {art.accession}
-                        </div>
-                        <div className="mt-0.5 font-serif text-lg font-semibold text-parchment">
-                          {art.title}
+                        {art.imageUrl && (
+                          <div className="museum-spotlight-stage h-16 w-20 shrink-0 overflow-hidden border border-bronze/25">
+                            <img
+                              src={art.imageUrl}
+                              alt={art.title}
+                              loading="lazy"
+                              className="h-full w-full object-cover transition-transform duration-300 group-hover:scale-105"
+                            />
+                          </div>
+                        )}
+                        <div className="min-w-0 flex-1">
+                          <div className="truncate font-mono text-[10px] text-gold">
+                            {art.accession}
+                          </div>
+                          <div className="mt-0.5 line-clamp-2 font-serif text-base leading-snug font-semibold text-parchment group-hover:text-gold">
+                            {art.title}
+                          </div>
                         </div>
                       </Link>
                     </li>

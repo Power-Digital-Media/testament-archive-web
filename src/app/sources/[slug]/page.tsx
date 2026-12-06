@@ -5,6 +5,7 @@ import { ExternalLink } from "lucide-react";
 import { CitationExportDrawer } from "@/components/design-system/CitationExportDrawer";
 import { CuratorialFaqLedger } from "@/components/design-system/CuratorialFaqLedger";
 import { EpistemicCategoryBadge } from "@/components/design-system/EpistemicBadges";
+import { MuseumPlateStage } from "@/components/design-system/MuseumPlateStage";
 import { ScholarlyStudyMonograph } from "@/components/design-system/ScholarlyStudyMonograph";
 import { ArchiveRepository } from "@/lib/archiveRepository";
 import {
@@ -13,6 +14,7 @@ import {
   extractDossierKeywords,
   extractDossierLeadAbstract,
 } from "@/lib/seoSchema";
+import { resolveSourceVisual } from "@/lib/visualCurator";
 
 export function generateStaticParams() {
   return ArchiveRepository.listSources().map((s) => ({ slug: s.slug }));
@@ -68,6 +70,7 @@ export default async function SourceDetailPage({
   const artifacts = ArchiveRepository.getArtifactsForSource(src.id);
   const asOfDate = ArchiveRepository.getAsOfDate();
   const { jsonLd, faqs } = buildSourceGraphAndFaqs(src, asOfDate);
+  const heroPlate = resolveSourceVisual(src);
 
   return (
     <div className="py-12 sm:py-16">
@@ -92,20 +95,33 @@ export default async function SourceDetailPage({
           />
         </div>
 
-        <header className="mt-8 max-w-4xl border-b border-bronze/25 pb-10">
-          <div className="flex flex-wrap items-center gap-2.5">
-            <EpistemicCategoryBadge category={src.epistemicCategory} />
-            <span className="font-mono text-xs text-gold">
-              {src.compositionDate} · {src.originalLanguage}
-            </span>
+        <header className="mt-8 grid items-center gap-8 border-b border-bronze/25 pb-10 lg:grid-cols-12">
+          <div className={heroPlate ? "lg:col-span-7" : "lg:col-span-12"}>
+            <div className="flex flex-wrap items-center gap-2.5">
+              <EpistemicCategoryBadge category={src.epistemicCategory} />
+              <span className="font-mono text-xs text-gold">
+                {src.compositionDate} · {src.originalLanguage}
+              </span>
+            </div>
+
+            <h1 className="mt-4 font-serif text-4xl font-semibold text-parchment sm:text-5xl">
+              {src.authorOrInstitution} — <em>{src.title}</em>
+            </h1>
+            <p className="mt-2 font-mono text-sm text-bronze">
+              Locator: {src.locator} · Edition: {src.editionOrPublication}
+            </p>
           </div>
 
-          <h1 className="mt-4 font-serif text-4xl font-semibold text-parchment sm:text-5xl">
-            {src.authorOrInstitution} — <em>{src.title}</em>
-          </h1>
-          <p className="mt-2 font-mono text-sm text-bronze">
-            Locator: {src.locator} · Edition: {src.editionOrPublication}
-          </p>
+          {heroPlate && (
+            <div className="lg:col-span-5">
+              <MuseumPlateStage
+                plate={heroPlate}
+                href={heroPlate.artifactSlug ? `/artifacts/${heroPlate.artifactSlug}/` : undefined}
+                aspectClass="aspect-[16/10]"
+                showCaptionBar
+              />
+            </div>
+          )}
         </header>
 
         <div className="mt-12 grid gap-10 lg:grid-cols-12">

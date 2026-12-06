@@ -7,6 +7,7 @@ import {
   EpistemicCategoryBadge,
   TierBadge,
 } from "@/components/design-system/EpistemicBadges";
+import { MuseumPlateStage } from "@/components/design-system/MuseumPlateStage";
 import { ScholarlyStudyMonograph } from "@/components/design-system/ScholarlyStudyMonograph";
 import { ArchiveRepository } from "@/lib/archiveRepository";
 import {
@@ -15,6 +16,7 @@ import {
   extractDossierKeywords,
   extractDossierLeadAbstract,
 } from "@/lib/seoSchema";
+import { resolveEventVisual } from "@/lib/visualCurator";
 
 export function generateStaticParams() {
   return ArchiveRepository.listEvents().map((e) => ({ slug: e.slug }));
@@ -67,6 +69,7 @@ export default async function EventDetailPage({
 
   const asOfDate = ArchiveRepository.getAsOfDate();
   const { faqs, jsonLd } = buildEventFaqAndGraph(ev, asOfDate);
+  const heroPlate = resolveEventVisual(ev);
 
   return (
     <div className="py-12 sm:py-16">
@@ -91,25 +94,38 @@ export default async function EventDetailPage({
           />
         </div>
 
-        <header className="mt-8 max-w-4xl border-b border-bronze/25 pb-10">
-          <div className="flex flex-wrap items-center gap-2.5">
-            <span className="font-mono text-xs font-semibold text-gold uppercase">
-              {ev.dateDisplay}
-            </span>
-            <span className="border border-bronze/30 bg-bathymetry px-2.5 py-0.5 font-mono text-[10px] text-slate-archival uppercase">
-              {ev.datePrecision.replace(/_/g, " ")}
-            </span>
-            <EpistemicCategoryBadge category={ev.epistemicCategory} />
-            <TierBadge tier={ev.confidenceLevel} />
+        <header className="mt-8 grid items-center gap-8 border-b border-bronze/25 pb-10 lg:grid-cols-12">
+          <div className={heroPlate ? "lg:col-span-7" : "lg:col-span-12"}>
+            <div className="flex flex-wrap items-center gap-2.5">
+              <span className="font-mono text-xs font-semibold text-gold uppercase">
+                {ev.dateDisplay}
+              </span>
+              <span className="border border-bronze/30 bg-bathymetry px-2.5 py-0.5 font-mono text-[10px] text-slate-archival uppercase">
+                {ev.datePrecision.replace(/_/g, " ")}
+              </span>
+              <EpistemicCategoryBadge category={ev.epistemicCategory} />
+              <TierBadge tier={ev.confidenceLevel} />
+            </div>
+
+            <h1 className="mt-4 font-serif text-4xl font-semibold text-parchment sm:text-5xl">
+              {ev.title}
+            </h1>
+
+            <p className="mt-4 text-base leading-relaxed text-parchment-muted sm:text-lg">
+              {ev.eventSummary}
+            </p>
           </div>
 
-          <h1 className="mt-4 font-serif text-4xl font-semibold text-parchment sm:text-5xl">
-            {ev.title}
-          </h1>
-
-          <p className="mt-4 text-base leading-relaxed text-parchment-muted sm:text-lg">
-            {ev.eventSummary}
-          </p>
+          {heroPlate && (
+            <div className="lg:col-span-5">
+              <MuseumPlateStage
+                plate={heroPlate}
+                href={heroPlate.artifactSlug ? `/artifacts/${heroPlate.artifactSlug}/` : undefined}
+                aspectClass="aspect-[16/10]"
+                showCaptionBar
+              />
+            </div>
+          )}
         </header>
 
         <div className="mt-12 grid gap-10 lg:grid-cols-12">

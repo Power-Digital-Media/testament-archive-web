@@ -4,6 +4,7 @@ import { ArrowRight } from "lucide-react";
 import { ChronologicalTimelineClient } from "@/components/design-system/ChronologicalTimelineClient";
 import { ArchiveRepository } from "@/lib/archiveRepository";
 import { buildCollectionHubGraph, buildInstitutionalMetadata } from "@/lib/seoSchema";
+import { resolveEventVisual, type CuratedVisualPlate } from "@/lib/visualCurator";
 
 export const metadata: Metadata = buildInstitutionalMetadata({
   title: "Dated Historical & Biblical Events — Epigraphic Chronology",
@@ -22,6 +23,11 @@ export const metadata: Metadata = buildInstitutionalMetadata({
 export default function EventsIndexPage() {
   const events = ArchiveRepository.listEvents();
   const periods = ArchiveRepository.listPeriods();
+  const eventVisualMap: Record<string, CuratedVisualPlate> = {};
+  for (const ev of events) {
+    const vp = resolveEventVisual(ev);
+    if (vp) eventVisualMap[ev.id] = vp;
+  }
   const jsonLd = buildCollectionHubGraph({
     title: "Dated Historical & Biblical Events",
     description:
@@ -65,7 +71,11 @@ export default function EventsIndexPage() {
         </div>
 
         <div className="mt-10">
-          <ChronologicalTimelineClient events={events} periods={periods} />
+          <ChronologicalTimelineClient
+            events={events}
+            periods={periods}
+            visualMap={eventVisualMap}
+          />
         </div>
       </div>
     </div>

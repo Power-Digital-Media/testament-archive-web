@@ -16,7 +16,13 @@ import { ArchiveRepository } from "@/lib/archiveRepository";
 import { ActsCommaWidget } from "@/components/ActsCommaWidget";
 import { ChannelTrailerShowcase } from "@/components/design-system/ChannelTrailerShowcase";
 import { CuratorialFaqLedger } from "@/components/design-system/CuratorialFaqLedger";
+import { MuseumPlateStage } from "@/components/design-system/MuseumPlateStage";
 import { buildHomeDatasetGraph, type CuratorialFaqItem } from "@/lib/seoSchema";
+import {
+  EPISODE_SLATE_VISUALS,
+  getCuratedHomeShowcaseArtifacts,
+  plateFromArtifact,
+} from "@/lib/visualCurator";
 
 const HOME_FAQS: CuratorialFaqItem[] = [
   {
@@ -46,7 +52,7 @@ export default function HomePage() {
     as: "image",
     fetchPriority: "high",
   });
-  const heroPlates = ArchiveRepository.listIllustratedArtifacts().slice(0, 4);
+  const heroPlates = getCuratedHomeShowcaseArtifacts();
   const asOfDate = ArchiveRepository.getAsOfDate();
   const homeDatasetJsonLd = buildHomeDatasetGraph(asOfDate);
 
@@ -320,35 +326,113 @@ export default function HomePage() {
           </div>
 
           <div className="mt-10 grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
-            {heroPlates.map((plate) => (
-              <Link
-                key={plate.id}
-                href={`/artifacts/${plate.slug}/`}
-                className="group flex flex-col border border-bronze/25 bg-obsidian transition-colors hover:border-gold/60"
-              >
-                <div className="aspect-square overflow-hidden bg-obsidian p-4">
-                  {plate.imageUrl && (
-                    <img
-                      src={plate.imageUrl}
-                      alt={plate.title}
-                      width={plate.imageWidth ?? 1200}
-                      height={plate.imageHeight ?? 1200}
-                      decoding="async"
-                      className="h-full w-full object-contain transition-transform duration-500 group-hover:scale-105"
-                      loading="lazy"
+            {heroPlates.map((plate) => {
+              const vp = plateFromArtifact(plate);
+              return (
+                <Link
+                  key={plate.id}
+                  href={`/artifacts/${plate.slug}/`}
+                  className="museum-card-sheen group flex flex-col border border-bronze/25 bg-obsidian transition-colors hover:border-gold/60"
+                >
+                  {vp ? (
+                    <MuseumPlateStage
+                      plate={vp}
+                      aspectClass="aspect-[4/3]"
+                      className="border-0 border-b border-bronze/20"
                     />
-                  )}
-                </div>
-                <div className="flex flex-1 flex-col border-t border-bronze/15 p-4">
-                  <span className="font-mono text-[10px] text-bronze uppercase">
-                    {plate.dateDisplay.split("(")[0].trim()}
+                  ) : null}
+                  <div className="flex flex-1 flex-col p-4">
+                    <span className="font-mono text-[10px] text-bronze uppercase">
+                      {plate.dateDisplay.split("(")[0].trim()}
+                    </span>
+                    <h3 className="mt-1 font-serif text-lg leading-snug font-semibold text-parchment group-hover:text-gold">
+                      {plate.title}
+                    </h3>
+                    <p className="mt-1.5 font-mono text-[11px] text-slate-archival">
+                      {plate.accession}
+                    </p>
+                  </div>
+                </Link>
+              );
+            })}
+          </div>
+        </div>
+      </section>
+
+      {/* ILLUSTRATED DEPARTMENT PORTALS */}
+      <section className="border-b border-bronze/20 py-18">
+        <div className="mx-auto max-w-7xl px-6 lg:px-8">
+          <div className="flex flex-wrap items-end justify-between gap-4">
+            <div>
+              <span className="font-mono text-xs tracking-[0.2em] text-bronze uppercase">
+                Curatorial Departments &amp; Galleries
+              </span>
+              <h2 className="mt-2 font-serif text-3xl font-semibold text-parchment sm:text-4xl">
+                Explore the Archive by Discipline
+              </h2>
+            </div>
+          </div>
+
+          <div className="mt-8 grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
+            {[
+              {
+                href: "/people/",
+                kicker: "Dept B · Prosopography",
+                title: "Historical & Biblical Figures",
+                desc: "Saul of Tarsus, Caiaphas, Pilate, Gamaliel, and Aretas IV—paired with excavated material witnesses.",
+                img: "/vault-media/plates/tarsus-roman-civic-agora-bilingual-paulos-honorific-stele-study-71d62d7c.webp",
+              },
+              {
+                href: "/places/",
+                kicker: "Dept F · Pleiades GIS",
+                title: "Archaeological Sites & Atlas",
+                desc: "Tarsus, Jerusalem, Caesarea Maritima, Damascus, Antioch, and Petra mapped with live GIS coordinates.",
+                img: "/vault-media/plates/pre-70-herodian-temple-soreg-balustrade-warning-slab-and-14-hel-steps-8569ebee.webp",
+              },
+              {
+                href: "/topics/",
+                kicker: "Dept A · Koine Syntax",
+                title: "Passages & Study Monographs",
+                desc: "Interactive Greek majuscule exhibits, dual-naming papyri, and primary textual studies.",
+                img: "/vault-media/plates/roman-provincial-tabularium-bilingual-ho-kai-qui-et-archive-study-ccb926e4.webp",
+              },
+              {
+                href: "/museum/world-of-saul/",
+                kicker: "Dept J · WebGL & UE 5.8",
+                title: "3D Virtual Museum Wing",
+                desc: "Inspect inscriptions, coins, and architectural reconstructions under interactive grazing raking light.",
+                img: "/vault-media/plates/paphos-proconsular-tribunal-sella-curulis-sergius-paulus-study-d67a3d2b.webp",
+              },
+            ].map((card) => (
+              <Link
+                key={card.href}
+                href={card.href}
+                className="museum-card-sheen group flex flex-col overflow-hidden border border-bronze/30 bg-bathymetry transition-colors hover:border-gold"
+              >
+                <div className="relative aspect-[16/10] w-full overflow-hidden bg-obsidian">
+                  <img
+                    src={card.img}
+                    alt={card.title}
+                    loading="lazy"
+                    className="h-full w-full object-cover opacity-90 transition-transform duration-500 group-hover:scale-105 group-hover:opacity-100"
+                  />
+                  <div className="pointer-events-none absolute inset-0 bg-gradient-to-t from-bathymetry via-obsidian/20 to-transparent" />
+                  <span className="absolute top-2.5 left-2.5 border border-bronze/45 bg-obsidian/90 px-2 py-0.5 font-mono text-[10px] tracking-wider text-gold uppercase">
+                    {card.kicker}
                   </span>
-                  <h3 className="mt-1 font-serif text-lg font-semibold text-parchment group-hover:text-gold">
-                    {plate.title}
-                  </h3>
-                  <p className="mt-1 font-mono text-[11px] text-slate-archival">
-                    {plate.accession}
-                  </p>
+                </div>
+                <div className="flex flex-1 flex-col justify-between p-5">
+                  <div>
+                    <h3 className="font-serif text-xl font-semibold text-parchment group-hover:text-gold">
+                      {card.title}
+                    </h3>
+                    <p className="mt-2 text-xs leading-relaxed text-parchment-muted">
+                      {card.desc}
+                    </p>
+                  </div>
+                  <span className="mt-4 inline-flex items-center gap-1.5 font-mono text-[11px] text-gold uppercase">
+                    Enter Wing <ArrowRight className="h-3.5 w-3.5" />
+                  </span>
                 </div>
               </Link>
             ))}
@@ -369,28 +453,44 @@ export default function HomePage() {
                 Paul: The Journeys That Changed the Ancient World
               </h2>
               <div className="mt-8 space-y-4">
-                {SEASON_01_SLATE.map((ep) => (
-                  <Link
-                    key={ep.ep}
-                    href={ep.href}
-                    className="block border border-bronze/25 bg-bathymetry p-5 transition-colors hover:border-bronze/60"
-                  >
-                    <div className="flex flex-wrap items-center justify-between gap-2">
-                      <span className="font-mono text-xs font-semibold text-gold uppercase">
-                        {ep.ep}
-                      </span>
-                      <span className="font-mono text-[11px] text-slate-archival">
-                        {ep.status}
-                      </span>
-                    </div>
-                    <h3 className="mt-1.5 font-serif text-xl font-semibold text-parchment">
-                      {ep.title}
-                    </h3>
-                    <p className="mt-1.5 text-sm leading-relaxed text-parchment-muted">
-                      {ep.scope}
-                    </p>
-                  </Link>
-                ))}
+                {SEASON_01_SLATE.map((ep) => {
+                  const epVis = EPISODE_SLATE_VISUALS[ep.ep];
+                  return (
+                    <Link
+                      key={ep.ep}
+                      href={ep.href}
+                      className="museum-card-sheen group grid overflow-hidden border border-bronze/25 bg-bathymetry transition-colors hover:border-gold/60 sm:grid-cols-12"
+                    >
+                      {epVis && (
+                        <div className="museum-spotlight-stage relative aspect-[16/9] overflow-hidden sm:col-span-4 sm:aspect-auto">
+                          <img
+                            src={epVis.imageUrl}
+                            alt={epVis.caption}
+                            loading="lazy"
+                            className="h-full w-full object-cover opacity-90 transition-transform duration-500 group-hover:scale-105 group-hover:opacity-100"
+                          />
+                          <div className="pointer-events-none absolute inset-0 shadow-[inset_0_0_28px_rgba(7,10,15,0.7)]" />
+                        </div>
+                      )}
+                      <div className="p-5 sm:col-span-8">
+                        <div className="flex flex-wrap items-center justify-between gap-2">
+                          <span className="font-mono text-xs font-semibold text-gold uppercase">
+                            {ep.ep}
+                          </span>
+                          <span className="font-mono text-[11px] text-slate-archival">
+                            {ep.status}
+                          </span>
+                        </div>
+                        <h3 className="mt-1.5 font-serif text-xl font-semibold text-parchment group-hover:text-gold">
+                          {ep.title}
+                        </h3>
+                        <p className="mt-1.5 text-sm leading-relaxed text-parchment-muted">
+                          {ep.scope}
+                        </p>
+                      </div>
+                    </Link>
+                  );
+                })}
               </div>
             </div>
 

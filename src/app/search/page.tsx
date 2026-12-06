@@ -2,6 +2,11 @@ import type { Metadata } from "next";
 import { ResearchSearchClient } from "@/components/design-system/ResearchSearchClient";
 import { ArchiveRepository } from "@/lib/archiveRepository";
 import { buildInstitutionalMetadata } from "@/lib/seoSchema";
+import {
+  getCuratedHomeShowcaseArtifacts,
+  resolveSearchDocVisual,
+  type CuratedVisualPlate,
+} from "@/lib/visualCurator";
 
 // Internal search utility route: canonicalized to `/research/` and marked `noindex, follow`
 // per Google Search Central guidelines so `/search/` never duplicates `/research/` in SERPs.
@@ -16,8 +21,13 @@ export const metadata: Metadata = buildInstitutionalMetadata({
 
 export default function SearchUtilityPage() {
   const docs = ArchiveRepository.getSearchIndex();
-  const featuredArtifacts = ArchiveRepository.listIllustratedArtifacts();
+  const featuredArtifacts = getCuratedHomeShowcaseArtifacts();
   const paul = ArchiveRepository.getPersonBySlug("paul-of-tarsus");
+  const searchVisualMap: Record<string, CuratedVisualPlate> = {};
+  for (const doc of docs) {
+    const vp = resolveSearchDocVisual(doc);
+    if (vp) searchVisualMap[doc.id] = vp;
+  }
 
   return (
     <div className="py-14 sm:py-18">
@@ -30,9 +40,9 @@ export default function SearchUtilityPage() {
             Search The Testament Archive
           </h1>
           <p className="mt-3 text-sm leading-relaxed text-parchment-muted sm:text-base">
-            Filter across 138 source-bound records by original-language terms, museum
-            accession numbers, historical figures, Pleiades GIS locations, or evidentiary
-            tier.
+            Filter across {docs.length} source-bound records by original-language terms,
+            museum accession numbers, historical figures, Pleiades GIS locations, or
+            evidentiary tier.
           </p>
         </div>
 
@@ -40,6 +50,7 @@ export default function SearchUtilityPage() {
           documents={docs}
           featuredArtifacts={featuredArtifacts}
           paulUnknowns={paul?.explicitUnknowns ?? []}
+          visualMap={searchVisualMap}
         />
       </div>
     </div>

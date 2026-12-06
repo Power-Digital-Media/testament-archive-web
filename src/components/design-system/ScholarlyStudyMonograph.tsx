@@ -290,17 +290,26 @@ export function ScholarlyStudyMonograph({
           <article
             key={sec.heading}
             id={`study-sec-${idx + 1}`}
-            className="scroll-mt-24 border border-bronze/25 bg-bathymetry/65 p-6 sm:p-9"
+            className="museum-card-sheen relative scroll-mt-24 overflow-hidden border border-bronze/25 bg-bathymetry/75 p-6 sm:p-9"
           >
-            <div className="font-mono text-[11px] tracking-[0.2em] text-bronze uppercase">
+            <span
+              aria-hidden="true"
+              className="pointer-events-none absolute top-3 right-5 select-none font-serif text-6xl font-semibold text-gold/8 sm:text-7xl"
+            >
+              0{idx + 1}
+            </span>
+            <div className="font-mono text-[11px] tracking-[0.2em] text-gold uppercase">
               {sec.kicker}
             </div>
-            <h3 className="mt-2 font-serif text-2xl leading-snug font-semibold text-parchment sm:text-3xl">
+            <h3 className="mt-2 max-w-3xl font-serif text-2xl leading-snug font-semibold text-parchment sm:text-3xl">
               {sec.heading}
             </h3>
-            <div className="mt-5 max-w-4xl space-y-4 text-[15.5px] leading-[1.8] text-parchment-muted sm:text-base">
+            <div className="mt-5 max-w-4xl space-y-4 text-[15.5px] leading-[1.82] text-parchment-muted sm:text-base">
               {sec.paragraphs.map((para, pIdx) => (
-                <p key={pIdx}>
+                <p
+                  key={pIdx}
+                  className={idx === 0 && pIdx === 0 ? "editorial-dropcap" : undefined}
+                >
                   {renderParagraphWithEntityLinks(para, recordId, linkedTargets)}
                 </p>
               ))}

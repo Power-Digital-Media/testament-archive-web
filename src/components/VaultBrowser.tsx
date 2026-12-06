@@ -77,12 +77,34 @@ export function VaultBrowser({ artifacts }: { artifacts: VaultBrowserItem[] }) {
         {filtered.map((item) => (
           <article
             key={item.id}
-            className="group flex flex-col border border-bronze/25 bg-bathymetry transition-colors hover:border-bronze/60"
+            className="museum-card-sheen group flex flex-col border border-bronze/25 bg-bathymetry transition-colors hover:border-gold/60"
           >
             <Link
               href={`/artifacts/${item.slug}/`}
-              className="relative flex aspect-[4/3] w-full items-center justify-center overflow-hidden bg-obsidian p-4"
+              className={cn(
+                "museum-spotlight-stage relative flex aspect-[4/3] w-full items-center justify-center overflow-hidden",
+                item.id.startsWith("ART-REC-3D-") || item.imageUrl?.includes("ue57-")
+                  ? "p-0"
+                  : "p-5"
+              )}
             >
+              <span
+                aria-hidden="true"
+                className="pointer-events-none absolute top-2 left-2 z-10 h-2.5 w-2.5 border-t border-l border-gold/55"
+              />
+              <span
+                aria-hidden="true"
+                className="pointer-events-none absolute top-2 right-2 z-10 h-2.5 w-2.5 border-t border-r border-gold/55"
+              />
+              <span
+                aria-hidden="true"
+                className="pointer-events-none absolute bottom-2 left-2 z-10 h-2.5 w-2.5 border-b border-l border-gold/55"
+              />
+              <span
+                aria-hidden="true"
+                className="pointer-events-none absolute right-2 bottom-2 z-10 h-2.5 w-2.5 border-r border-b border-gold/55"
+              />
+
               {item.imageUrl ? (
                 <img
                   src={item.imageUrl}
@@ -90,26 +112,39 @@ export function VaultBrowser({ artifacts }: { artifacts: VaultBrowserItem[] }) {
                   width={item.imageWidth ?? 1200}
                   height={item.imageHeight ?? 900}
                   decoding="async"
-                  className="h-full w-full object-contain transition-transform duration-500 group-hover:scale-105"
+                  className={cn(
+                    "h-full w-full transition-transform duration-500 group-hover:scale-105",
+                    item.id.startsWith("ART-REC-3D-") || item.imageUrl.includes("ue57-")
+                      ? "object-cover"
+                      : "object-contain drop-shadow-[0_14px_24px_rgba(0,0,0,0.75)]"
+                  )}
                   loading="lazy"
                 />
               ) : (
-                <div className="px-4 text-center">
-                  <span className="border border-bronze/35 bg-bathymetry px-2.5 py-1 font-mono text-[10px] text-gold uppercase">
-                    Epigraphic Catalog Entry
+                <div className="flex h-full w-full flex-col justify-between p-5 text-left">
+                  <span className="self-start border border-bronze/40 bg-obsidian/90 px-2.5 py-1 font-mono text-[10px] text-gold uppercase">
+                    Verified Epigraphic / Field Entry
                   </span>
-                  <p className="mt-2 font-mono text-[11px] leading-relaxed text-slate-archival">
-                    External photo held · Verified inscription &amp; translation published
+                  <p className="line-clamp-3 font-serif text-lg leading-snug tracking-wide text-gold/90">
+                    {item.inscriptionOrObjectText || item.accession}
+                  </p>
+                  <p className="font-mono text-[10px] leading-relaxed text-slate-archival uppercase">
+                    {item.originalLanguage} · External Plate Held
                   </p>
                 </div>
               )}
 
-              <span className="absolute top-3 left-3 border border-bronze/40 bg-obsidian/90 px-2.5 py-1 font-mono text-[10px] tracking-wider text-gold uppercase">
+              <div
+                aria-hidden="true"
+                className="pointer-events-none absolute inset-0 shadow-[inset_0_0_38px_rgba(7,10,15,0.72)]"
+              />
+
+              <span className="absolute top-3 left-3 z-10 border border-bronze/40 bg-obsidian/90 px-2.5 py-1 font-mono text-[10px] tracking-wider text-gold uppercase">
                 {item.licenseBadge.slice(0, 28)}
               </span>
 
               {item.models3d.length > 0 && (
-                <span className="absolute right-3 bottom-3 inline-flex items-center gap-1 border border-gold/45 bg-obsidian/90 px-2 py-0.5 font-mono text-[9px] text-gold uppercase">
+                <span className="absolute right-3 bottom-3 z-10 inline-flex items-center gap-1 border border-gold/45 bg-obsidian/90 px-2 py-0.5 font-mono text-[9px] text-gold uppercase">
                   <Box className="h-3 w-3" />
                   3D Raking Study
                 </span>

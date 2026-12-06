@@ -7,6 +7,7 @@ import {
   EpistemicCategoryBadge,
   TierBadge,
 } from "@/components/design-system/EpistemicBadges";
+import { MuseumPlateStage } from "@/components/design-system/MuseumPlateStage";
 import { ScholarlyStudyMonograph } from "@/components/design-system/ScholarlyStudyMonograph";
 import { ArchiveRepository } from "@/lib/archiveRepository";
 import {
@@ -15,6 +16,7 @@ import {
   extractDossierKeywords,
   extractDossierLeadAbstract,
 } from "@/lib/seoSchema";
+import { resolvePersonVisual } from "@/lib/visualCurator";
 
 export function generateStaticParams() {
   return ArchiveRepository.listPeople().map((p) => ({ slug: p.slug }));
@@ -71,6 +73,7 @@ export default async function PersonDetailPage({
 
   const asOfDate = ArchiveRepository.getAsOfDate();
   const { faqs, jsonLd } = buildPersonFaqAndGraph(person, asOfDate);
+  const heroPlate = resolvePersonVisual(person);
 
   return (
     <div className="py-12 sm:py-16">
@@ -95,28 +98,41 @@ export default async function PersonDetailPage({
           />
         </div>
 
-        <header className="mt-8 max-w-4xl border-b border-bronze/25 pb-10">
-          <div className="flex flex-wrap items-center gap-2.5">
-            <EpistemicCategoryBadge category={person.epistemicCategory} />
-            <TierBadge tier={person.confidenceLevel} />
-            <span className="font-mono text-xs text-bronze">
-              {person.lifespanDisplay}
-            </span>
+        <header className="mt-8 grid items-center gap-8 border-b border-bronze/25 pb-10 lg:grid-cols-12">
+          <div className={heroPlate ? "lg:col-span-7" : "lg:col-span-12"}>
+            <div className="flex flex-wrap items-center gap-2.5">
+              <EpistemicCategoryBadge category={person.epistemicCategory} />
+              <TierBadge tier={person.confidenceLevel} />
+              <span className="font-mono text-xs text-bronze">
+                {person.lifespanDisplay}
+              </span>
+            </div>
+
+            <h1 className="mt-4 font-serif text-4xl font-semibold text-parchment sm:text-5xl">
+              {person.canonicalName}
+            </h1>
+
+            {person.alternativeNames.length > 0 && (
+              <p className="mt-2 font-mono text-xs text-gold">
+                Attested Name Forms: {person.alternativeNames.join(" · ")}
+              </p>
+            )}
+
+            <p className="mt-4 text-base leading-relaxed text-parchment-muted sm:text-lg">
+              {person.historicalBiography}
+            </p>
           </div>
 
-          <h1 className="mt-4 font-serif text-4xl font-semibold text-parchment sm:text-5xl">
-            {person.canonicalName}
-          </h1>
-
-          {person.alternativeNames.length > 0 && (
-            <p className="mt-2 font-mono text-xs text-gold">
-              Attested Name Forms: {person.alternativeNames.join(" · ")}
-            </p>
+          {heroPlate && (
+            <div className="lg:col-span-5">
+              <MuseumPlateStage
+                plate={heroPlate}
+                href={heroPlate.artifactSlug ? `/artifacts/${heroPlate.artifactSlug}/` : undefined}
+                aspectClass="aspect-[16/10]"
+                showCaptionBar
+              />
+            </div>
           )}
-
-          <p className="mt-4 text-base leading-relaxed text-parchment-muted sm:text-lg">
-            {person.historicalBiography}
-          </p>
         </header>
 
         <div className="mt-12 grid gap-10 lg:grid-cols-12">
@@ -258,7 +274,7 @@ export default async function PersonDetailPage({
             {linkedArtifacts.length > 0 && (
               <div className="border border-bronze/30 bg-bathymetry p-6">
                 <div className="font-mono text-xs tracking-[0.18em] text-bronze uppercase">
-                  Connected Artifacts
+                  Connected Material Witnesses ({linkedArtifacts.length})
                 </div>
                 <ul className="mt-4 space-y-3">
                   {linkedArtifacts.map(
@@ -267,13 +283,25 @@ export default async function PersonDetailPage({
                         <li key={art.id}>
                           <Link
                             href={`/artifacts/${art.slug}/`}
-                            className="block border border-bronze/20 bg-obsidian p-3 hover:border-gold"
+                            className="group flex items-center gap-3.5 border border-bronze/20 bg-obsidian p-3 transition-colors hover:border-gold"
                           >
-                            <div className="font-mono text-[10px] text-gold">
-                              {art.accession}
-                            </div>
-                            <div className="mt-0.5 font-serif text-lg font-semibold text-parchment">
-                              {art.title}
+                            {art.imageUrl && (
+                              <div className="museum-spotlight-stage h-16 w-20 shrink-0 overflow-hidden border border-bronze/25">
+                                <img
+                                  src={art.imageUrl}
+                                  alt={art.title}
+                                  loading="lazy"
+                                  className="h-full w-full object-cover transition-transform duration-300 group-hover:scale-105"
+                                />
+                              </div>
+                            )}
+                            <div className="min-w-0 flex-1">
+                              <div className="truncate font-mono text-[10px] text-gold">
+                                {art.accession}
+                              </div>
+                              <div className="mt-0.5 line-clamp-2 font-serif text-base leading-snug font-semibold text-parchment group-hover:text-gold">
+                                {art.title}
+                              </div>
                             </div>
                           </Link>
                         </li>

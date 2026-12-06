@@ -2,8 +2,11 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { ArrowRight } from "lucide-react";
 import { TierBadge } from "@/components/design-system/EpistemicBadges";
+import { MuseumPlateStage } from "@/components/design-system/MuseumPlateStage";
+import { PleiadesMiniAtlas } from "@/components/design-system/PleiadesMiniAtlas";
 import { ArchiveRepository } from "@/lib/archiveRepository";
 import { buildCollectionHubGraph, buildInstitutionalMetadata } from "@/lib/seoSchema";
+import { resolvePlaceVisual } from "@/lib/visualCurator";
 
 export const metadata: Metadata = buildInstitutionalMetadata({
   title: "Archaeological Sites & Pleiades Historical Gazetteer",
@@ -60,47 +63,71 @@ export default function PlacesIndexPage() {
         </div>
 
         <div className="mt-10 grid gap-6 md:grid-cols-2 lg:grid-cols-3">
-          {places.map((pl) => (
-            <article
-              key={pl.id}
-              className="flex flex-col justify-between border border-bronze/25 bg-bathymetry p-6 hover:border-bronze/60"
-            >
-              <div>
-                <div className="flex items-center justify-between gap-2">
-                  <span className="font-mono text-[10px] text-bronze uppercase">
-                    Pleiades {pl.pleiadesId ?? "Verified"}
-                  </span>
-                  <TierBadge tier={pl.coordinateConfidence} />
+          {places.map((pl) => {
+            const plate = resolvePlaceVisual(pl);
+            return (
+              <article
+                key={pl.id}
+                className="museum-card-sheen flex flex-col justify-between overflow-hidden border border-bronze/25 bg-bathymetry transition-colors hover:border-gold/60"
+              >
+                <div>
+                  {plate ? (
+                    <MuseumPlateStage
+                      plate={plate}
+                      href={`/places/${pl.slug}/`}
+                      aspectClass="aspect-[16/9]"
+                      className="border-0 border-b border-bronze/25"
+                    />
+                  ) : (
+                    <Link href={`/places/${pl.slug}/`} className="block">
+                      <PleiadesMiniAtlas
+                        latitude={pl.latitude}
+                        longitude={pl.longitude}
+                        siteLabel={pl.ancientName}
+                        pleiadesId={pl.pleiadesId}
+                        className="aspect-[16/9] border-0 border-b border-bronze/25"
+                      />
+                    </Link>
+                  )}
+
+                  <div className="p-6">
+                    <div className="flex items-center justify-between gap-2">
+                      <span className="font-mono text-[10px] text-bronze uppercase">
+                        Pleiades {pl.pleiadesId ?? "Verified"}
+                      </span>
+                      <TierBadge tier={pl.coordinateConfidence} />
+                    </div>
+
+                    <h2 className="mt-3 font-serif text-2xl font-semibold text-parchment">
+                      <Link href={`/places/${pl.slug}/`} className="hover:text-gold">
+                        {pl.ancientName}
+                      </Link>
+                    </h2>
+                    <p className="mt-1 font-mono text-xs text-slate-archival">
+                      {pl.modernName}, {pl.modernCountry} · {pl.province1stC}
+                    </p>
+
+                    <p className="mt-3 line-clamp-4 text-sm leading-relaxed text-parchment-muted">
+                      {pl.archaeologicalSummary}
+                    </p>
+                  </div>
                 </div>
 
-                <h2 className="mt-3 font-serif text-2xl font-semibold text-parchment">
-                  <Link href={`/places/${pl.slug}/`} className="hover:text-gold">
-                    {pl.ancientName}
+                <div className="flex items-center justify-between border-t border-bronze/15 px-6 py-3.5 font-mono text-xs">
+                  <span className="text-slate-archival">
+                    {pl.latitude.toFixed(2)}°N, {pl.longitude.toFixed(2)}°E
+                  </span>
+                  <Link
+                    href={`/places/${pl.slug}/`}
+                    className="inline-flex items-center gap-1.5 text-gold uppercase hover:underline"
+                  >
+                    Site Dossier
+                    <ArrowRight className="h-3.5 w-3.5" />
                   </Link>
-                </h2>
-                <p className="mt-1 font-mono text-xs text-slate-archival">
-                  {pl.modernName}, {pl.modernCountry} · {pl.province1stC}
-                </p>
-
-                <p className="mt-3 text-sm leading-relaxed text-parchment-muted">
-                  {pl.archaeologicalSummary}
-                </p>
-              </div>
-
-              <div className="mt-5 flex items-center justify-between border-t border-bronze/15 pt-3.5 font-mono text-xs">
-                <span className="text-slate-archival">
-                  {pl.latitude.toFixed(2)}°N, {pl.longitude.toFixed(2)}°E
-                </span>
-                <Link
-                  href={`/places/${pl.slug}/`}
-                  className="inline-flex items-center gap-1.5 text-gold uppercase hover:underline"
-                >
-                  Site Dossier
-                  <ArrowRight className="h-3.5 w-3.5" />
-                </Link>
-              </div>
-            </article>
-          ))}
+                </div>
+              </article>
+            );
+          })}
         </div>
       </div>
     </div>

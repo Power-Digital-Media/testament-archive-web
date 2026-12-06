@@ -4,6 +4,7 @@ import { ArrowRight } from "lucide-react";
 import { ChronologicalTimelineClient } from "@/components/design-system/ChronologicalTimelineClient";
 import { ArchiveRepository } from "@/lib/archiveRepository";
 import { buildCollectionHubGraph, buildInstitutionalMetadata } from "@/lib/seoSchema";
+import { resolveEventVisual, type CuratedVisualPlate } from "@/lib/visualCurator";
 
 export const metadata: Metadata = buildInstitutionalMetadata({
   title: "BC / AD Chronological Timeline & Historical Strata",
@@ -23,6 +24,11 @@ export const metadata: Metadata = buildInstitutionalMetadata({
 export default function TimelinePage() {
   const events = ArchiveRepository.listEvents();
   const periods = ArchiveRepository.listPeriods();
+  const eventVisualMap: Record<string, CuratedVisualPlate> = {};
+  for (const ev of events) {
+    const vp = resolveEventVisual(ev);
+    if (vp) eventVisualMap[ev.id] = vp;
+  }
   const jsonLd = buildCollectionHubGraph({
     title: "Historical Chronology, Stratigraphic Horizons & Synchronisms",
     description:
@@ -113,7 +119,11 @@ export default function TimelinePage() {
         </section>
 
         <div className="mt-12">
-          <ChronologicalTimelineClient events={events} periods={periods} />
+          <ChronologicalTimelineClient
+            events={events}
+            periods={periods}
+            visualMap={eventVisualMap}
+          />
         </div>
       </div>
     </div>

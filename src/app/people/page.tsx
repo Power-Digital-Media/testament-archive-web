@@ -2,8 +2,10 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { ArrowRight } from "lucide-react";
 import { TierBadge } from "@/components/design-system/EpistemicBadges";
+import { MuseumPlateStage } from "@/components/design-system/MuseumPlateStage";
 import { ArchiveRepository } from "@/lib/archiveRepository";
 import { buildCollectionHubGraph, buildInstitutionalMetadata } from "@/lib/seoSchema";
+import { resolvePersonVisual } from "@/lib/visualCurator";
 
 export const metadata: Metadata = buildInstitutionalMetadata({
   title: "Historical & Biblical Figures — Prosopographical Directory",
@@ -61,51 +63,65 @@ export default function PeopleIndexPage() {
           </Link>
         </div>
 
-        <div className="mt-10 grid gap-6 md:grid-cols-2">
-          {people.map((person) => (
-            <article
-              key={person.id}
-              className="flex flex-col justify-between border border-bronze/25 bg-bathymetry p-6 transition-colors hover:border-bronze/60"
-            >
-              <div>
-                <div className="flex flex-wrap items-center justify-between gap-2">
-                  <span className="font-mono text-[11px] text-bronze uppercase">
-                    {person.lifespanDisplay}
-                  </span>
-                  <TierBadge tier={person.confidenceLevel} />
+        <div className="mt-10 grid gap-7 md:grid-cols-2 lg:grid-cols-3">
+          {people.map((person) => {
+            const plate = resolvePersonVisual(person);
+            return (
+              <article
+                key={person.id}
+                className="museum-card-sheen flex flex-col justify-between overflow-hidden border border-bronze/25 bg-bathymetry transition-colors hover:border-gold/60"
+              >
+                <div>
+                  {plate && (
+                    <MuseumPlateStage
+                      plate={plate}
+                      href={`/people/${person.slug}/`}
+                      aspectClass="aspect-[16/10]"
+                      className="border-0 border-b border-bronze/25"
+                    />
+                  )}
+
+                  <div className="p-6">
+                    <div className="flex flex-wrap items-center justify-between gap-2">
+                      <span className="font-mono text-[11px] text-bronze uppercase">
+                        {person.lifespanDisplay}
+                      </span>
+                      <TierBadge tier={person.confidenceLevel} />
+                    </div>
+
+                    <h2 className="mt-3 font-serif text-2xl font-semibold text-parchment sm:text-3xl">
+                      <Link href={`/people/${person.slug}/`} className="hover:text-gold">
+                        {person.canonicalName}
+                      </Link>
+                    </h2>
+
+                    <p className="mt-1 font-mono text-xs text-slate-archival">
+                      {person.rolesAndTitles.join(" · ")}
+                    </p>
+
+                    <p className="mt-3 line-clamp-4 text-sm leading-relaxed text-parchment-muted">
+                      {person.historicalBiography}
+                    </p>
+                  </div>
                 </div>
 
-                <h2 className="mt-3 font-serif text-2xl font-semibold text-parchment sm:text-3xl">
-                  <Link href={`/people/${person.slug}/`} className="hover:text-gold">
-                    {person.canonicalName}
+                <div className="flex items-center justify-between border-t border-bronze/15 px-6 py-4 font-mono text-xs">
+                  <span className="text-slate-archival">
+                    {person.explicitUnknowns.length > 0
+                      ? `${person.explicitUnknowns.length} [UNKNOWN] Guardrails`
+                      : person.id}
+                  </span>
+                  <Link
+                    href={`/people/${person.slug}/`}
+                    className="inline-flex items-center gap-1.5 text-gold uppercase hover:underline"
+                  >
+                    Open Prosopography
+                    <ArrowRight className="h-3.5 w-3.5" />
                   </Link>
-                </h2>
-
-                <p className="mt-1 font-mono text-xs text-slate-archival">
-                  {person.rolesAndTitles.join(" · ")}
-                </p>
-
-                <p className="mt-3 text-sm leading-relaxed text-parchment-muted">
-                  {person.historicalBiography}
-                </p>
-              </div>
-
-              <div className="mt-5 flex items-center justify-between border-t border-bronze/15 pt-4 font-mono text-xs">
-                <span className="text-slate-archival">
-                  {person.explicitUnknowns.length > 0
-                    ? `${person.explicitUnknowns.length} Explicit [UNKNOWN] Guardrails`
-                    : person.id}
-                </span>
-                <Link
-                  href={`/people/${person.slug}/`}
-                  className="inline-flex items-center gap-1.5 text-gold uppercase hover:underline"
-                >
-                  Open Prosopography
-                  <ArrowRight className="h-3.5 w-3.5" />
-                </Link>
-              </div>
-            </article>
-          ))}
+                </div>
+              </article>
+            );
+          })}
         </div>
       </div>
     </div>

@@ -4,6 +4,12 @@ import { ResearchSearchClient } from "@/components/design-system/ResearchSearchC
 import { TierBadge } from "@/components/design-system/EpistemicBadges";
 import { ArchiveRepository } from "@/lib/archiveRepository";
 import { buildCollectionHubGraph, buildInstitutionalMetadata } from "@/lib/seoSchema";
+import {
+  getCuratedHomeShowcaseArtifacts,
+  resolveClaimVisual,
+  resolveSearchDocVisual,
+  type CuratedVisualPlate,
+} from "@/lib/visualCurator";
 
 export const metadata: Metadata = buildInstitutionalMetadata({
   title: "Central Research Archive & Evidentiary Search",
@@ -17,9 +23,14 @@ export const metadata: Metadata = buildInstitutionalMetadata({
 export default function ResearchHubPage() {
   const docs = ArchiveRepository.getSearchIndex();
   const counts = ArchiveRepository.getCounts();
-  const featuredArtifacts = ArchiveRepository.listIllustratedArtifacts();
+  const featuredArtifacts = getCuratedHomeShowcaseArtifacts();
   const paul = ArchiveRepository.getPersonBySlug("paul-of-tarsus");
   const claims = ArchiveRepository.listClaims();
+  const searchVisualMap: Record<string, CuratedVisualPlate> = {};
+  for (const doc of docs) {
+    const vp = resolveSearchDocVisual(doc);
+    if (vp) searchVisualMap[doc.id] = vp;
+  }
   const jsonLd = buildCollectionHubGraph({
     title: "Central Research Archive & Epistemic Claim Ledger",
     description:
@@ -76,6 +87,7 @@ export default function ResearchHubPage() {
             documents={docs}
             featuredArtifacts={featuredArtifacts}
             paulUnknowns={paul?.explicitUnknowns ?? []}
+            visualMap={searchVisualMap}
           />
 
           {/* COMPLETE CRAWLABLE HTML DIRECTORY OF ALL 32 PEER-AUDITED RESEARCH CLAIMS */}
@@ -95,28 +107,41 @@ export default function ResearchHubPage() {
             </div>
 
             <div className="mt-8 grid gap-4 md:grid-cols-2">
-              {claims.map((clm) => (
-                <Link
-                  key={clm.id}
-                  href={`/research/${clm.slug}/`}
-                  className="flex flex-col justify-between border border-bronze/25 bg-bathymetry p-5 transition-colors hover:border-gold"
-                >
-                  <div>
-                    <div className="flex flex-wrap items-center justify-between gap-2">
-                      <span className="font-mono text-[10px] text-bronze uppercase">
-                        Dept {clm.department} · {clm.id}
-                      </span>
-                      <TierBadge tier={clm.confidenceLevel} />
+              {claims.map((clm) => {
+                const cPlate = resolveClaimVisual(clm);
+                return (
+                  <Link
+                    key={clm.id}
+                    href={`/research/${clm.slug}/`}
+                    className="museum-card-sheen group flex items-center gap-4 border border-bronze/25 bg-bathymetry p-4 transition-colors hover:border-gold"
+                  >
+                    {cPlate && (
+                      <div className="museum-spotlight-stage h-20 w-24 shrink-0 overflow-hidden border border-bronze/25">
+                        <img
+                          src={cPlate.imageUrl}
+                          alt={cPlate.alt}
+                          loading="lazy"
+                          className="h-full w-full object-cover transition-transform duration-300 group-hover:scale-105"
+                        />
+                      </div>
+                    )}
+                    <div className="min-w-0 flex-1">
+                      <div className="flex flex-wrap items-center justify-between gap-2">
+                        <span className="font-mono text-[10px] text-bronze uppercase">
+                          Dept {clm.department} · {clm.id}
+                        </span>
+                        <TierBadge tier={clm.confidenceLevel} />
+                      </div>
+                      <h3 className="mt-1.5 line-clamp-2 font-serif text-xl leading-snug font-semibold text-parchment group-hover:text-gold">
+                        {clm.subject}
+                      </h3>
+                      <p className="mt-1.5 font-mono text-[11px] text-parchment-muted">
+                        {clm.historicalPeriodOrDate}
+                      </p>
                     </div>
-                    <h3 className="mt-2 font-serif text-xl leading-snug font-semibold text-parchment">
-                      {clm.subject}
-                    </h3>
-                  </div>
-                  <p className="mt-2.5 text-xs leading-relaxed text-parchment-muted">
-                    {clm.historicalPeriodOrDate}
-                  </p>
-                </Link>
-              ))}
+                  </Link>
+                );
+              })}
             </div>
           </div>
         </div>

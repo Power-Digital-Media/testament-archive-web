@@ -5,9 +5,11 @@ import {
   EpistemicCategoryBadge,
   TierBadge,
 } from "@/components/design-system/EpistemicBadges";
+import { MuseumPlateStage } from "@/components/design-system/MuseumPlateStage";
 import { PhilologicalExhibit } from "@/components/design-system/PhilologicalExhibit";
 import { ArchiveRepository } from "@/lib/archiveRepository";
 import { buildCollectionHubGraph, buildInstitutionalMetadata } from "@/lib/seoSchema";
+import { resolveTopicVisual } from "@/lib/visualCurator";
 
 export const metadata: Metadata = buildInstitutionalMetadata({
   title: "Biblical Passages, Koine Syntax & Theological Framework Topics",
@@ -67,40 +69,53 @@ export default function TopicsAndPassagesPage() {
             Thematic &amp; Framework Studies ({topics.length})
           </div>
           <div className="mt-5 grid gap-6 md:grid-cols-2">
-            {topics.map((tp) => (
-              <article
-                key={tp.id}
-                className="flex flex-col justify-between border border-bronze/25 bg-bathymetry p-6 hover:border-bronze/60"
-              >
-                <div>
-                  <div className="flex flex-wrap items-center justify-between gap-2">
-                    <EpistemicCategoryBadge category={tp.epistemicCategory} />
-                    <TierBadge tier={tp.confidenceLevel} />
+            {topics.map((tp) => {
+              const plate = resolveTopicVisual(tp);
+              return (
+                <article
+                  key={tp.id}
+                  className="museum-card-sheen flex flex-col justify-between overflow-hidden border border-bronze/25 bg-bathymetry transition-colors hover:border-gold/60"
+                >
+                  <div>
+                    {plate && (
+                      <MuseumPlateStage
+                        plate={plate}
+                        href={`/topics/${tp.slug}/`}
+                        aspectClass="aspect-[16/9]"
+                        className="border-0 border-b border-bronze/25"
+                      />
+                    )}
+                    <div className="p-6">
+                      <div className="flex flex-wrap items-center justify-between gap-2">
+                        <EpistemicCategoryBadge category={tp.epistemicCategory} />
+                        <TierBadge tier={tp.confidenceLevel} />
+                      </div>
+                      <h2 className="mt-3 font-serif text-2xl font-semibold text-parchment">
+                        <Link href={`/topics/${tp.slug}/`} className="hover:text-gold">
+                          {tp.title}
+                        </Link>
+                      </h2>
+                      <p className="mt-3 text-sm leading-relaxed text-parchment-muted">
+                        {tp.thesisSummary}
+                      </p>
+                    </div>
                   </div>
-                  <h2 className="mt-3 font-serif text-2xl font-semibold text-parchment">
-                    <Link href={`/topics/${tp.slug}/`} className="hover:text-gold">
-                      {tp.title}
-                    </Link>
-                  </h2>
-                  <p className="mt-3 text-sm leading-relaxed text-parchment-muted">
-                    {tp.thesisSummary}
-                  </p>
-                </div>
 
-                <div className="mt-5 flex items-center justify-between border-t border-bronze/15 pt-3.5 font-mono text-xs">
-                  <span className="text-slate-archival">
-                    {tp.topicDomain.replace(/_/g, " ")}
-                  </span>
-                  <Link
-                    href={`/topics/${tp.slug}/`}
-                    className="inline-flex items-center gap-1.5 text-gold uppercase hover:underline"
-                  >
-                    Open Study
-                    <ArrowRight className="h-3.5 w-3.5" />
-                  </Link>
-                </div>
-              </article>
-            ))}
+                  <div className="flex items-center justify-between border-t border-bronze/15 px-6 py-4 font-mono text-xs">
+                    <span className="text-slate-archival">
+                      {tp.topicDomain.replace(/_/g, " ")}
+                    </span>
+                    <Link
+                      href={`/topics/${tp.slug}/`}
+                      className="inline-flex items-center gap-1.5 text-gold uppercase hover:underline"
+                    >
+                      Open Study
+                      <ArrowRight className="h-3.5 w-3.5" />
+                    </Link>
+                  </div>
+                </article>
+              );
+            })}
           </div>
         </section>
 

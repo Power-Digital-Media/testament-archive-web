@@ -20,29 +20,29 @@ export function ChannelTrailerShowcase({
   const [playing, setPlaying] = useState(false);
 
   return (
-    <div className="border border-bronze/35 bg-bathymetry p-6 sm:p-8">
-      <div className="flex flex-wrap items-center justify-between gap-3 border-b border-bronze/20 pb-4">
-        <div className="font-mono text-xs tracking-[0.18em] text-gold uppercase">
+    <div className="border border-bronze/35 bg-bathymetry p-4 sm:p-8">
+      <div className="flex flex-wrap items-center justify-between gap-2 border-b border-bronze/20 pb-3.5 sm:gap-3 sm:pb-4">
+        <div className="font-mono text-[11px] tracking-[0.14em] text-gold uppercase sm:text-xs sm:tracking-[0.18em]">
           {kicker}
         </div>
         <a
           href={OFFICIAL_YOUTUBE_CHANNEL_URL}
           target="_blank"
           rel="noopener noreferrer"
-          className="inline-flex items-center gap-1.5 font-mono text-[11px] tracking-wider text-parchment-muted uppercase transition-colors hover:text-gold"
+          className="inline-flex items-center gap-1.5 font-mono text-[10px] tracking-wider text-parchment-muted uppercase transition-colors hover:text-gold sm:text-[11px]"
         >
           YouTube · @TheTestamentArchive
-          <ExternalLink className="h-3.5 w-3.5 text-gold" />
+          <ExternalLink className="h-3.5 w-3.5 shrink-0 text-gold" />
         </a>
       </div>
 
       <div
-        className={`mt-6 grid items-center gap-8 ${
+        className={`mt-5 grid items-center gap-6 sm:mt-6 sm:gap-8 ${
           compact ? "lg:grid-cols-12" : "lg:grid-cols-12"
         }`}
       >
         {/* 16:9 PRIVACY-ENHANCED VIDEO VITRINE */}
-        <div className={compact ? "lg:col-span-7" : "lg:col-span-7"}>
+        <div className={compact ? "min-w-0 lg:col-span-7" : "min-w-0 lg:col-span-7"}>
           <div className="relative aspect-video w-full overflow-hidden border border-bronze/40 bg-obsidian shadow-2xl">
             {playing ? (
               <iframe
@@ -58,7 +58,7 @@ export function ChannelTrailerShowcase({
                 type="button"
                 onClick={() => setPlaying(true)}
                 aria-label="Play Official Channel Trailer — The Testament Archive"
-                className="group absolute inset-0 flex h-full w-full items-end justify-center pb-11 text-left focus:outline-none"
+                className="group absolute inset-0 flex h-full w-full items-end justify-center pb-2.5 text-left focus:outline-none sm:pb-11"
               >
                 <img
                   src={`https://i.ytimg.com/vi/${OFFICIAL_TRAILER_VIDEO_ID}/maxresdefault.jpg`}
@@ -74,13 +74,14 @@ export function ChannelTrailerShowcase({
                 />
                 <div className="absolute inset-0 bg-gradient-to-t from-obsidian/90 via-obsidian/20 to-transparent" />
 
-                {/* Sculpted Gold Play Trigger positioned cleanly below bust centerpiece */}
-                <div className="relative z-10 flex items-center gap-3 border border-gold bg-obsidian/90 px-5 py-2.5 font-mono text-xs tracking-[0.2em] text-gold uppercase shadow-xl transition-colors group-hover:bg-bronze/30">
-                  <Play className="h-4 w-4 fill-gold text-gold" />
-                  <span>Watch Official Trailer (0:55)</span>
+                {/* Sculpted Gold Play Trigger — single-line compact on mobile so bust stays clear */}
+                <div className="relative z-10 flex items-center gap-2 border border-gold bg-obsidian/92 px-3.5 py-1.5 font-mono text-[10px] tracking-[0.14em] whitespace-nowrap text-gold uppercase shadow-xl transition-colors group-hover:bg-bronze/30 sm:gap-3 sm:px-5 sm:py-2.5 sm:text-xs sm:tracking-[0.2em]">
+                  <Play className="h-3.5 w-3.5 shrink-0 fill-gold text-gold sm:h-4 sm:w-4" />
+                  <span className="sm:hidden">Play Trailer (0:55)</span>
+                  <span className="hidden sm:inline">Watch Official Trailer (0:55)</span>
                 </div>
 
-                <div className="absolute right-4 bottom-2.5 left-4 z-10 flex items-center justify-between font-mono text-[11px] text-parchment-muted">
+                <div className="absolute right-4 bottom-2.5 left-4 z-10 hidden items-center justify-between font-mono text-[11px] text-parchment-muted sm:flex">
                   <span>SEASON 01 · EPISODE 01 PREVIEW</span>
                   <span className="text-gold">HD · 16:9</span>
                 </div>
