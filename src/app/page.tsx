@@ -47,6 +47,30 @@ const HOME_FAQS: CuratorialFaqItem[] = [
   },
 ];
 
+const MOBILE_ABOVE_FOLD_RELICS = [
+  {
+    href: "/artifacts/papyrus-46-2-cor-11-33/",
+    img: "/media/p46-umich-fol71v.webp",
+    tag: "c. AD 200",
+    label: "Papyrus 46",
+    sub: "2 Cor 11:33",
+  },
+  {
+    href: "/artifacts/pontius-pilate-tiberieum-inscription/",
+    img: "/vault-media/plates/pontius-pilate-tiberieum-inscription-43c51c60.webp",
+    tag: "AD 26–36",
+    label: "Pilate Stone",
+    sub: "IAA 1961-529",
+  },
+  {
+    href: "/artifacts/caiaphas-ossuary/",
+    img: "/vault-media/plates/caiaphas-ossuary-555ee74e.webp",
+    tag: "1st C. AD",
+    label: "Caiaphas Tomb",
+    sub: "IAA 1990-596",
+  },
+];
+
 export default function HomePage() {
   ReactDOM.preload("/media/p46-umich-fol71v.webp", {
     as: "image",
@@ -62,80 +86,129 @@ export default function HomePage() {
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(homeDatasetJsonLd) }}
       />
-      {/* HERO MASTHEAD */}
+
+      {/* CINEMATIC CANDLELIT HERO MASTHEAD */}
       <section className="museum-grid-bg relative overflow-hidden border-b border-bronze/25">
-        <div className="mx-auto max-w-7xl px-6 py-16 sm:py-24 lg:px-8">
-          <div className="grid items-center gap-12 lg:grid-cols-12">
+        {/* Atmospheric Herodian Oil-Lamp & Uncial Papyrus Ambient Backdrop */}
+        <div aria-hidden="true" className="pointer-events-none absolute inset-0">
+          <img
+            src="/vault-media/plates/first-century-judean-scribal-desk-and-herodian-oil-lamp-study-a3b13b5e.webp"
+            alt=""
+            className="h-full w-full object-cover object-center opacity-28 sm:opacity-22"
+          />
+          <div className="absolute inset-0 bg-gradient-to-b from-obsidian/70 via-obsidian/78 to-obsidian" />
+          <div className="absolute inset-0 bg-gradient-to-r from-obsidian/92 via-obsidian/65 to-obsidian/85" />
+        </div>
+
+        <div className="relative mx-auto max-w-7xl px-4 py-10 sm:px-6 sm:py-22 lg:px-8">
+          <div className="grid items-center gap-10 lg:grid-cols-12 lg:gap-12">
             <div className="lg:col-span-7">
-              <div className="inline-flex items-center gap-2 border border-bronze/40 bg-bathymetry px-3.5 py-1.5 font-mono text-xs tracking-[0.18em] text-gold uppercase">
+              <div className="inline-flex items-center gap-2 border border-gold/45 bg-obsidian/85 px-3 py-1 font-mono text-[10px] tracking-[0.16em] text-gold uppercase backdrop-blur-xs sm:px-3.5 sm:py-1.5 sm:text-xs sm:tracking-[0.18em]">
                 Biblical Archaeology · Season 01 In Production
               </div>
 
-              <h1 className="mt-6 font-serif text-4xl leading-[1.08] font-semibold tracking-tight text-parchment sm:text-6xl">
+              <h1 className="mt-4 font-serif text-[2.25rem] leading-[1.06] font-semibold tracking-tight text-parchment sm:mt-6 sm:text-6xl">
                 Where Excavated Stone, Ancient Papyri, and Primary Texts Speak First.
               </h1>
 
-              <p className="mt-6 max-w-2xl text-base leading-relaxed text-parchment-muted sm:text-lg">
-                <strong className="text-parchment">The Testament Archive</strong> is a
-                long-form historical and archaeological documentary series investigating
-                the first-century Mediterranean world—combining museum epigraphy,
-                specialist scholarship, precision cartography, and strictly disclosed
-                architectural reconstruction without sensationalism or invented lore.
+              <p className="mt-4 max-w-2xl text-sm leading-relaxed text-parchment-muted sm:mt-6 sm:text-lg">
+                <strong className="text-parchment">The Testament Archive</strong> unites an
+                evidence-graded primary-source archive, documentary series, and 3D virtual
+                museum—pairing excavated inscriptions, ancient papyri, and Pleiades
+                cartography without sensationalism or invented lore.
               </p>
 
-              <div className="mt-8 flex flex-wrap gap-4">
+              {/* MOBILE ABOVE-THE-FOLD 3-RELIC VITRINE STRIP (IMMEDIATELY VISIBLE ON CELL PHONES!) */}
+              <div className="mt-6 grid grid-cols-3 gap-2.5 lg:hidden">
+                {MOBILE_ABOVE_FOLD_RELICS.map((rel) => (
                   <Link
-                    href="/research/"
-                    className="inline-flex items-center gap-2.5 border border-gold bg-bronze/20 px-6 py-3.5 font-mono text-xs font-medium tracking-wider text-gold uppercase transition-colors hover:bg-bronze/30"
+                    key={rel.href}
+                    href={rel.href}
+                    className="group relative flex flex-col overflow-hidden border border-bronze/40 bg-obsidian/92 shadow-lg transition-colors hover:border-gold"
                   >
-                    Explore Research Archive
-                    <ArrowRight className="h-4 w-4" />
+                    <div className="museum-spotlight-stage relative aspect-square w-full overflow-hidden p-2">
+                      <span
+                        aria-hidden="true"
+                        className="pointer-events-none absolute top-1.5 left-1.5 h-2 w-2 border-t border-l border-gold/60"
+                      />
+                      <span
+                        aria-hidden="true"
+                        className="pointer-events-none absolute top-1.5 right-1.5 h-2 w-2 border-t border-r border-gold/60"
+                      />
+                      <img
+                        src={rel.img}
+                        alt={rel.label}
+                        className="h-full w-full object-contain drop-shadow-[0_8px_14px_rgba(0,0,0,0.8)] transition-transform duration-300 group-hover:scale-105"
+                      />
+                      <span className="absolute right-1.5 bottom-1 bg-obsidian/90 px-1.5 py-0.5 font-mono text-[8px] text-gold uppercase">
+                        {rel.tag}
+                      </span>
+                    </div>
+                    <div className="border-t border-bronze/25 px-2 py-1.5">
+                      <div className="truncate font-serif text-xs font-semibold text-parchment group-hover:text-gold">
+                        {rel.label}
+                      </div>
+                      <div className="truncate font-mono text-[9px] text-slate-archival">
+                        {rel.sub}
+                      </div>
+                    </div>
                   </Link>
-                  <Link
-                    href="/museum/world-of-saul/"
-                    className="inline-flex items-center gap-2.5 border border-bronze/40 bg-bathymetry px-6 py-3.5 font-mono text-xs font-medium tracking-wider text-parchment uppercase transition-colors hover:border-gold hover:text-gold"
-                  >
-                    Enter Virtual Museum
-                  </Link>
-                  <Link
-                    href="/episodes/before-paul/"
-                    className="inline-flex items-center gap-2.5 border border-bronze/35 bg-bathymetry px-5 py-3.5 font-mono text-xs font-medium tracking-wider text-parchment-muted uppercase transition-colors hover:border-gold hover:text-gold"
-                  >
-                    Episode 01 Dossier
-                  </Link>
+                ))}
               </div>
 
-              <dl className="mt-12 grid grid-cols-3 gap-6 border-t border-bronze/20 pt-8">
+              <div className="mt-6 grid grid-cols-2 gap-2.5 sm:mt-8 sm:flex sm:flex-wrap sm:gap-4">
+                <Link
+                  href="/research/"
+                  className="col-span-2 inline-flex items-center justify-center gap-2.5 border border-gold bg-bronze/25 px-5 py-3 font-mono text-xs font-medium tracking-wider text-gold uppercase transition-colors hover:bg-bronze/35 sm:justify-start sm:px-6 sm:py-3.5"
+                >
+                  Explore Research Archive
+                  <ArrowRight className="h-4 w-4" />
+                </Link>
+                <Link
+                  href="/museum/world-of-saul/"
+                  className="inline-flex items-center justify-center border border-bronze/45 bg-obsidian/85 px-3.5 py-3 font-mono text-[11px] font-medium tracking-wider text-parchment uppercase transition-colors hover:border-gold hover:text-gold sm:px-6 sm:py-3.5 sm:text-xs"
+                >
+                  3D Museum
+                </Link>
+                <Link
+                  href="/artifacts/"
+                  className="inline-flex items-center justify-center border border-bronze/40 bg-obsidian/85 px-3.5 py-3 font-mono text-[11px] font-medium tracking-wider text-parchment-muted uppercase transition-colors hover:border-gold hover:text-gold sm:px-5 sm:py-3.5 sm:text-xs"
+                >
+                  Relic Vault (25)
+                </Link>
+              </div>
+
+              <dl className="mt-8 grid grid-cols-3 gap-3 border-t border-bronze/25 pt-5 sm:mt-12 sm:gap-6 sm:pt-8">
                 <div>
-                  <dt className="font-mono text-[11px] tracking-wider text-slate-archival uppercase">
-                    Evidentiary Standard
+                  <dt className="font-mono text-[9.5px] tracking-wider text-slate-archival uppercase sm:text-[11px]">
+                    Standard
                   </dt>
-                  <dd className="mt-1 font-serif text-2xl font-semibold text-parchment">
+                  <dd className="mt-0.5 font-serif text-lg font-semibold text-parchment sm:mt-1 sm:text-2xl">
                     5-Tier Graded
                   </dd>
                 </div>
                 <div>
-                  <dt className="font-mono text-[11px] tracking-wider text-slate-archival uppercase">
-                    Episode 01 Scope
+                  <dt className="font-mono text-[9.5px] tracking-wider text-slate-archival uppercase sm:text-[11px]">
+                    Monographs
                   </dt>
-                  <dd className="mt-1 font-serif text-2xl font-semibold text-parchment">
-                    Pre-Damascus
+                  <dd className="mt-0.5 font-serif text-lg font-semibold text-parchment sm:mt-1 sm:text-2xl">
+                    136 Studies
                   </dd>
                 </div>
                 <div>
-                  <dt className="font-mono text-[11px] tracking-wider text-slate-archival uppercase">
+                  <dt className="font-mono text-[9.5px] tracking-wider text-slate-archival uppercase sm:text-[11px]">
                     Rights Policy
                   </dt>
-                  <dd className="mt-1 font-serif text-2xl font-semibold text-parchment">
+                  <dd className="mt-0.5 font-serif text-lg font-semibold text-parchment sm:mt-1 sm:text-2xl">
                     100% Cleared
                   </dd>
                 </div>
               </dl>
             </div>
 
-            {/* HERO ARTIFACT CARD: PAPYRUS 46 */}
-            <div className="lg:col-span-5">
-              <div className="border border-bronze/35 bg-bathymetry p-5 shadow-2xl">
+            {/* DESKTOP HERO ARTIFACT VITRINE: PAPYRUS 46 */}
+            <div className="hidden lg:col-span-5 lg:block">
+              <div className="museum-card-sheen border border-bronze/40 bg-bathymetry/95 p-5 shadow-2xl backdrop-blur-xs">
                 <div className="flex items-center justify-between border-b border-bronze/20 pb-3">
                   <span className="font-mono text-[11px] tracking-wider text-bronze uppercase">
                     Primary Witness · P.Mich.inv. 6238
@@ -145,7 +218,23 @@ export default function HomePage() {
                   </span>
                 </div>
 
-                <div className="mt-4 flex h-[360px] items-center justify-center bg-obsidian p-4 sm:h-[410px]">
+                <div className="museum-spotlight-stage relative mt-4 flex h-[390px] items-center justify-center p-4">
+                  <span
+                    aria-hidden="true"
+                    className="pointer-events-none absolute top-2.5 left-2.5 h-3 w-3 border-t border-l border-gold/65"
+                  />
+                  <span
+                    aria-hidden="true"
+                    className="pointer-events-none absolute top-2.5 right-2.5 h-3 w-3 border-t border-r border-gold/65"
+                  />
+                  <span
+                    aria-hidden="true"
+                    className="pointer-events-none absolute bottom-2.5 left-2.5 h-3 w-3 border-b border-l border-gold/65"
+                  />
+                  <span
+                    aria-hidden="true"
+                    className="pointer-events-none absolute right-2.5 bottom-2.5 h-3 w-3 border-r border-b border-gold/65"
+                  />
                   <img
                     src="/media/p46-umich-fol71v.webp"
                     alt="Papyrus 46 (P.Mich.inv. 6238, fol. 71v) preserving 2 Corinthians 11:33"
@@ -153,7 +242,7 @@ export default function HomePage() {
                     height={1000}
                     fetchPriority="high"
                     decoding="sync"
-                    className="h-full w-auto object-contain"
+                    className="h-full w-auto object-contain drop-shadow-[0_16px_28px_rgba(0,0,0,0.85)]"
                   />
                 </div>
 
@@ -163,7 +252,7 @@ export default function HomePage() {
                   </p>
                   <p className="mt-1 text-xs leading-relaxed text-parchment-muted">
                     <strong>Papyrus 46 (Fol. 71v / Scribal p. 142):</strong> Line 1 preserves
-                    Paul's firsthand account of escaping Damascus in a rope basket under
+                    Paul’s firsthand account of escaping Damascus in a rope basket under
                     Nabataean King Aretas IV (<em>2 Cor 11:32–33</em>)—locking our Episode 01
                     backward chronology before AD 40.{" "}
                     <span className="text-slate-archival">
@@ -191,215 +280,54 @@ export default function HomePage() {
         </div>
       </section>
 
-      {/* THREE PILLARS OF DOCUMENTARY GOVERNANCE */}
-      <section className="border-b border-bronze/20 bg-bathymetry py-16">
-        <div className="mx-auto max-w-7xl px-6 lg:px-8">
-          <div className="grid gap-8 md:grid-cols-3">
-            <div className="border-l-2 border-bronze/50 pl-5">
-              <div className="flex items-center gap-2 font-mono text-xs tracking-wider text-gold uppercase">
-                <Scale className="h-4 w-4" />
-                Epistemic Stratification
-              </div>
-              <h2 className="mt-2 font-serif text-2xl font-semibold text-parchment">
-                Facts Separated from Hypotheses
-              </h2>
-              <p className="mt-2 text-sm leading-relaxed text-parchment-muted">
-                We never blur ancient primary texts with later tradition. Post-AD 70
-                rabbinic compilations (<em>Mishnah c. AD 200</em>; <em>Bavli c. AD 500–600</em>)
-                and comparative museum objects carry explicit chronological disclosures on
-                screen.
-              </p>
-            </div>
-
-            <div className="border-l-2 border-bronze/50 pl-5">
-              <div className="flex items-center gap-2 font-mono text-xs tracking-wider text-gold uppercase">
-                <BookOpen className="h-4 w-4" />
-                Scholarly Independence
-              </div>
-              <h2 className="mt-2 font-serif text-2xl font-semibold text-parchment">
-                Constructive Academic Dialogue
-              </h2>
-              <p className="mt-2 text-sm leading-relaxed text-parchment-muted">
-                Participating historians, epigraphers, and archaeologists speak strictly
-                within their empirical specialization. Competing interpretations are
-                weighed fairly, and contributors never endorse views outside their own
-                remarks.
-              </p>
-            </div>
-
-            <div className="border-l-2 border-bronze/50 pl-5">
-              <div className="flex items-center gap-2 font-mono text-xs tracking-wider text-gold uppercase">
-                <Landmark className="h-4 w-4" />
-                Archival &amp; Visual Restraint
-              </div>
-              <h2 className="mt-2 font-serif text-2xl font-semibold text-parchment">
-                Written Clearance Before Use
-              </h2>
-              <p className="mt-2 text-sm leading-relaxed text-parchment-muted">
-                Every artifact photograph, excavation clip, and academic excerpt requires
-                verified open-access licensing or signed written permission prior to
-                inclusion—paired with non-sensationalized architectural visualization.
-              </p>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      {/* OFFICIAL CHANNEL TRAILER VITRINE */}
-      <section className="border-b border-bronze/20 py-14">
-        <div className="mx-auto max-w-7xl px-6 lg:px-8">
+      {/* OFFICIAL CHANNEL TRAILER VITRINE (MOVED IMMEDIATELY BELOW HERO) */}
+      <section className="border-b border-bronze/20 py-10 sm:py-14">
+        <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <ChannelTrailerShowcase />
         </div>
       </section>
 
-      {/* FIVE-TIER EPISTEMIC CONTRACT */}
-      <section className="border-b border-bronze/20 py-20">
-        <div className="mx-auto max-w-7xl px-6 lg:px-8">
-          <div className="max-w-3xl">
-            <span className="font-mono text-xs tracking-[0.2em] text-bronze uppercase">
-              On-Screen Evidentiary Contract
-            </span>
-            <h2 className="mt-2 font-serif text-3xl font-semibold text-parchment sm:text-4xl">
-              Every Claim Graded Across Five Transparent Tiers
-            </h2>
-            <p className="mt-3 text-base leading-relaxed text-parchment-muted">
-              Rather than smoothing over gaps in the ancient record, each sequence in{" "}
-              <em>The Testament Archive</em> displays its evidentiary classification
-              directly to the viewer—including stamping{" "}
-              <span className="font-mono text-parchment">[UNKNOWN]</span> where first-century
-              sources are silent.
-            </p>
-          </div>
-
-          <div className="mt-10 grid gap-4 md:grid-cols-5">
-            {EPISTEMIC_TIERS.map((tier) => (
-              <div
-                key={tier.id}
-                className="flex flex-col justify-between border border-bronze/25 bg-bathymetry p-5"
-              >
-                <div>
-                  <span
-                    className={`inline-block border px-2.5 py-1 font-mono text-[10px] tracking-wider ${tier.badgeStyle}`}
-                  >
-                    {tier.shortCode}
-                  </span>
-                  <h3 className="mt-3 font-serif text-xl font-semibold text-parchment">
-                    {tier.label}
-                  </h3>
-                  <p className="mt-2 text-xs leading-relaxed text-parchment-muted">
-                    {tier.definition}
-                  </p>
-                </div>
-                <p className="mt-4 border-t border-bronze/15 pt-3 text-[11px] leading-relaxed text-slate-archival">
-                  <strong className="text-parchment-muted">Ep. 01 Anchor:</strong>{" "}
-                  {tier.exampleInEp01}
-                </p>
-              </div>
-            ))}
-          </div>
-
-          <div className="mt-12">
-            <ActsCommaWidget />
-          </div>
-        </div>
-      </section>
-
-      {/* FEATURED CLEARED ARTIFACTS */}
-      <section className="border-b border-bronze/20 bg-bathymetry py-20">
-        <div className="mx-auto max-w-7xl px-6 lg:px-8">
+      {/* ILLUSTRATED DEPARTMENT PORTALS (2x2 ON MOBILE SO 4 WINGS ARE VISIBLE AT ONCE!) */}
+      <section className="border-b border-bronze/20 bg-bathymetry/60 py-12 sm:py-18">
+        <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <div className="flex flex-wrap items-end justify-between gap-4">
             <div>
-              <span className="font-mono text-xs tracking-[0.2em] text-bronze uppercase">
-                Material Culture &amp; Epigraphy
-              </span>
-              <h2 className="mt-2 font-serif text-3xl font-semibold text-parchment sm:text-4xl">
-                Selected Plates from the Episode 01 Vault
-              </h2>
-            </div>
-            <Link
-              href="/artifacts/"
-              className="inline-flex items-center gap-2 font-mono text-xs tracking-wider text-gold uppercase hover:underline"
-            >
-              Inspect All Cataloged Artifacts &amp; Papyri
-              <ArrowRight className="h-4 w-4" />
-            </Link>
-          </div>
-
-          <div className="mt-10 grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
-            {heroPlates.map((plate) => {
-              const vp = plateFromArtifact(plate);
-              return (
-                <Link
-                  key={plate.id}
-                  href={`/artifacts/${plate.slug}/`}
-                  className="museum-card-sheen group flex flex-col border border-bronze/25 bg-obsidian transition-colors hover:border-gold/60"
-                >
-                  {vp ? (
-                    <MuseumPlateStage
-                      plate={vp}
-                      aspectClass="aspect-[4/3]"
-                      className="border-0 border-b border-bronze/20"
-                    />
-                  ) : null}
-                  <div className="flex flex-1 flex-col p-4">
-                    <span className="font-mono text-[10px] text-bronze uppercase">
-                      {plate.dateDisplay.split("(")[0].trim()}
-                    </span>
-                    <h3 className="mt-1 font-serif text-lg leading-snug font-semibold text-parchment group-hover:text-gold">
-                      {plate.title}
-                    </h3>
-                    <p className="mt-1.5 font-mono text-[11px] text-slate-archival">
-                      {plate.accession}
-                    </p>
-                  </div>
-                </Link>
-              );
-            })}
-          </div>
-        </div>
-      </section>
-
-      {/* ILLUSTRATED DEPARTMENT PORTALS */}
-      <section className="border-b border-bronze/20 py-18">
-        <div className="mx-auto max-w-7xl px-6 lg:px-8">
-          <div className="flex flex-wrap items-end justify-between gap-4">
-            <div>
-              <span className="font-mono text-xs tracking-[0.2em] text-bronze uppercase">
+              <span className="font-mono text-[11px] tracking-[0.2em] text-bronze uppercase sm:text-xs">
                 Curatorial Departments &amp; Galleries
               </span>
-              <h2 className="mt-2 font-serif text-3xl font-semibold text-parchment sm:text-4xl">
+              <h2 className="mt-1.5 font-serif text-2xl font-semibold text-parchment sm:mt-2 sm:text-4xl">
                 Explore the Archive by Discipline
               </h2>
             </div>
           </div>
 
-          <div className="mt-8 grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
+          <div className="mt-6 grid grid-cols-2 gap-3.5 sm:mt-8 sm:gap-6 lg:grid-cols-4">
             {[
               {
                 href: "/people/",
-                kicker: "Dept B · Prosopography",
-                title: "Historical & Biblical Figures",
+                kicker: "Prosopography",
+                title: "Historical Figures",
                 desc: "Saul of Tarsus, Caiaphas, Pilate, Gamaliel, and Aretas IV—paired with excavated material witnesses.",
                 img: "/vault-media/plates/tarsus-roman-civic-agora-bilingual-paulos-honorific-stele-study-71d62d7c.webp",
               },
               {
                 href: "/places/",
-                kicker: "Dept F · Pleiades GIS",
-                title: "Archaeological Sites & Atlas",
+                kicker: "Pleiades GIS",
+                title: "Sites & GIS Atlas",
                 desc: "Tarsus, Jerusalem, Caesarea Maritima, Damascus, Antioch, and Petra mapped with live GIS coordinates.",
                 img: "/vault-media/plates/pre-70-herodian-temple-soreg-balustrade-warning-slab-and-14-hel-steps-8569ebee.webp",
               },
               {
                 href: "/topics/",
-                kicker: "Dept A · Koine Syntax",
-                title: "Passages & Study Monographs",
+                kicker: "Koine Syntax",
+                title: "Passages & Studies",
                 desc: "Interactive Greek majuscule exhibits, dual-naming papyri, and primary textual studies.",
                 img: "/vault-media/plates/roman-provincial-tabularium-bilingual-ho-kai-qui-et-archive-study-ccb926e4.webp",
               },
               {
                 href: "/museum/world-of-saul/",
-                kicker: "Dept J · WebGL & UE 5.8",
-                title: "3D Virtual Museum Wing",
+                kicker: "WebGL & UE 5.8",
+                title: "3D Virtual Museum",
                 desc: "Inspect inscriptions, coins, and architectural reconstructions under interactive grazing raking light.",
                 img: "/vault-media/plates/paphos-proconsular-tribunal-sella-curulis-sergius-paulus-study-d67a3d2b.webp",
               },
@@ -417,21 +345,21 @@ export default function HomePage() {
                     className="h-full w-full object-cover opacity-90 transition-transform duration-500 group-hover:scale-105 group-hover:opacity-100"
                   />
                   <div className="pointer-events-none absolute inset-0 bg-gradient-to-t from-bathymetry via-obsidian/20 to-transparent" />
-                  <span className="absolute top-2.5 left-2.5 border border-bronze/45 bg-obsidian/90 px-2 py-0.5 font-mono text-[10px] tracking-wider text-gold uppercase">
+                  <span className="absolute top-2 left-2 border border-bronze/45 bg-obsidian/90 px-1.5 py-0.5 font-mono text-[8.5px] tracking-wider text-gold uppercase sm:top-2.5 sm:left-2.5 sm:px-2 sm:text-[10px]">
                     {card.kicker}
                   </span>
                 </div>
-                <div className="flex flex-1 flex-col justify-between p-5">
+                <div className="flex flex-1 flex-col justify-between p-3.5 sm:p-5">
                   <div>
-                    <h3 className="font-serif text-xl font-semibold text-parchment group-hover:text-gold">
+                    <h3 className="font-serif text-base leading-snug font-semibold text-parchment group-hover:text-gold sm:text-xl">
                       {card.title}
                     </h3>
-                    <p className="mt-2 text-xs leading-relaxed text-parchment-muted">
+                    <p className="mt-1.5 line-clamp-2 text-[11px] leading-relaxed text-parchment-muted sm:mt-2 sm:line-clamp-none sm:text-xs">
                       {card.desc}
                     </p>
                   </div>
-                  <span className="mt-4 inline-flex items-center gap-1.5 font-mono text-[11px] text-gold uppercase">
-                    Enter Wing <ArrowRight className="h-3.5 w-3.5" />
+                  <span className="mt-3 inline-flex items-center gap-1 font-mono text-[10px] text-gold uppercase sm:mt-4 sm:text-[11px]">
+                    Enter <ArrowRight className="h-3 w-3 sm:h-3.5 sm:w-3.5" />
                   </span>
                 </div>
               </Link>
@@ -440,9 +368,205 @@ export default function HomePage() {
         </div>
       </section>
 
+      {/* FEATURED CLEARED ARTIFACTS (2-UP GALLERY ON MOBILE, 4-UP ON DESKTOP) */}
+      <section className="border-b border-bronze/20 py-14 sm:py-20">
+        <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+          <div className="flex flex-wrap items-end justify-between gap-3">
+            <div>
+              <span className="font-mono text-[11px] tracking-[0.2em] text-bronze uppercase sm:text-xs">
+                Material Culture &amp; Epigraphy
+              </span>
+              <h2 className="mt-1.5 font-serif text-2xl font-semibold text-parchment sm:mt-2 sm:text-4xl">
+                Crown-Jewel Relics &amp; 3D Reconstructions
+              </h2>
+            </div>
+            <Link
+              href="/artifacts/"
+              className="inline-flex items-center gap-1.5 font-mono text-[11px] tracking-wider text-gold uppercase hover:underline sm:text-xs"
+            >
+              Inspect All 25 Objects
+              <ArrowRight className="h-3.5 w-3.5 sm:h-4 sm:w-4" />
+            </Link>
+          </div>
+
+          <div className="mt-7 grid grid-cols-2 gap-3.5 sm:mt-10 sm:gap-6 lg:grid-cols-4">
+            {heroPlates.map((plate) => {
+              const vp = plateFromArtifact(plate);
+              return (
+                <Link
+                  key={plate.id}
+                  href={`/artifacts/${plate.slug}/`}
+                  className="museum-card-sheen group flex flex-col border border-bronze/25 bg-bathymetry transition-colors hover:border-gold/60"
+                >
+                  {vp ? (
+                    <MuseumPlateStage
+                      plate={vp}
+                      aspectClass="aspect-[4/3]"
+                      className="border-0 border-b border-bronze/20"
+                    />
+                  ) : null}
+                  <div className="flex flex-1 flex-col p-3 sm:p-4">
+                    <span className="truncate font-mono text-[9px] text-bronze uppercase sm:text-[10px]">
+                      {plate.dateDisplay.split("(")[0].trim()}
+                    </span>
+                    <h3 className="mt-1 line-clamp-2 font-serif text-sm leading-snug font-semibold text-parchment group-hover:text-gold sm:line-clamp-none sm:text-lg">
+                      {plate.title}
+                    </h3>
+                    <p className="mt-1 truncate font-mono text-[9.5px] text-slate-archival sm:mt-1.5 sm:text-[11px]">
+                      {plate.accession}
+                    </p>
+                  </div>
+                </Link>
+              );
+            })}
+          </div>
+        </div>
+      </section>
+
+      {/* THREE PILLARS OF DOCUMENTARY GOVERNANCE (ILLUSTRATED) */}
+      <section className="border-b border-bronze/20 bg-bathymetry py-14 sm:py-16">
+        <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+          <div className="grid gap-6 md:grid-cols-3 sm:gap-8">
+            <div className="museum-card-sheen overflow-hidden border border-bronze/25 bg-obsidian/70">
+              <div className="relative h-28 w-full overflow-hidden border-b border-bronze/20">
+                <img
+                  src="/vault-media/plates/acts-13-9-majuscule-papyrus-and-p46-raking-light-conservation-study-e281d42a.webp"
+                  alt="Raking-light papyrus conservation study"
+                  loading="lazy"
+                  className="h-full w-full object-cover opacity-85"
+                />
+                <div className="absolute inset-0 bg-gradient-to-t from-obsidian via-obsidian/30 to-transparent" />
+              </div>
+              <div className="p-5">
+                <div className="flex items-center gap-2 font-mono text-xs tracking-wider text-gold uppercase">
+                  <Scale className="h-4 w-4" />
+                  Epistemic Stratification
+                </div>
+                <h2 className="mt-2 font-serif text-2xl font-semibold text-parchment">
+                  Facts Separated from Hypotheses
+                </h2>
+                <p className="mt-2 text-sm leading-relaxed text-parchment-muted">
+                  We never blur ancient primary texts with later tradition. Post-AD 70
+                  rabbinic compilations (<em>Mishnah c. AD 200</em>; <em>Bavli c. AD 500–600</em>)
+                  and comparative museum objects carry explicit chronological disclosures on
+                  screen.
+                </p>
+              </div>
+            </div>
+
+            <div className="museum-card-sheen overflow-hidden border border-bronze/25 bg-obsidian/70">
+              <div className="relative h-28 w-full overflow-hidden border-b border-bronze/20">
+                <img
+                  src="/vault-media/plates/vitruvian-roman-civic-basilica-lex-julia-provocatio-tribunal-study-4778c7e6.webp"
+                  alt="Roman civic basilica and Lex Julia statutory bronze study"
+                  loading="lazy"
+                  className="h-full w-full object-cover opacity-85"
+                />
+                <div className="absolute inset-0 bg-gradient-to-t from-obsidian via-obsidian/30 to-transparent" />
+              </div>
+              <div className="p-5">
+                <div className="flex items-center gap-2 font-mono text-xs tracking-wider text-gold uppercase">
+                  <BookOpen className="h-4 w-4" />
+                  Scholarly Independence
+                </div>
+                <h2 className="mt-2 font-serif text-2xl font-semibold text-parchment">
+                  Constructive Academic Dialogue
+                </h2>
+                <p className="mt-2 text-sm leading-relaxed text-parchment-muted">
+                  Participating historians, epigraphers, and archaeologists speak strictly
+                  within their empirical specialization. Competing interpretations are
+                  weighed fairly, and contributors never endorse views outside their own
+                  remarks.
+                </p>
+              </div>
+            </div>
+
+            <div className="museum-card-sheen overflow-hidden border border-bronze/25 bg-obsidian/70">
+              <div className="relative h-28 w-full overflow-hidden border-b border-bronze/20">
+                <img
+                  src="/vault-media/plates/tier-v-silent-record-empty-limestone-pedestal-epistemic-charter-study-954044c8.webp"
+                  alt="Tier V Silent Record limestone pedestal study"
+                  loading="lazy"
+                  className="h-full w-full object-cover opacity-85"
+                />
+                <div className="absolute inset-0 bg-gradient-to-t from-obsidian via-obsidian/30 to-transparent" />
+              </div>
+              <div className="p-5">
+                <div className="flex items-center gap-2 font-mono text-xs tracking-wider text-gold uppercase">
+                  <Landmark className="h-4 w-4" />
+                  Archival &amp; Visual Restraint
+                </div>
+                <h2 className="mt-2 font-serif text-2xl font-semibold text-parchment">
+                  Written Clearance Before Use
+                </h2>
+                <p className="mt-2 text-sm leading-relaxed text-parchment-muted">
+                  Every artifact photograph, excavation clip, and academic excerpt requires
+                  verified open-access licensing or signed written permission prior to
+                  inclusion—paired with non-sensationalized architectural visualization.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* FIVE-TIER EPISTEMIC CONTRACT */}
+      <section className="border-b border-bronze/20 py-14 sm:py-20">
+        <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+          <div className="max-w-3xl">
+            <span className="font-mono text-xs tracking-[0.2em] text-bronze uppercase">
+              On-Screen Evidentiary Contract
+            </span>
+            <h2 className="mt-2 font-serif text-3xl font-semibold text-parchment sm:text-4xl">
+              Every Claim Graded Across Five Transparent Tiers
+            </h2>
+            <p className="mt-3 text-sm leading-relaxed text-parchment-muted sm:text-base">
+              Rather than smoothing over gaps in the ancient record, each sequence in{" "}
+              <em>The Testament Archive</em> displays its evidentiary classification
+              directly to the viewer—including stamping{" "}
+              <span className="font-mono text-parchment">[UNKNOWN]</span> where first-century
+              sources are silent.
+            </p>
+          </div>
+
+          <div className="mt-8 grid grid-cols-2 gap-3.5 sm:mt-10 sm:gap-4 md:grid-cols-5">
+            {EPISTEMIC_TIERS.map((tier, idx) => (
+              <div
+                key={tier.id}
+                className={`museum-card-sheen flex flex-col justify-between border border-bronze/25 bg-bathymetry p-4 sm:p-5 ${
+                  idx === 4 ? "col-span-2 md:col-span-1" : ""
+                }`}
+              >
+                <div>
+                  <span
+                    className={`inline-block border px-2 py-0.5 font-mono text-[9.5px] tracking-wider sm:px-2.5 sm:py-1 sm:text-[10px] ${tier.badgeStyle}`}
+                  >
+                    {tier.shortCode}
+                  </span>
+                  <h3 className="mt-2.5 font-serif text-lg font-semibold text-parchment sm:mt-3 sm:text-xl">
+                    {tier.label}
+                  </h3>
+                  <p className="mt-1.5 text-xs leading-relaxed text-parchment-muted">
+                    {tier.definition}
+                  </p>
+                </div>
+                <p className="mt-3 border-t border-bronze/15 pt-2.5 text-[11px] leading-relaxed text-slate-archival sm:mt-4 sm:pt-3">
+                  <strong className="text-parchment-muted">Ep. 01 Anchor:</strong>{" "}
+                  {tier.exampleInEp01}
+                </p>
+              </div>
+            ))}
+          </div>
+
+          <div className="mt-10 sm:mt-12">
+            <ActsCommaWidget />
+          </div>
+        </div>
+      </section>
+
       {/* SEASON 1 SLATE & SCHOLAR CTA */}
-      <section className="py-20">
-        <div className="mx-auto max-w-7xl px-6 lg:px-8">
+      <section className="py-14 sm:py-20">
+        <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <div className="grid gap-12 lg:grid-cols-12">
             <div className="lg:col-span-7">
               <div className="flex items-center gap-2 font-mono text-xs tracking-[0.2em] text-bronze uppercase">
@@ -495,7 +619,7 @@ export default function HomePage() {
             </div>
 
             <div className="lg:col-span-5">
-              <div className="sticky top-28 border border-bronze/40 bg-bathymetry p-7">
+              <div className="sticky top-28 border border-bronze/40 bg-bathymetry p-6 sm:p-7">
                 <div className="mb-5 flex items-center gap-4 border-b border-bronze/20 pb-5">
                   <img
                     src="/brand/testament-archive-seal-full.webp"
@@ -503,7 +627,7 @@ export default function HomePage() {
                     width={92}
                     height={92}
                     loading="lazy"
-                    className="h-22 w-22 shrink-0 object-contain"
+                    className="h-20 w-20 shrink-0 object-contain sm:h-22 sm:w-22"
                   />
                   <div>
                     <div className="flex items-center gap-1.5 font-mono text-xs tracking-wider text-gold uppercase">
@@ -521,11 +645,7 @@ export default function HomePage() {
                 <p className="mt-3 text-sm leading-relaxed text-parchment-muted">
                   If you received an interview invitation from{" "}
                   <span className="font-mono text-parchment">
-                    outreach@testamentarchive.org
-                  </span>{" "}
-                  or a licensing inquiry from{" "}
-                  <span className="font-mono text-parchment">
-                    permissions@testamentarchive.org
+                    damein@testamentarchive.org
                   </span>
                   , our complete editorial safeguards, non-endorsement guarantees, remote
                   recording protocol, and commercial licensing terms are published openly

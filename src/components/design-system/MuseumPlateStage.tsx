@@ -71,13 +71,13 @@ export function MuseumPlateStage({
         />
 
         {/* Top-left Provenance Pill */}
-        <span className="absolute top-2.5 left-2.5 z-10 max-w-[calc(100%-1.5rem)] truncate border border-bronze/45 bg-obsidian/90 px-2 py-0.5 font-mono text-[9.5px] tracking-wider text-gold uppercase backdrop-blur-xs sm:top-3 sm:left-3 sm:px-2.5 sm:text-[10px]">
+        <span className="absolute top-2 left-2 z-10 max-w-[calc(100%-1rem)] truncate border border-bronze/45 bg-obsidian/90 px-1.5 py-0.5 font-mono text-[8px] tracking-wider text-gold uppercase backdrop-blur-xs sm:top-3 sm:left-3 sm:px-2.5 sm:text-[10px]">
           {plate.badge}
         </span>
 
-        {/* Bottom-right Shelfmark */}
+        {/* Bottom-right Shelfmark (hidden on tiny <sm cards where footer shows accession) */}
         {!showCaptionBar && (
-          <span className="absolute right-2.5 bottom-2.5 z-10 max-w-[78%] truncate border border-bronze/30 bg-obsidian/88 px-2 py-0.5 font-mono text-[9.5px] text-parchment-muted sm:right-3 sm:text-[10px]">
+          <span className="absolute right-3 bottom-2.5 z-10 hidden max-w-[78%] truncate border border-bronze/30 bg-obsidian/88 px-2 py-0.5 font-mono text-[10px] text-parchment-muted sm:inline-block">
             {plate.accessionOrRef.slice(0, 34)}
           </span>
         )}

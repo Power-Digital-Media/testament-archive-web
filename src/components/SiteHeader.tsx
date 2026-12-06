@@ -7,14 +7,14 @@ import { Menu, X, ShieldCheck, Search } from "lucide-react";
 import { cn } from "@/lib/utils";
 
 const NAV_ITEMS = [
-  { label: "Overview", href: "/" },
-  { label: "Research Archive", href: "/research/" },
-  { label: "Artifact Vault", href: "/artifacts/" },
-  { label: "People & Places", href: "/people/" },
-  { label: "Atlas & Chronology", href: "/map/" },
-  { label: "Passages & Topics", href: "/topics/" },
-  { label: "Episodes", href: "/episodes/" },
-  { label: "Virtual Museum", href: "/museum/" },
+  { label: "Overview", shortLabel: "Overview", href: "/" },
+  { label: "Research Archive", shortLabel: "Research", href: "/research/" },
+  { label: "Artifact Vault", shortLabel: "Vault", href: "/artifacts/" },
+  { label: "People & Places", shortLabel: "People", href: "/people/" },
+  { label: "Atlas & Chronology", shortLabel: "Atlas", href: "/map/" },
+  { label: "Passages & Topics", shortLabel: "Topics", href: "/topics/" },
+  { label: "Episodes", shortLabel: "Episodes", href: "/episodes/" },
+  { label: "Virtual Museum", shortLabel: "3D Museum", href: "/museum/" },
 ];
 
 export function SiteHeader() {
@@ -66,7 +66,8 @@ export function SiteHeader() {
                     : "text-parchment-muted hover:text-parchment"
                 )}
               >
-                {item.label}
+                <span className="2xl:hidden">{item.shortLabel}</span>
+                <span className="hidden 2xl:inline">{item.label}</span>
               </Link>
             );
           })}
