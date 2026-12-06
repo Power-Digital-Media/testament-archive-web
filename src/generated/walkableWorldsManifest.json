@@ -103,97 +103,167 @@
     {
       "id": "paphos-proconsular-hall",
       "number": 2,
-      "title": "Proconsular Praetorium of Sergius Paulus",
-      "subtitle": "Nea Paphos Marble Tribunal, Ivory Sella Curulis & Cyprus Decree",
-      "eraAndPlace": "Nea Paphos, Cyprus · c. AD 46–48 (Acts 13:7–9)",
+      "title": "Open-Air Proconsular Forum & Bema of Sergius Paulus",
+      "subtitle": "Nea Paphos Civic Agora, Elevated Ashlar Tribunal, Portico & Triumphal Arch",
+      "eraAndPlace": "Nea Paphos, Cyprus · c. AD 46–48 (Acts 13:6–12)",
       "chapterTimestamp": "01:17 – 01:22",
       "posterUrl": "/og/artifacts/paphos-proconsular-tribunal-sella-curulis-sergius-paulus-study.jpg",
       "glbUrl": "/vault-media/worlds/world_02_paphos_proconsular_hall.glb",
-      "glbSizeMb": 11.86,
-      "triangles": 92158,
-      "lightingPreset": "CYPRUS_SUN_COLONNADE",
+      "glbSizeMb": 25.13,
+      "triangles": 350488,
+      "lightingPreset": "MEDITERRANEAN_SUN_OUTDOOR",
       "spawnPos": [
-        -0.25,
+        -3.15,
         0.0,
-        3.15
+        8.25
       ],
-      "spawnYawDeg": 0.0,
-      "eyeHeightM": 1.62,
-      "crouchHeightM": 1.05,
+      "spawnYawDeg": -20.0,
+      "eyeHeightM": 1.66,
+      "crouchHeightM": 1.06,
       "walkBounds": {
-        "minX": -4.05,
-        "maxX": 2.55,
-        "minZ": -3.75,
-        "maxZ": 4.05,
+        "minX": -5.25,
+        "maxX": 7.75,
+        "minZ": -19.5,
+        "maxZ": 10.8,
         "topY": 0.0
       },
       "obstacles": [
         {
-          "minX": -0.62,
-          "maxX": 0.25,
-          "minZ": -1.08,
-          "maxZ": -0.28,
+          "minX": 1.75,
+          "maxX": 4.5,
+          "minZ": -2.46,
+          "maxZ": 2.9,
           "topY": 1.45
         },
         {
-          "minX": 0.45,
-          "maxX": 1.32,
-          "minZ": -0.76,
-          "maxZ": -0.08,
-          "topY": 1.95
+          "minX": 2.55,
+          "maxX": 3.92,
+          "minZ": -0.42,
+          "maxZ": 1.12,
+          "topY": 2.85
         },
         {
-          "minX": -1.72,
-          "maxX": -1.5,
-          "minZ": -1.72,
-          "maxZ": 0.38,
-          "topY": 1.3
+          "minX": -2.35,
+          "maxX": -0.82,
+          "minZ": 3.88,
+          "maxZ": 5.98,
+          "topY": 0.95
         },
         {
-          "minX": -1.68,
-          "maxX": 1.68,
-          "minZ": -1.74,
-          "maxZ": -1.54,
-          "topY": 1.3
+          "minX": -1.25,
+          "maxX": 1.48,
+          "minZ": 3.15,
+          "maxZ": 5.95,
+          "topY": 0.95
         },
         {
-          "minX": 1.5,
-          "maxX": 1.72,
-          "minZ": -1.72,
-          "maxZ": -0.22,
-          "topY": 1.3
+          "minX": -3.18,
+          "maxX": -1.85,
+          "minZ": -1.75,
+          "maxZ": 1.22,
+          "topY": 1.1
+        },
+        {
+          "minX": -5.95,
+          "maxX": -3.85,
+          "minZ": -17.4,
+          "maxZ": -15.0,
+          "topY": 7.8
+        },
+        {
+          "minX": -1.05,
+          "maxX": 1.05,
+          "minZ": -17.4,
+          "maxZ": -15.0,
+          "topY": 7.8
         }
       ],
       "steps": [
         {
-          "minX": -1.52,
-          "maxX": -0.44,
-          "minZ": 0.35,
-          "maxZ": 1.25,
-          "topY": 0.44
+          "minX": 1.83,
+          "maxX": 4.58,
+          "minZ": -6.78,
+          "maxZ": -2.48,
+          "topY": 0.18
         },
         {
-          "minX": -1.55,
-          "maxX": 1.52,
-          "minZ": -1.52,
-          "maxZ": 0.44,
-          "topY": 0.44
+          "minX": 2.17,
+          "maxX": 4.58,
+          "minZ": -6.78,
+          "maxZ": -2.48,
+          "topY": 0.36
+        },
+        {
+          "minX": 2.51,
+          "maxX": 4.58,
+          "minZ": -6.78,
+          "maxZ": -2.48,
+          "topY": 0.54
+        },
+        {
+          "minX": 2.85,
+          "maxX": 4.58,
+          "minZ": -6.78,
+          "maxZ": -2.48,
+          "topY": 0.72
+        },
+        {
+          "minX": 3.19,
+          "maxX": 4.58,
+          "minZ": -6.78,
+          "maxZ": -2.48,
+          "topY": 0.9
+        },
+        {
+          "minX": 3.53,
+          "maxX": 4.58,
+          "minZ": -6.78,
+          "maxZ": -2.48,
+          "topY": 1.08
+        },
+        {
+          "minX": 3.87,
+          "maxX": 4.58,
+          "minZ": -6.78,
+          "maxZ": -2.48,
+          "topY": 1.26
+        },
+        {
+          "minX": 4.21,
+          "maxX": 4.58,
+          "minZ": -6.78,
+          "maxZ": -2.48,
+          "topY": 1.44
+        },
+        {
+          "minX": 4.52,
+          "maxX": 8.0,
+          "minZ": -6.82,
+          "maxZ": 2.95,
+          "topY": 1.456
+        },
+        {
+          "minX": 1.85,
+          "maxX": 4.58,
+          "minZ": -2.5,
+          "maxZ": 2.78,
+          "topY": 1.456
         }
       ],
       "hotspots": [
         {
           "id": "W2-HS1",
-          "title": "Bilingual Sergius Paulus Proconsular Bronze Tabula",
+          "title": "Sergius Paulus Bilingual Bema Inscription (IGR III 930 / Acts 13:7)",
           "tier": "VERIFIED",
           "position": [
-            0.82,
-            1.44,
-            -0.44
+            1.76,
+            0.85,
+            -1.12
           ],
           "lookFrom": [
-            0.45,
-            1.62,
-            0.85
+            0.25,
+            1.66,
+            -1.12
           ],
           "originalText": "L · SERGIO · PAVLLO · PROCONSVLE · PROVINCIAE · CYPRI / ΕΠΙ ΛΟΥΚΙΟΥ ΣΕΡΓΙΟΥ ΠΑΥΛΟΥ ΑΝΘΥΠΑΤΟΥ",
           "translation": "“Under Lucius Sergius Paullus, Proconsul of the Province of Cyprus...”",
@@ -202,40 +272,40 @@
         },
         {
           "id": "W2-HS2",
-          "title": "Ivory & Corinthian-Bronze Sella Curulis",
+          "title": "Elevated Proconsular Bema, Throne (Solium) & Lictor's Fasces",
           "tier": "STRONGLY_SUPPORTED",
           "position": [
-            -0.18,
-            0.92,
-            -0.68
+            3.25,
+            2.32,
+            0.35
           ],
           "lookFrom": [
-            -0.35,
-            1.62,
-            0.95
+            2.15,
+            3.12,
+            -0.85
           ],
-          "originalText": "Sella Curulis & Suppedaneum (Roman Curule Magistrate Seat)",
-          "translation": "Folding ivory-veneered X-frame tribunal chair of a Roman proconsul.",
-          "note": "Modeled on surviving 1st-century bronze/ivory curule chairs from Pompeii and Herculaneum symbolizing formal Roman judicial imperium.",
+          "originalText": "Tribunal Proconsulare (Suggestus / Βῆμα, Acts 13:7–12)",
+          "translation": "Walk up the 8 stone portico steps to stand directly beside the Proconsul's throne!",
+          "note": "Roman provincial governors heard formal petitions outdoors from an elevated stone bema fronting the praetorium portico, flanked by consilium benches, clerk's mensa, and 12-rod senatorial fasces.",
           "dossierHref": "/artifacts/paphos-proconsular-tribunal-sella-curulis-sergius-paulus-study/"
         },
         {
           "id": "W2-HS3",
-          "title": "Senatorial Lictor's 12-Rod Fasces & Securis",
+          "title": "Nea Paphos Civic Forum Arch, Subsellia & Archival Scrinia",
           "tier": "STRONGLY_SUPPORTED",
           "position": [
-            -1.44,
-            1.08,
-            0.18
+            -2.45,
+            4.2,
+            -16.2
           ],
           "lookFrom": [
-            -1.25,
-            1.62,
-            1.55
+            -2.45,
+            1.66,
+            -9.2
           ],
-          "originalText": "Fasces Lictoriae (12 Elm Rods & Bronze Axe)",
-          "translation": "Insignia of a proconsul of praetorian/consular rank outside the pomerium of Rome.",
-          "note": "Carried by lictors attending provincial governors across the Roman East.",
+          "originalText": "SENATVS · POPVLVSQVE · PAPHIORVM · PROVINCIA · CYPRVS",
+          "translation": "Open-air civic forum with wooden court benches, advocate's cancelli bar, and Roman triumphal gateway.",
+          "note": "Nea Paphos served as the Roman provincial capital of Cyprus throughout the 1st century AD.",
           "dossierHref": "/artifacts/paphos-proconsular-tribunal-sella-curulis-sergius-paulus-study/"
         }
       ]

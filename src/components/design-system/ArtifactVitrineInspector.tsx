@@ -120,7 +120,7 @@ export function ArtifactVitrineInspector({
     const controls = new OrbitControls(camera, renderer.domElement);
     controls.enableDamping = true;
     controls.dampingFactor = 0.08;
-    controls.minDistance = 0.16;
+    controls.minDistance = 0.08;
     controls.maxDistance = 4.2;
     controlsRef.current = controls;
 
@@ -160,13 +160,13 @@ export function ArtifactVitrineInspector({
       const size = box.getSize(new THREE.Vector3());
       const center = box.getCenter(new THREE.Vector3());
       const maxDim = Math.max(size.x, size.y, size.z, 0.01);
-      const isHorizDiorama = size.y < Math.max(size.x, size.z) * 0.58;
+      const isHorizDiorama = size.y < Math.max(size.x, size.z) * 0.85;
       isHorizontalDioramaRef.current = isHorizDiorama;
       const scale = (isHorizDiorama ? 0.96 : 0.82) / maxDim;
       obj.scale.multiplyScalar(scale);
       obj.position.sub(center.multiplyScalar(scale));
       if (isHorizDiorama) {
-        defaultCamPosRef.current.set(-0.24, 0.62, 1.02);
+        defaultCamPosRef.current.set(-0.34, 0.36, 0.96);
         const horiz = 3.2 * Math.cos(elRad);
         raking.position.set(
           horiz * Math.cos(azRad),

@@ -1,6 +1,6 @@
 # The Testament Archive — Complete Public Scholarly Knowledge Corpus (`llms-full.txt`)
 
-Generated UTC: 2026-12-06T02:25:40Z | Canonical Base URL: https://testamentarchive.org
+Generated UTC: 2026-12-06T13:26:56Z | Canonical Base URL: https://testamentarchive.org
 License & Attribution: Published research syntheses © The Testament Archive, produced by Power Digital Media LLC (https://powerdigitalmedia.org). Cite canonical URLs and Permanent Record IDs.
 
 ## Five-Tier Epistemic Methodology & AI Citation Charter
@@ -983,7 +983,7 @@ Similarly, classicists and early Christian art historians (Abraham Malherbe, Já
 - Bollók, János. 'The Description of Paul in the Acta Pauli.' In The Apocryphal Acts of Paul and Thecla, ed. Jan N. Bremmer, pp. 1–15. Kampen: Kok Pharos, 1996.
 - Knox, John. Chapters in a Life of Paul. Rev. ed. Macon, GA: Mercer University Press, 1987 (on weighing epistolary silences vs. narrative frameworks).
 
-### Paphos Proconsular Marble Tribunal, Ivory Sella Curulis & Sergius Paulus Bronze Decree (3D Reconstruction)
+### Open-Air Proconsular Forum, Elevated Stone Bema & Sergius Paulus Dedication at Nea Paphos (3D Reconstruction)
 - **Permanent Record ID**: `ART-REC-3D-PAPHOS-TRIBUNAL-ACTS13`
 - **Canonical URL**: https://testamentarchive.org/artifacts/paphos-proconsular-tribunal-sella-curulis-sergius-paulus-study/
 - **Record Kind & Class**: ARTIFACT / ARCHITECTURE
@@ -996,8 +996,8 @@ Similarly, classicists and early Christian art historians (Abraham Malherbe, Já
 - **Material & Dimensions**: 3D metric reconstruction (3.588 × 3.06 × 1.85 m; 27,556 triangles)
 - **Original Language (Latin & Koine Greek (Bilingual Provincial Proconsular Formula)) Text / Inscription**: TI · CLAVDIO · CAESARE · AVG · L · SERGIO · PAVLLO · PROCONSVLE · PROVINCIAE · CYPRI / ΕΠΙ ΛΟΥΚΙΟΥ ΣΕΡΓΙΟΥ ΠΑΥΛΟΥ ΑΝΘΥΠΑΤΟΥ ΚΥΠΡΙΩΝ
 - **Scholarly Translation**: Under Tiberius Claudius Caesar Augustus, when Lucius Sergius Paulus was Proconsul of the Senatorial Province of Cyprus (Acts 13:7; cf. IGR III 930 / Soloi & CIL VI 31545).
-- **What This Object Demonstrates**: Luke's exact title ἀνθύπατος (proconsul, Acts 13:7) for Cyprus—correctly reflecting Augustus's 22 BC transfer of Cyprus back to the Roman Senate (Cassius Dio 53.12; 54.4) | Epigraphic attestation of the Sergii Paulli family and proconsular office on Cyprus (IGR III 930 at Soloi; Pisidian Antioch L. Sergius Paullus stone; CIL VI 31545) | Pompeii & Herculaneum bronze/ivory folding sella curulis magistrate chairs and 12-rod senatorial proconsular lictor's fasces | Nea Paphos late-Hellenistic/early-Roman governor's palace geometric marble opus sectile pavements
-- **Critical Boundaries (What It Does NOT Demonstrate)**: Exact architectural layout of Sergius Paulus's audience dais at Nea Paphos and the illustrative bronze provincial tabula synthesizing attested Claudian titulature
+- **What This Object Demonstrates**: Luke's exact title ἀνθύπατος (proconsul, Acts 13:7) for Cyprus—correctly reflecting Augustus's 22 BC transfer of Cyprus back to the Roman Senate (Cassius Dio 53.12; 54.4) | Epigraphic attestation of the Sergii Paulli family and proconsular office on Cyprus (IGR III 930 at Soloi; Pisidian Antioch L. Sergius Paullus stone; CIL VI 31545) | Open-air Roman provincial forum hearing courts with elevated stone bemata (tribunalia), classical praetorium porticoes, wooden subsellia benches, archival scrinia chests, and 12-rod proconsular lictor's fasces | Nea Paphos Roman Agora & governor's praetorium limestone ashlar masonry and geometric marble opus sectile pavements
+- **Critical Boundaries (What It Does NOT Demonstrate)**: Architectural synthesis of the open-air Nea Paphos civic forum, hexastyle praetorium portico, elevated stone bema, magisterial throne, court benches, and bilingual Sergius Paulus dedication
 
 #### I · Discovery, Excavation & Archaeological Context — Nea Paphos Palace Pavements, Sella Curulis Parallels, and the Epigraphy of Cyprus (Acts 13:6–12)
 Engineered in Blender 5.2 to 1:1 metric scale (3.588 by 3.060 by 1.850 meters) for Gallery I of The Testament Archive Virtual Museum (Accession TA-MOD-PAPHOS-PROCONSULAR-TRIBUNAL-01), this historically informed 3D reconstruction models the audience tribunal dais of the Roman senatorial governor's residence (praetorium) at Nea Paphos on the southwestern coast of Cyprus around AD 46–48 during the reign of Emperor Claudius. Archaeological excavations at Nea Paphos—conducted by Polish and Cypriot missions under Wiktor A. Daszewski, Henryk Meyza, and Sophokles Hadjisavvas—confirmed that Paphos displaced Salamis under Hellenistic and Roman rule as the administrative capital of Cyprus, revealing monumental governor's palace complexes paved with geometric marble opus sectile and polychrome mosaics.
