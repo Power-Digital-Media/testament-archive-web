@@ -103,14 +103,14 @@
     {
       "id": "paphos-proconsular-hall",
       "number": 2,
-      "title": "Open-Air Proconsular Forum & Bema of Sergius Paulus",
-      "subtitle": "Nea Paphos Civic Agora, Elevated Ashlar Tribunal, Portico & Triumphal Arch",
-      "eraAndPlace": "Nea Paphos, Cyprus · c. AD 46–48 (Acts 13:6–12)",
-      "chapterTimestamp": "01:17 – 01:22",
+      "title": "Nea Paphos Civic Forum & Proconsular Tribunal (Proposed Reconstruction)",
+      "subtitle": "Weathered Cypriot Ashlar Bema, Curule Sella, Portico & Epigraphic Evidence",
+      "eraAndPlace": "Nea Paphos, Cyprus · Mid-1st Century AD (Acts 13:6–12 · Proposed Layout)",
+      "chapterTimestamp": "01:17 – 01:26",
       "posterUrl": "/og/artifacts/paphos-proconsular-tribunal-sella-curulis-sergius-paulus-study.jpg",
       "glbUrl": "/vault-media/worlds/world_02_paphos_proconsular_hall.glb",
-      "glbSizeMb": 28.48,
-      "triangles": 383980,
+      "glbSizeMb": 22.42,
+      "triangles": 326284,
       "lightingPreset": "MEDITERRANEAN_SUN_OUTDOOR",
       "spawnPos": [
         -3.15,
@@ -253,8 +253,8 @@
       "hotspots": [
         {
           "id": "W2-HS1",
-          "title": "Sergius Paulus Bilingual Bema Inscription (IGR III 930 / Acts 13:7)",
-          "tier": "VERIFIED",
+          "title": "Proposed Ashlar Bema & Cypriot Epigraphic Evidence (IGR III 930 / 935)",
+          "tier": "STRONGLY_SUPPORTED",
           "position": [
             1.76,
             0.85,
@@ -265,9 +265,9 @@
             1.66,
             -1.12
           ],
-          "originalText": "L · SERGIO · PAVLLO · PROCONSVLE · PROVINCIAE · CYPRI / ΕΠΙ ΛΟΥΚΙΟΥ ΣΕΡΓΙΟΥ ΠΑΥΛΟΥ ΑΝΘΥΠΑΤΟΥ",
-          "translation": "“Under Lucius Sergius Paullus, Proconsul of the Province of Cyprus...”",
-          "note": "Luke's exact Greek title ἀνθύπατος (proconsul, Acts 13:7) reflects Cyprus's transfer to senatorial jurisdiction in 22 BC (Cassius Dio 53.12), corroborated by Cypriot & Pisidian inscriptions of the Sergii Paulli.",
+          "originalText": "Soloi IGR III 930: ... ἐπὶ Παύλου [ἀνθ]υπάτου  |  Paphos Parallel: D. Plautius Felix Julianus",
+          "translation": "Readable Soloi stone: “...under Paulus, [pro]consul” (restored [ἀνθ]υπάτου; no nomen Sergius).",
+          "note": "No surviving Paphos inscription names Sergius Paulus: Soloi IGR III 930 lacks Sergius (challenged by T. B. Mitford, BSA 42, 1947), and Kythrea IGR III 935 + AD 46–48 are disputed restorations, whereas Paphian honorifics (e.g., D. Plautius Felix Julianus) confirm Luke's exact title ἀνθύπατος.",
           "dossierHref": "/artifacts/paphos-proconsular-tribunal-sella-curulis-sergius-paulus-study/"
         },
         {
@@ -306,6 +306,25 @@
           "originalText": "AVGVSTA · PAPHOS · SACRA · METROPOLIS / ΑΥΓΟΥΣΤΑ · ΠΑΦΟΣ · ΙΕΡΑ · ΜΗΤΡΟΠΟΛΙΣ",
           "translation": "Attested 1st-century civic title of Nea Paphos after Augustus's 15 BC restoration (Cassius Dio 54.23; IGR III 937).",
           "note": "Dressed with authentic pre-codex leather scroll canisters (capsae), recessed beeswax diptychs (tabulae ceratae), open-lattice wooden cancelli, and backless court subsellia.",
+          "dossierHref": "/artifacts/paphos-proconsular-tribunal-sella-curulis-sergius-paulus-study/"
+        },
+        {
+          "id": "W2-HS4",
+          "title": "Court Scribal Volumen — Acts 13:9 (ΣΑΥΛΟΣ ΔΕ Ο ΚΑΙ ΠΑΥΛΟΣ)",
+          "tier": "VERIFIED",
+          "position": [
+            -1.04,
+            0.88,
+            4.24
+          ],
+          "lookFrom": [
+            -1.78,
+            1.35,
+            5.05
+          ],
+          "originalText": "ΣΑΥΛΟΣ ΔΕ Ο ΚΑΙ ΠΑΥΛΟΣ ΠΛΗΣΘΕΙΣ ΠΝΕΥΜΑΤΟΣ ΑΓΙΟΥ (Acts 13:9)",
+          "translation": "“Saul, who is also called Paul, filled with the Holy Spirit...”",
+          "note": "Unrolled woven Cyperus papyrus petition/record roll on a cedar scribal pluteus with turned olive-wood umbilici rollers, ceramic atramentarium inkwell, and split-nibbed reed kalamos.",
           "dossierHref": "/artifacts/paphos-proconsular-tribunal-sella-curulis-sergius-paulus-study/"
         }
       ]
