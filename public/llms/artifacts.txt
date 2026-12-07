@@ -338,8 +338,8 @@ Among Roman legal historians, A. N. Sherwin-White (Roman Society and Roman Law i
 - **Permanent Record ID**: `ART-REC-3D-TARSUS-PAVLVS-MONUMENT` | **URL**: https://testamentarchive.org/artifacts/tarsus-roman-civic-agora-bilingual-paulos-honorific-stele-study/
 - **Holding Institution & Accession**: The Testament Archive Virtual Museum — Scholarly 3D Reconstruction (TA-MOD-TARSUS-CIVIC-PAVLVS-STELE-01)
 - **Dating**: First Century AD (-27 to 100) (CIRCA_RANGE) | **Tier**: `STRONGLY_SUPPORTED` (`ARCHAEOLOGICAL_EVIDENCE`)
-- **Original Language (Latin & Koine Greek (Eastern Roman Municipal Epigraphy))**: CIVITAS · LIBERA · TARSI · PAVLVS · COGNOMEN · ROMANVM / ΠΑΥΛΟϹ · ΤΑΡϹЄΩΝ · ΤΗϹ · ΚΙΛΙΚΙΑϹ
-- **Scholarly Translation**: Free City of Tarsus — Paulus (Roman Cognomen) / Paulos of Tarsus in Cilicia, Roman Citizen.
+- **Original Language (Latin & Koine Greek (Illustrative Municipal Cognomen Example + Surviving Tarsus Civic Coinage Relief))**: EXEMPLVM · COGNOMINIS · ROMANI · PAVLVS / ΠΑΥΛΟϹ · ΤΑΡϹЄΩΝ · ΚΙΛΙΚΙΑϹ
+- **Scholarly Translation**: Illustrative Roman Cognomen Example: Paulus / Paulos of Tarsus in Cilicia, crowned with a 3D civic medallion modeled on surviving Tarsus Sandan silver coinage.
 - **What This Object Demonstrates**: Excavated polygonal basalt Roman colonnaded street at Tarsus (Cumhuriyet Alanı, 6.5m carriageway with central stone drainage; Zoroğlu 1995) | Tarsus's status as a civitas libera under Antony and Augustus (Pliny NH 5.92; Dio Chrysostom Or. 34; Strabo 14.5.13) | Widespread bilingual Latin/Greek civic honorific pedestals across 1st-century Cilicia and Asia Minor
 - **Critical Boundaries (What It Does NOT Demonstrate)**: Illustrative bilingual civic pedestal highlighting the Latin cognomen Paulus / Greek Παῦλος within a reconstructed Tarsian stoa vista
 
@@ -761,8 +761,8 @@ Later rabbinic tradition exaggeratedly remembered hundreds of synagogues in pre-
 - **Permanent Record ID**: `ART-REC-3D-ROMAN-TABULARIUM-HOKAI` | **URL**: https://testamentarchive.org/artifacts/roman-provincial-tabularium-bilingual-ho-kai-qui-et-archive-study/
 - **Holding Institution & Accession**: The Testament Archive Virtual Museum — Scholarly 3D Reconstruction (TA-MOD-ROMAN-TABULARIUM-ARCHIVE-01)
 - **Dating**: First Century AD (1 to 100) (CIRCA_RANGE) | **Tier**: `STRONGLY_SUPPORTED` (`ARCHAEOLOGICAL_EVIDENCE`)
-- **Original Language (Latin & Koine Greek (Bilingual Civic Double-Name Formula))**: SAVLVS · QVI · ET · PAVLVS / ϹΑΥΛΟϹ · Ο · ΚΑΙ · ΠΑΥΛΟϹ
-- **Scholarly Translation**: Saulus who is also called Paulus (Latin qui et = Greek ὁ καί), citizen of Tarsus in Cilicia.
+- **Original Language (Latin & Koine Greek (Illustrative Archival Double-Name Formula + Surviving Met 23.160.32 Bronze Diploma))**: ARCHIVVM · PROVINCIALE · FORMULA · QVI · ET / ΤΥΠΟϹ · Ο · ΚΑΙ · ΔΙΩΝΥΜΙΑϹ
+- **Scholarly Translation**: Provincial Archival Formula: Latin qui et = Greek ὁ καί ('who is also called'), paired with surviving Roman Bronze Citizenship Diploma Met 23.160.32 and Tarsus Sandan silver coinage.
 - **What This Object Demonstrates**: Hundreds of 1st–2nd century CE Eastern Roman papyri and civic inscriptions pairing a Semitic/indigenous name with a Greek/Latin name via ὁ καί / qui et (Keener, Acts Vol. 2, pp. 2018–2021; Deissmann, Bible Studies) | Roman provincial archival armaria wooden scroll pigeonholes with hanging parchment tituli tags and bronze citizenship diplomata (Met 23.160.32)
 - **Critical Boundaries (What It Does NOT Demonstrate)**: Illustrative Proconnesian marble didactic stele demonstrating the bilingual equivalence of ὁ καί and qui et (omitting Paul's unattested Roman praenomen and nomen gentile)
 

@@ -203,7 +203,7 @@
       "producer": {
         "@id": "https://powerdigitalmedia.org/#organization"
       },
-      "dateModified": "2026-12-06",
+      "dateModified": "2026-12-07",
       "temporalCoverage": "-0330/0600",
       "keywords": [
         "biblical archaeology",
@@ -721,7 +721,7 @@
       "headline": "Vitruvian 1st-Century Roman Civic Basilica & Lex Julia Tribunal (3D Reconstruction) (TA-MOD-VITRUVIAN-ROMAN-BASILICA-01)",
       "name": "Vitruvian 1st-Century Roman Civic Basilica & Lex Julia Tribunal (3D Reconstruction)",
       "url": "https://testamentarchive.org/artifacts/vitruvian-roman-civic-basilica-lex-julia-provocatio-tribunal-study/",
-      "image": "https://testamentarchive.org/vault-media/plates/vitruvian-roman-civic-basilica-lex-julia-provocatio-tribunal-study-4778c7e6.webp",
+      "image": "https://testamentarchive.org/vault-media/plates/vitruvian-roman-civic-basilica-lex-julia-provocatio-tribunal-study-2050f26a.webp",
       "datePublished": "2026-12-05",
       "dateModified": "2026-12-05",
       "author": {
@@ -755,7 +755,7 @@
       "description": "Vitruvius, De Architectura 5.1 & excavated 1st-century civic basilicas at Pompeii and Aphrodisias with two-tier colonnades and flat coffered timber roofs | Lex Julia de Vi Publica (Dig. 48.6.7; Paul, Sententiae 5.26.1; cf. Sherwin-White, Roman Society and Roman Law in the NT) protecting Roman citizens against summary scourging",
       "temporalCoverage": "First Century AD (-27 to 70)",
       "inLanguage": "Latin (Roman Statutory Law — Lex Julia de Vi Publica)",
-      "material": "3D metric reconstruction (4.4 × 3.51 × 4.57 m; 10,680 triangles)",
+      "material": "3D metric reconstruction (6.0 × 4.975 × 5.752 m; 35,744 triangles)",
       "holdingArchive": {
         "@type": "ArchiveOrganization",
         "name": "The Testament Archive Virtual Museum — Scholarly 3D Reconstruction",
@@ -779,7 +779,7 @@
         "@type": "3DModel",
         "name": "Interactive 3D Inspection Mesh — Vitruvian 1st-Century Roman Civic Basilica & Lex Julia Tribunal (3D Reconstruction)",
         "encodingFormat": "model/gltf-binary",
-        "contentUrl": "https://testamentarchive.org/vault-media/models/vitruvian-roman-civic-basilica-lex-julia-provocatio-tribunal-study-3d-2ff6d3a9.glb"
+        "contentUrl": "https://testamentarchive.org/vault-media/models/vitruvian-roman-civic-basilica-lex-julia-provocatio-tribunal-study-3d-2a889701.glb"
       }
     },
     {
@@ -793,7 +793,7 @@
       "headline": "Eastern Roman Civic Agora & Bilingual PAVLVS / ΠΑΥΛΟϹ Honorific Monument (3D Reconstruction) (TA-MOD-TARSUS-CIVIC-PAVLVS-STELE-01)",
       "name": "Eastern Roman Civic Agora & Bilingual PAVLVS / ΠΑΥΛΟϹ Honorific Monument (3D Reconstruction)",
       "url": "https://testamentarchive.org/artifacts/tarsus-roman-civic-agora-bilingual-paulos-honorific-stele-study/",
-      "image": "https://testamentarchive.org/vault-media/plates/tarsus-roman-civic-agora-bilingual-paulos-honorific-stele-study-71d62d7c.webp",
+      "image": "https://testamentarchive.org/vault-media/plates/tarsus-roman-civic-agora-bilingual-paulos-honorific-stele-study-ac18659e.webp",
       "datePublished": "2026-12-05",
       "dateModified": "2026-12-05",
       "author": {
@@ -826,8 +826,8 @@
       ],
       "description": "Excavated polygonal basalt Roman colonnaded street at Tarsus (Cumhuriyet Alanı, 6.5m carriageway with central stone drainage; Zoroğlu 1995) | Tarsus's status as a civitas libera under Antony and Augustus (Pliny NH 5.92; Dio Chrysostom Or. 34; Strabo 14.5.13) | Widespread bilingual Latin/Greek civic honorific pedestals across 1st-century Cilicia and Asia Minor",
       "temporalCoverage": "First Century AD (-27 to 100)",
-      "inLanguage": "Latin & Koine Greek (Eastern Roman Municipal Epigraphy)",
-      "material": "3D metric reconstruction (1.785 × 1.64 × 2.541 m; 2,292 triangles)",
+      "inLanguage": "Latin & Koine Greek (Illustrative Municipal Cognomen Example + Surviving Tarsus Civic Coinage Relief)",
+      "material": "3D metric reconstruction (9.135 × 7.569 × 3.32 m; 143,260 triangles)",
       "holdingArchive": {
         "@type": "ArchiveOrganization",
         "name": "The Testament Archive Virtual Museum — Scholarly 3D Reconstruction",
@@ -851,7 +851,7 @@
         "@type": "3DModel",
         "name": "Interactive 3D Inspection Mesh — Eastern Roman Civic Agora & Bilingual PAVLVS / ΠΑΥΛΟϹ Honorific Monument (3D Reconstruction)",
         "encodingFormat": "model/gltf-binary",
-        "contentUrl": "https://testamentarchive.org/vault-media/models/tarsus-roman-civic-agora-bilingual-paulos-honorific-stele-study-3d-f2cd84b4.glb"
+        "contentUrl": "https://testamentarchive.org/vault-media/models/tarsus-roman-civic-agora-bilingual-paulos-honorific-stele-study-3d-e71daa3e.glb"
       }
     },
     {
@@ -865,7 +865,7 @@
       "headline": "First-Century Judean Scribal Study Desk, Wheel-Made Herodian Oil Lamp & Acts 9 Uncial Scroll (3D Reconstruction) (TA-MOD-HERODIAN-SCRIBAL-DESK-01 (Parallels: Barag & Hershkovitz Masada Class C Herodian Lamp; Qumran Locus 30 Ceramic Inkwell))",
       "name": "First-Century Judean Scribal Study Desk, Wheel-Made Herodian Oil Lamp & Acts 9 Uncial Scroll (3D Reconstruction)",
       "url": "https://testamentarchive.org/artifacts/first-century-judean-scribal-desk-and-herodian-oil-lamp-study/",
-      "image": "https://testamentarchive.org/vault-media/plates/first-century-judean-scribal-desk-and-herodian-oil-lamp-study-a3b13b5e.webp",
+      "image": "https://testamentarchive.org/vault-media/plates/first-century-judean-scribal-desk-and-herodian-oil-lamp-study-07c21c97.webp",
       "datePublished": "2026-12-05",
       "dateModified": "2026-12-05",
       "author": {
@@ -923,7 +923,7 @@
         "@type": "3DModel",
         "name": "Interactive 3D Inspection Mesh — First-Century Judean Scribal Study Desk, Wheel-Made Herodian Oil Lamp & Acts 9 Uncial Scroll (3D Reconstruction)",
         "encodingFormat": "model/gltf-binary",
-        "contentUrl": "https://testamentarchive.org/vault-media/models/first-century-judean-scribal-desk-herodian-lamp-acts-9-3d-diorama-5d9a6692.glb"
+        "contentUrl": "https://testamentarchive.org/vault-media/models/first-century-judean-scribal-desk-herodian-lamp-acts-9-3d-diorama-9c126ba2.glb"
       }
     },
     {
@@ -1006,7 +1006,7 @@
       "headline": "Pre-AD 70 Herodian Temple Soreg Balustrade, Mounted Warning Slab & 14-Step Hel Approach (3D Reconstruction) (TA-MOD-HERODIAN-SOREG-PRECINCT-01)",
       "name": "Pre-AD 70 Herodian Temple Soreg Balustrade, Mounted Warning Slab & 14-Step Hel Approach (3D Reconstruction)",
       "url": "https://testamentarchive.org/artifacts/pre-70-herodian-temple-soreg-balustrade-warning-slab-and-14-hel-steps/",
-      "image": "https://testamentarchive.org/vault-media/plates/pre-70-herodian-temple-soreg-balustrade-warning-slab-and-14-hel-steps-8569ebee.webp",
+      "image": "https://testamentarchive.org/vault-media/plates/pre-70-herodian-temple-soreg-balustrade-warning-slab-and-14-hel-steps-cf8e42bc.webp",
       "datePublished": "2026-12-05",
       "dateModified": "2026-12-05",
       "author": {
@@ -1040,7 +1040,7 @@
       "description": "Two surviving Greek warning blocks from Herod's Temple (Istanbul Inv. 2419 complete block discovered by Clermont-Ganneau in 1871; Israel Museum fragmentary block with red-painted letters) | Josephus, Jewish War 5.193–194 & Antiquities 15.417 describing the 3-cubit (~1.48m) stone balustrade with Greek & Latin warning stelae at regular intervals | Mishnah Middot 2:3 specifying the Soreg lattice height (10 handbreadths / 3 cubits) and the 14 steps ascending to the Hel terrace",
       "temporalCoverage": "First Century AD (-20 to 70)",
       "inLanguage": "Koine Greek (Istanbul Archaeology Museums Inv. 2419 Temple Warning Block)",
-      "material": "3D metric reconstruction (7.8 × 3.18 × 4.395 m; 5,432 triangles)",
+      "material": "3D metric reconstruction (12.937 × 3.743 × 1.73 m; 48,640 triangles)",
       "holdingArchive": {
         "@type": "ArchiveOrganization",
         "name": "The Testament Archive Virtual Museum — Scholarly 3D Reconstruction",
@@ -1064,7 +1064,7 @@
         "@type": "3DModel",
         "name": "Interactive 3D Inspection Mesh — Pre-AD 70 Herodian Temple Soreg Balustrade, Mounted Warning Slab & 14-Step Hel Approach (3D Reconstruction)",
         "encodingFormat": "model/gltf-binary",
-        "contentUrl": "https://testamentarchive.org/vault-media/models/pre-70-herodian-temple-soreg-balustrade-warning-slab-and-14-hel-steps-3d-dcfac710.glb"
+        "contentUrl": "https://testamentarchive.org/vault-media/models/pre-70-herodian-temple-soreg-balustrade-warning-slab-and-14-hel-steps-3d-1f6fd385.glb"
       }
     },
     {
@@ -1078,7 +1078,7 @@
       "headline": "Pre-AD 70 Second Temple Synagogue Dais, Magdala-Type Menorah Stone & Hebrew Sha'ul Scroll (3D Reconstruction) (TA-MOD-JUDEAN-SYNAGOGUE-MAGDALA-01)",
       "name": "Pre-AD 70 Second Temple Synagogue Dais, Magdala-Type Menorah Stone & Hebrew Sha'ul Scroll (3D Reconstruction)",
       "url": "https://testamentarchive.org/artifacts/first-century-judean-synagogue-magdala-reading-stone-shaul-study/",
-      "image": "https://testamentarchive.org/vault-media/plates/first-century-judean-synagogue-magdala-reading-stone-shaul-study-dd4bb15d.webp",
+      "image": "https://testamentarchive.org/vault-media/plates/first-century-judean-synagogue-magdala-reading-stone-shaul-study-04a64656.webp",
       "datePublished": "2026-12-05",
       "dateModified": "2026-12-05",
       "author": {
@@ -1112,7 +1112,7 @@
       "description": "Excavated pre-AD 70 Second Temple synagogues at Gamla, Magdala, Masada, and Herodium featuring inward-facing stepped perimeter stone benches and central reading floors (no post-70 fixed Torah apse) | The AD 1st-century Magdala Stone (excavated 2009) bearing an eyewitness Second Temple 7-branched menorah on a tripod base flanked by amphorae | Theodotos Synagogue Inscription from pre-70 Jerusalem (CIJ II 1404 / CIIP I.1 9) attesting synagogue Torah reading and hospitality | Paul's self-attestation in Philippians 3:5 & Romans 11:1 ('of the tribe of Benjamin, a Hebrew of Hebrews')",
       "temporalCoverage": "First Century AD (-20 to 70)",
       "inLanguage": "Hebrew (Unvocalized Herodian Square Bookhand, 1 Samuel 9:1–4)",
-      "material": "3D metric reconstruction (5.6 × 2.99 × 0.787 m; 2,216 triangles)",
+      "material": "3D metric reconstruction (1.21 × 0.994 × 0.979 m; 50,604 triangles)",
       "holdingArchive": {
         "@type": "ArchiveOrganization",
         "name": "The Testament Archive Virtual Museum — Scholarly 3D Reconstruction",
@@ -1136,7 +1136,7 @@
         "@type": "3DModel",
         "name": "Interactive 3D Inspection Mesh — Pre-AD 70 Second Temple Synagogue Dais, Magdala-Type Menorah Stone & Hebrew Sha'ul Scroll (3D Reconstruction)",
         "encodingFormat": "model/gltf-binary",
-        "contentUrl": "https://testamentarchive.org/vault-media/models/first-century-judean-synagogue-magdala-reading-stone-shaul-study-3d-cf8e361b.glb"
+        "contentUrl": "https://testamentarchive.org/vault-media/models/first-century-judean-synagogue-magdala-reading-stone-shaul-study-3d-f7f3adaa.glb"
       }
     },
     {
@@ -1447,7 +1447,7 @@
       "headline": "Roman Provincial Tabularium, Cedar Armaria & Bilingual Ο ΚΑΙ / QVI ET Stele (3D Reconstruction) (TA-MOD-ROMAN-TABULARIUM-ARCHIVE-01)",
       "name": "Roman Provincial Tabularium, Cedar Armaria & Bilingual Ο ΚΑΙ / QVI ET Stele (3D Reconstruction)",
       "url": "https://testamentarchive.org/artifacts/roman-provincial-tabularium-bilingual-ho-kai-qui-et-archive-study/",
-      "image": "https://testamentarchive.org/vault-media/plates/roman-provincial-tabularium-bilingual-ho-kai-qui-et-archive-study-ccb926e4.webp",
+      "image": "https://testamentarchive.org/vault-media/plates/roman-provincial-tabularium-bilingual-ho-kai-qui-et-archive-study-a3e89dea.webp",
       "datePublished": "2026-12-05",
       "dateModified": "2026-12-05",
       "author": {
@@ -1480,8 +1480,8 @@
       ],
       "description": "Hundreds of 1st–2nd century CE Eastern Roman papyri and civic inscriptions pairing a Semitic/indigenous name with a Greek/Latin name via ὁ καί / qui et (Keener, Acts Vol. 2, pp. 2018–2021; Deissmann, Bible Studies) | Roman provincial archival armaria wooden scroll pigeonholes with hanging parchment tituli tags and bronze citizenship diplomata (Met 23.160.32)",
       "temporalCoverage": "First Century AD (1 to 100)",
-      "inLanguage": "Latin & Koine Greek (Bilingual Civic Double-Name Formula)",
-      "material": "3D metric reconstruction (4.189 × 2.064 × 2.22 m; 22,916 triangles)",
+      "inLanguage": "Latin & Koine Greek (Illustrative Archival Double-Name Formula + Surviving Met 23.160.32 Bronze Diploma)",
+      "material": "3D metric reconstruction (4.93 × 4.32 × 2.455 m; 132,428 triangles)",
       "holdingArchive": {
         "@type": "ArchiveOrganization",
         "name": "The Testament Archive Virtual Museum — Scholarly 3D Reconstruction",
@@ -1505,7 +1505,7 @@
         "@type": "3DModel",
         "name": "Interactive 3D Inspection Mesh — Roman Provincial Tabularium, Cedar Armaria & Bilingual Ο ΚΑΙ / QVI ET Stele (3D Reconstruction)",
         "encodingFormat": "model/gltf-binary",
-        "contentUrl": "https://testamentarchive.org/vault-media/models/roman-provincial-tabularium-bilingual-ho-kai-qui-et-archive-study-3d-6db7b95e.glb"
+        "contentUrl": "https://testamentarchive.org/vault-media/models/roman-provincial-tabularium-bilingual-ho-kai-qui-et-archive-study-3d-48307cf7.glb"
       }
     },
     {
@@ -1519,7 +1519,7 @@
       "headline": "Tier V 'The Silent Record' — Un-Inscribed Limestone Pedestal & Empty Brass Mount (3D Epistemic Study) (TA-MOD-SILENT-RECORD-EMPTY-PEDESTAL-01)",
       "name": "Tier V 'The Silent Record' — Un-Inscribed Limestone Pedestal & Empty Brass Mount (3D Epistemic Study)",
       "url": "https://testamentarchive.org/artifacts/tier-v-silent-record-empty-limestone-pedestal-epistemic-charter-study/",
-      "image": "https://testamentarchive.org/vault-media/plates/tier-v-silent-record-empty-limestone-pedestal-epistemic-charter-study-954044c8.webp",
+      "image": "https://testamentarchive.org/vault-media/plates/tier-v-silent-record-empty-limestone-pedestal-epistemic-charter-study-b0eebbe6.webp",
       "datePublished": "2026-12-05",
       "dateModified": "2026-12-05",
       "author": {
@@ -1553,7 +1553,7 @@
       "description": "Complete absence of any 1st-century visual portrait of Saul/Paul (Acts of Paul and Thecla §3 dates c. AD 180) | Multi-year chronological silences in Galatians 1:17–21 (Arabia, Syria, and Cilicia) where no primary diary or chronicle survives",
       "temporalCoverage": "First Century AD (1 to 70)",
       "inLanguage": "Un-Inscribed (Intentional Curatorial Silence Marking Unattested First-Century Gaps)",
-      "material": "3D metric reconstruction (1.68 × 1.68 × 1.366 m; 2,108 triangles)",
+      "material": "3D metric reconstruction (5.582 × 12.6 × 3.655 m; 33,466 triangles)",
       "holdingArchive": {
         "@type": "ArchiveOrganization",
         "name": "The Testament Archive Virtual Museum — Scholarly 3D Reconstruction",
@@ -1574,7 +1574,7 @@
         "@type": "3DModel",
         "name": "Interactive 3D Inspection Mesh — Tier V 'The Silent Record' — Un-Inscribed Limestone Pedestal & Empty Brass Mount (3D Epistemic Study)",
         "encodingFormat": "model/gltf-binary",
-        "contentUrl": "https://testamentarchive.org/vault-media/models/tier-v-silent-record-empty-limestone-pedestal-epistemic-charter-study-3d-8379c2fb.glb"
+        "contentUrl": "https://testamentarchive.org/vault-media/models/tier-v-silent-record-empty-limestone-pedestal-epistemic-charter-study-3d-6c87f0de.glb"
       }
     },
     {
@@ -1900,7 +1900,7 @@
       "headline": "Acts 13:9 Majuscule Papyrus & Chester Beatty P46 Raking-Light Conservation Stage (3D Study) (TA-MOD-ACTS139-RAKING-CONSERVATION-01)",
       "name": "Acts 13:9 Majuscule Papyrus & Chester Beatty P46 Raking-Light Conservation Stage (3D Study)",
       "url": "https://testamentarchive.org/artifacts/acts-13-9-majuscule-papyrus-and-p46-raking-light-conservation-study/",
-      "image": "https://testamentarchive.org/vault-media/plates/acts-13-9-majuscule-papyrus-and-p46-raking-light-conservation-study-e281d42a.webp",
+      "image": "https://testamentarchive.org/vault-media/plates/acts-13-9-majuscule-papyrus-and-p46-raking-light-conservation-study-375b05a8.webp",
       "datePublished": "2026-12-05",
       "dateModified": "2026-12-05",
       "author": {
@@ -1934,7 +1934,7 @@
       "description": "SBLGNT & earliest Greek majuscule text of Acts 13:9 introducing Paul's Roman cognomen via the standard Greek double-name formula ὁ καί | Chester Beatty Papyrus 46 (c. AD 200) single-quire codex leaf witness to Paul's undisputed letters | 12-degree museum raking-light conservation inspection revealing horizontal rekto Cyperus papyrus pith ridges",
       "temporalCoverage": "First Century AD (50 to 225)",
       "inLanguage": "Koine Greek (Scriptio Continua Literary Majuscule)",
-      "material": "3D metric reconstruction (1.71 × 1.11 × 0.357 m; 28,800 triangles)",
+      "material": "3D metric reconstruction (4.93 × 4.32 × 2.455 m; 193,832 triangles)",
       "holdingArchive": {
         "@type": "ArchiveOrganization",
         "name": "The Testament Archive Virtual Museum — Scholarly 3D Reconstruction",
@@ -1955,7 +1955,7 @@
         "@type": "3DModel",
         "name": "Interactive 3D Inspection Mesh — Acts 13:9 Majuscule Papyrus & Chester Beatty P46 Raking-Light Conservation Stage (3D Study)",
         "encodingFormat": "model/gltf-binary",
-        "contentUrl": "https://testamentarchive.org/vault-media/models/acts-13-9-majuscule-papyrus-and-p46-raking-light-conservation-study-3d-03df4dbc.glb"
+        "contentUrl": "https://testamentarchive.org/vault-media/models/acts-13-9-majuscule-papyrus-and-p46-raking-light-conservation-study-3d-4b252818.glb"
       }
     },
     {
