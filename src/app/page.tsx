@@ -23,6 +23,7 @@ import {
   getCuratedHomeShowcaseArtifacts,
   plateFromArtifact,
   resolveArtifactPlateUrl,
+  resolveArtifactThumbUrl,
 } from "@/lib/visualCurator";
 
 const HOME_FAQS: CuratorialFaqItem[] = [
@@ -84,7 +85,7 @@ export default function HomePage() {
     fetchPriority: "high",
     media: "(min-width: 1024px)",
   });
-  ReactDOM.preload("/media/channel-trailer-poster-640.webp", {
+  ReactDOM.preload("/media/hero-scribal-backdrop-640.webp", {
     as: "image",
     fetchPriority: "high",
     media: "(max-width: 1023px)",
@@ -105,12 +106,14 @@ export default function HomePage() {
         {/* Atmospheric Herodian Oil-Lamp & Uncial Papyrus Ambient Backdrop */}
         <div aria-hidden="true" className="pointer-events-none absolute inset-0">
           <img
-            src={resolveArtifactPlateUrl("ART-REC-3D-HERODIAN-SCRIBAL-DESK-ACTS9")}
+            src="/media/hero-scribal-backdrop-640.webp"
+            srcSet={`/media/hero-scribal-backdrop-640.webp 640w, ${resolveArtifactPlateUrl("ART-REC-3D-HERODIAN-SCRIBAL-DESK-ACTS9")} 1600w`}
+            sizes="100vw"
             alt=""
             width={1600}
             height={900}
-            loading="lazy"
-            decoding="async"
+            fetchPriority="high"
+            decoding="sync"
             className="h-full w-full object-cover object-center opacity-28 sm:opacity-22"
           />
           <div className="absolute inset-0 bg-gradient-to-b from-obsidian/70 via-obsidian/78 to-obsidian" />
@@ -309,7 +312,7 @@ export default function HomePage() {
       {/* OFFICIAL CHANNEL TRAILER VITRINE (MOVED IMMEDIATELY BELOW HERO) */}
       <section className="border-b border-bronze/20 py-10 sm:py-14">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
-          <ChannelTrailerShowcase priority />
+          <ChannelTrailerShowcase />
         </div>
       </section>
 
@@ -334,28 +337,28 @@ export default function HomePage() {
                 kicker: "Prosopography",
                 title: "Historical Figures",
                 desc: "Saul of Tarsus, Caiaphas, Pilate, Gamaliel, and Aretas IV—paired with excavated material witnesses.",
-                img: resolveArtifactPlateUrl("ART-REC-3D-TARSUS-PAVLVS-MONUMENT"),
+                img: resolveArtifactThumbUrl("ART-REC-3D-TARSUS-PAVLVS-MONUMENT"),
               },
               {
                 href: "/places/",
                 kicker: "Pleiades GIS",
                 title: "Sites & GIS Atlas",
                 desc: "Tarsus, Jerusalem, Caesarea Maritima, Damascus, Antioch, and Petra mapped with live GIS coordinates.",
-                img: resolveArtifactPlateUrl("ART-REC-3D-HERODIAN-SOREG-PRECINCT"),
+                img: resolveArtifactThumbUrl("ART-REC-3D-HERODIAN-SOREG-PRECINCT"),
               },
               {
                 href: "/topics/",
                 kicker: "Koine Syntax",
                 title: "Passages & Studies",
                 desc: "Interactive Greek majuscule exhibits, dual-naming papyri, and primary textual studies.",
-                img: resolveArtifactPlateUrl("ART-REC-3D-ROMAN-TABULARIUM-HOKAI"),
+                img: resolveArtifactThumbUrl("ART-REC-3D-ROMAN-TABULARIUM-HOKAI"),
               },
               {
                 href: "/museum/world-of-saul/",
                 kicker: "WebGL & UE 5.8",
                 title: "3D Virtual Museum",
                 desc: "Inspect inscriptions, coins, and architectural reconstructions under interactive grazing raking light.",
-                img: resolveArtifactPlateUrl("ART-REC-3D-PAPHOS-TRIBUNAL-ACTS13"),
+                img: resolveArtifactThumbUrl("ART-REC-3D-PAPHOS-TRIBUNAL-ACTS13"),
               },
             ].map((card) => (
               <Link
@@ -458,7 +461,7 @@ export default function HomePage() {
             <div className="museum-card-sheen overflow-hidden border border-bronze/25 bg-obsidian/70">
               <div className="relative h-28 w-full overflow-hidden border-b border-bronze/20">
                 <img
-                  src={resolveArtifactPlateUrl("ART-REC-3D-ACTS139-CONSERVATION")}
+                  src={resolveArtifactThumbUrl("ART-REC-3D-ACTS139-CONSERVATION")}
                   alt="Raking-light papyrus conservation study"
                   width={1600}
                   height={900}
@@ -487,7 +490,7 @@ export default function HomePage() {
             <div className="museum-card-sheen overflow-hidden border border-bronze/25 bg-obsidian/70">
               <div className="relative h-28 w-full overflow-hidden border-b border-bronze/20">
                 <img
-                  src={resolveArtifactPlateUrl("ART-REC-3D-ROMAN-BASILICA-LEX-IVLIA")}
+                  src={resolveArtifactThumbUrl("ART-REC-3D-ROMAN-BASILICA-LEX-IVLIA")}
                   alt="Roman civic basilica and Lex Julia statutory bronze study"
                   width={1600}
                   height={900}
@@ -516,7 +519,7 @@ export default function HomePage() {
             <div className="museum-card-sheen overflow-hidden border border-bronze/25 bg-obsidian/70">
               <div className="relative h-28 w-full overflow-hidden border-b border-bronze/20">
                 <img
-                  src={resolveArtifactPlateUrl("ART-REC-3D-SILENT-RECORD-VAULT")}
+                  src={resolveArtifactThumbUrl("ART-REC-3D-SILENT-RECORD-VAULT")}
                   alt="Tier V Silent Record limestone pedestal study"
                   width={1600}
                   height={900}

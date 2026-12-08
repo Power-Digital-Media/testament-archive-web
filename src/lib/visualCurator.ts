@@ -12,6 +12,7 @@ import {
 
 export interface CuratedVisualPlate {
   imageUrl: string;
+  thumbUrl?: string;
   width: number;
   height: number;
   alt: string;
@@ -49,6 +50,9 @@ export function plateFromArtifact(
     art.id.startsWith("ART-REC-3D-");
   return {
     imageUrl: art.imageUrl,
+    thumbUrl: art.imageUrl.startsWith("/vault-media/plates/")
+      ? art.imageUrl.replace("/vault-media/plates/", "/vault-media/thumbs/")
+      : undefined,
     width: art.imageWidth ?? 1600,
     height: art.imageHeight ?? 1000,
     alt: `${art.title} (${art.accession})`,
@@ -368,21 +372,31 @@ export function resolveArtifactPlateUrl(
   return fallbackUrl;
 }
 
+export function resolveArtifactThumbUrl(
+  idOrSlug: string,
+  fallbackUrl = "/media/thumb-p46-320.webp"
+): string {
+  const full = resolveArtifactPlateUrl(idOrSlug, fallbackUrl);
+  return full.startsWith("/vault-media/plates/")
+    ? full.replace("/vault-media/plates/", "/vault-media/thumbs/")
+    : full;
+}
+
 export const EPISODE_SLATE_VISUALS: Record<string, { imageUrl: string; caption: string }> = {
   "Episode 01": {
-    imageUrl: resolveArtifactPlateUrl("ART-REC-3D-HERODIAN-SCRIBAL-DESK-ACTS9"),
+    imageUrl: resolveArtifactThumbUrl("ART-REC-3D-HERODIAN-SCRIBAL-DESK-ACTS9"),
     caption: "Herodian Oil Lamp & Uncial Scroll Study (Ep. 01)",
   },
   "Episode 02": {
-    imageUrl: resolveArtifactPlateUrl("MS-P46-MICH-6238"),
+    imageUrl: resolveArtifactThumbUrl("MS-P46-MICH-6238"),
     caption: "Papyrus 46 — 2 Cor 11:32–33 Damascus Escape",
   },
   "Episode 03": {
-    imageUrl: resolveArtifactPlateUrl("ART-REC-3D-PAPHOS-TRIBUNAL-ACTS13"),
+    imageUrl: resolveArtifactThumbUrl("ART-REC-3D-PAPHOS-TRIBUNAL-ACTS13"),
     caption: "Paphos Proconsular Tribunal & Sergius Paulus Study",
   },
   "Episode 04": {
-    imageUrl: resolveArtifactPlateUrl("ART-REC-3D-ROMAN-BASILICA-LEX-IVLIA"),
+    imageUrl: resolveArtifactThumbUrl("ART-REC-3D-ROMAN-BASILICA-LEX-IVLIA"),
     caption: "Roman Civic Basilica & Lex Julia Provocatio",
   },
 };

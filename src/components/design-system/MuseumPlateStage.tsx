@@ -52,7 +52,17 @@ export function MuseumPlateStage({
         />
 
         <img
-          src={plate.imageUrl}
+          src={plate.thumbUrl ?? plate.imageUrl}
+          srcSet={
+            plate.thumbUrl
+              ? `${plate.thumbUrl} 560w, ${plate.imageUrl} ${plate.width}w`
+              : undefined
+          }
+          sizes={
+            plate.thumbUrl
+              ? "(max-width: 640px) 48vw, (max-width: 1024px) 45vw, 320px"
+              : undefined
+          }
           alt={plate.alt}
           width={plate.width}
           height={plate.height}
