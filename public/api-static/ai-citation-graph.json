@@ -540,7 +540,7 @@
       "holdingArchive": {
         "@type": "ArchiveOrganization",
         "name": "Cabinet des Médailles, Bibliothèque nationale de France (Paris)",
-        "url": "https://gallica.bnf.fr/ark:/12148/btv1b8574782r"
+        "url": "https://commons.wikimedia.org/wiki/File:Monnaie_-_Drachme,_argent,_Tarse_(atelier_%22civique%22),_Cilicie,_Alexandre_II_Z%C3%A9binas_-_btv1b8574782r_(2_of_2).jpg"
       },
       "isPartOf": {
         "@id": "https://testamentarchive.org/#dataset"

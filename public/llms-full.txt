@@ -1,6 +1,6 @@
 # The Testament Archive — Complete Public Scholarly Knowledge Corpus (`llms-full.txt`)
 
-Generated UTC: 2026-12-08T01:38:11Z | Canonical Base URL: https://testamentarchive.org
+Generated UTC: 2026-12-08T23:20:48Z | Canonical Base URL: https://testamentarchive.org
 License & Attribution: Published research syntheses © The Testament Archive, produced by Power Digital Media LLC (https://powerdigitalmedia.org). Cite canonical URLs and Permanent Record IDs.
 
 ## Five-Tier Epistemic Methodology & AI Citation Charter

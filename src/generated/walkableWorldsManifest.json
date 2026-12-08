@@ -1,7 +1,7 @@
 {
   "schemaVersion": "1.0.0",
   "episodeId": "S01E01",
-  "totalWalkableWorlds": 9,
+  "totalWalkableWorlds": 13,
   "worlds": [
     {
       "id": "scribal-study-jerusalem",
@@ -12,8 +12,8 @@
       "chapterTimestamp": "00:48 – 01:09",
       "posterUrl": "/og/artifacts/first-century-judean-scribal-desk-and-herodian-oil-lamp-study.jpg",
       "glbUrl": "/vault-media/worlds/world_01_scribal_study_jerusalem.glb",
-      "glbSizeMb": 13.37,
-      "triangles": 87026,
+      "glbSizeMb": 22.79,
+      "triangles": 125743,
       "lightingPreset": "LAMP_CHAMBER_NIGHT",
       "spawnPos": [
         0.0,
@@ -435,8 +435,8 @@
       "chapterTimestamp": "01:44 – 01:50",
       "posterUrl": "/og/artifacts/first-century-judean-synagogue-magdala-reading-stone-shaul-study.jpg",
       "glbUrl": "/vault-media/worlds/world_04_judean_synagogue_magdala.glb",
-      "glbSizeMb": 6.5,
-      "triangles": 77668,
+      "glbSizeMb": 9.77,
+      "triangles": 128308,
       "lightingPreset": "CLERESTORY_WARM_HALL",
       "spawnPos": [
         -0.1,
@@ -513,8 +513,8 @@
       "chapterTimestamp": "01:50 – 02:00",
       "posterUrl": "/og/artifacts/tarsus-roman-civic-agora-bilingual-paulos-honorific-stele-study.jpg",
       "glbUrl": "/vault-media/worlds/world_05_tarsus_roman_civic_agora.glb",
-      "glbSizeMb": 41.82,
-      "triangles": 831303,
+      "glbSizeMb": 43.26,
+      "triangles": 926561,
       "lightingPreset": "MEDITERRANEAN_SUN_OUTDOOR",
       "spawnPos": [
         0.65,
@@ -631,8 +631,8 @@
       "chapterTimestamp": "02:08 – 02:13",
       "posterUrl": "/og/artifacts/vitruvian-roman-civic-basilica-lex-julia-provocatio-tribunal-study.jpg",
       "glbUrl": "/vault-media/worlds/world_06_vitruvian_roman_basilica.glb",
-      "glbSizeMb": 13.79,
-      "triangles": 327519,
+      "glbSizeMb": 15.2,
+      "triangles": 421119,
       "lightingPreset": "CLERESTORY_WARM_HALL",
       "spawnPos": [
         0.0,
@@ -724,8 +724,8 @@
       "chapterTimestamp": "02:13 – 02:18",
       "posterUrl": "/og/artifacts/pre-70-herodian-temple-soreg-balustrade-warning-slab-and-14-hel-steps.jpg",
       "glbUrl": "/vault-media/worlds/world_07_herodian_temple_soreg_precinct.glb",
-      "glbSizeMb": 19.57,
-      "triangles": 235597,
+      "glbSizeMb": 21.15,
+      "triangles": 296545,
       "lightingPreset": "JERUSALEM_SUN_OUTDOOR",
       "spawnPos": [
         -0.42,
@@ -1026,8 +1026,8 @@
       "chapterTimestamp": "02:25 – 02:42",
       "posterUrl": "/og/artifacts/tier-v-silent-record-empty-limestone-pedestal-epistemic-charter-study.jpg",
       "glbUrl": "/vault-media/worlds/world_09_silent_record_subterranean_vault.glb",
-      "glbSizeMb": 4.54,
-      "triangles": 49170,
+      "glbSizeMb": 6.35,
+      "triangles": 88864,
       "lightingPreset": "SUBTERRANEAN_OCULUS_VAULT",
       "spawnPos": [
         0.0,
@@ -1084,6 +1084,384 @@
           "translation": "Over 99% of everyday 1st-century papyri and private correspondence perished outside arid microclimates.",
           "note": "Every claim in The Testament Archive stops strictly at the edge of verified primary evidence.",
           "dossierHref": "/research/"
+        }
+      ]
+    },
+    {
+      "id": "gamaliel-torah-study-courtyard",
+      "number": 10,
+      "title": "Herodian Upper-City Torah-Study Courtyard & Stepped Miqveh",
+      "subtitle": "Semicircular Stone Student Benches, Torah Scroll Lectern & Chalkstone Kallal Vessels",
+      "eraAndPlace": "Jerusalem Upper City · Early 1st Century AD (Acts 22:3 · Proposed Layout)",
+      "chapterTimestamp": "19:44 – 19:54",
+      "posterUrl": "/og/worlds/world_10_gamaliel_courtyard.jpg",
+      "glbUrl": "/vault-media/worlds/world_10_gamaliel_study_courtyard.glb",
+      "glbSizeMb": 5.14,
+      "triangles": 58780,
+      "lightingPreset": "JERUSALEM_SUN_OUTDOOR",
+      "spawnPos": [
+        0.6,
+        0.0,
+        2.6
+      ],
+      "spawnYawDeg": 10.0,
+      "eyeHeightM": 1.64,
+      "crouchHeightM": 1.02,
+      "walkBounds": {
+        "minX": -6.6,
+        "maxX": 6.4,
+        "minZ": -5.8,
+        "maxZ": 6.2,
+        "topY": 0.0
+      },
+      "obstacles": [
+        {
+          "minX": -0.9,
+          "maxX": 0.9,
+          "minZ": -6.5,
+          "maxZ": -4.8,
+          "topY": 1.4
+        },
+        {
+          "minX": -1.3,
+          "maxX": 0.5,
+          "minZ": -0.9,
+          "maxZ": 0.9,
+          "topY": 0.3
+        }
+      ],
+      "steps": [],
+      "hotspots": [
+        {
+          "id": "W10-HS1",
+          "title": "Acts 22:3 — 'At the Feet of Gamaliel' & Akribeia",
+          "tier": "STRONGLY_SUPPORTED",
+          "position": [
+            0.0,
+            1.05,
+            -5.19
+          ],
+          "lookFrom": [
+            0.0,
+            1.58,
+            -2.15
+          ],
+          "originalText": "παρὰ τοὺς πόδας Γαμαλιὴλ πεπαιδευμένος κατὰ ἀκρίβειαν τοῦ πατρῴου νόμου",
+          "translation": "“Educated at the feet of Gamaliel according to the strict precision (akribeia) of our ancestral Law.” (Acts 22:3)",
+          "note": "Josephus (Life 191) independently uses the exact Greek technical noun akribeia for the legal mastery of Gamaliel's son Simeon ben Gamaliel.",
+          "dossierHref": "/episodes/before-paul/"
+        },
+        {
+          "id": "W10-HS2",
+          "title": "Lathe-Turned Jerusalem Chalkstone Kallal Vessel",
+          "tier": "VERIFIED",
+          "position": [
+            1.85,
+            0.55,
+            -4.25
+          ],
+          "lookFrom": [
+            1.25,
+            1.48,
+            -2.25
+          ],
+          "originalText": "Second Temple Jerusalem Soft-Limestone Purity Ware (cf. Lev 11:33; John 2:6)",
+          "translation": "Lathe-turned soft chalkstone water vessel impervious to ritual impurity.",
+          "note": "Excavated across pre-AD 70 Upper-City mansions and the stepped Siloam pilgrimage road; unlike clay pottery, stone vessels could not contract Levitical impurity.",
+          "dossierHref": "/episodes/before-paul/"
+        },
+        {
+          "id": "W10-HS3",
+          "title": "Rock-Cut Stepped Plastered Miqveh with Purity Divider",
+          "tier": "VERIFIED",
+          "position": [
+            5.2,
+            -0.35,
+            -0.0
+          ],
+          "lookFrom": [
+            2.8,
+            1.52,
+            0.4
+          ],
+          "originalText": "מקווה טהרה — Divided Immersion Staircase (Upper City Typology)",
+          "translation": "Lime-plastered rock-cut ritual immersion pool with low central step partition.",
+          "note": "The low plastered ridge separating the staircase allowed a pilgrim descending in ritual impurity to emerge on the opposite side without touching the impure descent path.",
+          "dossierHref": "/episodes/before-paul/"
+        }
+      ]
+    },
+    {
+      "id": "solomons-portico-temple-stoa",
+      "number": 11,
+      "title": "Solomon's Portico — Eastern Herodian Temple Colonnade (Proposed Reconstruction)",
+      "subtitle": "8.4m Monolithic Fluted Limestone Double Colonnade & Coffered Cedar Ceiling",
+      "eraAndPlace": "Herodian Temple Esplanade, Jerusalem · AD 30–33 (Acts 3:11; 5:12)",
+      "chapterTimestamp": "23:35 – 23:45",
+      "posterUrl": "/og/worlds/world_11_solomons_portico.jpg",
+      "glbUrl": "/vault-media/worlds/world_11_solomons_portico_temple_stoa.glb",
+      "glbSizeMb": 4.53,
+      "triangles": 85182,
+      "lightingPreset": "CYPRUS_SUN_COLONNADE",
+      "spawnPos": [
+        2.4,
+        0.0,
+        9.5
+      ],
+      "spawnYawDeg": 8.0,
+      "eyeHeightM": 1.68,
+      "crouchHeightM": 1.05,
+      "walkBounds": {
+        "minX": -12.5,
+        "maxX": 6.2,
+        "minZ": -12.8,
+        "maxZ": 12.8,
+        "topY": 0.0
+      },
+      "obstacles": [
+        {
+          "minX": -0.2,
+          "maxX": 1.0,
+          "minZ": -12.8,
+          "maxZ": 12.8,
+          "topY": 8.5
+        }
+      ],
+      "steps": [],
+      "hotspots": [
+        {
+          "id": "W11-HS1",
+          "title": "Earliest Resurrection Proclamation Inside Temple Courts",
+          "tier": "VERIFIED",
+          "position": [
+            1.35,
+            1.25,
+            -0.0
+          ],
+          "lookFrom": [
+            3.15,
+            1.65,
+            3.2
+          ],
+          "originalText": "1 Corinthians 15:3–7 · Pre-Pauline Aramaic-Flavored Jerusalem Creed",
+          "translation": "“That Christ died for our sins according to the Scriptures, that he was buried, that he was raised on the third day, and that he appeared to Cephas, then to the Twelve.”",
+          "note": "Dated across critical scholarship to within 2–5 years of the crucifixion—proclaimed inside Jerusalem's Temple porticoes while young Saul walked the city.",
+          "dossierHref": "/episodes/before-paul/"
+        },
+        {
+          "id": "W11-HS2",
+          "title": "Drafted Herodian Eastern Sanctuary Wall & Teaching Benches",
+          "tier": "STRONGLY_SUPPORTED",
+          "position": [
+            6.7,
+            1.45,
+            -1.5
+          ],
+          "lookFrom": [
+            3.8,
+            1.65,
+            0.5
+          ],
+          "originalText": "Στοὰ τοῦ Σολομῶντος (John 10:23; Acts 3:11; 5:12; Josephus, Ant. 20.221)",
+          "translation": "Eastern colonnade along the Temple Mount's Kidron retaining wall.",
+          "note": "Sheltered from wind and sun by massive monolithic limestone columns and cedar coffering, serving as a primary public forum for scribal and apostolic debate.",
+          "dossierHref": "/episodes/before-paul/"
+        }
+      ]
+    },
+    {
+      "id": "theodotos-freedmen-synagogue-ophel",
+      "number": 12,
+      "title": "Pre-AD 70 Ophel Synagogue of the Freedmen & Cilicians (Proposed Reconstruction)",
+      "subtitle": "Theodotos Vettenus Greek Plaque Vestibule, Pilgrim Basin & 3-Tier Benched Hall",
+      "eraAndPlace": "Ophel Ridge, Jerusalem · Pre-AD 70 (Acts 6:9 & CIJ II 1404)",
+      "chapterTimestamp": "27:18 – 27:28",
+      "posterUrl": "/og/worlds/world_12_theodotos_synagogue.jpg",
+      "glbUrl": "/vault-media/worlds/world_12_theodotos_freedmen_synagogue.glb",
+      "glbSizeMb": 4.2,
+      "triangles": 21244,
+      "lightingPreset": "CLERESTORY_WARM_HALL",
+      "spawnPos": [
+        -0.6,
+        0.0,
+        6.6
+      ],
+      "spawnYawDeg": 0.0,
+      "eyeHeightM": 1.65,
+      "crouchHeightM": 1.02,
+      "walkBounds": {
+        "minX": -4.8,
+        "maxX": 4.8,
+        "minZ": -6.8,
+        "maxZ": 8.0,
+        "topY": 0.0
+      },
+      "obstacles": [
+        {
+          "minX": -6.8,
+          "maxX": -1.3,
+          "minZ": 2.8,
+          "maxZ": 3.6,
+          "topY": 5.0
+        },
+        {
+          "minX": 1.3,
+          "maxX": 6.8,
+          "minZ": 2.8,
+          "maxZ": 3.6,
+          "topY": 5.0
+        },
+        {
+          "minX": -1.25,
+          "maxX": 1.25,
+          "minZ": -4.1,
+          "maxZ": -2.2,
+          "topY": 1.2
+        }
+      ],
+      "steps": [],
+      "hotspots": [
+        {
+          "id": "W12-HS1",
+          "title": "Theodotos Vettenus 10-Line Greek Foundation Inscription (1913)",
+          "tier": "VERIFIED",
+          "position": [
+            -2.25,
+            1.56,
+            3.66
+          ],
+          "lookFrom": [
+            -1.65,
+            1.56,
+            5.55
+          ],
+          "originalText": "ΘΕΟΔΟΤΟΣ ΟΥΕΤΤΗΝΟΥ ΙΕΡΕΥΣ ΚΑΙ ΑΡΧΙΣΥΝΑΓΩΓΟΣ... ΩΚΟΔΟΜΗΣΕ ΤΗΝ ΣΥΝΑΓΩΓΗΝ ΕΙΣ ΑΝΑΓΝΩΣΙΝ ΝΟΜΟΥ",
+          "translation": "“Theodotos, son of Vettenus, priest and synagogue ruler... built the synagogue for the reading of the Law and teaching of the commandments, and the guest house and water installations...”",
+          "note": "Excavated in 1913 by Raymond Weill in a sealed pre-70 Ophel cistern. The Latin family name Vettenus (gens Vettia) points directly to an Italian manumitted freedman lineage in pre-70 Jerusalem.",
+          "dossierHref": "/episodes/before-paul/"
+        },
+        {
+          "id": "W12-HS2",
+          "title": "Pilgrim Water Installation (Chrēstēria tōn Hydatōn)",
+          "tier": "VERIFIED",
+          "position": [
+            2.25,
+            0.85,
+            4.25
+          ],
+          "lookFrom": [
+            1.15,
+            1.52,
+            5.65
+          ],
+          "originalText": "καὶ τὰ χρηστήρια τῶν ὑδάτων (CIJ II 1404, lines 7–8)",
+          "translation": "Stone water basin & ritual washing installations for Diaspora pilgrims from abroad.",
+          "note": "Directly corroborates Weill's excavation of rock-cut cisterns and immersion baths adjacent to the Ophel synagogue inscription.",
+          "dossierHref": "/episodes/before-paul/"
+        },
+        {
+          "id": "W12-HS3",
+          "title": "Three-Tier Concentric Stone Benches & Torah Reading Table",
+          "tier": "STRONGLY_SUPPORTED",
+          "position": [
+            0.0,
+            1.06,
+            -3.15
+          ],
+          "lookFrom": [
+            0.0,
+            1.62,
+            -0.45
+          ],
+          "originalText": "Acts 6:9 — Synagogue of the Freedmen, Cyrenians, Alexandrians, Cilicia & Asia",
+          "translation": "Pre-AD 70 Gamla/Masada-type concentric stone assembly hall where Stephen debated.",
+          "note": "Concentric stepped benches placed the entire congregation face-to-face around the central Torah reading table.",
+          "dossierHref": "/episodes/before-paul/"
+        }
+      ]
+    },
+    {
+      "id": "roman-damascus-basalt-highway",
+      "number": 13,
+      "title": "The Roman Basalt Highway Approaching Damascus — One Breath Before Noon",
+      "subtitle": "Cambered Volcanic Hauran Basalt Paving & Carved VIA DAMASCVM · M·P· III Milestone",
+      "eraAndPlace": "Gaulanitis / Damascus Approach, Roman Syria · c. AD 31–36 (Gal 1:17; 2 Cor 11:32)",
+      "chapterTimestamp": "31:44 – 31:54",
+      "posterUrl": "/og/worlds/world_13_damascus_basalt_road.jpg",
+      "glbUrl": "/vault-media/worlds/world_13_roman_damascus_basalt_road.glb",
+      "glbSizeMb": 4.98,
+      "triangles": 35546,
+      "lightingPreset": "MEDITERRANEAN_SUN_OUTDOOR",
+      "spawnPos": [
+        0.8,
+        0.12,
+        8.5
+      ],
+      "spawnYawDeg": -8.0,
+      "eyeHeightM": 1.66,
+      "crouchHeightM": 1.04,
+      "walkBounds": {
+        "minX": -9.5,
+        "maxX": 9.5,
+        "minZ": -24.0,
+        "maxZ": 18.0,
+        "topY": 0.12
+      },
+      "obstacles": [
+        {
+          "minX": 2.9,
+          "maxX": 4.1,
+          "minZ": 1.6,
+          "maxZ": 2.8,
+          "topY": 2.3
+        },
+        {
+          "minX": -8.6,
+          "maxX": -5.8,
+          "minZ": -9.4,
+          "maxZ": -2.2,
+          "topY": 2.7
+        }
+      ],
+      "steps": [],
+      "hotspots": [
+        {
+          "id": "W13-HS1",
+          "title": "Roman Syrian Milestone — VIA DAMASCVM · M·P· III",
+          "tier": "STRONGLY_SUPPORTED",
+          "position": [
+            3.48,
+            1.45,
+            2.2
+          ],
+          "lookFrom": [
+            1.35,
+            1.62,
+            4.65
+          ],
+          "originalText": "IMP · TI · CAESAR · AVG // VIA · DAMASCVM // M · P · III",
+          "translation": "“Emperor Tiberius Caesar Augustus — Road to Damascus — 3 Roman Miles.”",
+          "note": "By subtracting Galatians 1:17–18 ('three years') from King Aretas IV's death in AD 40 (2 Cor 11:32, preserved in P46), Saul's 140-mile march from Jerusalem locks to c. AD 31–36.",
+          "dossierHref": "/episodes/before-paul/"
+        },
+        {
+          "id": "W13-HS2",
+          "title": "Cambered Volcanic Basalt Roadbed — One Breath Before Noon",
+          "tier": "VERIFIED",
+          "position": [
+            0.0,
+            0.15,
+            -6.5
+          ],
+          "lookFrom": [
+            0.0,
+            1.62,
+            -1.5
+          ],
+          "originalText": "Galatians 1:13–17; Philippians 3:5–6 — Episode 01 Narrative Cutoff",
+          "translation": "Eighth-day son of Benjamin, citizen of Tarsus and Rome, artisan of cured leather, disciple of Gamaliel's akribeia.",
+          "note": "Episode 01 stops strictly here on the sun-bleached volcanic basalt road—one breath before Acts 9:3.",
+          "dossierHref": "/episodes/before-paul/"
         }
       ]
     }

@@ -1,7 +1,8 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import { ArrowRight, CheckCircle2, FileText } from "lucide-react";
+import { ArrowRight, CheckCircle2, ExternalLink, FileText } from "lucide-react";
 import { EPISODE_01_MOVEMENTS, EPISTEMIC_TIERS } from "@/data/archiveData";
+import { EP01_CH02_MEDIA_ATTRIBUTIONS } from "@/data/episodeMediaAttributions";
 import { ChannelTrailerShowcase } from "@/components/design-system/ChannelTrailerShowcase";
 import { ArchiveRepository } from "@/lib/archiveRepository";
 import {
@@ -254,6 +255,67 @@ export default function Episode01Page() {
                 </p>
               </div>
             ))}
+          </div>
+
+          {/* ON-LOCATION FOOTAGE, ARCHAEOLOGICAL PLATES & OPEN-LICENSE ATTRIBUTIONS */}
+          <div id="media-attributions" className="mt-20 border-t border-bronze/25 pt-14">
+            <span className="font-mono text-xs tracking-[0.2em] text-bronze uppercase">
+              Open-License Provenance &amp; Creator Credits
+            </span>
+            <h2 className="mt-2 font-serif text-3xl font-semibold text-parchment">
+              On-Location Footage, Archaeological Plates &amp; Media Attributions
+            </h2>
+            <p className="mt-3 max-w-3xl text-sm leading-relaxed text-parchment-muted">
+              Every real-world location film clip, excavated site plate, museum coin, and
+              3D historical reconstruction appearing in Episode 01 carries full on-screen
+              provenance disclosure, end-credits attribution, and direct creator/repository
+              citation below.
+            </p>
+
+            <div className="mt-8 grid gap-4 md:grid-cols-2">
+              {EP01_CH02_MEDIA_ATTRIBUTIONS.map((item) => (
+                <div
+                  key={item.assetId}
+                  className="flex flex-col justify-between border border-bronze/20 bg-bathymetry p-5"
+                >
+                  <div>
+                    <div className="flex flex-wrap items-center justify-between gap-2">
+                      <span className="font-mono text-[11px] tracking-wider text-gold uppercase">
+                        {item.sequence} &middot; {item.disclosureType}
+                      </span>
+                      <a
+                        href={item.licenseUrl}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="border border-bronze/35 px-2 py-0.5 font-mono text-[11px] text-parchment-muted hover:border-gold hover:text-gold"
+                      >
+                        {item.license}
+                      </a>
+                    </div>
+                    <h3 className="mt-2 font-serif text-lg font-semibold text-parchment">
+                      {item.title}
+                    </h3>
+                    <p className="mt-1 text-xs text-parchment-muted">
+                      <strong>Location:</strong> {item.location}
+                    </p>
+                    <p className="mt-0.5 text-xs text-parchment-muted">
+                      <strong>Creator / Repository:</strong> {item.creator}
+                    </p>
+                  </div>
+                  <div className="mt-3 pt-2 border-t border-bronze/15">
+                    <a
+                      href={item.sourceUrl}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="inline-flex items-center gap-1.5 font-mono text-[11px] tracking-wider text-gold uppercase hover:underline"
+                    >
+                      Source Record
+                      <ExternalLink className="h-3 w-3" />
+                    </a>
+                  </div>
+                </div>
+              ))}
+            </div>
           </div>
 
           <div className="mt-12 flex flex-wrap gap-4 border-t border-bronze/20 pt-8">
