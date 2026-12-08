@@ -12,10 +12,12 @@ export function ChannelTrailerShowcase({
   kicker = "Official Channel Trailer · Season 01 Preview (0:55)",
   heading = "Explore the Ancient World — Official Series Introduction",
   compact = false,
+  priority = false,
 }: {
   kicker?: string;
   heading?: string;
   compact?: boolean;
+  priority?: boolean;
 }) {
   const [playing, setPlaying] = useState(false);
 
@@ -61,15 +63,15 @@ export function ChannelTrailerShowcase({
                 className="group absolute inset-0 flex h-full w-full items-end justify-center pb-2.5 text-left focus:outline-none sm:pb-11"
               >
                 <img
-                  src={`https://i.ytimg.com/vi/${OFFICIAL_TRAILER_VIDEO_ID}/maxresdefault.jpg`}
-                  onError={(e) => {
-                    const img = e.currentTarget;
-                    if (!img.src.includes("hqdefault.jpg")) {
-                      img.src = `https://i.ytimg.com/vi/${OFFICIAL_TRAILER_VIDEO_ID}/hqdefault.jpg`;
-                    }
-                  }}
+                  src="/media/channel-trailer-poster.webp"
+                  srcSet="/media/channel-trailer-poster-640.webp 640w, /media/channel-trailer-poster.webp 1280w"
+                  sizes="(max-width: 768px) 94vw, 680px"
+                  width={1280}
+                  height={720}
                   alt="The Testament Archive — Official Channel Trailer Preview"
-                  loading="lazy"
+                  loading={priority ? undefined : "lazy"}
+                  fetchPriority={priority ? "high" : undefined}
+                  decoding={priority ? "sync" : "async"}
                   className="absolute inset-0 h-full w-full object-cover opacity-90 transition-all duration-300 group-hover:scale-[1.02] group-hover:opacity-100"
                 />
                 <div className="absolute inset-0 bg-gradient-to-t from-obsidian/90 via-obsidian/20 to-transparent" />
@@ -92,9 +94,9 @@ export function ChannelTrailerShowcase({
 
         {/* EDITORIAL & SCHOLARLY CONTEXT PANEL */}
         <div className="lg:col-span-5">
-          <h3 className="font-serif text-2xl leading-snug font-semibold text-parchment sm:text-3xl">
+          <h2 className="font-serif text-2xl leading-snug font-semibold text-parchment sm:text-3xl">
             {heading}
-          </h3>
+          </h2>
           <p className="mt-3 text-sm leading-relaxed text-parchment-muted sm:text-base">
             History is more than the stories we inherit—it is the inscriptions,
             papyri, excavated streets, and primary witnesses that remain. Preview

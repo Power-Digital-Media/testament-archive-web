@@ -51,21 +51,27 @@ const HOME_FAQS: CuratorialFaqItem[] = [
 const MOBILE_ABOVE_FOLD_RELICS = [
   {
     href: "/artifacts/papyrus-46-2-cor-11-33/",
-    img: "/media/p46-umich-fol71v.webp",
+    img: "/media/thumb-p46-320.webp",
+    w: 202,
+    h: 320,
     tag: "c. AD 200",
     label: "Papyrus 46",
     sub: "2 Cor 11:33",
   },
   {
     href: "/artifacts/pontius-pilate-tiberieum-inscription/",
-    img: resolveArtifactPlateUrl("ART-CAESAREA-PILATE-TIBERIEUM-IAA1961"),
+    img: "/media/thumb-pilate-320.webp",
+    w: 279,
+    h: 320,
     tag: "AD 26–36",
     label: "Pilate Stone",
     sub: "IAA 1961-529",
   },
   {
     href: "/artifacts/caiaphas-ossuary/",
-    img: resolveArtifactPlateUrl("ART-JERUSALEM-CAIAPHAS-OSSUARY-IAA1990"),
+    img: "/media/thumb-caiaphas-320.webp",
+    w: 320,
+    h: 213,
     tag: "1st C. AD",
     label: "Caiaphas Tomb",
     sub: "IAA 1990-596",
@@ -76,6 +82,12 @@ export default function HomePage() {
   ReactDOM.preload("/media/p46-umich-fol71v.webp", {
     as: "image",
     fetchPriority: "high",
+    media: "(min-width: 1024px)",
+  });
+  ReactDOM.preload("/media/channel-trailer-poster-640.webp", {
+    as: "image",
+    fetchPriority: "high",
+    media: "(max-width: 1023px)",
   });
   const heroPlates = getCuratedHomeShowcaseArtifacts();
   const asOfDate = ArchiveRepository.getAsOfDate();
@@ -97,6 +109,8 @@ export default function HomePage() {
             alt=""
             width={1600}
             height={900}
+            loading="lazy"
+            decoding="async"
             className="h-full w-full object-cover object-center opacity-28 sm:opacity-22"
           />
           <div className="absolute inset-0 bg-gradient-to-b from-obsidian/70 via-obsidian/78 to-obsidian" />
@@ -141,6 +155,9 @@ export default function HomePage() {
                       <img
                         src={rel.img}
                         alt={rel.label}
+                        width={rel.w}
+                        height={rel.h}
+                        decoding="async"
                         className="h-full w-full object-contain drop-shadow-[0_8px_14px_rgba(0,0,0,0.8)] transition-transform duration-300 group-hover:scale-105"
                       />
                       <span className="absolute right-1.5 bottom-1 bg-obsidian/90 px-1.5 py-0.5 font-mono text-[8px] text-gold uppercase">
@@ -238,15 +255,21 @@ export default function HomePage() {
                     aria-hidden="true"
                     className="pointer-events-none absolute right-2.5 bottom-2.5 h-3 w-3 border-r border-b border-gold/65"
                   />
-                  <img
-                    src="/media/p46-umich-fol71v.webp"
-                    alt="Papyrus 46 (P.Mich.inv. 6238, fol. 71v) preserving 2 Corinthians 11:33"
-                    width={632}
-                    height={1000}
-                    fetchPriority="high"
-                    decoding="sync"
-                    className="h-full w-auto object-contain drop-shadow-[0_16px_28px_rgba(0,0,0,0.85)]"
-                  />
+                  <picture className="flex h-full items-center justify-center">
+                    <source
+                      media="(max-width: 1023px)"
+                      srcSet="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw=="
+                    />
+                    <img
+                      src="/media/p46-umich-fol71v.webp"
+                      alt="Papyrus 46 (P.Mich.inv. 6238, fol. 71v) preserving 2 Corinthians 11:33"
+                      width={632}
+                      height={1000}
+                      fetchPriority="high"
+                      decoding="sync"
+                      className="h-full w-auto object-contain drop-shadow-[0_16px_28px_rgba(0,0,0,0.85)]"
+                    />
+                  </picture>
                 </div>
 
                 <div className="mt-4 border-t border-bronze/20 pt-3.5">
@@ -286,7 +309,7 @@ export default function HomePage() {
       {/* OFFICIAL CHANNEL TRAILER VITRINE (MOVED IMMEDIATELY BELOW HERO) */}
       <section className="border-b border-bronze/20 py-10 sm:py-14">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
-          <ChannelTrailerShowcase />
+          <ChannelTrailerShowcase priority />
         </div>
       </section>
 
@@ -601,6 +624,8 @@ export default function HomePage() {
                           <img
                             src={epVis.imageUrl}
                             alt={epVis.caption}
+                            width={1600}
+                            height={900}
                             loading="lazy"
                             className="h-full w-full object-cover opacity-90 transition-transform duration-500 group-hover:scale-105 group-hover:opacity-100"
                           />

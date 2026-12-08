@@ -54,6 +54,8 @@ export function MuseumPlateStage({
         <img
           src={plate.imageUrl}
           alt={plate.alt}
+          width={plate.width}
+          height={plate.height}
           loading="lazy"
           decoding="async"
           className={cn(

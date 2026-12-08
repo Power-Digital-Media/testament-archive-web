@@ -290,6 +290,8 @@ export default async function PersonDetailPage({
                                 <img
                                   src={art.imageUrl}
                                   alt={art.title}
+                                  width={art.imageWidth ?? 800}
+                                  height={art.imageHeight ?? 600}
                                   loading="lazy"
                                   className="h-full w-full object-cover transition-transform duration-300 group-hover:scale-105"
                                 />

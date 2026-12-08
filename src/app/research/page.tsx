@@ -120,6 +120,8 @@ export default function ResearchHubPage() {
                         <img
                           src={cPlate.imageUrl}
                           alt={cPlate.alt}
+                          width={cPlate.width}
+                          height={cPlate.height}
                           loading="lazy"
                           className="h-full w-full object-cover transition-transform duration-300 group-hover:scale-105"
                         />

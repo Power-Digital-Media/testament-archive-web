@@ -12,6 +12,8 @@ import {
 
 export interface CuratedVisualPlate {
   imageUrl: string;
+  width: number;
+  height: number;
   alt: string;
   caption: string;
   badge: string;
@@ -47,6 +49,8 @@ export function plateFromArtifact(
     art.id.startsWith("ART-REC-3D-");
   return {
     imageUrl: art.imageUrl,
+    width: art.imageWidth ?? 1600,
+    height: art.imageHeight ?? 1000,
     alt: `${art.title} (${art.accession})`,
     caption: art.title,
     badge:

@@ -197,6 +197,8 @@ export function ResearchSearchClient({
                         <img
                           src={plate.imageUrl}
                           alt={plate.alt}
+                          width={plate.width}
+                          height={plate.height}
                           loading="lazy"
                           className={cn(
                             "h-full w-full transition-transform duration-500 group-hover:scale-105",
