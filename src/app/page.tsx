@@ -85,11 +85,6 @@ export default function HomePage() {
     fetchPriority: "high",
     media: "(min-width: 1024px)",
   });
-  ReactDOM.preload("/media/hero-scribal-backdrop-640.webp", {
-    as: "image",
-    fetchPriority: "high",
-    media: "(max-width: 1023px)",
-  });
   const heroPlates = getCuratedHomeShowcaseArtifacts();
   const asOfDate = ArchiveRepository.getAsOfDate();
   const homeDatasetJsonLd = buildHomeDatasetGraph(asOfDate);
@@ -107,13 +102,10 @@ export default function HomePage() {
         <div aria-hidden="true" className="pointer-events-none absolute inset-0">
           <img
             src="/media/hero-scribal-backdrop-640.webp"
-            srcSet={`/media/hero-scribal-backdrop-640.webp 640w, ${resolveArtifactPlateUrl("ART-REC-3D-HERODIAN-SCRIBAL-DESK-ACTS9")} 1600w`}
-            sizes="100vw"
             alt=""
-            width={1600}
-            height={900}
-            fetchPriority="high"
-            decoding="sync"
+            width={640}
+            height={360}
+            decoding="async"
             className="h-full w-full object-cover object-center opacity-28 sm:opacity-22"
           />
           <div className="absolute inset-0 bg-gradient-to-b from-obsidian/70 via-obsidian/78 to-obsidian" />
