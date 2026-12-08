@@ -22,6 +22,7 @@ import {
   EPISODE_SLATE_VISUALS,
   getCuratedHomeShowcaseArtifacts,
   plateFromArtifact,
+  resolveArtifactPlateUrl,
 } from "@/lib/visualCurator";
 
 const HOME_FAQS: CuratorialFaqItem[] = [
@@ -57,14 +58,14 @@ const MOBILE_ABOVE_FOLD_RELICS = [
   },
   {
     href: "/artifacts/pontius-pilate-tiberieum-inscription/",
-    img: "/vault-media/plates/pontius-pilate-tiberieum-inscription-43c51c60.webp",
+    img: resolveArtifactPlateUrl("ART-CAESAREA-PILATE-TIBERIEUM-IAA1961"),
     tag: "AD 26–36",
     label: "Pilate Stone",
     sub: "IAA 1961-529",
   },
   {
     href: "/artifacts/caiaphas-ossuary/",
-    img: "/vault-media/plates/caiaphas-ossuary-555ee74e.webp",
+    img: resolveArtifactPlateUrl("ART-JERUSALEM-CAIAPHAS-OSSUARY-IAA1990"),
     tag: "1st C. AD",
     label: "Caiaphas Tomb",
     sub: "IAA 1990-596",
@@ -92,8 +93,10 @@ export default function HomePage() {
         {/* Atmospheric Herodian Oil-Lamp & Uncial Papyrus Ambient Backdrop */}
         <div aria-hidden="true" className="pointer-events-none absolute inset-0">
           <img
-            src="/vault-media/plates/first-century-judean-scribal-desk-and-herodian-oil-lamp-study-a3b13b5e.webp"
+            src={resolveArtifactPlateUrl("ART-REC-3D-HERODIAN-SCRIBAL-DESK-ACTS9")}
             alt=""
+            width={1600}
+            height={900}
             className="h-full w-full object-cover object-center opacity-28 sm:opacity-22"
           />
           <div className="absolute inset-0 bg-gradient-to-b from-obsidian/70 via-obsidian/78 to-obsidian" />
@@ -308,28 +311,28 @@ export default function HomePage() {
                 kicker: "Prosopography",
                 title: "Historical Figures",
                 desc: "Saul of Tarsus, Caiaphas, Pilate, Gamaliel, and Aretas IV—paired with excavated material witnesses.",
-                img: "/vault-media/plates/tarsus-roman-civic-agora-bilingual-paulos-honorific-stele-study-71d62d7c.webp",
+                img: resolveArtifactPlateUrl("ART-REC-3D-TARSUS-PAVLVS-MONUMENT"),
               },
               {
                 href: "/places/",
                 kicker: "Pleiades GIS",
                 title: "Sites & GIS Atlas",
                 desc: "Tarsus, Jerusalem, Caesarea Maritima, Damascus, Antioch, and Petra mapped with live GIS coordinates.",
-                img: "/vault-media/plates/pre-70-herodian-temple-soreg-balustrade-warning-slab-and-14-hel-steps-8569ebee.webp",
+                img: resolveArtifactPlateUrl("ART-REC-3D-HERODIAN-SOREG-PRECINCT"),
               },
               {
                 href: "/topics/",
                 kicker: "Koine Syntax",
                 title: "Passages & Studies",
                 desc: "Interactive Greek majuscule exhibits, dual-naming papyri, and primary textual studies.",
-                img: "/vault-media/plates/roman-provincial-tabularium-bilingual-ho-kai-qui-et-archive-study-ccb926e4.webp",
+                img: resolveArtifactPlateUrl("ART-REC-3D-ROMAN-TABULARIUM-HOKAI"),
               },
               {
                 href: "/museum/world-of-saul/",
                 kicker: "WebGL & UE 5.8",
                 title: "3D Virtual Museum",
                 desc: "Inspect inscriptions, coins, and architectural reconstructions under interactive grazing raking light.",
-                img: "/vault-media/plates/paphos-proconsular-tribunal-sella-curulis-sergius-paulus-study-d67a3d2b.webp",
+                img: resolveArtifactPlateUrl("ART-REC-3D-PAPHOS-TRIBUNAL-ACTS13"),
               },
             ].map((card) => (
               <Link
@@ -341,6 +344,8 @@ export default function HomePage() {
                   <img
                     src={card.img}
                     alt={card.title}
+                    width={1600}
+                    height={1000}
                     loading="lazy"
                     className="h-full w-full object-cover opacity-90 transition-transform duration-500 group-hover:scale-105 group-hover:opacity-100"
                   />
@@ -430,8 +435,10 @@ export default function HomePage() {
             <div className="museum-card-sheen overflow-hidden border border-bronze/25 bg-obsidian/70">
               <div className="relative h-28 w-full overflow-hidden border-b border-bronze/20">
                 <img
-                  src="/vault-media/plates/acts-13-9-majuscule-papyrus-and-p46-raking-light-conservation-study-e281d42a.webp"
+                  src={resolveArtifactPlateUrl("ART-REC-3D-ACTS139-CONSERVATION")}
                   alt="Raking-light papyrus conservation study"
+                  width={1600}
+                  height={900}
                   loading="lazy"
                   className="h-full w-full object-cover opacity-85"
                 />
@@ -457,8 +464,10 @@ export default function HomePage() {
             <div className="museum-card-sheen overflow-hidden border border-bronze/25 bg-obsidian/70">
               <div className="relative h-28 w-full overflow-hidden border-b border-bronze/20">
                 <img
-                  src="/vault-media/plates/vitruvian-roman-civic-basilica-lex-julia-provocatio-tribunal-study-4778c7e6.webp"
+                  src={resolveArtifactPlateUrl("ART-REC-3D-ROMAN-BASILICA-LEX-IVLIA")}
                   alt="Roman civic basilica and Lex Julia statutory bronze study"
+                  width={1600}
+                  height={900}
                   loading="lazy"
                   className="h-full w-full object-cover opacity-85"
                 />
@@ -484,8 +493,10 @@ export default function HomePage() {
             <div className="museum-card-sheen overflow-hidden border border-bronze/25 bg-obsidian/70">
               <div className="relative h-28 w-full overflow-hidden border-b border-bronze/20">
                 <img
-                  src="/vault-media/plates/tier-v-silent-record-empty-limestone-pedestal-epistemic-charter-study-954044c8.webp"
+                  src={resolveArtifactPlateUrl("ART-REC-3D-SILENT-RECORD-VAULT")}
                   alt="Tier V Silent Record limestone pedestal study"
+                  width={1600}
+                  height={900}
                   loading="lazy"
                   className="h-full w-full object-cover opacity-85"
                 />

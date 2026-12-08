@@ -353,24 +353,32 @@ export function getCuratedHomeShowcaseArtifacts(): CanonicalArtifact[] {
     : ArchiveRepository.listIllustratedArtifacts().slice(0, 8);
 }
 
+export function resolveArtifactPlateUrl(
+  idOrSlug: string,
+  fallbackUrl = "/media/p46-umich-fol71v.webp"
+): string {
+  const byId = ArchiveRepository.getArtifactById(idOrSlug);
+  if (byId?.imageUrl) return byId.imageUrl;
+  const bySlug = ArchiveRepository.getArtifactBySlug(idOrSlug);
+  if (bySlug?.imageUrl) return bySlug.imageUrl;
+  return fallbackUrl;
+}
+
 export const EPISODE_SLATE_VISUALS: Record<string, { imageUrl: string; caption: string }> = {
   "Episode 01": {
-    imageUrl:
-      "/vault-media/plates/first-century-judean-scribal-desk-and-herodian-oil-lamp-study-a3b13b5e.webp",
+    imageUrl: resolveArtifactPlateUrl("ART-REC-3D-HERODIAN-SCRIBAL-DESK-ACTS9"),
     caption: "Herodian Oil Lamp & Uncial Scroll Study (Ep. 01)",
   },
   "Episode 02": {
-    imageUrl: "/vault-media/plates/papyrus-46-2-cor-11-33-7b71d8cc.webp",
+    imageUrl: resolveArtifactPlateUrl("MS-P46-MICH-6238"),
     caption: "Papyrus 46 — 2 Cor 11:32–33 Damascus Escape",
   },
   "Episode 03": {
-    imageUrl:
-      "/vault-media/plates/paphos-proconsular-tribunal-sella-curulis-sergius-paulus-study-d67a3d2b.webp",
+    imageUrl: resolveArtifactPlateUrl("ART-REC-3D-PAPHOS-TRIBUNAL-ACTS13"),
     caption: "Paphos Proconsular Tribunal & Sergius Paulus Study",
   },
   "Episode 04": {
-    imageUrl:
-      "/vault-media/plates/vitruvian-roman-civic-basilica-lex-julia-provocatio-tribunal-study-4778c7e6.webp",
+    imageUrl: resolveArtifactPlateUrl("ART-REC-3D-ROMAN-BASILICA-LEX-IVLIA"),
     caption: "Roman Civic Basilica & Lex Julia Provocatio",
   },
 };

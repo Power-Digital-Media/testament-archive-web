@@ -1,7 +1,7 @@
 {
   "manifestSchema": "testament_archive.unreal_museum_manifest.v1",
   "kbSchemaVersion": "3.0.1",
-  "generatedUtc": "2026-12-07T10:06:28Z",
+  "generatedUtc": "2026-12-08T01:38:11Z",
   "hardwareProfileDefault": "Profile_Museum_Interactive_8GB",
   "designTokens": {
     "institution": "The Testament Archive",
@@ -1150,5 +1150,5 @@
       ]
     }
   ],
-  "manifestSha256": "fac35111122c0566232ebc152358f6d91effbe29742cc0ce6ed6a4ff34c7a047"
+  "manifestSha256": "30a8580dffe334401dd2c96600a9f37b45cacbebe74b6feba27ecafed679f63f"
 }
