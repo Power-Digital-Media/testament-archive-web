@@ -1250,7 +1250,7 @@ export function WalkableWorldExplorer({
           <div>
             <div className="inline-flex items-center gap-2 font-mono text-[10.5px] tracking-[0.18em] text-gold uppercase">
               <Footprints className="h-3.5 w-3.5" />
-              Live Interactive First-Person 3D Worlds · Episode S01E01 (9 Full-Scale Rooms)
+              Live Interactive First-Person 3D Worlds · Episode S01E01 ({WORLDS.length} Full-Scale Rooms)
             </div>
             <h2 className="mt-1 font-serif text-2xl font-semibold text-parchment sm:text-3xl">
               Step Inside &amp; Walk Around the First-Century Worlds
@@ -1291,7 +1291,7 @@ export function WalkableWorldExplorer({
               >
                 <div className="flex items-center justify-between gap-3 font-mono text-[9.5px] tracking-wider uppercase">
                   <span className={selected ? "text-gold" : "text-bronze"}>
-                    World 0{w.number}
+                    World {String(w.number).padStart(2, "0")}
                   </span>
                   <span className="text-slate-archival">{w.chapterTimestamp}</span>
                 </div>
@@ -1361,7 +1361,7 @@ export function WalkableWorldExplorer({
             <div className="pointer-events-auto max-w-xl border border-gold/55 bg-obsidian/92 p-5 text-center shadow-[0_24px_64px_rgba(0,0,0,0.85)] backdrop-blur-md sm:p-8">
               <div className="inline-flex items-center gap-2 border border-gold/35 bg-bronze/15 px-3 py-1 font-mono text-[10px] tracking-[0.18em] text-gold uppercase">
                 <Compass className="h-3.5 w-3.5" />
-                World 0{activeWorld.number} · {activeWorld.eraAndPlace}
+                World {String(activeWorld.number).padStart(2, "0")} · {activeWorld.eraAndPlace}
               </div>
 
               <h3 className="mt-3 font-serif text-2xl font-semibold text-parchment sm:text-4xl">
@@ -1414,7 +1414,7 @@ export function WalkableWorldExplorer({
             {/* TOP-LEFT COMPACT LOCATION & TELEMETRY PILL */}
             <div className="pointer-events-none absolute top-3 left-3 z-20 max-w-[62%] border border-bronze/40 bg-obsidian/85 px-3 py-2 backdrop-blur-sm sm:top-4 sm:left-4">
               <div className="truncate font-mono text-[9.5px] tracking-wider text-gold uppercase">
-                World 0{activeWorld.number} · {activeWorld.eraAndPlace}
+                World {String(activeWorld.number).padStart(2, "0")} · {activeWorld.eraAndPlace}
               </div>
               <div className="truncate font-serif text-sm font-semibold text-parchment sm:text-base">
                 {activeWorld.title}
@@ -1667,6 +1667,84 @@ export function WalkableWorldExplorer({
           </>
         )}
       </div>
+
+      {/* CRAWLABLE ARCHITECTURAL & EPIGRAPHIC INDEX OF ALL 13 WALKABLE 3D WORLDS */}
+      <details className="border-t border-bronze/25 bg-bathymetry/70">
+        <summary className="flex cursor-pointer list-none flex-wrap items-center justify-between gap-3 px-4 py-3.5 font-mono text-xs tracking-wider text-gold uppercase hover:bg-bronze/15 sm:px-6">
+          <span>
+            Complete Architectural &amp; Epigraphic Directory ({WORLDS.length} Walkable 3D Historical Worlds ·{" "}
+            {WORLDS.reduce((acc, w) => acc + w.hotspots.length, 0)} Inscribed &amp; Material Witnesses)
+          </span>
+          <span className="text-[10.5px] text-parchment-muted">Expand / Inspect Catalog ↓</span>
+        </summary>
+
+        <div className="grid gap-4 border-t border-bronze/20 p-4 sm:p-6 md:grid-cols-2">
+          {WORLDS.map((w) => (
+            <article
+              key={w.id}
+              id={`world-${w.id}`}
+              className="scroll-mt-24 flex flex-col justify-between border border-bronze/25 bg-obsidian p-5"
+            >
+              <div>
+                <div className="flex flex-wrap items-center justify-between gap-2 font-mono text-[10px] tracking-wider uppercase">
+                  <span className="text-gold">
+                    World {String(w.number).padStart(2, "0")} · {w.chapterTimestamp}
+                  </span>
+                  <span className="text-slate-archival">{w.eraAndPlace}</span>
+                </div>
+
+                <h3 className="mt-2 font-serif text-xl font-semibold text-parchment">
+                  {w.title}
+                </h3>
+                <p className="mt-1 text-xs leading-relaxed text-parchment-muted">
+                  {w.subtitle}
+                </p>
+
+                <ul className="mt-4 space-y-2.5 border-t border-bronze/15 pt-3.5">
+                  {w.hotspots.map((hs) => (
+                    <li key={hs.id} className="border-l-2 border-gold/45 pl-3">
+                      <div className="flex flex-wrap items-center justify-between gap-2">
+                        <span className="font-serif text-sm font-semibold text-parchment">
+                          {hs.title}
+                        </span>
+                        <TierBadge tier={hs.tier} />
+                      </div>
+                      <p className="mt-0.5 font-mono text-[10.5px] text-gold">
+                        {hs.originalText}
+                      </p>
+                      <p className="mt-0.5 text-xs italic text-parchment-muted">
+                        {hs.translation}
+                      </p>
+                      <p className="mt-0.5 text-[11px] leading-relaxed text-slate-archival">
+                        {hs.note}{" "}
+                        <Link
+                          href={hs.dossierHref}
+                          className="font-mono text-[10px] text-gold uppercase underline decoration-gold/60 underline-offset-4 hover:decoration-gold"
+                        >
+                          Dossier →
+                        </Link>
+                      </p>
+                    </li>
+                  ))}
+                </ul>
+              </div>
+
+              <div className="mt-4 flex items-center justify-between border-t border-bronze/15 pt-3">
+                <span className="font-mono text-[10px] text-slate-archival">
+                  AgX PBR · {w.glbSizeMb} MB GLB
+                </span>
+                <button
+                  type="button"
+                  onClick={() => selectWorld(w.id)}
+                  className="border border-gold/55 bg-bronze/20 px-3 py-1.5 font-mono text-[10px] tracking-wider text-gold uppercase hover:bg-bronze/35"
+                >
+                  Load in 3D Viewport ↑
+                </button>
+              </div>
+            </article>
+          ))}
+        </div>
+      </details>
     </section>
   );
 }

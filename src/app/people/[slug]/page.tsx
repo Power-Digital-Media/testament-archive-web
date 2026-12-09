@@ -72,8 +72,34 @@ export default async function PersonDetailPage({
     .filter((c) => c !== null);
 
   const asOfDate = ArchiveRepository.getAsOfDate();
-  const { faqs, jsonLd } = buildPersonFaqAndGraph(person, asOfDate);
   const heroPlate = resolvePersonVisual(person);
+  const { faqs, jsonLd } = buildPersonFaqAndGraph(person, asOfDate, {
+    plateImageUrl: heroPlate?.imageUrl,
+    relatedLinks: [
+      ...linkedArtifacts
+        .filter((a): a is NonNullable<typeof a> => a !== null)
+        .map((a) => ({
+          name: `${a.title} (${a.accession})`,
+          path: `/artifacts/${a.slug}/`,
+          schemaType: "ArchiveComponent",
+        })),
+      ...linkedEvents
+        .filter((e): e is NonNullable<typeof e> => e !== null)
+        .map((e) => ({
+          name: `${e.title} (${e.dateDisplay})`,
+          path: `/events/${e.slug}/`,
+          schemaType: "ScholarlyArticle",
+        })),
+      ...linkedClaims
+        .filter((c): c is NonNullable<typeof c> => c !== null)
+        .slice(0, 6)
+        .map((c) => ({
+          name: c.subject,
+          path: `/research/${c.slug}/`,
+          schemaType: "Claim",
+        })),
+    ],
+  });
 
   return (
     <div className="py-12 sm:py-16">

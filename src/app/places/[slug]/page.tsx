@@ -66,8 +66,22 @@ export default async function PlaceDetailPage({
   const events = ArchiveRepository.getEventsForPlace(place.id);
   const people = ArchiveRepository.getPeopleForPlace(place.id);
   const asOfDate = ArchiveRepository.getAsOfDate();
-  const { faqs, jsonLd } = buildPlaceFaqAndGraph(place, asOfDate);
   const heroPlate = resolvePlaceVisual(place);
+  const { faqs, jsonLd } = buildPlaceFaqAndGraph(place, asOfDate, {
+    plateImageUrl: heroPlate?.imageUrl,
+    relatedLinks: [
+      ...artifacts.map((a) => ({
+        name: `${a.title} (${a.accession})`,
+        path: `/artifacts/${a.slug}/`,
+        schemaType: "ArchiveComponent",
+      })),
+      ...events.map((e) => ({
+        name: `${e.title} (${e.dateDisplay})`,
+        path: `/events/${e.slug}/`,
+        schemaType: "ScholarlyArticle",
+      })),
+    ],
+  });
 
   return (
     <div className="py-12 sm:py-16">

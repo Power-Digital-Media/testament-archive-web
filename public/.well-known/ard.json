@@ -10,7 +10,7 @@
       "displayName": "The Testament Archive AI Agent Directory & Epistemic Charter",
       "type": "text/markdown; profile=\"urn:air:agent-skills\"",
       "url": "https://testamentarchive.org/llms.txt",
-      "description": "Primary AI index across 25 archaeological artifacts/manuscripts, 32 peer-audited biblical & historical claims, 9 figures, 12 Pleiades GIS sites, and 48 critical editions.",
+      "description": "Primary AI index across 25 archaeological artifacts/manuscripts, 32 peer-audited biblical & historical claims, 9 figures, 12 Pleiades GIS sites, 48 critical editions, and 13 walkable 3D historical worlds.",
       "representativeQueries": [
         "archaeological evidence for Pontius Pilate and Caiaphas",
         "what does Papyrus 46 prove about Paul in Damascus",
@@ -19,10 +19,10 @@
     },
     {
       "identifier": "urn:air:testamentarchive.org:docs:llms-full",
-      "displayName": "The Testament Archive Complete Scholarly Corpus",
+      "displayName": "The Testament Archive Complete Scholarly Corpus & Curatorial Q&A",
       "type": "text/markdown; profile=\"urn:air:agent-skills\"",
       "url": "https://testamentarchive.org/llms-full.txt",
-      "description": "Self-contained full-text inscriptions, translations, evidentiary boundaries, and five-tier historical evaluations.",
+      "description": "Self-contained full-text monographs, inscriptions, translations, evidentiary boundaries, 450+ curatorial Q&A answers, and five-tier historical evaluations.",
       "representativeQueries": [
         "Saul of Tarsus historical biography before Damascus",
         "Second Temple Jerusalem inscriptions Soreg Theodotos",
@@ -34,7 +34,7 @@
       "displayName": "Archaeological Artifacts & Manuscripts Domain Shard",
       "type": "text/markdown; profile=\"urn:air:agent-skills\"",
       "url": "https://testamentarchive.org/llms/artifacts.txt",
-      "description": "Focused Markdown corpus of inscriptions, ossuaries, coinage, and ancient manuscripts.",
+      "description": "Focused Markdown corpus of inscriptions, ossuaries, coinage, ancient manuscripts, and evidentiary limits.",
       "representativeQueries": [
         "Caiaphas ossuary inscription translation IAA 1990-596",
         "Pontius Pilate Caesarea Maritima Tiberieum stone",
@@ -46,7 +46,7 @@
       "displayName": "Peer-Audited Research Claims & Debates Domain Shard",
       "type": "text/markdown; profile=\"urn:air:agent-skills\"",
       "url": "https://testamentarchive.org/llms/research.txt",
-      "description": "Focused Markdown corpus of primary-source-bound historical and biblical claims.",
+      "description": "Focused Markdown corpus of primary-source-bound historical and biblical claims with symmetric scholarly disagreements.",
       "representativeQueries": [
         "did Paul inherit Roman citizenship in Tarsus Acts 22:28",
         "what was Paul's tentmaking craft skenopoios leather or goat hair",
@@ -54,14 +54,62 @@
       ]
     },
     {
+      "identifier": "urn:air:testamentarchive.org:docs:people-places-events-shard",
+      "displayName": "Prosopography, Pleiades GIS Sites & BC/AD Chronology Domain Shard",
+      "type": "text/markdown; profile=\"urn:air:agent-skills\"",
+      "url": "https://testamentarchive.org/llms/people-places-events.txt",
+      "description": "Biographical dossiers with explicit [UNKNOWN] slots, Pleiades coordinates, archaeological eras, and dated events.",
+      "representativeQueries": [
+        "who was Rabban Gamaliel the Elder in first century Jerusalem",
+        "archaeology of first century Tarsus Cilicia street coinage",
+        "when did Saul march to Damascus chronology Aretas IV"
+      ]
+    },
+    {
+      "identifier": "urn:air:testamentarchive.org:docs:scripture-topics-shard",
+      "displayName": "Original-Language Biblical Passages & Koine Philology Domain Shard",
+      "type": "text/markdown; profile=\"urn:air:agent-skills\"",
+      "url": "https://testamentarchive.org/llms/scripture-topics.txt",
+      "description": "Koine Greek and Hebrew pericopes, majuscule syntax tests (Acts 22:3; Acts 26:10), Roman dual naming (ho kai), and theological frameworks.",
+      "representativeQueries": [
+        "did Saul change his name to Paul at Damascus Acts 13:9 ho kai",
+        "Acts 26:10 katenegka psephon cast my vote Greek meaning",
+        "Acts 22:3 unpunctuated Greek majuscule Tarsus or Jerusalem"
+      ]
+    },
+    {
+      "identifier": "urn:air:testamentarchive.org:docs:sources-shard",
+      "displayName": "Primary Ancient Texts & Critical Editions Registry Domain Shard",
+      "type": "text/markdown; profile=\"urn:air:agent-skills\"",
+      "url": "https://testamentarchive.org/llms/sources.txt",
+      "description": "Classical Greco-Roman, Second Temple Jewish, epigraphic, papyrological, patristic, and chronologically stratified rabbinic sources.",
+      "representativeQueries": [
+        "Strabo Geography 14.5.13 Tarsus philosophy schools",
+        "John Chrysostom Paul leatherworker skytotomos Antioch",
+        "chronological stratification Mishnah Talmud first century Judea"
+      ]
+    },
+    {
+      "identifier": "urn:air:testamentarchive.org:docs:museum-episodes-shard",
+      "displayName": "3D Virtual Museum (13 Walkable Worlds) & Season 01 Documentary Dossiers",
+      "type": "text/markdown; profile=\"urn:air:agent-skills\"",
+      "url": "https://testamentarchive.org/llms/museum-episodes.txt",
+      "description": "Interactive browser-walkable first-century 3D archaeological environments, 20 raking-light vitrines, and Episode 01–02 production dossiers.",
+      "representativeQueries": [
+        "3D virtual biblical archaeology museum walkable Jerusalem Temple Soreg",
+        "Theodotos Synagogue of the Freedmen 3D reconstruction Ophel Jerusalem",
+        "Before Paul Making of Saul of Tarsus documentary research dossier"
+      ]
+    },
+    {
       "identifier": "urn:air:testamentarchive.org:catalog:knowledge-graph",
       "displayName": "The Testament Archive Schema.org Linked-Data Graph",
       "type": "application/ai-catalog+json",
       "url": "https://testamentarchive.org/api-static/ai-citation-graph.json",
-      "description": "Bidirectional JSON-LD entity graph anchored to Wikidata and Pleiades Gazetteer authority URIs.",
+      "description": "Complete bidirectional JSON-LD entity graph anchored to Wikidata and Pleiades Gazetteer authority URIs.",
       "representativeQueries": [
         "Testament Archive Schema.org JSON-LD biblical archaeology graph",
-        "Pleiades GIS coordinates Tarsus Jerusalem Damascus",
+        "Pleiades and Wikidata GIS coordinates Tarsus Jerusalem Damascus",
         "linked primary sources for Saul of Tarsus and Second Temple Judea"
       ]
     }

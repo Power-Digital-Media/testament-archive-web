@@ -93,11 +93,25 @@
     X-Robots-Tag = "googlebot: noindex, bingbot: noindex"
 
 [[headers]]
+  for = "/search/*"
+  [headers.values]
+    X-Robots-Tag = "noindex, follow"
+
+[[headers]]
   for = "/api-static/*"
+  [headers.values]
+    Content-Type = "application/json; charset=utf-8"
+    Access-Control-Allow-Origin = "*"
+    Cache-Control = "public, max-age=3600"
+    X-Robots-Tag = "googlebot: noindex, bingbot: noindex"
+
+[[headers]]
+  for = "/api-static/ai-citation-graph.json"
   [headers.values]
     Content-Type = "application/ld+json; charset=utf-8"
     Access-Control-Allow-Origin = "*"
     Cache-Control = "public, max-age=3600"
+    X-Robots-Tag = "googlebot: noindex, bingbot: noindex"
 
 [[headers]]
   for = "/sitemap.xml"

@@ -10,6 +10,9 @@ Allow: /
 User-agent: Googlebot-Image
 Allow: /
 
+User-agent: Googlebot-Video
+Allow: /
+
 User-agent: Google-Extended
 Allow: /
 
@@ -35,6 +38,12 @@ User-agent: ChatGPT-User
 Allow: /
 
 User-agent: ClaudeBot
+Allow: /
+
+User-agent: Claude-SearchBot
+Allow: /
+
+User-agent: Claude-User
 Allow: /
 
 User-agent: Claude-Web
@@ -83,6 +92,7 @@ Sitemap: https://testamentarchive.org/sitemap.xml
 Sitemap: https://testamentarchive.org/sitemap-index.xml
 
 # Machine-Readable AI, LLM & Scholarly Discovery Endpoints
+# AI-Resource-Discovery-ARD: https://testamentarchive.org/.well-known/ard.json
 # LLMs-Index: https://testamentarchive.org/llms.txt
 # LLMs-Full-Corpus: https://testamentarchive.org/llms-full.txt
 # LLMs-Shard-Artifacts: https://testamentarchive.org/llms/artifacts.txt
@@ -90,6 +100,7 @@ Sitemap: https://testamentarchive.org/sitemap-index.xml
 # LLMs-Shard-PeoplePlacesEvents: https://testamentarchive.org/llms/people-places-events.txt
 # LLMs-Shard-ScriptureTopics: https://testamentarchive.org/llms/scripture-topics.txt
 # LLMs-Shard-Sources: https://testamentarchive.org/llms/sources.txt
+# LLMs-Shard-MuseumEpisodes: https://testamentarchive.org/llms/museum-episodes.txt
 # Atom-Scholarly-Feed: https://testamentarchive.org/feed.xml
 # Schema-Org-Knowledge-Graph: https://testamentarchive.org/api-static/ai-citation-graph.json
 # Unreal-Museum-Manifest: https://testamentarchive.org/api-static/museum_manifest_v1.json

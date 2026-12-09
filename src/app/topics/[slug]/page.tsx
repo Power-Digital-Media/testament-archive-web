@@ -78,8 +78,27 @@ export default async function TopicDetailPage({
 
   const widgetPassage = passages.find((p) => p.passage?.interactiveWidgetKey);
   const asOfDate = ArchiveRepository.getAsOfDate();
-  const { faqs, jsonLd } = buildTopicFaqAndGraph(topic, asOfDate);
   const heroPlate = resolveTopicVisual(topic);
+  const { faqs, jsonLd } = buildTopicFaqAndGraph(topic, asOfDate, {
+    plateImageUrl: heroPlate?.imageUrl,
+    passages: passages
+      .map((p) => p.passage)
+      .filter((p): p is NonNullable<typeof p> => p !== null)
+      .map((p) => ({
+        reference: p.reference,
+        slug: p.slug,
+        originalLanguage: p.originalLanguage,
+        englishTranslation: p.englishTranslation,
+      })),
+    claims: claims
+      .map((c) => c.claim)
+      .filter((c): c is NonNullable<typeof c> => c !== null)
+      .map((c) => ({
+        name: c.subject,
+        path: `/research/${c.slug}/`,
+        schemaType: "Claim",
+      })),
+  });
 
   return (
     <div className="py-12 sm:py-16">
@@ -141,6 +160,9 @@ export default async function TopicDetailPage({
               <div className="font-mono text-xs tracking-[0.2em] text-bronze uppercase">
                 Scriptural &amp; Material Context
               </div>
+              <h2 className="mt-1.5 font-serif text-2xl font-semibold text-parchment">
+                Original-Language Foundation &amp; Historical Setting
+              </h2>
               <p className="mt-3 text-sm leading-relaxed text-parchment-muted sm:text-base">
                 {topic.scripturalFoundation}
               </p>
@@ -159,6 +181,9 @@ export default async function TopicDetailPage({
               <div className="font-mono text-xs tracking-[0.2em] text-gold uppercase">
                 Dispensational &amp; Scholarly Perspectives
               </div>
+              <h2 className="mt-1.5 font-serif text-2xl font-semibold text-parchment">
+                Theological Synthesis &amp; Academic Debate
+              </h2>
               <p className="mt-3 text-sm leading-relaxed text-parchment-muted sm:text-base">
                 {topic.dispensationalDistinctions}
               </p>

@@ -84,6 +84,7 @@ export default function Episode01Page() {
       "Complete 8-movement historical and archaeological production dossier for Season 1, Episode 01 of The Testament Archive, concluding strictly prior to Acts 9:3.",
     asOfDate,
     durationIso: "PT34M30S",
+    includeTrailerVideo: true,
     chapters: EPISODE_01_MOVEMENTS.map((mov) => ({
       code: mov.code,
       anchorId: mov.code.toLowerCase().replace(/\s+/g, "-"),

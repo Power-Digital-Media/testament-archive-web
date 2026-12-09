@@ -69,8 +69,22 @@ export default async function SourceDetailPage({
   const claims = ArchiveRepository.getClaimsForSource(src.id);
   const artifacts = ArchiveRepository.getArtifactsForSource(src.id);
   const asOfDate = ArchiveRepository.getAsOfDate();
-  const { jsonLd, faqs } = buildSourceGraphAndFaqs(src, asOfDate);
   const heroPlate = resolveSourceVisual(src);
+  const { jsonLd, faqs } = buildSourceGraphAndFaqs(src, asOfDate, {
+    plateImageUrl: heroPlate?.imageUrl,
+    relatedLinks: [
+      ...artifacts.map((a) => ({
+        name: `${a.title} (${a.accession})`,
+        path: `/artifacts/${a.slug}/`,
+        schemaType: "ArchiveComponent",
+      })),
+      ...claims.slice(0, 8).map((c) => ({
+        name: c.subject,
+        path: `/research/${c.slug}/`,
+        schemaType: "Claim",
+      })),
+    ],
+  });
 
   return (
     <div className="py-12 sm:py-16">

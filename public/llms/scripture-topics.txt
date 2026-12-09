@@ -9,56 +9,67 @@ Cite by Permanent Record ID, Canonical URL, and Primary Accession / Critical Edi
 ## Biblical Passages
 
 ### Luke 3:1–2 (`PAS-LUKE-03-01`)
+- **URL**: https://testamentarchive.org/topics/#luke-3-1-2
 - **Original (KOINE_GREEK)**: Ἐν ἔτει δὲ πεντεκαιδεκάτῳ τῆς ἡγεμονίας Τιβερίου Καίσαρος, ἡγεμονεύοντος Ποντίου Πιλάτου τῆς Ἰουδαίας... ἐπ᾽ ἀρχιερέως Ἄννα καὶ Καϊάφα
 - **Translation (ESV)**: In the fifteenth year of the reign of Tiberius Caesar, Pontius Pilate being governor of Judea... during the high priesthood of Annas and Caiaphas...
 - **Philological Notes**: Luke employs ἡγεμονεύοντος ('exercising command/governing'), the precise Greek verbal umbrella used in papyri and Josephus for an equestrian praefectus, avoiding Tacitus's post-Claudian anachronism procurator (Ann. 15.44).
 
 ### Acts 6:9 (`PAS-ACTS-06-09`)
+- **URL**: https://testamentarchive.org/topics/#acts-6-9
 - **Original (KOINE_GREEK)**: ἀνέστησαν δέ τινες τῶν ἐκ τῆς συναγωγῆς τῆς λεγομένης Λιβερτίνων καὶ Κυρηναίων καὶ Ἀλεξανδρέων καὶ τῶν ἀπὸ Κιλικίας καὶ Ἀσίας συζητοῦντες τῷ Στεφάνῳ,
 - **Translation (ESV)**: Then some of those who belonged to the synagogue of the Freedmen (as it was called), and of the Cyrenians, and of the Alexandrians, and of those from Cilicia and Asia, rose up and disputed with Stephen.
 - **Philological Notes**: Libertinoi is a direct Greek loanword from Latin libertini (manumitted Roman slaves and their citizen descendants), illuminated epigraphically in Jerusalem by the Theodotos Vettenus Greek synagogue inscription (CIIP I.1 #9) and textually by Philo, Legatio 155.
 
 ### Acts 9:1–2 (`PAS-ACTS-09-01-02`)
+- **URL**: https://testamentarchive.org/topics/#acts-9-1-2
 - **Original (KOINE_GREEK)**: Ὁ δὲ Σαῦλος ἔτι ἐμπνέων ἀπειλῆς καὶ φόνου εἰς τοὺς μαθητὰς τοῦ κυρίου, προσελθὼν τῷ ἀρχιερεῖ ᾐτήσατο παρ’ αὐτοῦ ἐπιστολὰς εἰς Δαμασκὸν πρὸς τὰς συναγωγάς...
 - **Translation (ESV)**: But Saul, still breathing threats and murder against the disciples of the Lord, went to the high priest and asked him for letters to the synagogues at Damascus, so that if he found any belonging to the Way, men or women, he might bring them bound to Jerusalem.
 - **Philological Notes**: Designates the earliest Jesus movement as 'the Way' (tēs hodou). Historians weigh Julius Caesar's decrees recognizing the Jerusalem High Priest's ethnarchic authority across Diaspora Jewish communities (Josephus AJ 14.192–195; cf. 1 Macc 15:16–21) against local intra-synagogue cooperation.
 
 ### Acts 13:9 (`PAS-ACTS-13-09`)
+- **URL**: https://testamentarchive.org/topics/#acts-13-9
 - **Original (KOINE_GREEK)**: Σαῦλος δέ, ὁ καὶ Παῦλος, πλησθεὶς πνεύματος ἁγίου...
 - **Translation (ESV)**: But Saul, who was also called Paul, filled with the Holy Spirit...
 - **Philological Notes**: The Greek formula ho kai ('who is also called', matching Latin qui et on hundreds of Eastern Roman inscriptions and papyri) denotes a pre-existing dual name held simultaneously by a Roman-citizen Diaspora Jew—refuting the popular myth that God renamed Saul to Paul on the Damascus Road.
 
 ### Acts 18:3 (`PAS-ACTS-18-03`)
+- **URL**: https://testamentarchive.org/topics/#acts-18-3
 - **Original (KOINE_GREEK)**: καὶ διὰ τὸ ὁμότεχνον εἶναι ἔμενεν παρ’ αὐτοῖς καὶ ἠργάζετο· ἦσαν γὰρ σκηνοποιοὶ τῇ τέχνῃ.
 - **Translation (ESV)**: And because he was of the same trade he stayed with them and worked, for they were tentmakers by trade.
 - **Philological Notes**: Skēnopoios ('tentmaker') is glossed by Antiochene patristic Greek speaker John Chrysostom as skytotomos / dermata errapte ('leather-cutter / stitcher of hides', PG 62.622; 50.491) and Origen as skēnorraphos ('tent-stitcher'), favoring portable cured-leather craftsmanship over stationary goat-hair looms.
 
 ### Acts 22:3 (`PAS-ACTS-22-03`)
+- **URL**: https://testamentarchive.org/topics/#acts-22-3
 - **Original (KOINE_GREEK)**: Ἐγώ εἰμι ἀνὴρ Ἰουδαῖος, γεγεννημένος ἐν Ταρσῷ τῆς Κιλικίας, ἀνατεθραμμένος δὲ ἐν τῇ πόλει ταύτῃ, παρὰ τοὺς πόδας Γαμαλιὴλ πεπαιδευμένος κατὰ ἀκρίβειαν τοῦ πατρῴου νόμου...
 - **Translation (ESV / Berean Literal Comparison)**: I am a Jew, born in Tarsus in Cilicia, but brought up in this city, educated at the feet of Gamaliel according to the strictness of the law of our fathers, being zealous for God...
 - **Philological Notes**: Ancient majuscule manuscripts lacked punctuation between the three perfect passive participles (gegennēmenos, anatethrammenos, pepaideumenos). Depending on clause grouping, 'in this city [Jerusalem]' governs either early childhood rearing (van Unnik, Hengel) or adolescent rabbinic formation under Gamaliel (Haenchen, Porter, Keener). Uses the exact technical noun akribeia ('strict accuracy') matched verbatim in Josephus, Vita 190–191 for Gamaliel's family.
 
 ### Acts 26:10 (`PAS-ACTS-26-10`)
+- **URL**: https://testamentarchive.org/topics/#acts-26-10
 - **Original (KOINE_GREEK)**: ὃ καὶ ἐποίησα ἐν Ἱεροσολύμοις, καὶ πολλοὺς τῶν ἁγίων ἐγὼ ἐν φυλακαῖς κατέκλεισα τὴν παρὰ τῶν ἀρχιερέων ἐξουσίαν λαβών, ἀναιρουμένων τε αὐτῶν κατήνεγκα ψῆφον,
 - **Translation (ESV)**: And I did so in Jerusalem. I not only locked up many of the saints in prison after receiving authority from the chief priests, but when they were put to death I cast my vote against them.
 - **Philological Notes**: Katēnegka psēphon literally reads 'I cast down a pebble/ballot.' Scholars debate whether Saul sat on an auxiliary priestly/synagogue tribunal or employed the documented Hellenistic Jewish idiom for lending emphatic moral endorsement (exact verbal parallel in 4 Maccabees 15:26)—without proving full Great Sanhedrin elder status.
 
 ### 2 Corinthians 11:32–33 (`PAS-2COR-11-32-33`)
+- **URL**: https://testamentarchive.org/topics/#2-corinthians-11-32-33
 - **Original (KOINE_GREEK)**: ἐν Δαμασκῷ ὁ ἐθνάρχης Ἁρέτα τοῦ βασιλέως ἐφρούρει τὴν πόλιν Δαμασκηνῶν πιάσαι με, καὶ διὰ θυρίδος ἐν σαργάνῃ ἐχαλάσθην διὰ τοῦ τείχους καὶ ἐξέφυγον τὰς χεῖρας αὐτοῦ.
 - **Translation (ESV)**: At Damascus, the governor under King Aretas was guarding the city of Damascus in order to seize me, but I was let down in a basket through a window in the wall and escaped his hands.
 - **Philological Notes**: Preserved on Papyrus 46 across scribal pages 141–142 (P.Mich.inv. 6238 fol. 71r–71v, c. AD 175–225), where fol. 71v line 1 opens with ΕΝ ϹΑΡΓΑΝΗ ΕΧΑΛΑϹΘΗΝ ΔΙΑ ΤΟΥ ΤΕΙΧΟΥϹ ('in a rope basket I was let down through the wall').
 
 ### Galatians 1:13–24 (`PAS-GAL-01-13-24`)
+- **URL**: https://testamentarchive.org/topics/#galatians-1-13-24
 - **Original (KOINE_GREEK)**: Ἠκούσατε γὰρ τὴν ἐμὴν ἀναστροφήν ποτε ἐν τῷ Ἰουδαϊσμῷ... ἀπῆλθον εἰς Ἀραβίαν, καὶ πάλιν ὑπέστρεψα εἰς Δαμασκόν. Ἔπειτα μετὰ ἔτη τρία ἀνῆλθον εἰς Ἱεροσόλυμα ἱστορῆσαι Κηφᾶν...
 - **Translation (ESV)**: For you have heard of my former life in Judaism, how I persecuted the church of God violently and tried to destroy it... I went away into Arabia, and returned again to Damascus. Then after three years I went up to Jerusalem to visit Cephas...
 - **Philological Notes**: In Gal 1:21, ta klimata tēs Syrias kai tēs Kilikias denotes geographical districts of Paul's ministry rather than technical Roman senatorial/imperial legal nomenclature (which is established independently by Tacitus and Suetonius).
 
 ### Deuteronomy 21:23 & Galatians 3:13 (`PAS-DEUT-21-23-GAL-03-13`)
+- **URL**: https://testamentarchive.org/topics/#deuteronomy-21-23-galatians-3-13
 - **Original (KOINE_GREEK)**: Χριστὸς ἡμᾶς ἐξηγόρασεν ἐκ τῆς κατάρας τοῦ νόμου γενόμενος ὑπὲρ ἡμῶν κατάρα· γέγραπται γάρ· Ἐπικατάρατος πᾶς ὁ κρεμάμενος ἐπὶ ξύλου,
 - **Translation (ESV)**: Christ redeemed us from the curse of the law by becoming a curse for us—for it is written, 'Cursed is everyone who is hanged on a tree.'
 - **Philological Notes**: Quotes Septuagint Deuteronomy 21:23 (epi xylou), the identical lexical bridge used in early Jerusalem preaching (Acts 5:30; 10:39).
 
 ### Philippians 3:5–6 (`PAS-PHIL-03-05-06`)
+- **URL**: https://testamentarchive.org/topics/#philippians-3-5-6
 - **Original (KOINE_GREEK)**: περιτομῇ ὀκταήμερος, ἐκ γένους Ἰσραήλ, φυλῆς Βενιαμίν, Ἑβραῖος ἐξ Ἑβραίων, κατὰ νόμον Φαρισαῖος, κατὰ ζῆλος διώκων τὴν ἐκκλησίαν...
 - **Translation (ESV)**: Circumcised on the eighth day, of the people of Israel, of the tribe of Benjamin, a Hebrew of Hebrews; as to the law, a Pharisee; as to zeal, a persecutor of the church; as to righteousness under the law, blameless.
 - **Philological Notes**: Hebraios ex Hebraiōn affirms preserved Aramaic/Hebrew linguistic heritage despite Diaspora birth in Tarsus; kata zēlos links his persecution directly to the Phinehas zeal tradition (Num 25; 1 Macc 2).
@@ -103,6 +114,14 @@ At the same time, resisting hyper-skepticism never justifies pretending we know 
 - **Philo of Alexandria, Legatio ad Gaium 115 (Hellenistic Triad Parallel)** (c. AD 40–41 · Koine Greek) [ἐν ᾗ γεγέννηται καὶ τέθραπται καὶ πεπαίδευται...]: “...regarding the sacred laws in which a Jew has been born (gegennētai), and brought up (tethraptai), and educated (pepaideutai)...” — *Note*: Contemporary first-century Jewish Greek parallel exhibiting the identical three-verb sequence (gennaō -> trephō -> paideuō) deployed in Acts 22:3.
 - **Flavius Josephus, Vita 190–191** (c. AD 94–99 · Koine Greek) [ὁ δὲ Σίμων οὗτος ἦν πόλεως μὲν Ἱεροσολύμων, γένους δὲ σφόδρα λαμπροῦ, τῆς δὲ Φαρισαίων αἱρέσεως, οἳ περὶ τὰ πάτρια νόμιμα δοκοῦσιν τῶν ἄλλων ἀκριβείᾳ διαφέρειν.]: “Now this Simon [son of Gamaliel] was of the city of Jerusalem, of a very illustrious family, and of the school of the Pharisees, who are reputed to excel others in strict accuracy (akribeia) regarding the ancestral laws.” — *Note*: Independent extrabiblical confirmation tying the exact vocabulary of Acts 22:3 directly to Gamaliel's Jerusalem family.
 
+#### Key Historical & Biblical Questions Answered
+- **Q: At what age did Jewish boys typically begin advanced Torah study under a sage like Gamaliel?**
+  **A**: While Mishnah Avot 5:21 ('at five years for Scripture, at ten for Mishnah, at thirteen for the commandments, at fifteen for Talmud/halakhic reasoning') reflects a schematic late second-century curriculum, Flavius Josephus provides a direct first-century Jerusalem benchmark in Vita 8–10: Josephus mastered foundational ancestral law in Jerusalem by age fourteen and began testing advanced sectarian study circles between ages fourteen and sixteen—suggesting that if Saul traveled from Tarsus under Reading B, he arrived around ages thirteen to fifteen.
+- **Q: If Saul grew up in Jerusalem from infancy (Reading A), how did he know the Greek Septuagint so thoroughly?**
+  **A**: Archaeology and epigraphy in pre-AD 70 Jerusalem have completely overturned the old assumption that Jerusalem was monolingually Aramaic! Over one-third of inscribed Second Temple Jerusalem ossuaries are written in Greek (or bilingual Greek-Aramaic), the Theodotos Vettenus inscription proves Greek-speaking Torah synagogues operated right inside Jerusalem, and Acts 6:9 explicitly attests a Cilician Diaspora synagogue in Jerusalem—meaning a Tarsus-born family relocating to Jerusalem still worshiped and read Scripture daily in Septuagintal Koine Greek alongside Aramaic.
+- **Q: Why does Paul speak Aramaic/Hebrew to the crowd in Acts 22:2 when he just spoke refined Greek to the Roman tribune in 21:37?**
+  **A**: Code-switching between Greek and Aramaic was the hallmark of educated bilingual Jerusalemites and repatriated Diaspora Pharisees ('a Hebrew of Hebrews,' Philippians 3:5). Addressing Roman Tribune Claudius Lysias in educated Koine instantly disproved Lysias's suspicion that Paul was an Egyptian rebel (Acts 21:37–38), while switching on the steps into 'the Hebrew dialect' (Aramaic or Mishnaic-style Hebrew, 21:40; 22:2) hushed the Jewish festival crowd by demonstrating authentic covenantal kinship.
+
 #### Critical Bibliography
 - van Unnik, Willem Cornelis. Tarsus or Jerusalem: The City of Paul's Youth. Translated by George Ogg. London: Epworth Press, 1962 (repr. in Sparsa Collecta, Part 1, Leiden: Brill, 1973, pp. 259–320).
 - Hengel, Martin (with Roland Deines). The Pre-Christian Paul. London: SCM Press, 1991, pp. 18–39.
@@ -145,6 +164,14 @@ At the same time, strict prosopographical discipline protects our `[UNKNOWN]` bo
 - **Acts 13:9 & 13:13 (NA28 / SBLGNT)** (c. AD 62–85 · Koine Greek) [Σαῦλος δέ, ὁ καὶ Παῦλος, πλησθεὶς πνεύματος ἁγίου ἀτενίσας εἰς αὐτὸν εἶπεν ... Ἀναχθέντες δὲ ἀπὸ τῆς Πάφου οἱ περὶ Παῦλον ἦλθον εἰς Πέργην τῆς Παμφυλίας.]: “But Saul, who was also called Paul, filled with the Holy Spirit, looked intently at him and said ... Now Paul and his companions set sail from Paphos and came to Perga in Pamphylia.” — *Note*: Marks the exact literary and missional hinge where Luke introduces Saul's pre-existing Roman cognomen via ho kai and shifts leadership phrasing to 'Paul and his company.'
 - **Acts 9:4, 9:17 & 26:14 (NA28 / SBLGNT)** (c. AD 62–85 · Koine Greek) [ἤκουσεν φωνὴν λέγουσαν αὐτῷ τῇ Ἑβραΐδι διαλέκτῳ· Σαοὺλ Σαούλ, τί με διώκεις; (26:14) · Σαοὺλ ἀδελφέ, ὁ κύριος ἀπέσταλκέν με... (9:17)]: “I heard a voice saying to me in the Hebrew language, 'Saul, Saul [Sha'ul, Sha'ul], why are you persecuting me?' · 'Brother Saul [Sha'ul], the Lord Jesus who appeared to you on the road by which you came has sent me...'” — *Note*: Proves directly from Scripture that neither Jesus at Saul's calling nor Ananias at his baptism altered his Hebrew name Sha'ul.
 - **Pisidian Antioch Inscription of L. Sergius Paullus Family (CIL III 6854 / JRS 1912)** (1st Century AD · Imperial Latin / Greek) [L(ucio) Sergio Paulli fil(io) Paullo iuniori...]: “To Lucius Sergius Paullus the Younger, son of Paullus...” — *Note*: Epigraphic attestation in southern Galatia (discovered by Sir William Ramsay at Pisidian Antioch, Paul's very next major destination in Acts 13:14!) confirming the prominent senatorial gens Sergia Paulla alongside Cypriot Greek proconsular inscriptions (IGR III 935).
+
+#### Key Historical & Biblical Questions Answered
+- **Q: Why did Saul's parents name him 'Sha'ul' (Saul) in the first place?**
+  **A**: In Philippians 3:5 and Romans 11:1 (cf. Paul's Pisidian Antioch sermon in Acts 13:21: 'God gave them Saul the son of Kish, a man of the tribe of Benjamin!'), Paul proudly highlights his ancestral descent from the small, fiercely loyal Israelite tribe of Benjamin. Naming a newborn son Sha'ul ('Asked of God') directly honored Benjamin's most famous royal ancestor—Israel's first anointed king, Saul son of Kish—demonstrating strong tribal consciousness inside Saul's Tarsian Pharisaic household.
+- **Q: Did Paul ever call himself 'Saul' in any of his thirteen New Testament letters?**
+  **A**: Never once! Every single one of Paul's thirteen canonical epistles—from his earliest letters (Galatians 1:1; 1 Thessalonians 1:1) to his final Roman prison letters (2 Timothy 1:1; Philemon 1), including letters rich in Jewish theology like Romans 1:1—opens exclusively with Παῦλος (Paulos), because all thirteen letters were written in Koine Greek after Acts 13:9 to predominantly Gentile or mixed Greco-Roman assemblies across the Mediterranean.
+- **Q: Did Paul pick the cognomen 'Paulos' out of Christian humility because Latin 'paulus' means 'small'?**
+  **A**: Saint Augustine famously preached a charming Latin wordplay on paulus ('little/least,' Confessiones 8.4.9; Enarrationes in Psalmos 72.4) connecting Paul's name to 1 Corinthians 15:9 ('For I am the least [elachistos] of the apostles')! Historically, however, Paullus was Saul's preexisting hereditary or infant-assigned Roman citizen cognomen long before his conversion—even if Paul himself may have savored the ironic contrast between proud tall King Saul of Benjamin and 'little' Paullus, servant of Christ.
 
 #### Critical Bibliography
 - Hemer, Colin J. 'The Name of Paul.' Tyndale Bulletin 36 (1985): 179–183.
@@ -189,6 +216,14 @@ By tagging every doctrinal synthesis transparently as `theological conclusion` w
 - **Ephesians 3:1–6 (NA28 / SBLGNT)** (c. AD 60–62 · Koine Greek) [εἴ γε ἠκούσατε τὴν οἰκονομίαν τῆς χάριτος τοῦ θεοῦ τῆς δοθείσης μοι εἰς ὑμᾶς, ὅτι κατὰ ἀποκάλυψιν ἐγνωρίσθη μοι τὸ μυστήριον ... ὃ ἑτέραις γενεαῖς οὐκ ἐγνωρίσθη τοῖς υἱοῖς τῶν ἀνθρώπων ... εἶναι τὰ ἔθνη συγκληρονόμα καὶ σύσσωμα καὶ συμμέτοχα τῆς ἐπαγγελίας ἐν Χριστῷ Ἰησοῦ διὰ τοῦ εὐαγγελίου,]: “...assuming that you have heard of the stewardship [dispensation] of God's grace that was given to me for you, how the mystery was made known to me by revelation ... which was not made known to the sons of men in other generations ... that the Gentiles are fellow heirs, members of the same body, and partakers of the promise in Christ Jesus through the gospel.” — *Note*: Canonical charter text defining the revelation of the mystery and the formation of the one Body of Christ.
 - **Romans 11:1–2 & 11:28–29 (NA28 / SBLGNT)** (c. AD 56–57 · Koine Greek) [Λέγω οὖν, μὴ ἀπώσατο ὁ θεὸς τὸν λαὸν αὐτοῦ; μὴ γένοιτο· καὶ γὰρ ἐγὼ Ἰσραηλίτης εἰμί, ἐκ σπέρματος Ἀβραάμ, φυλῆς Βενιαμίν. οὐκ ἀπώσατο ὁ θεὸς τὸν λαὸν αὐτοῦ ὃν προέγνω ... ἀμεταμέλητα γὰρ τὰ χαρίσματα καὶ ἡ κλῆσις τοῦ θεοῦ.]: “I ask, then, has God rejected his people? By no means! For I myself am an Israelite, a descendant of Abraham, a member of the tribe of Benjamin. God has not rejected his people whom he foreknew ... For the gifts and the calling of God are irrevocable.” — *Note*: Repudiates supersessionism/replacement theology from Paul's own pen, affirming God's enduring faithfulness to national Israel alongside the present salvation of the nations.
 
+#### Key Historical & Biblical Questions Answered
+- **Q: Why does The Testament Archive label theological claims separately from historical and archaeological claims?**
+  **A**: Because conflating excavated archaeological evidence with doctrinal conclusions harms both honest historiography and faithful theology! A non-Christian classical historian inspecting the Pilate Stone or Aretas IV's coins can verify with 100 percent confidence that Pontius Pilate was praefectus Iudaeae and that Paul escaped Damascus prior to AD 40, whereas recognizing that Christ died for our sins and entrusted the dispensation of grace to Paul is a scriptural truth received by faith (`theological conclusion`). Clear badges honor both realms without confusion.
+- **Q: Does distinguishing Israel and the Body of Christ mean people in the Old Testament were saved by works rather than grace?**
+  **A**: Emphatically no—a vital clarification made explicitly in Romans 4:1–8! Across every age of history, fallen human beings have only ever been justified before a holy God by divine grace through faith (exemplified by Abraham believing God in Genesis 15:6 and David celebrating forgiven iniquity in Psalm 32:1–2), grounded ultimately in the blood of Christ (Romans 3:25). What changes across redemptive administrations (oikonomiai) is not the basis of salvation, but the revealed content of faith, covenantal law-governance, and corporate organism (national Israel vs. the one Body of Christ).
+- **Q: How does this framework prevent anti-Jewish misreadings of Saul's pre-conversion life?**
+  **A**: By refusing replacement theology (Romans 11:1–2, 28–29) and situating Episode 01 respectfully inside real Second Temple Torah piety! Rather than caricaturing first-century Pharisaism as hypocritical legalism, our archive shows why Saul's defense of Sanctuary and Torah followed coherent biblical precedents (Phinehas in Numbers 25; Deuteronomy 21:23)—and why Paul even as Apostle to the Gentiles retained lifelong love and anguish for his Israelite kinsmen according to the flesh (Romans 9:1–5).
+
 #### Critical Bibliography
 - Chafer, Lewis Sperry. Grace: An Exposition of God's Marvelous Gift. Philadelphia: Sunday School Times, 1922.
 - Ryrie, Charles C. Dispensationalism. Rev. and exp. ed. Chicago: Moody Publishers, 2007.
@@ -231,6 +266,14 @@ Reconstruction A (favored by Ronald Hock and Jerome Murphy-O'Connor) proposes th
 - **Acts 18:2–3 & 20:34 (NA28 / SBLGNT)** (c. AD 62–85 · Koine Greek) [προσῆλθεν αὐτοῖς, καὶ διὰ τὸ ὁμότεχνον εἶναι ἔμενεν παρ᾽ αὐτοῖς καὶ ἠργάζετο· ἦσαν γὰρ σκηνοποιοὶ τῇ τέχνῃ. (18:2–3) · αὐτοὶ γινώσκετε ὅτι ταῖς χρείαις μου καὶ τοῖς οὖσιν μετ᾽ ἐμοῦ ὑπηρέτησαν αἱ χεῖρες αὗται. (20:34)]: “He went to see them, and because he was of the same trade he stayed with them and worked, for they were tentmakers by trade. · You yourselves know that these hands ministered to my necessities and to those who were with me.” — *Note*: Links Luke's technical occupational noun in Corinth directly to Paul's gesture holding up his calloused artisan hands before the Ephesian elders at Miletus.
 - **1 Thessalonians 2:9 & 1 Corinthians 4:12 (NA28 / SBLGNT)** (c. AD 50–54 · Koine Greek) [Μνημονεύετε γάρ, ἀδελφοί, τὸν κόπον ἡμῶν καὶ τὸν μόχθον· νυκτὸς καὶ ἡμέρας ἐργαζόμενοι πρὸς τὸ μὴ ἐπιβαρῆσαί τινα ὑμῶν ἐκηρύξαμεν εἰς ὑμᾶς τὸ εὐαγγέλιον τοῦ θεοῦ. (1 Thess 2:9) · καὶ κοπιῶμεν ἐργαζόμενοι ταῖς ἰδίαις χερσίν· (1 Cor 4:12)]: “For you remember, brothers, our labor and toil: we worked night and day, that we might not be a burden to any of you, while we proclaimed to you the gospel of God. · And we labor, working with our own hands.” — *Note*: Firsthand Pauline testimony from the early AD 50s confirming dawn-to-daybreak manual workshop labor so the gospel of grace could be preached free of charge without patronal strings.
 - **Leviticus 11:32 & Mishnah Kelim 26:5** (Pentateuchal Torah & Redacted c. AD 200 · Biblical & Mishnaic Hebrew) [מִכָּל־כְּלִי־עֵץ אוֹ בֶגֶד אוֹ־עוֹר אוֹ שָׂק כָּל־כְּלִי אֲשֶׁר־יֵעָשֶׂה מְלָאכָה בָּהֶם (Lev 11:32) · אֵלּוּ עוֹרוֹת טְמֵאִין מִדְרָס, עוֹר שֶׁחִשַּׁב עָלָיו לְשָׁטִיחַ... (m. Kelim 26:5)]: “...whether it is an article of wood or a garment or a skin ('or) or a sack, any article that is used for any purpose... · These finished hides are susceptible [only] when designated as a rug, an apron, a bed-covering, a donkey-driver's or porter's pad...” — *Note*: Confirms across both Pentateuchal statute and Tannaitic halakhah that finished, tanned hides of clean animals were ritually pure everyday materials rather than carcass-impure.
+
+#### Key Historical & Biblical Questions Answered
+- **Q: What hand tools would Saul actually carry in his travel pouch from city to city?**
+  **A**: Unlike weavers or smiths burdened by heavy stationary equipment, a first-century Roman leather tentmaker's personal toolkit fit easily inside a small leather shoulder scrip: one or two forged iron half-moon cutting knives (smilē / culter crepidarius) for slicing straight hide edges and thongs, a whetstone, iron piercing awls (subulae) for punching stitch-holes prior to threading, bone or bronze needles/creasers, and balls of beeswaxed linen or sinew thread—allowing immediate employment in any workshop supplying raw cut hides.
+- **Q: Why did wealthy Corinthian believers get offended when Paul worked with his hands instead of taking their money?**
+  **A**: In Greco-Roman aristocratic values (articulated notoriously by Cicero in De Officiis 1.150, branding manual workshops illiberalis et sordidus!), elite patrons expected respected philosophers and teachers to accept household stipends (amicitia / patronage), which subtly obligated the speaker to flatter his wealthy benefactors. By rising before dawn to stitch leather hides in Aquila's shop (1 Corinthians 9:12–18; 2 Corinthians 11:7–12), Paul refused aristocratic patronage strings so the gospel of grace remained radically free and unbought!
+- **Q: Could a workshop storefront in Corinth or Ephesus double as a place for daily gospel conversations?**
+  **A**: Yes—and Ronald Hock highlighted striking Greek parallels! Just as Socrates famously conversed with Athenian youths and artisans inside the street-level shop of Simon the leatherworker (skytotomos) near the Athenian Agora—where archaeologists actually excavated cup sherds inscribed 'Simon's' alongside hobnails!—a ground-floor Roman taberna opening directly onto a colonnaded street let Paul stitch quietly with his hands while conversing freely for hours with customers, fellow artisans, and passersby.
 
 #### Critical Bibliography
 - Hock, Ronald F. The Social Context of Paul's Ministry: Tentmaking and Apostleship. Philadelphia: Fortress Press, 1980.

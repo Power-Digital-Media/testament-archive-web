@@ -72,8 +72,26 @@ export default async function ResearchClaimDetailPage({
     const s = ArchiveRepository.getSourceById(sc.sourceId);
     return s ? `${s.authorOrInstitution}, ${s.title} (${sc.locator})` : sc.sourceId;
   });
-  const { faqs, jsonLd } = buildClaimFaqAndGraph(claim, citationTitles, asOfDate);
+  const linkedSourceRefs = claim.sourceCitations
+    .map((sc) => ArchiveRepository.getSourceById(sc.sourceId))
+    .filter((s): s is NonNullable<typeof s> => s !== null)
+    .map((s) => ({
+      name: `${s.authorOrInstitution} — ${s.title} (${s.locator})`,
+      path: `/sources/${s.slug}/`,
+      schemaType: "CreativeWork",
+    }));
   const heroPlate = resolveClaimVisual(claim);
+  const { faqs, jsonLd } = buildClaimFaqAndGraph(claim, citationTitles, asOfDate, {
+    plateImageUrl: heroPlate?.imageUrl,
+    linkedArtifacts: linkedArtifacts
+      .filter((a): a is NonNullable<typeof a> => a !== null)
+      .map((a) => ({
+        name: `${a.title} (${a.accession})`,
+        path: `/artifacts/${a.slug}/`,
+        schemaType: "ArchiveComponent",
+      })),
+    linkedSources: linkedSourceRefs,
+  });
 
   return (
     <div className="py-12 sm:py-16">

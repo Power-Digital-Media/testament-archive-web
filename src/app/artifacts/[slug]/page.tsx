@@ -88,7 +88,14 @@ export default async function ArtifactDetailPage({
     .filter((x) => x !== null);
 
   const asOfDate = ArchiveRepository.getAsOfDate();
-  const { faqs, jsonLd } = buildArtifactFaqAndGraph(artifact, asOfDate);
+  const { faqs, jsonLd } = buildArtifactFaqAndGraph(artifact, asOfDate, {
+    place,
+    primarySource,
+    linkedPeople: linkedPeople
+      .map((lp) => lp.person)
+      .filter((p): p is NonNullable<typeof p> => p !== null),
+    linkedClaims: linkedClaims.filter((c): c is NonNullable<typeof c> => c !== null),
+  });
 
   return (
     <div className="py-10 sm:py-14">

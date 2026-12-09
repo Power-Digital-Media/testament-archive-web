@@ -1,6 +1,6 @@
 "use client";
 
-import { useMemo, useState } from "react";
+import { useEffect, useMemo, useState } from "react";
 import Link from "next/link";
 import { ArrowRight, Box, Search } from "lucide-react";
 import {
@@ -40,6 +40,19 @@ export function ResearchSearchClient({
   const [activeTab, setActiveTab] = useState<string>("ALL");
   const [selectedTier, setSelectedTier] = useState<string>("ALL");
   const [only3d, setOnly3d] = useState<boolean>(false);
+
+  useEffect(() => {
+    if (typeof window === "undefined") return;
+    const params = new URLSearchParams(window.location.search);
+    const qParam = params.get("q") || params.get("query");
+    const tabParam = params.get("tab");
+    const tierParam = params.get("tier");
+    if (qParam) setQuery(qParam);
+    if (tabParam && KIND_TABS.some((t) => t.id === tabParam.toUpperCase())) {
+      setActiveTab(tabParam.toUpperCase());
+    }
+    if (tierParam) setSelectedTier(tierParam.toUpperCase());
+  }, []);
 
   const matchesByQueryAndTier = useMemo(() => {
     const q = query.trim().toLowerCase();

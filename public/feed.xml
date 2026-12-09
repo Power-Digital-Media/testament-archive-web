@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>The Testament Archive — Verified Archaeological &amp; Historical Research Feed</title>
-  <subtitle>Primary inscriptions, manuscripts, Pleiades GIS dossiers, and epistemic historical investigations.</subtitle>
+  <subtitle>Primary inscriptions, manuscripts, Pleiades GIS dossiers, 3D museum reconstructions, and epistemic historical investigations.</subtitle>
   <link href="https://testamentarchive.org/feed.xml" rel="self" type="application/atom+xml" />
   <link href="https://testamentarchive.org/" rel="alternate" type="text/html" />
   <id>https://testamentarchive.org/#atom-feed</id>
@@ -89,6 +89,14 @@
     <updated>2026-12-03T03:47:58Z</updated>
     <category term="ARCHAEOLOGICAL_EVIDENCE" />
     <summary>Provides contemporary, in-situ first-century monumental Latin epigraphic proof of Pontius Pilate's historicity at his coastal capital Caesarea Maritima, establishing his exact pre-Claudian equestrian title praefectus Iudaeae ('Prefect of Judea') and materially anchoring the Roman prefectural administration co-terminous with High Priest Joseph bar Caiaphas (AD 18–36/37). (Boundaries: Does not mention Jesus of Nazareth or Jerusalem judicial proceedings, and because the left ~41% of the stone face was chiselled flat during 4th-century theater step reuse, the lost opening word(s) before TIBERIEUM remain debated between an imperial-cult structure ([Dis Augusti]s: Frova/Eck) and a harbor lighthouse tower ([nautis]: Alföldy).)</summary>
+  </entry>
+  <entry>
+    <title>[Figure · Prefect of Judea AD 26 – AD 36/37 (exact birth &amp; death dates unknown)] Pontius Pilate (Pontius Pilatus)</title>
+    <link href="https://testamentarchive.org/people/pontius-pilate/" rel="alternate" type="text/html" />
+    <id>https://testamentarchive.org/people/pontius-pilate/</id>
+    <updated>2026-12-03T03:47:56Z</updated>
+    <category term="ARCHAEOLOGICAL_EVIDENCE" />
+    <summary>Roman equestrian governor (praefectus Iudaeae) appointed under Emperor Tiberius in AD 26, governing from the coastal administrative capital of Caesarea Maritima while traveling to Jerusalem with auxiliary cohorts during major pilgrimage festivals to maintain order around the Temple Mount. Retained High Priest Joseph bar Caiaphas throughout his entire ten-year prefecture—forming the political backdrop to Jesus' execution (c. AD 30/33) and early Jerusalem apostolic clashes—until Syrian Legate Lucius Vitellius ordered Pilate back to Rome in AD 36/37 following violent suppression of a Samaritan gathering at Mount Gerizim (Josephus AJ 18.85–89).</summary>
   </entry>
   <entry>
     <title>[Research · VERIFIED] Epigraphic Verification of Pontius Pilate's Equestrian Title (Praefectus Iudaeae) &amp; the Caesarea–Jerusalem Dyad</title>
@@ -409,5 +417,197 @@
     <updated>2026-12-02T23:55:00Z</updated>
     <category term="DOCUMENTARY_RECONSTRUCTION" />
     <summary>Yadin (1963); Sheffer &amp; Granger-Taylor (1994); Zoroğlu (1995); Testament Archive Governance v2.2</summary>
+  </entry>
+  <entry>
+    <title>[Research · DEBATED] Competing Interpretations of Acts 22:3: Was Saul Raised in Tarsus or Jerusalem?</title>
+    <link href="https://testamentarchive.org/research/competing-interpretations-of-acts-22-3-was-saul-raised-in-tarsus-or-jerusalem-01/" rel="alternate" type="text/html" />
+    <id>https://testamentarchive.org/research/competing-interpretations-of-acts-22-3-was-saul-raised-in-tarsus-or-jerusalem-01/</id>
+    <updated>2026-12-02T23:55:00Z</updated>
+    <category term="SCHOLARLY_INTERPRETATION" />
+    <summary>W. C. van Unnik (1962); Hengel (1991) pp. 18–39 vs. Porter (2016); Murphy-O'Connor (1996); Keener (2015)</summary>
+  </entry>
+  <entry>
+    <title>[Research · DEBATED] Contextual and Lexical Analysis of Katēnegka Psēphon in Acts 26:10</title>
+    <link href="https://testamentarchive.org/research/acts-26-10-katenegka-psephon-cast-my-vote-greek-lexical-analysis/" rel="alternate" type="text/html" />
+    <id>https://testamentarchive.org/research/acts-26-10-katenegka-psephon-cast-my-vote-greek-lexical-analysis/</id>
+    <updated>2026-12-02T23:55:00Z</updated>
+    <category term="SCHOLARLY_INTERPRETATION" />
+    <summary>Version 2 focused philological claim treating literal vs. idiomatic translations of katēnegka psēphon, the plural autōn, and why Great Sanhedrin membership is historically unwarranted.</summary>
+  </entry>
+  <entry>
+    <title>[Research · DEBATED] Legal Basis of the High Priest's Letters to the Synagogues of Damascus (Acts 9:1–2)</title>
+    <link href="https://testamentarchive.org/research/legal-basis-of-the-high-priest-s-letters-to-the-synagogues-of-damascus-acts-9-1/" rel="alternate" type="text/html" />
+    <id>https://testamentarchive.org/research/legal-basis-of-the-high-priest-s-letters-to-the-synagogues-of-damascus-acts-9-1/</id>
+    <updated>2026-12-02T23:55:00Z</updated>
+    <category term="SCHOLARLY_INTERPRETATION" />
+    <summary>Acts 9:1–2; 22:5; Gal 1:17; Josephus AJ 14.190–195; Hengel (1991) pp. 80–84 vs. Fredriksen (2017)</summary>
+  </entry>
+  <entry>
+    <title>[Research · PLAUSIBLE_HYPOTHESIS] Competing Historical Hypotheses for How Saul's Family Acquired Hereditary Roman Citizenship</title>
+    <link href="https://testamentarchive.org/research/competing-historical-hypotheses-for-how-saul-s-family-acquired-hereditary-roman/" rel="alternate" type="text/html" />
+    <id>https://testamentarchive.org/research/competing-historical-hypotheses-for-how-saul-s-family-acquired-hereditary-roman/</id>
+    <updated>2026-12-02T23:55:00Z</updated>
+    <category term="SCHOLARLY_INTERPRETATION" />
+    <summary>Philo Legat. 155; Hengel (1991) pp. 6–15; Murphy-O'Connor (1996); Riesner (1998); Wright (2018)</summary>
+  </entry>
+  <entry>
+    <title>[Research · DEBATED] Skēnopoios Material Investigation: Leather Tent-Stitching vs. Cilician Goat-Hair Cloth (Cilicium)</title>
+    <link href="https://testamentarchive.org/research/sk-nopoios-material-investigation-leather-tent-stitching-vs-cilician-goat-hair-c/" rel="alternate" type="text/html" />
+    <id>https://testamentarchive.org/research/sk-nopoios-material-investigation-leather-tent-stitching-vs-cilician-goat-hair-c/</id>
+    <updated>2026-12-02T23:55:00Z</updated>
+    <category term="SCHOLARLY_INTERPRETATION" />
+    <summary>John Chrysostom PG 62.622 / PG 50.491; Origen; Hock (1980) pp. 20–25; van Driel-Murray (1990); Pliny NH 8.76 (cf. Pollux 7.189 Attic theatrical contrast)</summary>
+  </entry>
+  <entry>
+    <title>[Research · STRONGLY_SUPPORTED] Dispensational Distinction Between National Israel's Covenants and the Church as the Body of Christ</title>
+    <link href="https://testamentarchive.org/research/dispensational-distinction-between-national-israel-s-covenants-and-the-church-as/" rel="alternate" type="text/html" />
+    <id>https://testamentarchive.org/research/dispensational-distinction-between-national-israel-s-covenants-and-the-church-as/</id>
+    <updated>2026-12-02T23:55:00Z</updated>
+    <category term="THEOLOGICAL_CONCLUSION" />
+    <summary>Synthesized from Gen 15:17–21; Rom 11:25–29; Eph 2–3; L. S. Chafer, Grace (1922), pp. 15–18, 42–63</summary>
+  </entry>
+  <entry>
+    <title>[Research · STRONGLY_SUPPORTED] Theological Significance of Saul's Pre-Conversion Blamelessness Under the Law vs. Surpassing Grace in Christ</title>
+    <link href="https://testamentarchive.org/research/theological-significance-of-saul-s-pre-conversion-blamelessness-under-the-law-vs/" rel="alternate" type="text/html" />
+    <id>https://testamentarchive.org/research/theological-significance-of-saul-s-pre-conversion-blamelessness-under-the-law-vs/</id>
+    <updated>2026-12-02T23:55:00Z</updated>
+    <category term="THEOLOGICAL_CONCLUSION" />
+    <summary>Philippians 3:6–9; Galatians 1:13–16; 2:16–21; Chafer, Grace (1922) pp. 15–18, 74–78</summary>
+  </entry>
+  <entry>
+    <title>[Study · DEBATED] The Acts 22:3 Majuscule Syntax Test &amp; Gamaliel's Pharisaic Akribeia</title>
+    <link href="https://testamentarchive.org/topics/the-acts-22-3-majuscule-syntax-test-gamaliel-s-pharisaic-akribeia/" rel="alternate" type="text/html" />
+    <id>https://testamentarchive.org/topics/the-acts-22-3-majuscule-syntax-test-gamaliel-s-pharisaic-akribeia/</id>
+    <updated>2026-12-02T23:55:00Z</updated>
+    <category term="SCHOLARLY_INTERPRETATION" />
+    <summary>Demonstrates how the absence of punctuation in first-century Greek scriptio continua creates a genuine 50/50 scholarly division over whether Saul grew up in Jerusalem from infancy or arrived from Tarsus as an adolescent—while confirming the 1st-century historicity of Gamaliel's Pharisaic akribeia.</summary>
+  </entry>
+  <entry>
+    <title>[Study · STRONGLY_SUPPORTED] Saul and Paul: Roman Dual Naming vs. The Damascus Name-Change Myth</title>
+    <link href="https://testamentarchive.org/topics/saul-and-paul-roman-dual-naming-vs-the-damascus-name-change-myth/" rel="alternate" type="text/html" />
+    <id>https://testamentarchive.org/topics/saul-and-paul-roman-dual-naming-vs-the-damascus-name-change-myth/</id>
+    <updated>2026-12-02T23:55:00Z</updated>
+    <category term="SCHOLARLY_INTERPRETATION" />
+    <summary>Saul did not receive a new name 'Paul' at his Damascus Road conversion; as a Roman-citizen Diaspora Jew from Tarsus, he held both his Hebrew royal Benjaminite name (Sha'ul / Saulos) and his Latin cognomen (Paullus / Paulos) from birth, pivoting to Paulos in Acts 13:9 as his Gentile Aegean mission began.</summary>
+  </entry>
+  <entry>
+    <title>[Study · STRONGLY_SUPPORTED] Israel, the Law &amp; the Dispensation of Grace: Theological Framework Charter</title>
+    <link href="https://testamentarchive.org/topics/israel-the-law-the-dispensation-of-grace-theological-framework-charter/" rel="alternate" type="text/html" />
+    <id>https://testamentarchive.org/topics/israel-the-law-the-dispensation-of-grace-theological-framework-charter/</id>
+    <updated>2026-12-02T23:55:00Z</updated>
+    <category term="THEOLOGICAL_CONCLUSION" />
+    <summary>Sets forth The Testament Archive's transparent theological framework: honoring biblical authority and distinguishing God's national covenant program for Israel under the Law from the revelation of the mystery—Jew and Gentile united in one Body of Christ under grace through the risen Lord's commission to Paul—while keeping historical analysis strictly separated from doctrinal synthesis.</summary>
+  </entry>
+  <entry>
+    <title>[Study · STRONGLY_SUPPORTED] Skēnopoios: Portable Leather Tentmaking &amp; Second Temple Ritual Purity</title>
+    <link href="https://testamentarchive.org/topics/sk-nopoios-portable-leather-tentmaking-second-temple-ritual-purity/" rel="alternate" type="text/html" />
+    <id>https://testamentarchive.org/topics/sk-nopoios-portable-leather-tentmaking-second-temple-ritual-purity/</id>
+    <updated>2026-12-02T23:55:00Z</updated>
+    <category term="SCHOLARLY_INTERPRETATION" />
+    <summary>Evaluates the three lexical readings of skēnopoios (Acts 18:3) alongside Levitical carcass-impurity law to show why stitching already-cured kosher leather hides—unlike foul raw-carcass tanning (bursi)—was portable across sea lanes and compatible with Pharisaic purity.</summary>
+  </entry>
+  <entry>
+    <title>[Figure · c. 64 BC – c. AD 24] Strabo of Amaseia</title>
+    <link href="https://testamentarchive.org/people/strabo-of-amaseia/" rel="alternate" type="text/html" />
+    <id>https://testamentarchive.org/people/strabo-of-amaseia/</id>
+    <updated>2026-12-02T23:55:00Z</updated>
+    <category term="PRIMARY_HISTORICAL_EVIDENCE" />
+    <summary>Anatolian Greek geographer from Pontus whose 17-book Geographica (completed under Augustus and early Tiberius, right during Saul's youth!) provides our most detailed eyewitness-era account of Tarsus's Cydnus River, Rhegma harbor lagoon, Stoic philosopher-governor Athenodorus Cananites, and philosophical schools rivaling Athens and Alexandria (14.5.12–15).</summary>
+  </entry>
+  <entry>
+    <title>[Figure · Reigned 9 BC – AD 40] King Aretas IV Philopatris</title>
+    <link href="https://testamentarchive.org/people/king-aretas-iv-philopatris/" rel="alternate" type="text/html" />
+    <id>https://testamentarchive.org/people/king-aretas-iv-philopatris/</id>
+    <updated>2026-12-02T23:55:00Z</updated>
+    <category term="ARCHAEOLOGICAL_EVIDENCE" />
+    <summary>Ruler of the Nabataean Kingdom from 9 BC to AD 40 from his capital at Petra, controlling caravan arteries from Hegra in northern Arabia to the Hauran and Damascus oasis. Defeated Tetrarch Herod Antipas in AD 36 after Antipas divorced Aretas's daughter Phasaelis (Josephus AJ 18.109–125). In 2 Corinthians 11:32, Paul testifies that Aretas's ethnarch guarded Damascus to arrest him—fixing a hard AD 40 terminus ante quem for Paul's escape.</summary>
+  </entry>
+  <entry>
+    <title>[Figure · 1st Century BC – c. AD 46 (High Priest AD 18–36/37)] Joseph bar Caiaphas</title>
+    <link href="https://testamentarchive.org/people/joseph-bar-caiaphas/" rel="alternate" type="text/html" />
+    <id>https://testamentarchive.org/people/joseph-bar-caiaphas/</id>
+    <updated>2026-12-02T23:55:00Z</updated>
+    <category term="ARCHAEOLOGICAL_EVIDENCE" />
+    <summary>Appointed Jewish High Priest by Roman Prefect Valerius Gratus in AD 18 and deposed by Syrian Legate Lucius Vitellius at Passover AD 36 or 37 (Josephus AJ 18.35, 95). His remarkably long eighteen-year pontificate spanned the entire prefecture of Pontius Pilate, the trial of Jesus, the early Jerusalem apostolic arrests, Stephen's martyrdom, and—under standard early-to-mid-30s chronologies—the high-priestly letters granted to Saul for Damascus (Acts 9:1–2).</summary>
+  </entry>
+  <entry>
+    <title>[Figure · Active c. AD 20 – AD 50] Gamaliel the Elder (Rabban Gamaliel I)</title>
+    <link href="https://testamentarchive.org/people/gamaliel-the-elder-rabban-gamaliel-i/" rel="alternate" type="text/html" />
+    <id>https://testamentarchive.org/people/gamaliel-the-elder-rabban-gamaliel-i/</id>
+    <updated>2026-12-02T23:55:00Z</updated>
+    <category term="PRIMARY_HISTORICAL_EVIDENCE" />
+    <summary>Preeminent first-century Pharisaic teacher in Jerusalem, honored by all the people (Acts 5:34) and teacher of Saul of Tarsus (Acts 22:3). First-century historian Flavius Josephus independently confirms the prestige and legal 'strictness' (akribeia) of Gamaliel's Jerusalem family through his portrait of Gamaliel's son Simeon (Vita 190–191). Later Mishnaic traditions (compiled c. AD 200) preserve legal ordinances attributed to him regarding calendar witnesses and civic peace.</summary>
+  </entry>
+  <entry>
+    <title>[Figure · Died c. AD 31/32 – 35 in Jerusalem] Stephen of Jerusalem</title>
+    <link href="https://testamentarchive.org/people/stephen-of-jerusalem/" rel="alternate" type="text/html" />
+    <id>https://testamentarchive.org/people/stephen-of-jerusalem/</id>
+    <updated>2026-12-02T23:55:00Z</updated>
+    <category term="EXPLICIT_BIBLICAL_STATEMENT" />
+    <summary>Hellenistic Jewish believer chosen at the head of the Seven in Jerusalem (Acts 6:5) whose proclamation in the Greek-speaking Freedmen/Cilician synagogue milieu provoked formal charges regarding the Temple and Mosaic customs, culminating in his stoning outside Jerusalem with young Saul guarding the witnesses' outer garments (Acts 7:58).</summary>
+  </entry>
+  <entry>
+    <title>[Figure · c. AD 5/10 – c. AD 64/67] Saul of Tarsus (Paul the Apostle)</title>
+    <link href="https://testamentarchive.org/people/paul-of-tarsus/" rel="alternate" type="text/html" />
+    <id>https://testamentarchive.org/people/paul-of-tarsus/</id>
+    <updated>2026-12-02T23:55:00Z</updated>
+    <category term="EXPLICIT_BIBLICAL_STATEMENT" />
+    <summary>Born into a Greek-speaking Jewish family of the tribe of Benjamin in Tarsus of Cilicia Pedias possessing hereditary Roman citizenship (civitas Romana), Saul trained in Pharisaic Torah exactness (akribeia) under Gamaliel the Elder in Jerusalem and practiced portable leather tentmaking (skēnopoios). After actively arresting Jerusalem believers and securing high-priestly letters toward Damascus (c. AD 31/32–36), his encounter with the risen Jesus transformed him into the primary missionary-theologian of the Greco-Roman Mediterranean.</summary>
+  </entry>
+  <entry>
+    <title>[Figure · AD 37 – c. AD 100] Flavius Josephus (Yosef ben Matityahu)</title>
+    <link href="https://testamentarchive.org/people/flavius-josephus-yosef-ben-matityahu/" rel="alternate" type="text/html" />
+    <id>https://testamentarchive.org/people/flavius-josephus-yosef-ben-matityahu/</id>
+    <updated>2026-12-02T23:55:00Z</updated>
+    <category term="PRIMARY_HISTORICAL_EVIDENCE" />
+    <summary>Born into an aristocratic priestly family in Jerusalem in AD 37, Josephus authored The Jewish War, Jewish Antiquities, Life (Vita), and Against Apion in Flavian Rome—preserving indispensable primary records of Roman-Jewish decrees, the Temple Soreg balustrade, High Priest Caiaphas, King Aretas IV's AD 36 war, and Pharisaic akribeia in Gamaliel's family.</summary>
+  </entry>
+  <entry>
+    <title>[Figure · c. AD 347 – AD 407] John Chrysostom of Antioch</title>
+    <link href="https://testamentarchive.org/people/john-chrysostom-of-antioch/" rel="alternate" type="text/html" />
+    <id>https://testamentarchive.org/people/john-chrysostom-of-antioch/</id>
+    <updated>2026-12-02T23:55:00Z</updated>
+    <category term="PRIMARY_HISTORICAL_EVIDENCE" />
+    <summary>Born and educated in Syrian Antioch—barely 120 miles across the Gulf of Issus from Tarsus—Chrysostom spoke native Syrian-Cilician Greek and repeatedly glossed Paul's craft (skēnopoios) as skytotomos ('leather-cutter') working in a skēnorrapheion stitching hides (PG 62.622; PG 50.491).</summary>
+  </entry>
+  <entry>
+    <title>[Site · Roman Imperial Province of Syria (Capital of Legatus Augusti pro praetore)] Antiocheia epi Daphnei (Syrian Antioch) (Antakya (Hatay Province))</title>
+    <link href="https://testamentarchive.org/places/antiocheia-epi-daphnei-syrian-antioch-antakya-hatay-province/" rel="alternate" type="text/html" />
+    <id>https://testamentarchive.org/places/antiocheia-epi-daphnei-syrian-antioch-antakya-hatay-province/</id>
+    <updated>2026-12-02T23:55:00Z</updated>
+    <category term="ARCHAEOLOGICAL_EVIDENCE" />
+    <summary>Princeton excavations (1932–1939) &amp; modern Hatay surveys document the Herodian/Tiberian colonnaded main street beneath modern Kurtuluş Caddesi, Roman bridges, aqueducts, and rich mosaic villas.</summary>
+  </entry>
+  <entry>
+    <title>[Site · Administrative &amp; Military Seat of the Roman Prefect of Judea (AD 6–41)] Caesarea Maritima / Stratonos Pyrgos (Caesarea)</title>
+    <link href="https://testamentarchive.org/places/caesarea-maritima-stratonos-pyrgos-caesarea/" rel="alternate" type="text/html" />
+    <id>https://testamentarchive.org/places/caesarea-maritima-stratonos-pyrgos-caesarea/</id>
+    <updated>2026-12-02T23:55:00Z</updated>
+    <category term="ARCHAEOLOGICAL_EVIDENCE" />
+    <summary>Herodian hydraulic concrete harbor (Sebastos), Promontory Palace/Praetorium, Roman theater yielding the limestone Pontius Pilate Inscription, and hippodrome.</summary>
+  </entry>
+  <entry>
+    <title>[Site · Decapolis / Roman Syria frontier bordering Nabataean Kingdom] Damaskos (Damascus) (Damascus)</title>
+    <link href="https://testamentarchive.org/places/damaskos-damascus-damascus/" rel="alternate" type="text/html" />
+    <id>https://testamentarchive.org/places/damaskos-damascus-damascus/</id>
+    <updated>2026-12-02T23:55:00Z</updated>
+    <category term="ARCHAEOLOGICAL_EVIDENCE" />
+    <summary>Preserves the 1,500m Roman east-west Decumanus Maximus ('Via Recta' / Straight Street), Bab Sharqi Roman eastern triple gate, Temple of Jupiter Damascenus temenos walls, and excavated Roman arch (~4.5m below street grade).</summary>
+  </entry>
+  <entry>
+    <title>[Site · Southern administrative &amp; caravan center of the Nabataean Kingdom] Hegra (Hijra) (Mada'in Salih / Al-Ula)</title>
+    <link href="https://testamentarchive.org/places/hegra-hijra-mada-in-salih-al-ula/" rel="alternate" type="text/html" />
+    <id>https://testamentarchive.org/places/hegra-hijra-mada-in-salih-al-ula/</id>
+    <updated>2026-12-02T23:55:00Z</updated>
+    <category term="ARCHAEOLOGICAL_EVIDENCE" />
+    <summary>Over 110 monumental rock-cut tombs, many bearing dated Nabataean Aramaic legal inscriptions naming strategoi/prefects under King Aretas IV.</summary>
+  </entry>
+  <entry>
+    <title>[Site · Roman Judea (under Equestrian Praefectus AD 6–41, Agrippa I AD 41–44, Procurators AD 44–66)] Hierosolyma / Yerushalayim (Jerusalem) (Jerusalem)</title>
+    <link href="https://testamentarchive.org/places/hierosolyma-yerushalayim-jerusalem-jerusalem/" rel="alternate" type="text/html" />
+    <id>https://testamentarchive.org/places/hierosolyma-yerushalayim-jerusalem-jerusalem/</id>
+    <updated>2026-12-02T23:55:00Z</updated>
+    <category term="ARCHAEOLOGICAL_EVIDENCE" />
+    <summary>Extensive 1st-century BC/AD excavations: Herodian Temple Mount enclosure &amp; Robinson's/Wilson's arches, Southern Hulda steps &amp; miqva'ot, Theodotos Synagogue inscription (City of David), Temple Soreg Greek warning stone, Caiaphas family ossuary, Upper City priestly mansions, and Pilate inscription (at Caesarea).</summary>
   </entry>
 </feed>

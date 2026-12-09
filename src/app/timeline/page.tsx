@@ -3,7 +3,11 @@ import Link from "next/link";
 import { ArrowRight } from "lucide-react";
 import { ChronologicalTimelineClient } from "@/components/design-system/ChronologicalTimelineClient";
 import { ArchiveRepository } from "@/lib/archiveRepository";
-import { buildCollectionHubGraph, buildInstitutionalMetadata } from "@/lib/seoSchema";
+import {
+  SITE_URL,
+  buildCollectionHubGraph,
+  buildInstitutionalMetadata,
+} from "@/lib/seoSchema";
 import { resolveEventVisual, type CuratedVisualPlate } from "@/lib/visualCurator";
 
 export const metadata: Metadata = buildInstitutionalMetadata({
@@ -34,9 +38,24 @@ export default function TimelinePage() {
     description:
       "Astronomical BC / AD periods, archaeological markers, and dated epigraphic synchronisms across the ancient Mediterranean and Second Temple Judea.",
     path: "/timeline/",
-    items: events.map((ev) => ({
-      name: `${ev.title} (${ev.dateDisplay})`,
-      path: `/events/${ev.slug}/`,
+    items: [
+      ...events.map((ev) => ({
+        name: `${ev.title} (${ev.dateDisplay})`,
+        path: `/events/${ev.slug}/`,
+      })),
+      ...periods.map((prd) => ({
+        name: `${prd.title} (${prd.dateDisplay})`,
+        path: `/timeline/#${prd.slug}`,
+      })),
+    ],
+    includeDataset: true,
+    extraNodes: periods.map((prd) => ({
+      "@type": "DefinedTerm",
+      "@id": `${SITE_URL}/timeline/#${prd.slug}`,
+      termCode: prd.id,
+      name: `${prd.title} (${prd.dateDisplay})`,
+      description: `${prd.historicalOverview} Archaeological markers: ${prd.archaeologicalMarkers}`,
+      url: `${SITE_URL}/timeline/#${prd.slug}`,
     })),
   });
 
@@ -85,7 +104,8 @@ export default function TimelinePage() {
             {periods.map((prd) => (
               <article
                 key={prd.id}
-                className="flex flex-col justify-between border border-bronze/25 bg-bathymetry p-6"
+                id={prd.slug}
+                className="scroll-mt-24 flex flex-col justify-between border border-bronze/25 bg-bathymetry p-6"
               >
                 <div>
                   <div className="flex flex-wrap items-center justify-between gap-2 font-mono text-[11px]">

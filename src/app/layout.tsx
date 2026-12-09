@@ -190,6 +190,12 @@ gtag('js', new Date());`,
         />
         <link
           rel="alternate"
+          type="application/json"
+          href="/.well-known/ard.json"
+          title="The Testament Archive — AI Resource Discovery Manifest (ARD v1.0)"
+        />
+        <link
+          rel="alternate"
           type="application/atom+xml"
           href="/feed.xml"
           title="The Testament Archive — Verified Archaeological & Historical Research Feed"

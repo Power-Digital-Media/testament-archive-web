@@ -54,6 +54,7 @@ export default function SourcesIndexPage() {
       name: `${src.authorOrInstitution} — ${src.title}`,
       path: `/sources/${src.slug}/`,
     })),
+    includeDataset: true,
   });
 
   return (

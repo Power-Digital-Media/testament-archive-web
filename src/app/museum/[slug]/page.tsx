@@ -4,8 +4,13 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import { UnrealMuseumExhibitViewer } from "@/components/design-system/UnrealMuseumExhibitViewer";
 import { WalkableWorldExplorer } from "@/components/design-system/WalkableWorldExplorer";
+import rawWorldsManifest from "@/generated/walkableWorldsManifest.json";
 import { ArchiveRepository } from "@/lib/archiveRepository";
-import { buildCollectionHubGraph, buildInstitutionalMetadata } from "@/lib/seoSchema";
+import {
+  buildCollectionHubGraph,
+  buildInstitutionalMetadata,
+  buildWalkableWorldsNodes,
+} from "@/lib/seoSchema";
 
 export function generateStaticParams() {
   return ArchiveRepository.listMuseumExhibitions().map((m) => ({ slug: m.slug }));
@@ -45,16 +50,25 @@ export default async function MuseumExhibitionDetailPage({
   const artifactsById = Object.fromEntries(
     ArchiveRepository.listArtifacts().map((a) => [a.id, a])
   );
+  const worldCount = rawWorldsManifest.worlds.length;
+  const pagePath = `/museum/${exhibition.slug}/`;
   const jsonLd = buildCollectionHubGraph({
     title: exh_title(exhibition.title),
     description: exhibition.curatorialThesis,
-    path: `/museum/${exhibition.slug}/`,
-    items: exhibition.galleries.flatMap((g) =>
-      g.exhibits.map((ex) => ({
-        name: ex.plaqueHeadline,
-        path: ex.webResearchRelativePath,
-      }))
-    ),
+    path: pagePath,
+    items: [
+      ...exhibition.galleries.flatMap((g) =>
+        g.exhibits.map((ex) => ({
+          name: ex.plaqueHeadline,
+          path: ex.webResearchRelativePath,
+        }))
+      ),
+      ...rawWorldsManifest.worlds.map((w) => ({
+        name: `World ${String(w.number).padStart(2, "0")}: ${w.title} (${w.eraAndPlace})`,
+        path: `${pagePath}#world-${w.id}`,
+      })),
+    ],
+    extraNodes: buildWalkableWorldsNodes(rawWorldsManifest.worlds, pagePath),
   });
 
   function exh_title(t: string) {
@@ -94,7 +108,7 @@ export default async function MuseumExhibitionDetailPage({
           </p>
           <div className="mt-5 border-l-2 border-gold bg-bathymetry px-4 py-3 font-mono text-xs leading-relaxed text-parchment-muted">
             <strong className="text-gold uppercase">Live Interactive 3D Exhibition:</strong>{" "}
-            9 Full-Scale Walkable First-Person 3D Historical Worlds (<strong className="text-parchment">WASD / Arrow Keys / Touch</strong>) &amp;{" "}
+            {worldCount} Full-Scale Walkable First-Person 3D Historical Worlds (<strong className="text-parchment">WASD / Arrow Keys / Touch</strong>) &amp;{" "}
             20 AgX Raking-Light Specimen Vitrines are{" "}
             <strong className="text-tier-verified">LIVE IN YOUR BROWSER BELOW</strong>.
           </div>

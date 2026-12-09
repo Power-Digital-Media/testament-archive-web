@@ -68,8 +68,31 @@ export default async function EventDetailPage({
     .filter((a) => a !== null);
 
   const asOfDate = ArchiveRepository.getAsOfDate();
-  const { faqs, jsonLd } = buildEventFaqAndGraph(ev, asOfDate);
   const heroPlate = resolveEventVisual(ev);
+  const eventParticipants = ev.participants
+    .map((pt) => ArchiveRepository.getPersonById(pt.personId))
+    .filter((p): p is NonNullable<typeof p> => p !== null)
+    .map((p) => ({ name: p.canonicalName, path: `/people/${p.slug}/`, schemaType: "Person" }));
+  const eventPlaces = ev.places
+    .map((pl) => ArchiveRepository.getPlaceById(pl.placeId))
+    .filter((p): p is NonNullable<typeof p> => p !== null)
+    .map((p) => ({
+      name: `${p.ancientName} (${p.modernName})`,
+      path: `/places/${p.slug}/`,
+      schemaType: "Place",
+    }));
+  const { faqs, jsonLd } = buildEventFaqAndGraph(ev, asOfDate, {
+    plateImageUrl: heroPlate?.imageUrl,
+    participants: eventParticipants,
+    places: eventPlaces,
+    artifacts: artifacts
+      .filter((a): a is NonNullable<typeof a> => a !== null)
+      .map((a) => ({
+        name: `${a.title} (${a.accession})`,
+        path: `/artifacts/${a.slug}/`,
+        schemaType: "ArchiveComponent",
+      })),
+  });
 
   return (
     <div className="py-12 sm:py-16">

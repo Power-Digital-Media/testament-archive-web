@@ -111,9 +111,24 @@ const ENTITY_AUTOLINK_RULES: EntityLinkRule[] = [
     phrases: ["Acts 22:3"],
   },
   {
-    targetRecordId: "TOP-SKENOPOIOS-LEATHER-AND-PURITY",
+    targetRecordId: "TOP-DUAL-NAME-SAULOS-HO-KAI-PAULOS",
+    href: "/topics/saul-and-paul-roman-dual-naming-vs-the-damascus-name-change-myth/",
+    phrases: ["Saulos ho kai Paulos", "ho kai", "Acts 13:9"],
+  },
+  {
+    targetRecordId: "TOP-SKENOPOIOS-LEATHERCRAFT-AND-PURITY",
     href: "/topics/sk-nopoios-portable-leather-tentmaking-second-temple-ritual-purity/",
     phrases: ["skēnopoios"],
+  },
+  {
+    targetRecordId: "GEO-TARSUS-648789",
+    href: "/places/tarsos-antiochia-ad-cydnum-tarsus-tarsus-mersin-province/",
+    phrases: ["Tarsus in Cilicia", "city of Tarsus"],
+  },
+  {
+    targetRecordId: "GEO-PETRA-697725",
+    href: "/places/reqem-petra-wadi-musa-petra/",
+    phrases: ["Petra"],
   },
 ];
 

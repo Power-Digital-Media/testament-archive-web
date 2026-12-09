@@ -1,0 +1,201 @@
+# The Testament Archive — 3D Virtual Museum, Walkable Worlds, Documentary Dossiers & Charter Shard
+
+Canonical Base URL: https://testamentarchive.org | Produced by Power Digital Media LLC (https://powerdigitalmedia.org)
+Cite by Permanent Record ID, Canonical URL, and Primary Accession / Critical Edition.
+
+---
+
+
+## Season 01 Documentary Hub & Official Channel Trailer
+- **Episodes Hub URL**: https://testamentarchive.org/episodes/
+- **Official YouTube Channel**: https://www.youtube.com/@TheTestamentArchive
+- **Official Series Trailer (0:55)**: https://www.youtube.com/watch?v=2aJBiW4cyPA
+
+## S01E01: Before Paul: The Making of Saul of Tarsus
+- **Canonical URL**: https://testamentarchive.org/episodes/before-paul/
+- **Season / Episode**: Season 1, Episode 1 | **Status**: `RESEARCH_IN_PROGRESS`
+- **Central Historical Question**: Who was Saul of Tarsus before the Damascus Road—how did three colliding worlds (cosmopolitan Roman Tarsus, Pharisaic Jerusalem under Gamaliel, and an artisan's leather bench) forge the zealous young Pharisee who set out to crush the earliest Jesus movement?
+- **Narrative & Evidentiary Purpose**: Deliver an evidence-driven historical investigation into Saul's pre-conversion heritage, citizenship, trade, education, and religious convictions—transparently distinguishing verified texts and excavated stones from scholarly debates and unknowns—concluding on the road north toward Damascus right before his encounter with the risen Jesus.
+  - *Sequence*: Opening Hook — The Man on the Basalt Road & The Mystery Before Paul — 
+  - *Sequence*: The World of Cilicia — Tarsus, Roman Syria-Cilicia, Stoic Schools & Diaspora Jews — 
+  - *Sequence*: A Jewish Family in the Roman World — Benjaminite, Roman Citizen & Historical Unknowns — 
+  - *Sequence*: The Tentmaker Question — Skēnopoios, Leather vs. Cilicium & Levitical Purity — 
+  - *Sequence*: Jerusalem and the Torah — Acts 22:3, Gamaliel's Akribeia & Second Temple Life — 
+  - *Sequence*: The Jesus Movement — Pilate, Caiaphas, The Resurrection Creed & Scandal of the Cross — 
+  - *Sequence*: Stephen and the Persecution — The Freedmen's Synagogue, Zeal & Recorded Boundaries — 
+  - *Sequence*: The Road Ahead — High-Priestly Letters, Two-Stage Chronology & Threshold of Damascus — 
+  - **Open Research Question**: Obtain written educational clip permissions from Prof. N. T. Wright (N.T. Wright Online), Prof. Craig Keener / Biblical eLearning, Prof. Aslı Özyar (Boğaziçi Univ.), Bata Shoe Museum / Vindolanda Trust, and Israel Antiquities Authority—or use cleared Option B Verbatim Scholarly Citation Cards.
+  - **Open Research Question**: Acquire direct Israel Museum license or pre-1931 Raymond Weill (1920) public-domain plate for the Theodotos Synagogue Inscription so `LIC-CCBYSA3-THEODOTOS-INSCRIPTION-HOLD` remains respected.
+  - **Open Research Question**: Replace or clear `LIC-CCBYSA4-TARSUS-ROAD` before locking final Episode 1 visual edit.
+
+## S01E02: The Damascus Road & The Missing Years
+- **Canonical URL**: https://testamentarchive.org/episodes/the-missing-years/
+- **Season / Episode**: Season 1, Episode 2 | **Status**: `RESEARCH_IN_PROGRESS`
+- **Central Historical Question**: What happened to Saul of Tarsus during the roughly ten to thirteen years between the Damascus Road and his first Mediterranean journey?
+- **Narrative & Evidentiary Purpose**: Trace Saul's encounter with the risen Christ on the Damascus Road, his sojourn in Nabataean Arabia, escape under King Aretas IV's ethnarch (pre-AD 40), 15-day Jerusalem meeting with Cephas and James, Cilician years, and arrival in Syrian Antioch.
+  - *Sequence*:  — 
+  - *Sequence*:  — 
+  - *Sequence*:  — 
+  - **Open Research Question**: Replace or human-clear the 4 CC_BY_SA_ON_HOLD Wikimedia artifact photographs before final full-episode production lock.
+  - **Open Research Question**: Keep legacy folder name `episodes/S01E01-The-Missing-Decade` untouched until separate rename approval.
+
+## Virtual Museum & Interactive 3D Exhibitions
+- **Virtual Museum Hub URL**: https://testamentarchive.org/museum/
+- **Unreal Engine 5.8 & WebGL JSON Contract**: https://testamentarchive.org/api-static/museum_manifest_v1.json
+
+## Exhibition `EXH-WORLD-OF-SAUL` — Before Damascus: The Archaeological World of Saul of Tarsus: Inscriptions, Civic Coinage, Second Temple Stone & Earliest Pauline Papyri
+- **Canonical URL**: https://testamentarchive.org/museum/world-of-saul/
+- **Historical Scope**: Late 2nd Century BC – c. AD 200 (Tarsus, Roman Provincial Law, Pre-70 Jerusalem, and Nabataean Damascus) | **Galleries**: 3 | **Interactive Vitrines**: 20
+- **Curatorial Thesis**: Walk through three architecturally restrained museum galleries uniting every cleared archaeological artifact, coin, legal charter, and papyrus leaf behind Season 1, Episode 01—inspecting incised Aramaic, Greek, and Latin letterforms under interactive raking light while accessing the identical canonical research dossier as testamentarchive.org.
+
+### Gallery I — Tarsus, Roman Law & Ancient Craft (`GAL-01-CILICIA-AND-ROMAN-LAW`)
+- **Theme**: Examines Tarsus's civic coinage along the Cilician corridor, the documentary mechanics of hereditary civitas Romana, and the material tools and weaves behind skēnopoios.
+  - **Silver Civic Drachm of Tarsus — Monument of Sandan** (`EXP-GAL01-CASE-01`) -> https://testamentarchive.org/artifacts/tarsus-sandan-silver-drachm/
+  - **Civic Bronze Coin of Tarsus Excavated at Dura-Europos** (`EXP-GAL01-CASE-02`) -> https://testamentarchive.org/artifacts/tarsus-civic-bronze-dura-europos/
+  - **Roman Bronze Military Citizenship Diploma (AD 149 Comparative Charter)** (`EXP-GAL01-CASE-03`) -> https://testamentarchive.org/artifacts/roman-bronze-citizenship-diploma/
+  - **Forged Iron Artisan Cutting Blade (Comparative Leathercraft Tool)** (`EXP-GAL01-CASE-04`) -> https://testamentarchive.org/artifacts/ancient-forged-iron-artisan-blade/
+  - **Woven Linen Tunic Fragment with Tapestry Clavi Band** (`EXP-GAL01-CASE-05`) -> https://testamentarchive.org/artifacts/mediterranean-woven-tunic-clavi/
+  - **Proposed Architectural Reconstruction: Nea Paphos Civic Forum, Elevated Stone Bema & Curule Tribunal (with Soloi IGR III 930 Epigraphic Dossier)** (`EXP-GAL01-CASE-06`) -> https://testamentarchive.org/artifacts/paphos-proconsular-tribunal-sella-curulis-sergius-paulus-study/
+  - **Roman Provincial Tabularium, Cedar Armaria & Bilingual Ο ΚΑΙ / QVI ET Stele (3D Reconstruction)** (`EXP-GAL01-CASE-07`) -> https://testamentarchive.org/artifacts/roman-provincial-tabularium-bilingual-ho-kai-qui-et-archive-study/
+  - **Eastern Roman Civic Agora & Bilingual PAVLVS / ΠΑΥΛΟϹ Honorific Monument (3D Reconstruction)** (`EXP-GAL01-CASE-08`) -> https://testamentarchive.org/artifacts/tarsus-roman-civic-agora-bilingual-paulos-honorific-stele-study/
+  - **Vitruvian 1st-Century Roman Civic Basilica & Lex Julia Tribunal (3D Reconstruction)** (`EXP-GAL01-CASE-09`) -> https://testamentarchive.org/artifacts/vitruvian-roman-civic-basilica-lex-julia-provocatio-tribunal-study/
+
+### Gallery II — Pre-AD 70 Jerusalem: Sanctuary, Purity & High-Priestly Power (`GAL-02-JERUSALEM-TEMPLE-AND-TORAH`)
+- **Theme**: Presents Second Temple Jerusalem's chalkstone purity culture, the Herodian Soreg boundary warning, the Theodotos Greek synagogue epigraphy, and the inscribed ossuary of High Priest Joseph bar Caiaphas.
+  - **Inscribed Limestone Ossuary of High Priest Joseph bar Caiaphas** (`EXP-GAL02-CASE-01`) -> https://testamentarchive.org/artifacts/caiaphas-ossuary/
+  - **Herodian Temple Mount Soreg Warning Inscription** (`EXP-GAL02-CASE-02`) -> https://testamentarchive.org/artifacts/temple-soreg-warning-inscription/
+  - **Carved Second Temple Jerusalem Chalkstone Ossuary** (`EXP-GAL02-CASE-03`) -> https://testamentarchive.org/artifacts/jerusalem-chalkstone-ossuary-met/
+  - **Inscribed Dedicatory Limestone Block of Prefect Pontius Pilate ('The Pilate Stone')** (`EXP-GAL02-CASE-04`) -> https://testamentarchive.org/artifacts/pontius-pilate-tiberieum-inscription/
+  - **Pre-AD 70 Second Temple Synagogue Dais, Magdala-Type Menorah Stone & Hebrew Sha'ul Scroll (3D Reconstruction)** (`EXP-GAL02-CASE-05`) -> https://testamentarchive.org/artifacts/first-century-judean-synagogue-magdala-reading-stone-shaul-study/
+  - **Pre-AD 70 Herodian Temple Soreg Balustrade, Mounted Warning Slab & 14-Step Hel Approach (3D Reconstruction)** (`EXP-GAL02-CASE-06`) -> https://testamentarchive.org/artifacts/pre-70-herodian-temple-soreg-balustrade-warning-slab-and-14-hel-steps/
+
+### Gallery III — Manuscript & Chronological Witnesses (`GAL-03-MANUSCRIPTS-AND-CHRONOLOGY`)
+- **Theme**: Pairs our earliest surviving codex leaf of 2 Corinthians 11:33 (Papyrus 46, c. AD 200) with excavated royal bronze coinage of Nabataean King Aretas IV to demonstrate how ancient chronology is locked.
+  - **Papyrus 46 — Earliest Surviving Codex Leaf of 2 Corinthians 11:33** (`EXP-GAL03-CASE-01`) -> https://testamentarchive.org/artifacts/papyrus-46-2-cor-11-33/
+  - **Royal Bronze Coin of King Aretas IV Philopatris (9 BC – AD 40)** (`EXP-GAL03-CASE-02`) -> https://testamentarchive.org/artifacts/aretas-iv-bronze-coin-yale/
+  - **First-Century Judean Scribal Desk, Herodian Lamp & Acts 9 Scroll (3D Reconstruction)** (`EXP-GAL03-CASE-03`) -> https://testamentarchive.org/artifacts/first-century-judean-scribal-desk-and-herodian-oil-lamp-study/
+  - **Acts 13:9 Majuscule Papyrus & Chester Beatty P46 Raking-Light Conservation Stage (3D Study)** (`EXP-GAL03-CASE-04`) -> https://testamentarchive.org/artifacts/acts-13-9-majuscule-papyrus-and-p46-raking-light-conservation-study/
+  - **Tier V 'The Silent Record' — Un-Inscribed Limestone Pedestal & Empty Brass Mount (3D Epistemic Study)** (`EXP-GAL03-CASE-05`) -> https://testamentarchive.org/artifacts/tier-v-silent-record-empty-limestone-pedestal-epistemic-charter-study/
+
+## First-Person Walkable 3D Historical Worlds (13 Full-Scale Browser Environments)
+- **Interactive Access**: Walk freely via WASD, Arrow Keys, mouse-look, or mobile touch at https://testamentarchive.org/museum/ and https://testamentarchive.org/museum/world-of-saul/.
+
+### World 01: 1st-Century Judean Scribal Study (`scribal-study-jerusalem`)
+- **Era & Location**: Jerusalem / Damascus Threshold · Early AD 30s | **Episode 01 Window**: 00:48 – 01:09
+- **Architectural Scope**: Acts 9:4 Koine Greek Scroll & Wheel-Made Herodian Oil Lamp
+- **3D GLB Mesh**: https://testamentarchive.org/vault-media/worlds/world_01_scribal_study_jerusalem.glb (22.79 MB)
+- **Deep Link**: https://testamentarchive.org/museum/#world-scribal-study-jerusalem
+  - **[VERIFIED] Acts 9:4 — ϹΑΟΥΛ ϹΑΟΥΛ ('Saul, Saul')**: `ϹΑΟΥΛ ϹΑΟΥΛ ΤΙ ΜЄ ΔΙѠΚЄΙϹ · Ο ΔЄ ЄΙΠЄΝ ΤΙϹ ЄΙ ΚЄ` — “Saul, Saul, why are you persecuting me?” And he said, “Who are you, Lord?” (Acts 9:4–5) (*Written in 1st/2nd-century Greek lunate uncial scriptio continua on woven Cyperus papyrus. Luke records zero name change at Damascus—calling him Saul 24 more times through Acts 13:9.* -> https://testamentarchive.org/artifacts/first-century-judean-scribal-desk-and-herodian-oil-lamp-study/)
+  - **[VERIFIED] Wheel-Made Knife-Pared Herodian Oil Lamp**: `Masada Class C / Jerusalem Upper City Type (c. 25 BC – AD 70)` — Unadorned wheel-turned Judean clay lamp with flared knife-pared spatulate nozzle. (*Reflects strict Second Temple Jewish stone-and-plainware purity sensibilities across pre-AD 70 Jerusalem and Judea.* -> https://testamentarchive.org/artifacts/first-century-judean-scribal-desk-and-herodian-oil-lamp-study/)
+  - **[VERIFIED] Split-Nibbed Reed Kalamos & Qumran-Type Inkwell**: `κάλαμος & μέλαν (2 John 12; Qumran Locus 30 Parallels)` — Phragmites reed pen & inward-rimmed anti-spill ceramic atramentarium. (*Used to apply lampblack-and-gum carbon ink along horizontal rekto papyrus pith fibers.* -> https://testamentarchive.org/artifacts/first-century-judean-scribal-desk-and-herodian-oil-lamp-study/)
+
+### World 02: Nea Paphos Civic Forum & Proconsular Tribunal (Proposed Reconstruction) (`paphos-proconsular-hall`)
+- **Era & Location**: Nea Paphos, Cyprus · Mid-1st Century AD (Acts 13:6–12 · Proposed Layout) | **Episode 01 Window**: 01:17 – 01:26
+- **Architectural Scope**: Weathered Cypriot Ashlar Bema, Curule Sella, Portico & Epigraphic Evidence
+- **3D GLB Mesh**: https://testamentarchive.org/vault-media/worlds/world_02_paphos_proconsular_hall.glb (21.45 MB)
+- **Deep Link**: https://testamentarchive.org/museum/#world-paphos-proconsular-hall
+  - **[STRONGLY_SUPPORTED] Proposed Ashlar Bema & Cypriot Epigraphic Evidence (IGR III 930 / 935)**: `Soloi IGR III 930: ... ἐπὶ Παύλου [ἀνθ]υπάτου  |  Paphos Parallel: D. Plautius Felix Julianus` — Readable Soloi stone: “...under Paulus, [pro]consul” (restored [ἀνθ]υπάτου; no nomen Sergius). (*No surviving Paphos inscription names Sergius Paulus: Soloi IGR III 930 lacks Sergius (challenged by T. B. Mitford, BSA 42, 1947), and Kythrea IGR III 935 + AD 46–48 are disputed restorations, whereas Paphian honorifics (e.g., D. Plautius Felix Julianus) confirm Luke's exact title ἀνθύπατος.* -> https://testamentarchive.org/artifacts/paphos-proconsular-tribunal-sella-curulis-sergius-paulus-study/)
+  - **[VERIFIED] Ivory & Bronze Sella Curulis, Suppedaneum & 6 Praetorian Fasces**: `Sella Curulis & Sex Fasces Proconsulares (Ius Sellae, Acts 13:7)` — Backless folding ivory curule chair, footstool, and 6 axed fasces of a praetorian proconsul. (*Roman magistrates rejected high-backed royal thrones; legal imperium resided in sitting pro tribunali upon the backless X-framed sella curulis, flanked by backless subsellia and 6 praetorian lictors' fasces.* -> https://testamentarchive.org/artifacts/paphos-proconsular-tribunal-sella-curulis-sergius-paulus-study/)
+  - **[STRONGLY_SUPPORTED] Augusta Paphos Agora Arch, Lattice Cancelli & Wax Tabulae**: `AVGVSTA · PAPHOS · SACRA · METROPOLIS / ΑΥΓΟΥΣΤΑ · ΠΑΦΟΣ · ΙΕΡΑ · ΜΗΤΡΟΠΟΛΙΣ` — Attested 1st-century civic title of Nea Paphos after Augustus's 15 BC restoration (Cassius Dio 54.23; IGR III 937). (*Dressed with authentic pre-codex leather scroll canisters (capsae), recessed beeswax diptychs (tabulae ceratae), open-lattice wooden cancelli, and backless court subsellia.* -> https://testamentarchive.org/artifacts/paphos-proconsular-tribunal-sella-curulis-sergius-paulus-study/)
+  - **[VERIFIED] Court Scribal Volumen — Acts 13:9 (ΣΑΥΛΟΣ ΔΕ Ο ΚΑΙ ΠΑΥΛΟΣ)**: `ΣΑΥΛΟΣ ΔΕ Ο ΚΑΙ ΠΑΥΛΟΣ ΠΛΗΣΘΕΙΣ ΠΝΕΥΜΑΤΟΣ ΑΓΙΟΥ (Acts 13:9)` — “Saul, who is also called Paul, filled with the Holy Spirit...” (*Unrolled woven Cyperus papyrus petition/record roll on a cedar scribal pluteus with turned olive-wood umbilici rollers, ceramic atramentarium inkwell, and split-nibbed reed kalamos.* -> https://testamentarchive.org/artifacts/paphos-proconsular-tribunal-sella-curulis-sergius-paulus-study/)
+
+### World 03: Roman Provincial Tabularium Archive Corridor (`roman-tabularium-archive`)
+- **Era & Location**: Eastern Roman Provincial Registry · 1st Century AD | **Episode 01 Window**: 01:32 – 01:44
+- **Architectural Scope**: 11 Marble-Mounted Bronze Citizenship Diplomas, Arched Scroll Armaria, Tripod Brazier & QVI ET / Ο ΚΑΙ Stele
+- **3D GLB Mesh**: https://testamentarchive.org/vault-media/worlds/world_03_roman_tabularium_archive.glb (25.6 MB)
+- **Deep Link**: https://testamentarchive.org/museum/#world-roman-tabularium-archive
+  - **[STRONGLY_SUPPORTED] Bilingual ὁ καί / qui et Archival Formula Stele (Illustrative Example)**: `ARCHIVVM · PROVINCIALE · FORMULA · QVI · ET / ΤΥΠΟϹ · Ο · ΚΑΙ · ΔΙΩΝΥΜΙΑϹ` — “Provincial Archival Double-Name Formula: qui et (Latin) = ὁ καί (Greek)” (*Explicitly marked as an illustrative epigraphic example: across hundreds of 1st–2nd century Greek papyri and civic inscriptions, ὁ καί (= Latin qui et) identifies a person's existing second legal/civic name—never a conversion rename.* -> https://testamentarchive.org/topics/saul-and-paul-roman-dual-naming-vs-the-damascus-name-change-myth/)
+  - **[VERIFIED] Arched Stone & Cedar Armaria Cubbies With Hanging Tituli Tags**: `Armaria Libraria & Tituli / Sillyboi` — Arched stone-framed cedar archival cubbies storing rolled papyrus census & citizenship registers. (*Red parchment index tags (tituli) hung from hollow-wound scroll ends so Roman clerks could identify civic rolls without unrolling them.* -> https://testamentarchive.org/artifacts/roman-provincial-tabularium-bilingual-ho-kai-qui-et-archive-study/)
+  - **[VERIFIED] Stepped Marble Podiums & Roman Bronze Citizenship Diplomas (Met 23.160.32)**: `Metropolitan Museum of Art Inv. 23.160.32 (CC0) & Tarsus Sandan Silver Coinage` — Surviving Roman bronze military/citizenship diploma leaves mounted along stepped Carrara marble podiums. (*Demonstrates how Roman civic status was certified in engraved bronze tablets stored in Rome and provincial archives.* -> https://testamentarchive.org/artifacts/roman-provincial-tabularium-bilingual-ho-kai-qui-et-archive-study/)
+
+### World 04: 1st-Century Judean Synagogue Hall (SHA'UL) (`judean-synagogue-magdala`)
+- **Era & Location**: Second Temple Judea / Galilee · Pre-AD 70 | **Episode 01 Window**: 01:44 – 01:50
+- **Architectural Scope**: 5-Nozzle Polykandelon Oil Lamp, Rolled Torah Megillot & Carved Magdala Reading Stone
+- **3D GLB Mesh**: https://testamentarchive.org/vault-media/worlds/world_04_judean_synagogue_magdala.glb (9.77 MB)
+- **Deep Link**: https://testamentarchive.org/museum/#world-judean-synagogue-magdala
+  - **[VERIFIED] 5-Nozzle Judean Terracotta Oil-Lamp Chalice (Polykandelon)**: `Second Temple Multi-Nozzle Judean Wheel-Made Oil Lamp` — Five-wick olive-oil lamp illuminating communal Torah reading inside pre-AD 70 Judean synagogues. (*Wheel-thrown plainware clay avoids pagan figurative reliefs in accordance with Second Temple Jewish purity norms.* -> https://testamentarchive.org/artifacts/first-century-judean-synagogue-magdala-reading-stone-shaul-study/)
+  - **[VERIFIED] Rolled Calfskin Torah Megillot & Striped Tekhelet Wrappers (Sha'ul)**: `וַיְהִי־אִישׁ מִבִּנְיָמִין... וְלוֹ הָיָה בֵן וּשְׁמוֹ שָׁאוּל (Phil. 3:5; Rom. 11:1)` — “There was a man of Benjamin... and he had a son whose name was Sha'ul [Saul].” (*Paul explicitly highlights his Benjamite lineage (Rom 11:1; Phil 3:5), explaining his Hebrew birth name Sha'ul.* -> https://testamentarchive.org/artifacts/first-century-judean-synagogue-magdala-reading-stone-shaul-study/)
+
+### World 05: Civic Fountain Plaza & Temple Agora of Tarsus (PAULOS) (`tarsus-roman-civic-agora`)
+- **Era & Location**: Tarsus in Cilicia Pedias · Civitas Libera (1st Century AD) | **Episode 01 Window**: 01:50 – 02:00
+- **Architectural Scope**: 3-Tier Flowing Marble Nymphaeum, 11 CC0 Museum Marble Sculptures & Paulus Honorific Monument
+- **3D GLB Mesh**: https://testamentarchive.org/vault-media/worlds/world_05_tarsus_roman_civic_agora.glb (43.26 MB)
+- **Deep Link**: https://testamentarchive.org/museum/#world-tarsus-roman-civic-agora
+  - **[VERIFIED] Bilingual PAVLVS / ΠΑΥΛΟϹ Civic Monument & Roman Portrait Bust**: `CIVITAS · LIBERA · TARSI · PAVLVS · COGNOMEN · ROMANVM / ΠΑΥΛΟϹ · ΤΑΡϹЄΩΝ` — “Free City of Tarsus — Paulus, Roman Cognomen / Paulos, Citizen of Tarsus” (*Paullus ('small/modest') was a classic Latin cognomen phonetic to Sha'ul; we strictly leave Paul's unrecorded praenomen and gentilicium nomen blank per Tier V honesty.* -> https://testamentarchive.org/artifacts/tarsus-roman-civic-agora-bilingual-paulos-honorific-stele-study/)
+  - **[STRONGLY_SUPPORTED] 3-Tier Gadrooned Marble Civic Fountain (Nymphaeum)**: `Tarsian Aqueduct & Civic Nymphaeum Fed by Cydnus Taurus Snowmelt` — Three-tiered sculpted marble fountain at the heart of Tarsus's Greco-Roman civic plaza. (*Fed by snowmelt waters descending from the Taurus Mountains through Tarsus's famed civic waterworks.* -> https://testamentarchive.org/places/tarsos-antiochia-ad-cydnum-tarsus-tarsus-mersin-province/)
+  - **[STRONGLY_SUPPORTED] Corinthian Temple Portico & Stoic Philosopher Statues (Civitas Libera)**: `Ταρσεὺς, οὐκ ἀσήμου πόλεως πολίτης (Acts 21:39; Strabo, Geogr. 14.5.13)` — “A Tarsian, citizen of no obscure city” — renowned center of Stoic philosophy & rhetoric. (*Features real CC0 3D museum laser scans of Greco-Roman philosopher and civic sculptures from the Royal Cast Collection.* -> https://testamentarchive.org/events/mark-antony-grants-tarsus-free-tax-exempt-civic-status-civitas-libera/)
+
+### World 06: Imperial Roman Civic Basilica & Law Court (`vitruvian-roman-basilica`)
+- **Era & Location**: Imperial Roman Provincial Jurisdiction · 1st Century AD | **Episode 01 Window**: 02:08 – 02:13
+- **Architectural Scope**: Polychrome Cipollino & Porphyry Nave, CC0 Roman Statues & Lex Julia Bronze Statute
+- **3D GLB Mesh**: https://testamentarchive.org/vault-media/worlds/world_06_vitruvian_roman_basilica.glb (15.02 MB)
+- **Deep Link**: https://testamentarchive.org/museum/#world-vitruvian-roman-basilica
+  - **[VERIFIED] Lex Julia de Vi Publica — Civis Romanus Sum**: `LEX · IVLIA · DE · VI · PVBLICA · CIVIS · ROMANVS · SVM · PROVOCATIO · AD · CAESAREM` — “No magistrate may bind or scourge a Roman citizen uncondemned in defiance of appeal (provocatio).” (*Explains why Roman magistrates at Philippi (Acts 16:37–38) and the tribune Claudius Lysias in Jerusalem (Acts 22:25–29; 25:11) immediately halted proceedings upon learning Paul was a Roman citizen.* -> https://testamentarchive.org/artifacts/vitruvian-roman-civic-basilica-lex-julia-provocatio-tribunal-study/)
+  - **[VERIFIED] Polychrome Imperial Marble Nave & Opus Sectile Floor**: `Vitruvius, De Architectura 5.1 — Cipollino, Porphyry & Giallo Antico Columns` — Two-story polychrome marble colonnade reflecting across polished geometric opus sectile marble. (*Flanked by CC0 museum-scanned Roman civic sculptures and gilded timber coffers.* -> https://testamentarchive.org/artifacts/vitruvian-roman-civic-basilica-lex-julia-provocatio-tribunal-study/)
+
+### World 07: Herodian Temple Soreg & Grand Hel Steps (`herodian-temple-soreg-precinct`)
+- **Era & Location**: Temple Mount, Jerusalem · Pre-AD 70 (Acts 21:28) | **Episode 01 Window**: 02:13 – 02:18
+- **Architectural Scope**: Excavated Istanbul Inv. 2419 Warning Slab, 16 Limestone Steps & Twin Corinthian Sanctuary Porticos
+- **3D GLB Mesh**: https://testamentarchive.org/vault-media/worlds/world_07_herodian_temple_soreg_precinct.glb (21.15 MB)
+- **Deep Link**: https://testamentarchive.org/museum/#world-herodian-temple-soreg-precinct
+  - **[VERIFIED] Temple Soreg Greek Warning Inscription (Istanbul Inv. 2419)**: `ΜΗΘΕΝΑ ΑΛΛΟΓΕΝΗ ΕΙΣΠΟΡΕΥΕΣΘΑΙ ΕΝΤΟΣ ΤΟΥ ΠΕΡΙ ΤΟ ΙΕΡΟΝ ΤΡΥΦΑΚΤΟΥ... ΘΑΝΑΤΟΝ` — “No foreigner may enter within the balustrade and enclosure around the sanctuary. Whoever is caught will himself be responsible for his ensuing death.” (*Excavated in Jerusalem by Charles Clermont-Ganneau in 1871 (CIIP I.1 no. 2)—the exact stone boundary behind Paul's arrest in Acts 21:28–29 (Eph. 2:14).* -> https://testamentarchive.org/artifacts/pre-70-herodian-temple-soreg-balustrade-warning-slab-and-14-hel-steps/)
+  - **[VERIFIED] Ascend the Multi-Block Jerusalem Limestone Steps to the Sanctuary Porticos**: `Josephus, Jewish War 5.193–194; Mishnah Middot 2:3` — Walk straight through the Soreg gateway to climb the sunlit limestone steps to the upper Corinthian porticos! (*Both Josephus and Mishnah Middot independently record the 3-cubit (~1.48m) stone lattice partition and the steps ascending from the Court of the Gentiles.* -> https://testamentarchive.org/artifacts/pre-70-herodian-temple-soreg-balustrade-warning-slab-and-14-hel-steps/)
+
+### World 08: Archaeological Conservation Spotlight Workbench (`curatorial-evidentiary-gallery`)
+- **Era & Location**: The Testament Archive Conservation Study | **Episode 01 Window**: 02:18 – 02:25
+- **Architectural Scope**: Inspect Five Surviving Witnesses & Conservator Tools: Inv. 2419, P46, Pilate Stone, Met Bronze Diploma & Tarsus Coin
+- **3D GLB Mesh**: https://testamentarchive.org/vault-media/worlds/world_08_curatorial_evidentiary_gallery.glb (23.33 MB)
+- **Deep Link**: https://testamentarchive.org/museum/#world-curatorial-evidentiary-gallery
+  - **[VERIFIED] Jerusalem Temple Soreg Warning Block (Istanbul Inv. 2419) & Conservator Tools**: `Istanbul Archaeology Museums Inv. 2419 (CC0) · Split-Slate Conservation Slab` — Actual surviving Second Temple Greek warning inscription block examined alongside horsehair brush, brass calipers, and 2.2x optical loupe. (*Tier I excavated witness anchoring Jerusalem's Temple courts (Acts 21:28).* -> https://testamentarchive.org/artifacts/pre-70-herodian-temple-soreg-balustrade-warning-slab-and-14-hel-steps/)
+  - **[VERIFIED] Chester Beatty P46 Pauline Bifolio (CBL BP II, c. AD 200) & Tarsus Silver Coin**: `Chester Beatty Papyrus 46 (PD) & Struck Tarsian Sandan Silver Coinage` — Actual surviving c. AD 200 Pauline codex bifolio alongside ancient Tarsus civic silver coinage. (*Preserves 86 leaves of Paul's epistles (CBL BP II & P.Mich. 6238, c. AD 200) in early Greek bookhand.* -> https://testamentarchive.org/artifacts/papyrus-46-2-cor-11-33/)
+  - **[VERIFIED] Met 23.160.32 Bronze Citizenship Diploma & Caesarea Pontius Pilate Stone**: `Metropolitan Museum Inv. 23.160.32 (CC0)  |  Caesarea Maritima CIIP II 1277` — Roman bronze citizenship diploma leaf with 3 punched binding holes alongside Prefect Pontius Pilate's limestone dedication. (*Zero hypothetical plaques are mixed onto the evidentiary workbench—every specimen is an actual surviving archaeological witness.* -> https://testamentarchive.org/artifacts/roman-provincial-tabularium-bilingual-ho-kai-qui-et-archive-study/)
+
+### World 09: Tier V 'Silent Record' Subterranean Stone Vault (`silent-record-subterranean-vault`)
+- **Era & Location**: The Testament Archive · Five-Tier Evidentiary Vault | **Episode 01 Window**: 02:25 – 02:42
+- **Architectural Scope**: Barrel-Vaulted Quarried Stone Tunnel, Collapsed Skylight Breach & Unattested Passage
+- **3D GLB Mesh**: https://testamentarchive.org/vault-media/worlds/world_09_silent_record_subterranean_vault.glb (6.35 MB)
+- **Deep Link**: https://testamentarchive.org/museum/#world-silent-record-subterranean-vault
+  - **[UNKNOWN] Tier V: Collapsed Vault Skylight & Empty Subterranean Floor**: `[ NO SURVIVING 1ST-CENTURY WITNESS — SILENCE PRESERVED ]` — Paul's exact birth year, physical face, full Roman praenomen/nomen, and unwritten decades remain unattested. (*Where a single shaft of daylight strikes the empty subterranean floor, we mark historical silence openly—never inventing lore to fill it.* -> https://testamentarchive.org/artifacts/tier-v-silent-record-empty-limestone-pedestal-epistemic-charter-study/)
+  - **[UNKNOWN] The Unrecorded Passage Beyond Surviving First-Century Sources**: `Beyond the Horizon of Surviving Antiquity` — Over 99% of everyday 1st-century papyri and private correspondence perished outside arid microclimates. (*Every claim in The Testament Archive stops strictly at the edge of verified primary evidence.* -> https://testamentarchive.org/research/)
+
+### World 10: Herodian Upper-City Torah-Study Courtyard & Stepped Miqveh (`gamaliel-torah-study-courtyard`)
+- **Era & Location**: Jerusalem Upper City · Early 1st Century AD (Acts 22:3 · Proposed Layout) | **Episode 01 Window**: 19:44 – 19:54
+- **Architectural Scope**: Semicircular Stone Student Benches, Torah Scroll Lectern & Chalkstone Kallal Vessels
+- **3D GLB Mesh**: https://testamentarchive.org/vault-media/worlds/world_10_gamaliel_study_courtyard.glb (5.14 MB)
+- **Deep Link**: https://testamentarchive.org/museum/#world-gamaliel-torah-study-courtyard
+  - **[STRONGLY_SUPPORTED] Acts 22:3 — 'At the Feet of Gamaliel' & Akribeia**: `παρὰ τοὺς πόδας Γαμαλιὴλ πεπαιδευμένος κατὰ ἀκρίβειαν τοῦ πατρῴου νόμου` — “Educated at the feet of Gamaliel according to the strict precision (akribeia) of our ancestral Law.” (Acts 22:3) (*Josephus (Life 191) independently uses the exact Greek technical noun akribeia for the legal mastery of Gamaliel's son Simeon ben Gamaliel.* -> https://testamentarchive.org/topics/the-acts-22-3-majuscule-syntax-test-gamaliel-s-pharisaic-akribeia/)
+  - **[VERIFIED] Lathe-Turned Jerusalem Chalkstone Kallal Vessel**: `Second Temple Jerusalem Soft-Limestone Purity Ware (cf. Lev 11:33; John 2:6)` — Lathe-turned soft chalkstone water vessel impervious to ritual impurity. (*Excavated across pre-AD 70 Upper-City mansions and the stepped Siloam pilgrimage road; unlike clay pottery, stone vessels could not contract Levitical impurity.* -> https://testamentarchive.org/episodes/before-paul/)
+  - **[VERIFIED] Rock-Cut Stepped Plastered Miqveh with Purity Divider**: `מקווה טהרה — Divided Immersion Staircase (Upper City Typology)` — Lime-plastered rock-cut ritual immersion pool with low central step partition. (*The low plastered ridge separating the staircase allowed a pilgrim descending in ritual impurity to emerge on the opposite side without touching the impure descent path.* -> https://testamentarchive.org/episodes/before-paul/)
+
+### World 11: Solomon's Portico — Eastern Herodian Temple Colonnade (Proposed Reconstruction) (`solomons-portico-temple-stoa`)
+- **Era & Location**: Herodian Temple Esplanade, Jerusalem · AD 30–33 (Acts 3:11; 5:12) | **Episode 01 Window**: 23:35 – 23:45
+- **Architectural Scope**: 8.4m Monolithic Fluted Limestone Double Colonnade & Coffered Cedar Ceiling
+- **3D GLB Mesh**: https://testamentarchive.org/vault-media/worlds/world_11_solomons_portico_temple_stoa.glb (4.53 MB)
+- **Deep Link**: https://testamentarchive.org/museum/#world-solomons-portico-temple-stoa
+  - **[VERIFIED] Earliest Resurrection Proclamation Inside Temple Courts**: `1 Corinthians 15:3–7 · Pre-Pauline Aramaic-Flavored Jerusalem Creed` — “That Christ died for our sins according to the Scriptures, that he was buried, that he was raised on the third day, and that he appeared to Cephas, then to the Twelve.” (*Dated across critical scholarship to within 2–5 years of the crucifixion—proclaimed inside Jerusalem's Temple porticoes while young Saul walked the city.* -> https://testamentarchive.org/episodes/before-paul/)
+  - **[STRONGLY_SUPPORTED] Drafted Herodian Eastern Sanctuary Wall & Teaching Benches**: `Στοὰ τοῦ Σολομῶντος (John 10:23; Acts 3:11; 5:12; Josephus, Ant. 20.221)` — Eastern colonnade along the Temple Mount's Kidron retaining wall. (*Sheltered from wind and sun by massive monolithic limestone columns and cedar coffering, serving as a primary public forum for scribal and apostolic debate.* -> https://testamentarchive.org/episodes/before-paul/)
+
+### World 12: Pre-AD 70 Ophel Synagogue of the Freedmen & Cilicians (Proposed Reconstruction) (`theodotos-freedmen-synagogue-ophel`)
+- **Era & Location**: Ophel Ridge, Jerusalem · Pre-AD 70 (Acts 6:9 & CIJ II 1404) | **Episode 01 Window**: 27:18 – 27:28
+- **Architectural Scope**: Theodotos Vettenus Greek Plaque Vestibule, Pilgrim Basin & 3-Tier Benched Hall
+- **3D GLB Mesh**: https://testamentarchive.org/vault-media/worlds/world_12_theodotos_freedmen_synagogue.glb (4.2 MB)
+- **Deep Link**: https://testamentarchive.org/museum/#world-theodotos-freedmen-synagogue-ophel
+  - **[VERIFIED] Theodotos Vettenus 10-Line Greek Foundation Inscription (1913)**: `ΘΕΟΔΟΤΟΣ ΟΥΕΤΤΗΝΟΥ ΙΕΡΕΥΣ ΚΑΙ ΑΡΧΙΣΥΝΑΓΩΓΟΣ... ΩΚΟΔΟΜΗΣΕ ΤΗΝ ΣΥΝΑΓΩΓΗΝ ΕΙΣ ΑΝΑΓΝΩΣΙΝ ΝΟΜΟΥ` — “Theodotos, son of Vettenus, priest and synagogue ruler... built the synagogue for the reading of the Law and teaching of the commandments, and the guest house and water installations...” (*Excavated in 1913 by Raymond Weill in a sealed pre-70 Ophel cistern. The Latin family name Vettenus (gens Vettia) points directly to an Italian manumitted freedman lineage in pre-70 Jerusalem.* -> https://testamentarchive.org/artifacts/theodotos-synagogue-inscription/)
+  - **[VERIFIED] Pilgrim Water Installation (Chrēstēria tōn Hydatōn)**: `καὶ τὰ χρηστήρια τῶν ὑδάτων (CIJ II 1404, lines 7–8)` — Stone water basin & ritual washing installations for Diaspora pilgrims from abroad. (*Directly corroborates Weill's excavation of rock-cut cisterns and immersion baths adjacent to the Ophel synagogue inscription.* -> https://testamentarchive.org/episodes/before-paul/)
+  - **[STRONGLY_SUPPORTED] Three-Tier Concentric Stone Benches & Torah Reading Table**: `Acts 6:9 — Synagogue of the Freedmen, Cyrenians, Alexandrians, Cilicia & Asia` — Pre-AD 70 Gamla/Masada-type concentric stone assembly hall where Stephen debated. (*Concentric stepped benches placed the entire congregation face-to-face around the central Torah reading table.* -> https://testamentarchive.org/episodes/before-paul/)
+
+### World 13: The Roman Basalt Highway Approaching Damascus — One Breath Before Noon (`roman-damascus-basalt-highway`)
+- **Era & Location**: Gaulanitis / Damascus Approach, Roman Syria · c. AD 31–36 (Gal 1:17; 2 Cor 11:32) | **Episode 01 Window**: 31:44 – 31:54
+- **Architectural Scope**: Cambered Volcanic Hauran Basalt Paving & Carved VIA DAMASCVM · M·P· III Milestone
+- **3D GLB Mesh**: https://testamentarchive.org/vault-media/worlds/world_13_roman_damascus_basalt_road.glb (4.98 MB)
+- **Deep Link**: https://testamentarchive.org/museum/#world-roman-damascus-basalt-highway
+  - **[STRONGLY_SUPPORTED] Roman Syrian Milestone — VIA DAMASCVM · M·P· III**: `IMP · TI · CAESAR · AVG // VIA · DAMASCVM // M · P · III` — “Emperor Tiberius Caesar Augustus — Road to Damascus — 3 Roman Miles.” (*By subtracting Galatians 1:17–18 ('three years') from King Aretas IV's death in AD 40 (2 Cor 11:32, preserved in P46), Saul's 140-mile march from Jerusalem locks to c. AD 31–36.* -> https://testamentarchive.org/episodes/before-paul/)
+  - **[VERIFIED] Cambered Volcanic Basalt Roadbed — One Breath Before Noon**: `Galatians 1:13–17; Philippians 3:5–6 — Episode 01 Narrative Cutoff` — Eighth-day son of Benjamin, citizen of Tarsus and Rome, artisan of cured leather, disciple of Gamaliel's akribeia. (*Episode 01 stops strictly here on the sun-bleached volcanic basalt road—one breath before Acts 9:3.* -> https://testamentarchive.org/episodes/before-paul/)
+
+---
+
+## Institutional Governance, Rights Clearance & Verification Portals
+- **Editorial, Academic Interview & Museum Rights Charter**: https://testamentarchive.org/scholars/
+- **Open-Access Museum Clearance & Attribution Registry**: https://testamentarchive.org/vault/
+- **Production Masthead & Correspondence (Damein Donald / Power Digital Media LLC)**: https://testamentarchive.org/contact/
+

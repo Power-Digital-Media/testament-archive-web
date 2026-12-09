@@ -8,7 +8,11 @@ import {
 import { MuseumPlateStage } from "@/components/design-system/MuseumPlateStage";
 import { PhilologicalExhibit } from "@/components/design-system/PhilologicalExhibit";
 import { ArchiveRepository } from "@/lib/archiveRepository";
-import { buildCollectionHubGraph, buildInstitutionalMetadata } from "@/lib/seoSchema";
+import {
+  SITE_URL,
+  buildCollectionHubGraph,
+  buildInstitutionalMetadata,
+} from "@/lib/seoSchema";
 import { resolveTopicVisual } from "@/lib/visualCurator";
 
 export const metadata: Metadata = buildInstitutionalMetadata({
@@ -35,9 +39,26 @@ export default function TopicsAndPassagesPage() {
     description:
       "Canonical Scripture pericopes, Greek syntax studies, and theological framework dossiers.",
     path: "/topics/",
-    items: topics.map((tp) => ({
-      name: tp.title,
-      path: `/topics/${tp.slug}/`,
+    items: [
+      ...topics.map((tp) => ({
+        name: tp.title,
+        path: `/topics/${tp.slug}/`,
+      })),
+      ...passages.map((pas) => ({
+        name: `${pas.reference} (${pas.originalLanguage})`,
+        path: `/topics/#${pas.slug}`,
+      })),
+    ],
+    extraNodes: passages.map((pas) => ({
+      "@type": "Quotation",
+      "@id": `${SITE_URL}/topics/#${pas.slug}`,
+      identifier: pas.id,
+      name: pas.reference,
+      inLanguage: pas.originalLanguage,
+      text: `${pas.originalText} — “${pas.englishTranslation}” (${pas.translationEdition})`,
+      description: pas.philologicalNotes,
+      url: `${SITE_URL}/topics/#${pas.slug}`,
+      isPartOf: { "@id": `${SITE_URL}/#website` },
     })),
   });
 

@@ -599,7 +599,7 @@
           "originalText": "Tarsian Aqueduct & Civic Nymphaeum Fed by Cydnus Taurus Snowmelt",
           "translation": "Three-tiered sculpted marble fountain at the heart of Tarsus's Greco-Roman civic plaza.",
           "note": "Fed by snowmelt waters descending from the Taurus Mountains through Tarsus's famed civic waterworks.",
-          "dossierHref": "/places/tarsos-tarsus-mersin-province/"
+          "dossierHref": "/places/tarsos-antiochia-ad-cydnum-tarsus-tarsus-mersin-province/"
         },
         {
           "id": "W5-HS3",
@@ -631,8 +631,8 @@
       "chapterTimestamp": "02:08 – 02:13",
       "posterUrl": "/og/artifacts/vitruvian-roman-civic-basilica-lex-julia-provocatio-tribunal-study.jpg",
       "glbUrl": "/vault-media/worlds/world_06_vitruvian_roman_basilica.glb",
-      "glbSizeMb": 15.2,
-      "triangles": 421119,
+      "glbSizeMb": 15.02,
+      "triangles": 421118,
       "lightingPreset": "CLERESTORY_WARM_HALL",
       "spawnPos": [
         0.0,
@@ -1149,7 +1149,7 @@
           "originalText": "παρὰ τοὺς πόδας Γαμαλιὴλ πεπαιδευμένος κατὰ ἀκρίβειαν τοῦ πατρῴου νόμου",
           "translation": "“Educated at the feet of Gamaliel according to the strict precision (akribeia) of our ancestral Law.” (Acts 22:3)",
           "note": "Josephus (Life 191) independently uses the exact Greek technical noun akribeia for the legal mastery of Gamaliel's son Simeon ben Gamaliel.",
-          "dossierHref": "/episodes/before-paul/"
+          "dossierHref": "/topics/the-acts-22-3-majuscule-syntax-test-gamaliel-s-pharisaic-akribeia/"
         },
         {
           "id": "W10-HS2",
@@ -1338,7 +1338,7 @@
           "originalText": "ΘΕΟΔΟΤΟΣ ΟΥΕΤΤΗΝΟΥ ΙΕΡΕΥΣ ΚΑΙ ΑΡΧΙΣΥΝΑΓΩΓΟΣ... ΩΚΟΔΟΜΗΣΕ ΤΗΝ ΣΥΝΑΓΩΓΗΝ ΕΙΣ ΑΝΑΓΝΩΣΙΝ ΝΟΜΟΥ",
           "translation": "“Theodotos, son of Vettenus, priest and synagogue ruler... built the synagogue for the reading of the Law and teaching of the commandments, and the guest house and water installations...”",
           "note": "Excavated in 1913 by Raymond Weill in a sealed pre-70 Ophel cistern. The Latin family name Vettenus (gens Vettia) points directly to an Italian manumitted freedman lineage in pre-70 Jerusalem.",
-          "dossierHref": "/episodes/before-paul/"
+          "dossierHref": "/artifacts/theodotos-synagogue-inscription/"
         },
         {
           "id": "W12-HS2",

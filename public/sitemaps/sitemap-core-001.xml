@@ -1,100 +1,217 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
-        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1"
+        xmlns:video="http://www.google.com/schemas/sitemap-video/1.1">
   <url>
     <loc>https://testamentarchive.org/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
+    <image:image>
+      <image:loc>https://testamentarchive.org/og/home.jpg</image:loc>
+      <image:title>The Testament Archive — Biblical, Historical &amp; Archaeological Research Institution</image:title>
+      <image:caption>The Testament Archive — Biblical, Historical &amp; Archaeological Research Institution</image:caption>
+    </image:image>
+    <video:video>
+      <video:thumbnail_loc>https://testamentarchive.org/media/channel-trailer-poster.webp</video:thumbnail_loc>
+      <video:title>The Testament Archive | Explore the Ancient World — Official Channel Trailer</video:title>
+      <video:description>Official channel and Season 01 introduction trailer for The Testament Archive—an independent historical and biblical archaeology documentary series investigating the ancient world through excavated inscriptions, papyri, numismatics, and primary texts.</video:description>
+      <video:player_loc>https://www.youtube.com/embed/2aJBiW4cyPA</video:player_loc>
+      <video:duration>55</video:duration>
+      <video:publication_date>2026-12-05T16:53:35-08:00</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
   </url>
   <url>
     <loc>https://testamentarchive.org/research/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.95</priority>
+    <image:image>
+      <image:loc>https://testamentarchive.org/og/research.jpg</image:loc>
+      <image:title>Central Research Archive &amp; Epistemic Claim Ledger — The Testament Archive</image:title>
+      <image:caption>Central Research Archive &amp; Epistemic Claim Ledger — The Testament Archive</image:caption>
+    </image:image>
   </url>
   <url>
     <loc>https://testamentarchive.org/artifacts/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.95</priority>
+    <image:image>
+      <image:loc>https://testamentarchive.org/og/artifacts.jpg</image:loc>
+      <image:title>Archaeological, Epigraphic &amp; Manuscript Catalog — The Testament Archive</image:title>
+      <image:caption>Archaeological, Epigraphic &amp; Manuscript Catalog — The Testament Archive</image:caption>
+    </image:image>
   </url>
   <url>
     <loc>https://testamentarchive.org/people/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.90</priority>
+    <image:image>
+      <image:loc>https://testamentarchive.org/og/people.jpg</image:loc>
+      <image:title>Historical &amp; Biblical Figures Prosopography — The Testament Archive</image:title>
+      <image:caption>Historical &amp; Biblical Figures Prosopography — The Testament Archive</image:caption>
+    </image:image>
   </url>
   <url>
     <loc>https://testamentarchive.org/places/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.90</priority>
+    <image:image>
+      <image:loc>https://testamentarchive.org/og/places.jpg</image:loc>
+      <image:title>Archaeological Sites &amp; Pleiades Historical Gazetteer — The Testament Archive</image:title>
+      <image:caption>Archaeological Sites &amp; Pleiades Historical Gazetteer — The Testament Archive</image:caption>
+    </image:image>
   </url>
   <url>
     <loc>https://testamentarchive.org/events/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.88</priority>
+    <image:image>
+      <image:loc>https://testamentarchive.org/og/events.jpg</image:loc>
+      <image:title>Dated Historical &amp; Biblical Events Chronology — The Testament Archive</image:title>
+      <image:caption>Dated Historical &amp; Biblical Events Chronology — The Testament Archive</image:caption>
+    </image:image>
   </url>
   <url>
     <loc>https://testamentarchive.org/topics/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.90</priority>
+    <image:image>
+      <image:loc>https://testamentarchive.org/og/topics.jpg</image:loc>
+      <image:title>Biblical Passages, Koine Syntax &amp; Study Topics — The Testament Archive</image:title>
+      <image:caption>Biblical Passages, Koine Syntax &amp; Study Topics — The Testament Archive</image:caption>
+    </image:image>
   </url>
   <url>
     <loc>https://testamentarchive.org/sources/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.88</priority>
+    <image:image>
+      <image:loc>https://testamentarchive.org/og/sources.jpg</image:loc>
+      <image:title>Primary Ancient Texts &amp; Scholarly Source Registry — The Testament Archive</image:title>
+      <image:caption>Primary Ancient Texts &amp; Scholarly Source Registry — The Testament Archive</image:caption>
+    </image:image>
   </url>
   <url>
     <loc>https://testamentarchive.org/map/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.88</priority>
+    <image:image>
+      <image:loc>https://testamentarchive.org/og/map.jpg</image:loc>
+      <image:title>Eastern Mediterranean &amp; Near East Pleiades/Itiner-e GIS Atlas</image:title>
+      <image:caption>Eastern Mediterranean &amp; Near East Pleiades/Itiner-e GIS Atlas</image:caption>
+    </image:image>
   </url>
   <url>
     <loc>https://testamentarchive.org/timeline/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.88</priority>
+    <image:image>
+      <image:loc>https://testamentarchive.org/og/timeline.jpg</image:loc>
+      <image:title>BC / AD Chronological Timeline &amp; Stratigraphic Horizons</image:title>
+      <image:caption>BC / AD Chronological Timeline &amp; Stratigraphic Horizons</image:caption>
+    </image:image>
   </url>
   <url>
     <loc>https://testamentarchive.org/museum/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.92</priority>
+    <image:image>
+      <image:loc>https://testamentarchive.org/og/museum.jpg</image:loc>
+      <image:title>The Testament Archive Virtual Museum — 13 Walkable 3D Historical Worlds</image:title>
+      <image:caption>The Testament Archive Virtual Museum — 13 Walkable 3D Historical Worlds</image:caption>
+    </image:image>
   </url>
   <url>
     <loc>https://testamentarchive.org/episodes/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.90</priority>
+    <image:image>
+      <image:loc>https://testamentarchive.org/og/episodes.jpg</image:loc>
+      <image:title>Season One Documentary Episodes &amp; Production Dossiers</image:title>
+      <image:caption>Season One Documentary Episodes &amp; Production Dossiers</image:caption>
+    </image:image>
+    <video:video>
+      <video:thumbnail_loc>https://testamentarchive.org/media/channel-trailer-poster.webp</video:thumbnail_loc>
+      <video:title>The Testament Archive | Explore the Ancient World — Official Channel Trailer</video:title>
+      <video:description>Official channel and Season 01 introduction trailer for The Testament Archive—an independent historical and biblical archaeology documentary series investigating the ancient world through excavated inscriptions, papyri, numismatics, and primary texts.</video:description>
+      <video:player_loc>https://www.youtube.com/embed/2aJBiW4cyPA</video:player_loc>
+      <video:duration>55</video:duration>
+      <video:publication_date>2026-12-05T16:53:35-08:00</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
   </url>
   <url>
     <loc>https://testamentarchive.org/episodes/before-paul/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.92</priority>
+    <image:image>
+      <image:loc>https://testamentarchive.org/og/episodes/before-paul.jpg</image:loc>
+      <image:title>Episode 01 Dossier — Before Paul: The Making of Saul of Tarsus</image:title>
+      <image:caption>Episode 01 Dossier — Before Paul: The Making of Saul of Tarsus</image:caption>
+    </image:image>
+    <video:video>
+      <video:thumbnail_loc>https://testamentarchive.org/media/channel-trailer-poster.webp</video:thumbnail_loc>
+      <video:title>The Testament Archive | Explore the Ancient World — Official Channel Trailer</video:title>
+      <video:description>Official channel and Season 01 introduction trailer for The Testament Archive—an independent historical and biblical archaeology documentary series investigating the ancient world through excavated inscriptions, papyri, numismatics, and primary texts.</video:description>
+      <video:player_loc>https://www.youtube.com/embed/2aJBiW4cyPA</video:player_loc>
+      <video:duration>55</video:duration>
+      <video:publication_date>2026-12-05T16:53:35-08:00</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
   </url>
   <url>
     <loc>https://testamentarchive.org/vault/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
+    <image:image>
+      <image:loc>https://testamentarchive.org/og/vault.jpg</image:loc>
+      <image:title>Open-Access Rights, Museum Clearance &amp; Attribution Registry</image:title>
+      <image:caption>Open-Access Rights, Museum Clearance &amp; Attribution Registry</image:caption>
+    </image:image>
   </url>
   <url>
     <loc>https://testamentarchive.org/scholars/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.85</priority>
+    <image:image>
+      <image:loc>https://testamentarchive.org/og/scholars.jpg</image:loc>
+      <image:title>Editorial, Academic Interview &amp; Museum Rights Charter</image:title>
+      <image:caption>Editorial, Academic Interview &amp; Museum Rights Charter</image:caption>
+    </image:image>
+    <video:video>
+      <video:thumbnail_loc>https://testamentarchive.org/media/channel-trailer-poster.webp</video:thumbnail_loc>
+      <video:title>The Testament Archive | Explore the Ancient World — Official Channel Trailer</video:title>
+      <video:description>Official channel and Season 01 introduction trailer for The Testament Archive—an independent historical and biblical archaeology documentary series investigating the ancient world through excavated inscriptions, papyri, numismatics, and primary texts.</video:description>
+      <video:player_loc>https://www.youtube.com/embed/2aJBiW4cyPA</video:player_loc>
+      <video:duration>55</video:duration>
+      <video:publication_date>2026-12-05T16:53:35-08:00</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
   </url>
   <url>
     <loc>https://testamentarchive.org/contact/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.70</priority>
+    <image:image>
+      <image:loc>https://testamentarchive.org/og/contact.jpg</image:loc>
+      <image:title>Production Masthead &amp; Institutional Verification Contact</image:title>
+      <image:caption>Production Masthead &amp; Institutional Verification Contact</image:caption>
+    </image:image>
   </url>
 </urlset>

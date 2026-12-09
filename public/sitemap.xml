@@ -1,119 +1,281 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
-        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1"
+        xmlns:video="http://www.google.com/schemas/sitemap-video/1.1">
   <url>
     <loc>https://testamentarchive.org/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
+    <image:image>
+      <image:loc>https://testamentarchive.org/og/home.jpg</image:loc>
+      <image:title>The Testament Archive — Biblical, Historical &amp; Archaeological Research Institution</image:title>
+      <image:caption>The Testament Archive — Biblical, Historical &amp; Archaeological Research Institution</image:caption>
+    </image:image>
+    <video:video>
+      <video:thumbnail_loc>https://testamentarchive.org/media/channel-trailer-poster.webp</video:thumbnail_loc>
+      <video:title>The Testament Archive | Explore the Ancient World — Official Channel Trailer</video:title>
+      <video:description>Official channel and Season 01 introduction trailer for The Testament Archive—an independent historical and biblical archaeology documentary series investigating the ancient world through excavated inscriptions, papyri, numismatics, and primary texts.</video:description>
+      <video:player_loc>https://www.youtube.com/embed/2aJBiW4cyPA</video:player_loc>
+      <video:duration>55</video:duration>
+      <video:publication_date>2026-12-05T16:53:35-08:00</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
   </url>
   <url>
     <loc>https://testamentarchive.org/research/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.95</priority>
+    <image:image>
+      <image:loc>https://testamentarchive.org/og/research.jpg</image:loc>
+      <image:title>Central Research Archive &amp; Epistemic Claim Ledger — The Testament Archive</image:title>
+      <image:caption>Central Research Archive &amp; Epistemic Claim Ledger — The Testament Archive</image:caption>
+    </image:image>
   </url>
   <url>
     <loc>https://testamentarchive.org/artifacts/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.95</priority>
+    <image:image>
+      <image:loc>https://testamentarchive.org/og/artifacts.jpg</image:loc>
+      <image:title>Archaeological, Epigraphic &amp; Manuscript Catalog — The Testament Archive</image:title>
+      <image:caption>Archaeological, Epigraphic &amp; Manuscript Catalog — The Testament Archive</image:caption>
+    </image:image>
   </url>
   <url>
     <loc>https://testamentarchive.org/people/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.90</priority>
+    <image:image>
+      <image:loc>https://testamentarchive.org/og/people.jpg</image:loc>
+      <image:title>Historical &amp; Biblical Figures Prosopography — The Testament Archive</image:title>
+      <image:caption>Historical &amp; Biblical Figures Prosopography — The Testament Archive</image:caption>
+    </image:image>
   </url>
   <url>
     <loc>https://testamentarchive.org/places/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.90</priority>
+    <image:image>
+      <image:loc>https://testamentarchive.org/og/places.jpg</image:loc>
+      <image:title>Archaeological Sites &amp; Pleiades Historical Gazetteer — The Testament Archive</image:title>
+      <image:caption>Archaeological Sites &amp; Pleiades Historical Gazetteer — The Testament Archive</image:caption>
+    </image:image>
   </url>
   <url>
     <loc>https://testamentarchive.org/events/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.88</priority>
+    <image:image>
+      <image:loc>https://testamentarchive.org/og/events.jpg</image:loc>
+      <image:title>Dated Historical &amp; Biblical Events Chronology — The Testament Archive</image:title>
+      <image:caption>Dated Historical &amp; Biblical Events Chronology — The Testament Archive</image:caption>
+    </image:image>
   </url>
   <url>
     <loc>https://testamentarchive.org/topics/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.90</priority>
+    <image:image>
+      <image:loc>https://testamentarchive.org/og/topics.jpg</image:loc>
+      <image:title>Biblical Passages, Koine Syntax &amp; Study Topics — The Testament Archive</image:title>
+      <image:caption>Biblical Passages, Koine Syntax &amp; Study Topics — The Testament Archive</image:caption>
+    </image:image>
   </url>
   <url>
     <loc>https://testamentarchive.org/sources/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.88</priority>
+    <image:image>
+      <image:loc>https://testamentarchive.org/og/sources.jpg</image:loc>
+      <image:title>Primary Ancient Texts &amp; Scholarly Source Registry — The Testament Archive</image:title>
+      <image:caption>Primary Ancient Texts &amp; Scholarly Source Registry — The Testament Archive</image:caption>
+    </image:image>
   </url>
   <url>
     <loc>https://testamentarchive.org/map/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.88</priority>
+    <image:image>
+      <image:loc>https://testamentarchive.org/og/map.jpg</image:loc>
+      <image:title>Eastern Mediterranean &amp; Near East Pleiades/Itiner-e GIS Atlas</image:title>
+      <image:caption>Eastern Mediterranean &amp; Near East Pleiades/Itiner-e GIS Atlas</image:caption>
+    </image:image>
   </url>
   <url>
     <loc>https://testamentarchive.org/timeline/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.88</priority>
+    <image:image>
+      <image:loc>https://testamentarchive.org/og/timeline.jpg</image:loc>
+      <image:title>BC / AD Chronological Timeline &amp; Stratigraphic Horizons</image:title>
+      <image:caption>BC / AD Chronological Timeline &amp; Stratigraphic Horizons</image:caption>
+    </image:image>
   </url>
   <url>
     <loc>https://testamentarchive.org/museum/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.92</priority>
+    <image:image>
+      <image:loc>https://testamentarchive.org/og/museum.jpg</image:loc>
+      <image:title>The Testament Archive Virtual Museum — 13 Walkable 3D Historical Worlds</image:title>
+      <image:caption>The Testament Archive Virtual Museum — 13 Walkable 3D Historical Worlds</image:caption>
+    </image:image>
   </url>
   <url>
     <loc>https://testamentarchive.org/episodes/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.90</priority>
+    <image:image>
+      <image:loc>https://testamentarchive.org/og/episodes.jpg</image:loc>
+      <image:title>Season One Documentary Episodes &amp; Production Dossiers</image:title>
+      <image:caption>Season One Documentary Episodes &amp; Production Dossiers</image:caption>
+    </image:image>
+    <video:video>
+      <video:thumbnail_loc>https://testamentarchive.org/media/channel-trailer-poster.webp</video:thumbnail_loc>
+      <video:title>The Testament Archive | Explore the Ancient World — Official Channel Trailer</video:title>
+      <video:description>Official channel and Season 01 introduction trailer for The Testament Archive—an independent historical and biblical archaeology documentary series investigating the ancient world through excavated inscriptions, papyri, numismatics, and primary texts.</video:description>
+      <video:player_loc>https://www.youtube.com/embed/2aJBiW4cyPA</video:player_loc>
+      <video:duration>55</video:duration>
+      <video:publication_date>2026-12-05T16:53:35-08:00</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
   </url>
   <url>
     <loc>https://testamentarchive.org/episodes/before-paul/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.92</priority>
+    <image:image>
+      <image:loc>https://testamentarchive.org/og/episodes/before-paul.jpg</image:loc>
+      <image:title>Episode 01 Dossier — Before Paul: The Making of Saul of Tarsus</image:title>
+      <image:caption>Episode 01 Dossier — Before Paul: The Making of Saul of Tarsus</image:caption>
+    </image:image>
+    <video:video>
+      <video:thumbnail_loc>https://testamentarchive.org/media/channel-trailer-poster.webp</video:thumbnail_loc>
+      <video:title>The Testament Archive | Explore the Ancient World — Official Channel Trailer</video:title>
+      <video:description>Official channel and Season 01 introduction trailer for The Testament Archive—an independent historical and biblical archaeology documentary series investigating the ancient world through excavated inscriptions, papyri, numismatics, and primary texts.</video:description>
+      <video:player_loc>https://www.youtube.com/embed/2aJBiW4cyPA</video:player_loc>
+      <video:duration>55</video:duration>
+      <video:publication_date>2026-12-05T16:53:35-08:00</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
   </url>
   <url>
     <loc>https://testamentarchive.org/vault/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
+    <image:image>
+      <image:loc>https://testamentarchive.org/og/vault.jpg</image:loc>
+      <image:title>Open-Access Rights, Museum Clearance &amp; Attribution Registry</image:title>
+      <image:caption>Open-Access Rights, Museum Clearance &amp; Attribution Registry</image:caption>
+    </image:image>
   </url>
   <url>
     <loc>https://testamentarchive.org/scholars/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.85</priority>
+    <image:image>
+      <image:loc>https://testamentarchive.org/og/scholars.jpg</image:loc>
+      <image:title>Editorial, Academic Interview &amp; Museum Rights Charter</image:title>
+      <image:caption>Editorial, Academic Interview &amp; Museum Rights Charter</image:caption>
+    </image:image>
+    <video:video>
+      <video:thumbnail_loc>https://testamentarchive.org/media/channel-trailer-poster.webp</video:thumbnail_loc>
+      <video:title>The Testament Archive | Explore the Ancient World — Official Channel Trailer</video:title>
+      <video:description>Official channel and Season 01 introduction trailer for The Testament Archive—an independent historical and biblical archaeology documentary series investigating the ancient world through excavated inscriptions, papyri, numismatics, and primary texts.</video:description>
+      <video:player_loc>https://www.youtube.com/embed/2aJBiW4cyPA</video:player_loc>
+      <video:duration>55</video:duration>
+      <video:publication_date>2026-12-05T16:53:35-08:00</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
   </url>
   <url>
     <loc>https://testamentarchive.org/contact/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.70</priority>
+    <image:image>
+      <image:loc>https://testamentarchive.org/og/contact.jpg</image:loc>
+      <image:title>Production Masthead &amp; Institutional Verification Contact</image:title>
+      <image:caption>Production Masthead &amp; Institutional Verification Contact</image:caption>
+    </image:image>
   </url>
   <url>
     <loc>https://testamentarchive.org/museum/world-of-saul/</loc>
     <lastmod>2026-12-02</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.92</priority>
+    <image:image>
+      <image:loc>https://testamentarchive.org/og/museum/world-of-saul.jpg</image:loc>
+      <image:title>Before Damascus: The Archaeological World of Saul of Tarsus: Inscriptions, Civic Coinage, Second Temple Stone &amp; Earliest Pauline Papyri</image:title>
+      <image:caption>Walk through three architecturally restrained museum galleries uniting every cleared archaeological artifact, coin, legal charter, and papyrus leaf behind Season 1, Episode 01—inspecting incised Aramaic, Greek, and Latin</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://testamentarchive.org/og/artifacts/first-century-judean-scribal-desk-and-herodian-oil-lamp-study.jpg</image:loc>
+      <image:title>Walkable 3D World 01: 1st-Century Judean Scribal Study</image:title>
+      <image:caption>Acts 9:4 Koine Greek Scroll &amp; Wheel-Made Herodian Oil Lamp (Jerusalem / Damascus Threshold · Early AD 30s)</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://testamentarchive.org/og/artifacts/paphos-proconsular-tribunal-sella-curulis-sergius-paulus-study.jpg</image:loc>
+      <image:title>Walkable 3D World 02: Nea Paphos Civic Forum &amp; Proconsular Tribunal (Proposed Reconstruction)</image:title>
+      <image:caption>Weathered Cypriot Ashlar Bema, Curule Sella, Portico &amp; Epigraphic Evidence (Nea Paphos, Cyprus · Mid-1st Century AD (Acts 13:6–12 · Proposed Layout))</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://testamentarchive.org/og/artifacts/roman-provincial-tabularium-bilingual-ho-kai-qui-et-archive-study.jpg</image:loc>
+      <image:title>Walkable 3D World 03: Roman Provincial Tabularium Archive Corridor</image:title>
+      <image:caption>11 Marble-Mounted Bronze Citizenship Diplomas, Arched Scroll Armaria, Tripod Brazier &amp; QVI ET / Ο ΚΑΙ Stele (Eastern Roman Provincial Registry · 1st Century AD)</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://testamentarchive.org/og/artifacts/first-century-judean-synagogue-magdala-reading-stone-shaul-study.jpg</image:loc>
+      <image:title>Walkable 3D World 04: 1st-Century Judean Synagogue Hall (SHA'UL)</image:title>
+      <image:caption>5-Nozzle Polykandelon Oil Lamp, Rolled Torah Megillot &amp; Carved Magdala Reading Stone (Second Temple Judea / Galilee · Pre-AD 70)</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://testamentarchive.org/og/artifacts/tarsus-roman-civic-agora-bilingual-paulos-honorific-stele-study.jpg</image:loc>
+      <image:title>Walkable 3D World 05: Civic Fountain Plaza &amp; Temple Agora of Tarsus (PAULOS)</image:title>
+      <image:caption>3-Tier Flowing Marble Nymphaeum, 11 CC0 Museum Marble Sculptures &amp; Paulus Honorific Monument (Tarsus in Cilicia Pedias · Civitas Libera (1st Century AD))</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://testamentarchive.org/og/artifacts/vitruvian-roman-civic-basilica-lex-julia-provocatio-tribunal-study.jpg</image:loc>
+      <image:title>Walkable 3D World 06: Imperial Roman Civic Basilica &amp; Law Court</image:title>
+      <image:caption>Polychrome Cipollino &amp; Porphyry Nave, CC0 Roman Statues &amp; Lex Julia Bronze Statute (Imperial Roman Provincial Jurisdiction · 1st Century AD)</image:caption>
+    </image:image>
   </url>
   <url>
     <loc>https://testamentarchive.org/episodes/the-missing-years/</loc>
     <lastmod>2026-12-02</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.88</priority>
+    <image:image>
+      <image:loc>https://testamentarchive.org/og/episodes/the-missing-years.jpg</image:loc>
+      <image:title>S01E02: The Damascus Road &amp; The Missing Years — Production Dossier</image:title>
+      <image:caption>What happened to Saul of Tarsus during the roughly ten to thirteen years between the Damascus Road and his first Mediterranean journey?</image:caption>
+    </image:image>
   </url>
   <url>
     <loc>https://testamentarchive.org/artifacts/papyrus-46-2-cor-11-33/</loc>
     <lastmod>2026-12-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.92</priority>
+    <image:image>
+      <image:loc>https://testamentarchive.org/og/artifacts/papyrus-46-2-cor-11-33.jpg</image:loc>
+      <image:title>Papyrus 46 (P46 / Chester Beatty Biblical Papyrus II + P.Mich.inv. 6238) (P.Mich.inv. 6238 (30 leaves, incl. fol. 71r–71v [scribal pp. 141–142]) + CBL BP II (56 leaves)) — Dossier Card</image:title>
+      <image:caption>University of Michigan Library (Ann Arbor) &amp; Chester Beatty Library (Dublin) — Preserves our earliest extant physical codex witness (~c. AD 175–225) to Paul's firsthand Damascus rope-basket escape under King Aretas IV (2 Cor 11:32–33).</image:caption>
+    </image:image>
     <image:image>
       <image:loc>https://testamentarchive.org/vault-media/plates/papyrus-46-2-cor-11-33-7b71d8cc.webp</image:loc>
       <image:title>Papyrus 46 (P46 / Chester Beatty Biblical Papyrus II + P.Mich.inv. 6238) (P.Mich.inv. 6238 (30 leaves, incl. fol. 71r–71v [scribal pp. 141–142]) + CBL BP II (56 leaves))</image:title>
@@ -126,6 +288,11 @@
     <changefreq>monthly</changefreq>
     <priority>0.92</priority>
     <image:image>
+      <image:loc>https://testamentarchive.org/og/artifacts/ancient-forged-iron-artisan-blade.jpg</image:loc>
+      <image:title>Ancient Mediterranean Forged Iron Artisan Cutting Blade (Met Acc. 03.24.13 (Rogers Fund, 1903)) — Dossier Card</image:title>
+      <image:caption>The Metropolitan Museum of Art, New York — Illustrates the lightweight, portable scale (~20 cm) of ancient hand-cutting blades that an itinerant leatherworker (skēnopoios, Hock 1980) could carry in a travel pouch from city to city.</image:caption>
+    </image:image>
+    <image:image>
       <image:loc>https://testamentarchive.org/vault-media/plates/ancient-forged-iron-artisan-blade-ac0df102.webp</image:loc>
       <image:title>Ancient Mediterranean Forged Iron Artisan Cutting Blade (Met Acc. 03.24.13 (Rogers Fund, 1903))</image:title>
       <image:caption>The Metropolitan Museum of Art, New York — Illustrates the lightweight, portable scale (~20 cm) of ancient hand-cutting blades that an itinerant leatherworker (skēnopoios, Hock 1980) could carry in a travel pouch from city to city.</image:caption>
@@ -136,6 +303,11 @@
     <lastmod>2026-12-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.92</priority>
+    <image:image>
+      <image:loc>https://testamentarchive.org/og/artifacts/tarsus-civic-bronze-dura-europos.jpg</image:loc>
+      <image:title>Hellenistic Civic Bronze Coin of Tarsus Excavated at Dura-Europos (YUAG 1938.6000.1624) (YUAG inv. 1938.6000.1624 (YDEA 141053)) — Dossier Card</image:title>
+      <image:caption>Yale University Art Gallery — Demonstrates Tarsus's longstanding autonomous Greek civic coinage and overland monetary circulation from Cilicia into Syria (excavated at Dura-Europos).</image:caption>
+    </image:image>
     <image:image>
       <image:loc>https://testamentarchive.org/vault-media/plates/tarsus-civic-bronze-dura-europos-8b4f62fa.webp</image:loc>
       <image:title>Hellenistic Civic Bronze Coin of Tarsus Excavated at Dura-Europos (YUAG 1938.6000.1624) (YUAG inv. 1938.6000.1624 (YDEA 141053))</image:title>
@@ -148,6 +320,11 @@
     <changefreq>monthly</changefreq>
     <priority>0.92</priority>
     <image:image>
+      <image:loc>https://testamentarchive.org/og/artifacts/tarsus-sandan-silver-drachm.jpg</image:loc>
+      <image:title>Silver Civic-Mint Coin of Tarsus Depicting Sandan on the Horned Winged Lion (BnF Gallica btv1b8574782r) (BnF Département des Monnaies, médailles et antiques, ark:/12148/btv1b8574782r (2 of 2, Reverse)) — Dossier Card</image:title>
+      <image:caption>Cabinet des Médailles, Bibliothèque nationale de France (Paris) — Demonstrates Tarsus's deep-rooted monetary wealth, Hellenistic Greek epigraphy, and native Anatolian-Greek civic religion forming the pagan environment around Tarsus's Jewish minority.</image:caption>
+    </image:image>
+    <image:image>
       <image:loc>https://testamentarchive.org/vault-media/plates/tarsus-sandan-silver-drachm-5ce0c015.webp</image:loc>
       <image:title>Silver Civic-Mint Coin of Tarsus Depicting Sandan on the Horned Winged Lion (BnF Gallica btv1b8574782r) (BnF Département des Monnaies, médailles et antiques, ark:/12148/btv1b8574782r (2 of 2, Reverse))</image:title>
       <image:caption>Cabinet des Médailles, Bibliothèque nationale de France (Paris) — Demonstrates Tarsus's deep-rooted monetary wealth, Hellenistic Greek epigraphy, and native Anatolian-Greek civic religion forming the pagan environment around Tarsus's Jewish minority.</image:caption>
@@ -159,6 +336,11 @@
     <changefreq>monthly</changefreq>
     <priority>0.92</priority>
     <image:image>
+      <image:loc>https://testamentarchive.org/og/artifacts/tarsus-antiochus-viii-tetradrachm.jpg</image:loc>
+      <image:title>Hellenistic Silver Tetradrachm of Antiochus VIII Grypus Struck at Tarsus (Obverse Portrait) (BnF Cabinet des Médailles — Tarsus Royal/Civic Mint Obverse) — Dossier Card</image:title>
+      <image:caption>Cabinet des Médailles, Bibliothèque nationale de France (Paris) — Illustrates the late Seleucid monetary transition in Cilicia Pedias immediately prior to Pompey's 67–64 BC Roman reorganization.</image:caption>
+    </image:image>
+    <image:image>
       <image:loc>https://testamentarchive.org/vault-media/plates/tarsus-antiochus-viii-tetradrachm-4f099fa5.webp</image:loc>
       <image:title>Hellenistic Silver Tetradrachm of Antiochus VIII Grypus Struck at Tarsus (Obverse Portrait) (BnF Cabinet des Médailles — Tarsus Royal/Civic Mint Obverse)</image:title>
       <image:caption>Cabinet des Médailles, Bibliothèque nationale de France (Paris) — Illustrates the late Seleucid monetary transition in Cilicia Pedias immediately prior to Pompey's 67–64 BC Roman reorganization.</image:caption>
@@ -169,12 +351,22 @@
     <lastmod>2026-12-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.92</priority>
+    <image:image>
+      <image:loc>https://testamentarchive.org/og/artifacts/tarsus-basalt-colonnaded-street.jpg</image:loc>
+      <image:title>Excavated Basalt-Paved Colonnaded Roman Street, Tarsus (Cumhuriyet Alanı) (Tarsus Antik Yol (Ancient Road Open-Air Museum, Cumhuriyet Alanı)) — Dossier Card</image:title>
+      <image:caption>Tarsus Museum / Turkish Ministry of Culture and Tourism — Demonstrates the monumental Late Hellenistic / Early Roman urban street grid of Tarsus (~6.5m-wide black polygonal basalt paving with central vaulted drainage sewer, curbstones, and colonnaded stylobates excavated in 199</image:caption>
+    </image:image>
   </url>
   <url>
     <loc>https://testamentarchive.org/artifacts/vitruvian-roman-civic-basilica-lex-julia-provocatio-tribunal-study/</loc>
     <lastmod>2026-12-05</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.92</priority>
+    <image:image>
+      <image:loc>https://testamentarchive.org/og/artifacts/vitruvian-roman-civic-basilica-lex-julia-provocatio-tribunal-study.jpg</image:loc>
+      <image:title>Vitruvian 1st-Century Roman Civic Basilica &amp; Lex Julia Tribunal (3D Reconstruction) (TA-MOD-VITRUVIAN-ROMAN-BASILICA-01) — Dossier Card</image:title>
+      <image:caption>The Testament Archive Virtual Museum — Scholarly 3D Reconstruction — Vitruvius, De Architectura 5.1 &amp; excavated 1st-century civic basilicas at Pompeii and Aphrodisias with two-tier colonnades and flat coffered timber roofs | Lex Julia de Vi Publica (Dig. 48.6.7; Paul, Sententiae 5.26.1; c</image:caption>
+    </image:image>
     <image:image>
       <image:loc>https://testamentarchive.org/vault-media/plates/vitruvian-roman-civic-basilica-lex-julia-provocatio-tribunal-study-2050f26a.webp</image:loc>
       <image:title>Vitruvian 1st-Century Roman Civic Basilica &amp; Lex Julia Tribunal (3D Reconstruction) (TA-MOD-VITRUVIAN-ROMAN-BASILICA-01)</image:title>
@@ -187,6 +379,11 @@
     <changefreq>monthly</changefreq>
     <priority>0.92</priority>
     <image:image>
+      <image:loc>https://testamentarchive.org/og/artifacts/tarsus-roman-civic-agora-bilingual-paulos-honorific-stele-study.jpg</image:loc>
+      <image:title>Eastern Roman Civic Agora &amp; Bilingual PAVLVS / ΠΑΥΛΟϹ Honorific Monument (3D Reconstruction) (TA-MOD-TARSUS-CIVIC-PAVLVS-STELE-01) — Dossier Card</image:title>
+      <image:caption>The Testament Archive Virtual Museum — Scholarly 3D Reconstruction — Excavated polygonal basalt Roman colonnaded street at Tarsus (Cumhuriyet Alanı, 6.5m carriageway with central stone drainage; Zoroğlu 1995) | Tarsus's status as a civitas libera under Antony and Augustus (Pliny NH 5.92; </image:caption>
+    </image:image>
+    <image:image>
       <image:loc>https://testamentarchive.org/vault-media/plates/tarsus-roman-civic-agora-bilingual-paulos-honorific-stele-study-ac18659e.webp</image:loc>
       <image:title>Eastern Roman Civic Agora &amp; Bilingual PAVLVS / ΠΑΥΛΟϹ Honorific Monument (3D Reconstruction) (TA-MOD-TARSUS-CIVIC-PAVLVS-STELE-01)</image:title>
       <image:caption>The Testament Archive Virtual Museum — Scholarly 3D Reconstruction — Excavated polygonal basalt Roman colonnaded street at Tarsus (Cumhuriyet Alanı, 6.5m carriageway with central stone drainage; Zoroğlu 1995) | Tarsus's status as a civitas libera under Antony and Augustus (Pliny NH 5.92; </image:caption>
@@ -197,6 +394,11 @@
     <lastmod>2026-12-05</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.92</priority>
+    <image:image>
+      <image:loc>https://testamentarchive.org/og/artifacts/first-century-judean-scribal-desk-and-herodian-oil-lamp-study.jpg</image:loc>
+      <image:title>First-Century Judean Scribal Study Desk, Wheel-Made Herodian Oil Lamp &amp; Acts 9 Uncial Scroll (3D Reconstruction) (TA-MOD-HERODIAN-SCRIBAL-DESK-01 (Parallels: Barag &amp; Hershkovitz Masada Class C Herodian Lamp; Qumran Locus 30 Ceramic Inkwell)) — Dossier Card</image:title>
+      <image:caption>The Testament Archive Virtual Museum — Scholarly 3D Reconstruction (Parallels: Israel Museum / Masada / Qumran Locus 30) — Illustrates the physical mechanics of first-century Mediterranean literary roll production—woven Cyperus papyrus rekto/verso pith strips joined at kollesis seams, carbon-gum ink applied with a split reed kalamos, anti-sp</image:caption>
+    </image:image>
     <image:image>
       <image:loc>https://testamentarchive.org/vault-media/plates/first-century-judean-scribal-desk-and-herodian-oil-lamp-study-07c21c97.webp</image:loc>
       <image:title>First-Century Judean Scribal Study Desk, Wheel-Made Herodian Oil Lamp &amp; Acts 9 Uncial Scroll (3D Reconstruction) (TA-MOD-HERODIAN-SCRIBAL-DESK-01 (Parallels: Barag &amp; Hershkovitz Masada Class C Herodian Lamp; Qumran Locus 30 Ceramic Inkwell))</image:title>
@@ -209,6 +411,11 @@
     <changefreq>monthly</changefreq>
     <priority>0.92</priority>
     <image:image>
+      <image:loc>https://testamentarchive.org/og/artifacts/jerusalem-chalkstone-ossuary-met.jpg</image:loc>
+      <image:title>Second Temple Judean Carved Limestone Ossuary with Gabled Lid (Met Acc. X.248.11a, b (Limestone Ossuary with Rosette Reliefs and Lid)) — Dossier Card</image:title>
+      <image:caption>The Metropolitan Museum of Art, New York — Illustrates Second Temple Judean limestone stonecraft (stone being unsusceptible to Levitical ritual impurity, John 2:6; m. Kelim 10:1) and Pharisaic-era individual bodily resurrection burial customs.</image:caption>
+    </image:image>
+    <image:image>
       <image:loc>https://testamentarchive.org/vault-media/plates/jerusalem-chalkstone-ossuary-met-4bcd4fe8.webp</image:loc>
       <image:title>Second Temple Judean Carved Limestone Ossuary with Gabled Lid (Met Acc. X.248.11a, b (Limestone Ossuary with Rosette Reliefs and Lid))</image:title>
       <image:caption>The Metropolitan Museum of Art, New York — Illustrates Second Temple Judean limestone stonecraft (stone being unsusceptible to Levitical ritual impurity, John 2:6; m. Kelim 10:1) and Pharisaic-era individual bodily resurrection burial customs.</image:caption>
@@ -219,6 +426,11 @@
     <lastmod>2026-12-05</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.92</priority>
+    <image:image>
+      <image:loc>https://testamentarchive.org/og/artifacts/pre-70-herodian-temple-soreg-balustrade-warning-slab-and-14-hel-steps.jpg</image:loc>
+      <image:title>Pre-AD 70 Herodian Temple Soreg Balustrade, Mounted Warning Slab &amp; 14-Step Hel Approach (3D Reconstruction) (TA-MOD-HERODIAN-SOREG-PRECINCT-01) — Dossier Card</image:title>
+      <image:caption>The Testament Archive Virtual Museum — Scholarly 3D Reconstruction — Two surviving Greek warning blocks from Herod's Temple (Istanbul Inv. 2419 complete block discovered by Clermont-Ganneau in 1871; Israel Museum fragmentary block with red-painted letters) | Josephus, Jewish War 5.193–194</image:caption>
+    </image:image>
     <image:image>
       <image:loc>https://testamentarchive.org/vault-media/plates/pre-70-herodian-temple-soreg-balustrade-warning-slab-and-14-hel-steps-cf8e42bc.webp</image:loc>
       <image:title>Pre-AD 70 Herodian Temple Soreg Balustrade, Mounted Warning Slab &amp; 14-Step Hel Approach (3D Reconstruction) (TA-MOD-HERODIAN-SOREG-PRECINCT-01)</image:title>
@@ -231,6 +443,11 @@
     <changefreq>monthly</changefreq>
     <priority>0.92</priority>
     <image:image>
+      <image:loc>https://testamentarchive.org/og/artifacts/first-century-judean-synagogue-magdala-reading-stone-shaul-study.jpg</image:loc>
+      <image:title>Pre-AD 70 Second Temple Synagogue Dais, Magdala-Type Menorah Stone &amp; Hebrew Sha'ul Scroll (3D Reconstruction) (TA-MOD-JUDEAN-SYNAGOGUE-MAGDALA-01) — Dossier Card</image:title>
+      <image:caption>The Testament Archive Virtual Museum — Scholarly 3D Reconstruction — Excavated pre-AD 70 Second Temple synagogues at Gamla, Magdala, Masada, and Herodium featuring inward-facing stepped perimeter stone benches and central reading floors (no post-70 fixed Torah apse) | The AD 1st-century M</image:caption>
+    </image:image>
+    <image:image>
       <image:loc>https://testamentarchive.org/vault-media/plates/first-century-judean-synagogue-magdala-reading-stone-shaul-study-04a64656.webp</image:loc>
       <image:title>Pre-AD 70 Second Temple Synagogue Dais, Magdala-Type Menorah Stone &amp; Hebrew Sha'ul Scroll (3D Reconstruction) (TA-MOD-JUDEAN-SYNAGOGUE-MAGDALA-01)</image:title>
       <image:caption>The Testament Archive Virtual Museum — Scholarly 3D Reconstruction — Excavated pre-AD 70 Second Temple synagogues at Gamla, Magdala, Masada, and Herodium featuring inward-facing stepped perimeter stone benches and central reading floors (no post-70 fixed Torah apse) | The AD 1st-century M</image:caption>
@@ -241,6 +458,11 @@
     <lastmod>2026-12-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.92</priority>
+    <image:image>
+      <image:loc>https://testamentarchive.org/og/artifacts/temple-soreg-warning-inscription.jpg</image:loc>
+      <image:title>Herodian Jerusalem Temple Mount Warning Inscription (Soreg Balustrade Stone) (Istanbul Archaeological Museum Inv. 2419 / OGIS 598 / CIIP I.1 No. 2) — Dossier Card</image:title>
+      <image:caption>Istanbul Archaeological Museum (Inv. 2419, excavated original) / The Israel Museum, Jerusalem (display replica shown in local photograph) — Physically confirms Josephus (BJ 5.193–194; 6.124–126), explaining both the lethal intensity surrounding perceived threats to the Temple (Acts 6:13–14; 21:28–31) and the sole documented arena where Rome delegated capital</image:caption>
+    </image:image>
     <image:image>
       <image:loc>https://testamentarchive.org/vault-media/plates/temple-soreg-warning-inscription-8c409e81.webp</image:loc>
       <image:title>Herodian Jerusalem Temple Mount Warning Inscription (Soreg Balustrade Stone) (Istanbul Archaeological Museum Inv. 2419 / OGIS 598 / CIIP I.1 No. 2)</image:title>
@@ -253,6 +475,11 @@
     <changefreq>monthly</changefreq>
     <priority>0.92</priority>
     <image:image>
+      <image:loc>https://testamentarchive.org/og/artifacts/aretas-iv-bronze-coin-yale.jpg</image:loc>
+      <image:title>Bronze Coin of King Aretas IV Philopatris (Dura-Europos Excavations) (YUAG inv. 1938.6000.2092 (cf. Meshorer Nabataean #94–114)) — Dossier Card</image:title>
+      <image:caption>Yale University Art Gallery — Provides cleared CC0 excavated museum verification of King Aretas IV's titulature and northern Syrian circulation.</image:caption>
+    </image:image>
+    <image:image>
       <image:loc>https://testamentarchive.org/vault-media/plates/aretas-iv-bronze-coin-yale-9977faa3.webp</image:loc>
       <image:title>Bronze Coin of King Aretas IV Philopatris (Dura-Europos Excavations) (YUAG inv. 1938.6000.2092 (cf. Meshorer Nabataean #94–114))</image:title>
       <image:caption>Yale University Art Gallery — Provides cleared CC0 excavated museum verification of King Aretas IV's titulature and northern Syrian circulation.</image:caption>
@@ -263,18 +490,33 @@
     <lastmod>2026-12-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.92</priority>
+    <image:image>
+      <image:loc>https://testamentarchive.org/og/artifacts/damascus-via-recta-roman-arch.jpg</image:loc>
+      <image:title>Roman Monumental Arch on the Via Recta ('Street Called Straight'), Damascus (UNESCO World Heritage Site 20 — Roman Arch on Midhat Pasha / Bab Sharqi Axis) — Dossier Card</image:title>
+      <image:caption>Directorate-General of Antiquities and Museums (DGAM), Syria / UNESCO Ref. 20 — Confirms the physical urban corridor of Damascus's Roman East-West thoroughfare.</image:caption>
+    </image:image>
   </url>
   <url>
     <loc>https://testamentarchive.org/artifacts/theodotos-synagogue-inscription/</loc>
     <lastmod>2026-12-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.92</priority>
+    <image:image>
+      <image:loc>https://testamentarchive.org/og/artifacts/theodotos-synagogue-inscription.jpg</image:loc>
+      <image:title>Theodotos Synagogue Dedication Inscription (Pre-AD 70 Greek Diaspora Synagogue in Jerusalem) (IAA S-842 (CIJ II 1404 / CIIP I.1 No. 9)) — Dossier Card</image:title>
+      <image:caption>Israel Antiquities Authority / Rockefeller Archaeological Museum &amp; The Israel Museum, Jerusalem — Provides direct pre-AD 70 Jerusalem stone proof of: (1) a Greek-speaking Jerusalem synagogue serving Diaspora Jews 'from abroad', (2) Torah reading &amp; commandment instruction as the core 1st-century synagogue function, an</image:caption>
+    </image:image>
   </url>
   <url>
     <loc>https://testamentarchive.org/artifacts/roman-provincial-tabularium-bilingual-ho-kai-qui-et-archive-study/</loc>
     <lastmod>2026-12-05</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.92</priority>
+    <image:image>
+      <image:loc>https://testamentarchive.org/og/artifacts/roman-provincial-tabularium-bilingual-ho-kai-qui-et-archive-study.jpg</image:loc>
+      <image:title>Roman Provincial Tabularium, Cedar Armaria &amp; Bilingual Ο ΚΑΙ / QVI ET Stele (3D Reconstruction) (TA-MOD-ROMAN-TABULARIUM-ARCHIVE-01) — Dossier Card</image:title>
+      <image:caption>The Testament Archive Virtual Museum — Scholarly 3D Reconstruction — Hundreds of 1st–2nd century CE Eastern Roman papyri and civic inscriptions pairing a Semitic/indigenous name with a Greek/Latin name via ὁ καί / qui et (Keener, Acts Vol. 2, pp. 2018–2021; Deissmann, Bible Studies) | Rom</image:caption>
+    </image:image>
     <image:image>
       <image:loc>https://testamentarchive.org/vault-media/plates/roman-provincial-tabularium-bilingual-ho-kai-qui-et-archive-study-a3e89dea.webp</image:loc>
       <image:title>Roman Provincial Tabularium, Cedar Armaria &amp; Bilingual Ο ΚΑΙ / QVI ET Stele (3D Reconstruction) (TA-MOD-ROMAN-TABULARIUM-ARCHIVE-01)</image:title>
@@ -287,6 +529,11 @@
     <changefreq>monthly</changefreq>
     <priority>0.92</priority>
     <image:image>
+      <image:loc>https://testamentarchive.org/og/artifacts/tier-v-silent-record-empty-limestone-pedestal-epistemic-charter-study.jpg</image:loc>
+      <image:title>Tier V 'The Silent Record' — Un-Inscribed Limestone Pedestal &amp; Empty Brass Mount (3D Epistemic Study) (TA-MOD-SILENT-RECORD-EMPTY-PEDESTAL-01) — Dossier Card</image:title>
+      <image:caption>The Testament Archive Virtual Museum — Scholarly 3D Reconstruction — Complete absence of any 1st-century visual portrait of Saul/Paul (Acts of Paul and Thecla §3 dates c. AD 180) | Multi-year chronological silences in Galatians 1:17–21 (Arabia, Syria, and Cilicia) where no primary diary o</image:caption>
+    </image:image>
+    <image:image>
       <image:loc>https://testamentarchive.org/vault-media/plates/tier-v-silent-record-empty-limestone-pedestal-epistemic-charter-study-b0eebbe6.webp</image:loc>
       <image:title>Tier V 'The Silent Record' — Un-Inscribed Limestone Pedestal &amp; Empty Brass Mount (3D Epistemic Study) (TA-MOD-SILENT-RECORD-EMPTY-PEDESTAL-01)</image:title>
       <image:caption>The Testament Archive Virtual Museum — Scholarly 3D Reconstruction — Complete absence of any 1st-century visual portrait of Saul/Paul (Acts of Paul and Thecla §3 dates c. AD 180) | Multi-year chronological silences in Galatians 1:17–21 (Arabia, Syria, and Cilicia) where no primary diary o</image:caption>
@@ -297,6 +544,11 @@
     <lastmod>2026-12-05</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.92</priority>
+    <image:image>
+      <image:loc>https://testamentarchive.org/og/artifacts/paphos-proconsular-tribunal-sella-curulis-sergius-paulus-study.jpg</image:loc>
+      <image:title>Proposed Architectural Reconstruction: Nea Paphos Civic Forum, Elevated Stone Bema &amp; Curule Tribunal (with Soloi IGR III 930 Epigraphic Dossier) (TA-MOD-PAPHOS-PROCONSULAR-TRIBUNAL-01) — Dossier Card</image:title>
+      <image:caption>The Testament Archive Virtual Museum — Scholarly 3D Reconstruction — Luke's exact title ἀνθύπατος (proconsul, Acts 13:7) for Cyprus's senatorial governor at Nea Paphos—confirmed by Cassius Dio (53.12; 54.4), Augustan civic epigraphy (IGR III 937), and surviving Paphian proconsular dedicat</image:caption>
+    </image:image>
     <image:image>
       <image:loc>https://testamentarchive.org/vault-media/plates/paphos-proconsular-tribunal-sella-curulis-sergius-paulus-study-b414304f.webp</image:loc>
       <image:title>Proposed Architectural Reconstruction: Nea Paphos Civic Forum, Elevated Stone Bema &amp; Curule Tribunal (with Soloi IGR III 930 Epigraphic Dossier) (TA-MOD-PAPHOS-PROCONSULAR-TRIBUNAL-01)</image:title>
@@ -309,6 +561,11 @@
     <changefreq>monthly</changefreq>
     <priority>0.92</priority>
     <image:image>
+      <image:loc>https://testamentarchive.org/og/artifacts/caiaphas-ossuary.jpg</image:loc>
+      <image:title>Ornate Inscribed Limestone Ossuary of Yehosef bar Qayafa (High Priest Caiaphas Family Tomb) (IAA 1990-596 (CIIP I.1 No. 461)) — Dossier Card</image:title>
+      <image:caption>Israel Antiquities Authority / On Display at The Israel Museum, Jerusalem — Grounds the Sadducean High Priest Joseph Caiaphas (who governed the Jerusalem Temple &amp; Sanhedrin from AD 18 until Vitellius deposed him in AD 36/37—covering Jesus' trial, Stephen's trial, and likely Saul's Damascus manda</image:caption>
+    </image:image>
+    <image:image>
       <image:loc>https://testamentarchive.org/vault-media/plates/caiaphas-ossuary-555ee74e.webp</image:loc>
       <image:title>Ornate Inscribed Limestone Ossuary of Yehosef bar Qayafa (High Priest Caiaphas Family Tomb) (IAA 1990-596 (CIIP I.1 No. 461))</image:title>
       <image:caption>Israel Antiquities Authority / On Display at The Israel Museum, Jerusalem — Grounds the Sadducean High Priest Joseph Caiaphas (who governed the Jerusalem Temple &amp; Sanhedrin from AD 18 until Vitellius deposed him in AD 36/37—covering Jesus' trial, Stephen's trial, and likely Saul's Damascus manda</image:caption>
@@ -320,6 +577,11 @@
     <changefreq>monthly</changefreq>
     <priority>0.92</priority>
     <image:image>
+      <image:loc>https://testamentarchive.org/og/artifacts/pontius-pilate-tiberieum-inscription.jpg</image:loc>
+      <image:title>Inscribed Limestone Dedicatory Block of Pontius Pilate from Caesarea Maritima ('The Pilate Stone') (IAA 1961-529 (CIIP II No. 1277; AE 1963 no. 104)) — Dossier Card</image:title>
+      <image:caption>Israel Antiquities Authority / Permanent Display at The Israel Museum, Jerusalem — Provides contemporary, in-situ first-century monumental Latin epigraphic proof of Pontius Pilate's historicity at his coastal capital Caesarea Maritima, establishing his exact pre-Claudian equestrian title praefectus Iud</image:caption>
+    </image:image>
+    <image:image>
       <image:loc>https://testamentarchive.org/vault-media/plates/pontius-pilate-tiberieum-inscription-43c51c60.webp</image:loc>
       <image:title>Inscribed Limestone Dedicatory Block of Pontius Pilate from Caesarea Maritima ('The Pilate Stone') (IAA 1961-529 (CIIP II No. 1277; AE 1963 no. 104))</image:title>
       <image:caption>Israel Antiquities Authority / Permanent Display at The Israel Museum, Jerusalem — Provides contemporary, in-situ first-century monumental Latin epigraphic proof of Pontius Pilate's historicity at his coastal capital Caesarea Maritima, establishing his exact pre-Claudian equestrian title praefectus Iud</image:caption>
@@ -330,12 +592,22 @@
     <lastmod>2026-12-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.92</priority>
+    <image:image>
+      <image:loc>https://testamentarchive.org/og/artifacts/hegra-nabataean-prefect-tomb-21.jpg</image:loc>
+      <image:title>Inscribed Rock-Cut Tomb of a Nabataean Prefect Family, Qasr al-Bint Tomb 21 (Hegra) (Hegra Monument IGN 21 — Nabataean Tomb Inscription CIS II 200 / JSNab 7 (Year 36 of Aretas IV = AD 27/28)) — Dossier Card</image:title>
+      <image:caption>UNESCO Hegra Archaeological Site (Al-Ula) — Demonstrates dated 1st-century Nabataean royal titulature ('Aretas, King of the Nabataeans, Lover of His People') and Nabataean military-governor administration (hprk' / hipparch, comparable to 2 Cor 11:32's ethnarchēs) </image:caption>
+    </image:image>
   </url>
   <url>
     <loc>https://testamentarchive.org/artifacts/acts-13-9-majuscule-papyrus-and-p46-raking-light-conservation-study/</loc>
     <lastmod>2026-12-05</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.92</priority>
+    <image:image>
+      <image:loc>https://testamentarchive.org/og/artifacts/acts-13-9-majuscule-papyrus-and-p46-raking-light-conservation-study.jpg</image:loc>
+      <image:title>Acts 13:9 Majuscule Papyrus &amp; Chester Beatty P46 Raking-Light Conservation Stage (3D Study) (TA-MOD-ACTS139-RAKING-CONSERVATION-01) — Dossier Card</image:title>
+      <image:caption>The Testament Archive Virtual Museum — Scholarly 3D Reconstruction — SBLGNT &amp; earliest Greek majuscule text of Acts 13:9 introducing Paul's Roman cognomen via the standard Greek double-name formula ὁ καί | Chester Beatty Papyrus 46 (c. AD 200) single-quire codex leaf witness to Paul's und</image:caption>
+    </image:image>
     <image:image>
       <image:loc>https://testamentarchive.org/vault-media/plates/acts-13-9-majuscule-papyrus-and-p46-raking-light-conservation-study-375b05a8.webp</image:loc>
       <image:title>Acts 13:9 Majuscule Papyrus &amp; Chester Beatty P46 Raking-Light Conservation Stage (3D Study) (TA-MOD-ACTS139-RAKING-CONSERVATION-01)</image:title>
@@ -348,6 +620,11 @@
     <changefreq>monthly</changefreq>
     <priority>0.92</priority>
     <image:image>
+      <image:loc>https://testamentarchive.org/og/artifacts/roman-bronze-citizenship-diploma.jpg</image:loc>
+      <image:title>Roman Bronze Military Diploma Conferring Hereditary Roman Citizenship (Civitas Romana) (Met Acc. 23.160.32a, b (CIL XVI 97 — Issued July 5, AD 149 under Antoninus Pius)) — Dossier Card</image:title>
+      <image:caption>The Metropolitan Museum of Art, New York — Illustrates the tangible bronze documentary mechanics by which non-citizen provincials earned hereditary civitas Romana—one of the primary comparative models for how an ancestor of Saul could acquire Roman citizenship.</image:caption>
+    </image:image>
+    <image:image>
       <image:loc>https://testamentarchive.org/vault-media/plates/roman-bronze-citizenship-diploma-a1cc23bc.webp</image:loc>
       <image:title>Roman Bronze Military Diploma Conferring Hereditary Roman Citizenship (Civitas Romana) (Met Acc. 23.160.32a, b (CIL XVI 97 — Issued July 5, AD 149 under Antoninus Pius))</image:title>
       <image:caption>The Metropolitan Museum of Art, New York — Illustrates the tangible bronze documentary mechanics by which non-citizen provincials earned hereditary civitas Romana—one of the primary comparative models for how an ancestor of Saul could acquire Roman citizenship.</image:caption>
@@ -359,6 +636,11 @@
     <changefreq>monthly</changefreq>
     <priority>0.92</priority>
     <image:image>
+      <image:loc>https://testamentarchive.org/og/artifacts/mediterranean-woven-tunic-clavi.jpg</image:loc>
+      <image:title>Eastern Mediterranean Woven Tunic Fragment with Tapestry Clavi Band (CMA 1926.143 (Gift of J. H. Wade)) — Dossier Card</image:title>
+      <image:caption>The Cleveland Museum of Art — Illustrates the physical loom density, S-spun flax/wool fiber transition, and vertical clavi band geometry typical of Roman-era Eastern Mediterranean tunics.</image:caption>
+    </image:image>
+    <image:image>
       <image:loc>https://testamentarchive.org/vault-media/plates/mediterranean-woven-tunic-clavi-93c1c82f.webp</image:loc>
       <image:title>Eastern Mediterranean Woven Tunic Fragment with Tapestry Clavi Band (CMA 1926.143 (Gift of J. H. Wade))</image:title>
       <image:caption>The Cleveland Museum of Art — Illustrates the physical loom density, S-spun flax/wool fiber transition, and vertical clavi band geometry typical of Roman-era Eastern Mediterranean tunics.</image:caption>
@@ -369,665 +651,1220 @@
     <lastmod>2026-12-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.88</priority>
+    <image:image>
+      <image:loc>https://testamentarchive.org/og/research/chronological-cultural-accession-labeling-comparative-artifacts.jpg</image:loc>
+      <image:title>Chronological, Cultural, and Accession Methodology for Comparative Museum Artifacts</image:title>
+      <image:caption>Version 2 epigraphic audit correction resolving the v1 date discrepancy ('AD 79' vs. actual CIL XVI 97 date July 5, AD 149) on Met Diploma 23.160.32a, b and accession alignment on Met Ossuary X.248.11a, b.</image:caption>
+    </image:image>
   </url>
   <url>
     <loc>https://testamentarchive.org/research/pre-ad-70-jerusalem-epigraphy-the-theodotos-freedmen-synagogue-stone-and-temple/</loc>
     <lastmod>2026-12-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.88</priority>
+    <image:image>
+      <image:loc>https://testamentarchive.org/og/research/pre-ad-70-jerusalem-epigraphy-the-theodotos-freedmen-synagogue-stone-and-temple.jpg</image:loc>
+      <image:title>Pre-AD 70 Jerusalem Epigraphy: The Theodotos Freedmen Synagogue Stone and Temple Warning Soreg</image:title>
+      <image:caption>CIIP Vol. I.1 Nos. 2 &amp; 9 (De Gruyter, 2010); Clermont-Ganneau (1871); Weill (1920)</image:caption>
+    </image:image>
   </url>
   <url>
     <loc>https://testamentarchive.org/research/epigraphic-verification-pontius-pilate-praefectus-iudaeae-032/</loc>
     <lastmod>2026-12-03</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.88</priority>
+    <image:image>
+      <image:loc>https://testamentarchive.org/og/research/epigraphic-verification-pontius-pilate-praefectus-iudaeae-032.jpg</image:loc>
+      <image:title>Epigraphic Verification of Pontius Pilate's Equestrian Title (Praefectus Iudaeae) &amp; the Caesarea–Jerusalem Dyad</image:title>
+      <image:caption>Demonstrates how excavated first-century epigraphy resolves titulature differences across Luke 3:1 (ἡγεμονεύοντος), Philo (Legatio 299), Josephus, and Tacitus (Annals 15.44).</image:caption>
+    </image:image>
   </url>
   <url>
     <loc>https://testamentarchive.org/research/archaeological-evidence-and-excavation-limits-in-first-century-tarsus-017/</loc>
     <lastmod>2026-12-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.88</priority>
+    <image:image>
+      <image:loc>https://testamentarchive.org/og/research/archaeological-evidence-and-excavation-limits-in-first-century-tarsus-017.jpg</image:loc>
+      <image:title>Archaeological Evidence and Excavation Limits in First-Century Tarsus</image:title>
+      <image:caption>Goldman, Tarsus I (1950); Zoroğlu (1995) pp. 39–47; Özyar Boğaziçi Field Reports</image:caption>
+    </image:image>
   </url>
   <url>
     <loc>https://testamentarchive.org/research/acts-23-16-pauls-sister-and-nephew-jerusalem-evidentiary-boundary/</loc>
     <lastmod>2026-12-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.88</priority>
+    <image:image>
+      <image:loc>https://testamentarchive.org/og/research/acts-23-16-pauls-sister-and-nephew-jerusalem-evidentiary-boundary.jpg</image:loc>
+      <image:title>The Evidentiary Scope of Acts 23:16: Paul's Sister and Nephew in Jerusalem</image:title>
+      <image:caption>Version 2 correction eliminating the unverified 'married sister' phrasing present in v1 dossier/claim notes (refining CLM-HIS-SAUL-FAMILY-UNKNOWNS-004 and CLM-SCH-ACTS-22-3-UPBRINGING-DEBATE-011).</image:caption>
+    </image:image>
   </url>
   <url>
     <loc>https://testamentarchive.org/research/galatians-1-21-regions-of-syria-and-cilicia-geographical-scope/</loc>
     <lastmod>2026-12-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.88</priority>
+    <image:image>
+      <image:loc>https://testamentarchive.org/og/research/galatians-1-21-regions-of-syria-and-cilicia-geographical-scope.jpg</image:loc>
+      <image:title>Galatians 1:21 ('The Regions of Syria and Cilicia') in First-Century Geography</image:title>
+      <image:caption>Version 2 epistemic refinement separating Galatians 1:21's biblical-geographical scope from Roman administrative prosopography (refining CLM-HIS-TARSUS-FREE-CIVITAS-001).</image:caption>
+    </image:image>
   </url>
   <url>
     <loc>https://testamentarchive.org/research/jesus-messianic-son-of-man-claims-and-early-jerusalem-church/</loc>
     <lastmod>2026-12-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.88</priority>
+    <image:image>
+      <image:loc>https://testamentarchive.org/og/research/jesus-messianic-son-of-man-claims-and-early-jerusalem-church.jpg</image:loc>
+      <image:title>Jesus' Messianic Son-of-Man Claims and the Resurrection Proclamation in Early Jerusalem</image:title>
+      <image:caption>Version 2 biblical record establishing the theological-scriptural message of the earliest Jerusalem church prior to Stephen's arrest.</image:caption>
+    </image:image>
   </url>
   <url>
     <loc>https://testamentarchive.org/research/biblical-testimony-to-paul-s-manual-labor-and-the-term-sk-nopoios-008/</loc>
     <lastmod>2026-12-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.88</priority>
+    <image:image>
+      <image:loc>https://testamentarchive.org/og/research/biblical-testimony-to-paul-s-manual-labor-and-the-term-sk-nopoios-008.jpg</image:loc>
+      <image:title>Biblical Testimony to Paul's Manual Labor and the Term Skēnopoios</image:title>
+      <image:caption>1 Thessalonians 2:9; 1 Corinthians 4:12; 2 Corinthians 11:7–9; Acts 18:3; 20:34</image:caption>
+    </image:image>
   </url>
   <url>
     <loc>https://testamentarchive.org/research/saul-s-explicit-self-identification-benjamite-lineage-hebrew-of-hebrews-and-phar/</loc>
     <lastmod>2026-12-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.88</priority>
+    <image:image>
+      <image:loc>https://testamentarchive.org/og/research/saul-s-explicit-self-identification-benjamite-lineage-hebrew-of-hebrews-and-phar.jpg</image:loc>
+      <image:title>Saul's Explicit Self-Identification: Benjamite Lineage, 'Hebrew of Hebrews', and Pharisee</image:title>
+      <image:caption>Philippians 3:5; Romans 11:1; 2 Corinthians 11:22; Galatians 1:13–14</image:caption>
+    </image:image>
   </url>
   <url>
     <loc>https://testamentarchive.org/research/king-aretas-iv-damascus-escape-chronology-2-corinthians-11-32/</loc>
     <lastmod>2026-12-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.88</priority>
+    <image:image>
+      <image:loc>https://testamentarchive.org/og/research/king-aretas-iv-damascus-escape-chronology-2-corinthians-11-32.jpg</image:loc>
+      <image:title>Two-Stage Aretas IV Chronology: Distinguishing the Damascus Escape from Saul's Earlier Departure</image:title>
+      <image:caption>Version 2 chronological refinement strictly separating Stage 2 (Damascus escape under Aretas's ethnarch) from Stage 1 (Saul's pre-conversion departure from Jerusalem 2–3 years earlier).</image:caption>
+    </image:image>
   </url>
   <url>
     <loc>https://testamentarchive.org/research/king-aretas-iv-s-death-ad-40-as-the-immovable-upper-chronological-boundary-for-s/</loc>
     <lastmod>2026-12-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.88</priority>
+    <image:image>
+      <image:loc>https://testamentarchive.org/og/research/king-aretas-iv-s-death-ad-40-as-the-immovable-upper-chronological-boundary-for-s.jpg</image:loc>
+      <image:title>King Aretas IV's Death (AD 40) as the Immovable Upper Chronological Boundary for Saul's Early Timeline</image:title>
+      <image:caption>Meshorer (1975) #94–114; Healey (1993) H 16; Josephus AJ 18.109–126; Riesner (1998) p. 85</image:caption>
+    </image:image>
   </url>
   <url>
     <loc>https://testamentarchive.org/research/roman-provincial-administration-cilicia-pedias-vs-cilicia-tracheia/</loc>
     <lastmod>2026-12-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.88</priority>
+    <image:image>
+      <image:loc>https://testamentarchive.org/og/research/roman-provincial-administration-cilicia-pedias-vs-cilicia-tracheia.jpg</image:loc>
+      <image:title>Roman Provincial Administration of Cilicia Pedias and Cilicia Tracheia Before AD 72</image:title>
+      <image:caption>Version 2 historical record grounding Cilicia's Roman administration strictly in Roman literary/epigraphic evidence rather than Galatians 1:21.</image:caption>
+    </image:image>
   </url>
   <url>
     <loc>https://testamentarchive.org/research/first-century-jewish-diaspora-presence-in-cilicia-and-direct-synagogue-links-to/</loc>
     <lastmod>2026-12-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.88</priority>
+    <image:image>
+      <image:loc>https://testamentarchive.org/og/research/first-century-jewish-diaspora-presence-in-cilicia-and-direct-synagogue-links-to.jpg</image:loc>
+      <image:title>First-Century Jewish Diaspora Presence in Cilicia and Direct Synagogue Links to Jerusalem</image:title>
+      <image:caption>Philo, Legatio ad Gaium 281; Acts 6:9; 21:39</image:caption>
+    </image:image>
   </url>
   <url>
     <loc>https://testamentarchive.org/research/why-jesus-identity-claims-and-proclamation-of-a-crucified-exalted-messiah-trigge/</loc>
     <lastmod>2026-12-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.88</priority>
+    <image:image>
+      <image:loc>https://testamentarchive.org/og/research/why-jesus-identity-claims-and-proclamation-of-a-crucified-exalted-messiah-trigge.jpg</image:loc>
+      <image:title>Why Jesus' Identity Claims and Proclamation of a Crucified Exalted Messiah Triggered Pharisaic &amp; Priestly Crisis</image:title>
+      <image:caption>Deuteronomy 21:23; Mark 14:61–64; Acts 6:13–14; 7:55–58; Galatians 3:13</image:caption>
+    </image:image>
   </url>
   <url>
     <loc>https://testamentarchive.org/research/saul-and-paul-dual-semitic-roman-naming-rather-than-a-conversion-name-change-005/</loc>
     <lastmod>2026-12-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.88</priority>
+    <image:image>
+      <image:loc>https://testamentarchive.org/og/research/saul-and-paul-dual-semitic-roman-naming-rather-than-a-conversion-name-change-005.jpg</image:loc>
+      <image:title>Saul and Paul: Dual Semitic-Roman Naming Rather Than a Conversion Name-Change</image:title>
+      <image:caption>Acts 9:17–13:9; Colin J. Hemer (1989); G. H. R. Horsley, NewDocs; Keener (2013)</image:caption>
+    </image:image>
   </url>
   <url>
     <loc>https://testamentarchive.org/research/rabban-gamaliel-the-elder-pharisaic-akribeia-and-the-hillel-vs-shammai-zeal-para/</loc>
     <lastmod>2026-12-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.88</priority>
+    <image:image>
+      <image:loc>https://testamentarchive.org/og/research/rabban-gamaliel-the-elder-pharisaic-akribeia-and-the-hillel-vs-shammai-zeal-para.jpg</image:loc>
+      <image:title>Rabban Gamaliel the Elder, Pharisaic Akribeia, and the Hillel-vs.-Shammai Zeal Paradox</image:title>
+      <image:caption>Acts 5:34–39; 22:3; Josephus Vita 190–191; BJ 2.162; m. Sotah 9:15; Hengel (1991); Wright (2018)</image:caption>
+    </image:image>
   </url>
   <url>
     <loc>https://testamentarchive.org/research/rabban-gamaliel-first-century-evidence-vs-later-rabbinic-tradition/</loc>
     <lastmod>2026-12-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.88</priority>
+    <image:image>
+      <image:loc>https://testamentarchive.org/og/research/rabban-gamaliel-first-century-evidence-vs-later-rabbinic-tradition.jpg</image:loc>
+      <image:title>Historiographical Stratification of Gamaliel I: First-Century Witnesses, Rabbinic Memory, and School Hypotheses</image:title>
+      <image:caption>Version 2 stratification separating verified 1st-century Gamaliel evidence from post-70 rabbinic attributions and modern Hillel/Shammai school reconstructions.</image:caption>
+    </image:image>
   </url>
   <url>
     <loc>https://testamentarchive.org/research/historical-evidence-jesus-crucifixion-pontius-pilate-1-cor-15-creed/</loc>
     <lastmod>2026-12-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.88</priority>
+    <image:image>
+      <image:loc>https://testamentarchive.org/og/research/historical-evidence-jesus-crucifixion-pontius-pilate-1-cor-15-creed.jpg</image:loc>
+      <image:title>Historical and Early Creedal Anchors for Jesus' Execution Under Pontius Pilate and the Jerusalem Kerygma</image:title>
+      <image:caption>Version 2 historical anchor supporting Episode 01 Section F ('The Jesus Movement').</image:caption>
+    </image:image>
   </url>
   <url>
     <loc>https://testamentarchive.org/research/chronological-stratification-mishnah-tosefta-talmud-first-century/</loc>
     <lastmod>2026-12-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.88</priority>
+    <image:image>
+      <image:loc>https://testamentarchive.org/og/research/chronological-stratification-mishnah-tosefta-talmud-first-century.jpg</image:loc>
+      <image:title>Chronological Stratification of Mishnah, Tosefta, and Talmud in First-Century Research</image:title>
+      <image:caption>Version 2 methodological guardrail governing every rabbinic citation across Episode 01 (leather purity, artisan study, synagogue lashes, and capital stoning).</image:caption>
+    </image:image>
   </url>
   <url>
     <loc>https://testamentarchive.org/research/historicity-debate-over-saul-s-hereditary-roman-citizenship-and-tarsian-civic-id/</loc>
     <lastmod>2026-12-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.88</priority>
+    <image:image>
+      <image:loc>https://testamentarchive.org/og/research/historicity-debate-over-saul-s-hereditary-roman-citizenship-and-tarsian-civic-id.jpg</image:loc>
+      <image:title>Historicity Debate Over Saul's Hereditary Roman Citizenship and Tarsian Civic Identity</image:title>
+      <image:caption>Sherwin-White (1963), Hengel (1991), Riesner (1998), Keener (2014) vs. Stegemann (1987), Lentz (1993)</image:caption>
+    </image:image>
   </url>
   <url>
     <loc>https://testamentarchive.org/research/documented-relatives-vs-strictly-unknown-biographical-details-of-saul-s-family-0/</loc>
     <lastmod>2026-12-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.88</priority>
+    <image:image>
+      <image:loc>https://testamentarchive.org/og/research/documented-relatives-vs-strictly-unknown-biographical-details-of-saul-s-family-0.jpg</image:loc>
+      <image:title>Documented Relatives vs. Strictly Unknown Biographical Details of Saul's Family</image:title>
+      <image:caption>Acts 23:6, 16; Philippians 3:8; Jerome, De Viris Illustribus 5</image:caption>
+    </image:image>
   </url>
   <url>
     <loc>https://testamentarchive.org/research/strict-boundary-between-saul-s-recorded-persecution-actions-and-unproven-executi/</loc>
     <lastmod>2026-12-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.88</priority>
+    <image:image>
+      <image:loc>https://testamentarchive.org/og/research/strict-boundary-between-saul-s-recorded-persecution-actions-and-unproven-executi.jpg</image:loc>
+      <image:title>Strict Boundary Between Saul's Recorded Persecution Actions and Unproven Execution Assumptions</image:title>
+      <image:caption>Acts 7:58; 8:1–3; 22:4, 19–20; 26:10–11; Gal 1:13; Josephus AJ 20.200–202</image:caption>
+    </image:image>
   </url>
   <url>
     <loc>https://testamentarchive.org/research/animal-hides-ancient-tanning-and-pharisaic-ritual-purity-laws-010/</loc>
     <lastmod>2026-12-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.88</priority>
+    <image:image>
+      <image:loc>https://testamentarchive.org/og/research/animal-hides-ancient-tanning-and-pharisaic-ritual-purity-laws-010.jpg</image:loc>
+      <image:title>Animal Hides, Ancient Tanning, and Pharisaic Ritual Purity Laws</image:title>
+      <image:caption>Leviticus 11:7–8, 32, 39–40; Acts 9:43; Mishnah Kelim 26:5; Hock (1980); Magness (2011)</image:caption>
+    </image:image>
   </url>
   <url>
     <loc>https://testamentarchive.org/research/tarsus-as-a-free-roman-civitas-and-philosophical-metropolis-in-the-early-first-c/</loc>
     <lastmod>2026-12-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.88</priority>
+    <image:image>
+      <image:loc>https://testamentarchive.org/og/research/tarsus-as-a-free-roman-civitas-and-philosophical-metropolis-in-the-early-first-c.jpg</image:loc>
+      <image:title>Tarsus as a Free Roman Civitas and Philosophical Metropolis in the Early First Century AD</image:title>
+      <image:caption>Strabo, Geography 14.5.12–15; Galatians 1:21; Acts 21:39; Zoroğlu (1995)</image:caption>
+    </image:image>
   </url>
   <url>
     <loc>https://testamentarchive.org/research/documentary-reconstruction-boundaries-for-episode-01-unreal-engine-5-7-blender-s/</loc>
     <lastmod>2026-12-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.88</priority>
+    <image:image>
+      <image:loc>https://testamentarchive.org/og/research/documentary-reconstruction-boundaries-for-episode-01-unreal-engine-5-7-blender-s.jpg</image:loc>
+      <image:title>Archaeological Costume, Architecture, and Visual Reconstruction Methodology for First-Century Tarsus and Judea</image:title>
+      <image:caption>Yadin (1963); Sheffer &amp; Granger-Taylor (1994); Zoroğlu (1995); Testament Archive Governance v2.2</image:caption>
+    </image:image>
   </url>
   <url>
     <loc>https://testamentarchive.org/research/competing-interpretations-of-acts-22-3-was-saul-raised-in-tarsus-or-jerusalem-01/</loc>
     <lastmod>2026-12-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.88</priority>
+    <image:image>
+      <image:loc>https://testamentarchive.org/og/research/competing-interpretations-of-acts-22-3-was-saul-raised-in-tarsus-or-jerusalem-01.jpg</image:loc>
+      <image:title>Competing Interpretations of Acts 22:3: Was Saul Raised in Tarsus or Jerusalem?</image:title>
+      <image:caption>W. C. van Unnik (1962); Hengel (1991) pp. 18–39 vs. Porter (2016); Murphy-O'Connor (1996); Keener (2015)</image:caption>
+    </image:image>
   </url>
   <url>
     <loc>https://testamentarchive.org/research/acts-26-10-katenegka-psephon-cast-my-vote-greek-lexical-analysis/</loc>
     <lastmod>2026-12-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.88</priority>
+    <image:image>
+      <image:loc>https://testamentarchive.org/og/research/acts-26-10-katenegka-psephon-cast-my-vote-greek-lexical-analysis.jpg</image:loc>
+      <image:title>Contextual and Lexical Analysis of Katēnegka Psēphon in Acts 26:10</image:title>
+      <image:caption>Version 2 focused philological claim treating literal vs. idiomatic translations of katēnegka psēphon, the plural autōn, and why Great Sanhedrin membership is historically unwarranted.</image:caption>
+    </image:image>
   </url>
   <url>
     <loc>https://testamentarchive.org/research/legal-basis-of-the-high-priest-s-letters-to-the-synagogues-of-damascus-acts-9-1/</loc>
     <lastmod>2026-12-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.88</priority>
+    <image:image>
+      <image:loc>https://testamentarchive.org/og/research/legal-basis-of-the-high-priest-s-letters-to-the-synagogues-of-damascus-acts-9-1.jpg</image:loc>
+      <image:title>Legal Basis of the High Priest's Letters to the Synagogues of Damascus (Acts 9:1–2)</image:title>
+      <image:caption>Acts 9:1–2; 22:5; Gal 1:17; Josephus AJ 14.190–195; Hengel (1991) pp. 80–84 vs. Fredriksen (2017)</image:caption>
+    </image:image>
   </url>
   <url>
     <loc>https://testamentarchive.org/research/competing-historical-hypotheses-for-how-saul-s-family-acquired-hereditary-roman/</loc>
     <lastmod>2026-12-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.88</priority>
+    <image:image>
+      <image:loc>https://testamentarchive.org/og/research/competing-historical-hypotheses-for-how-saul-s-family-acquired-hereditary-roman.jpg</image:loc>
+      <image:title>Competing Historical Hypotheses for How Saul's Family Acquired Hereditary Roman Citizenship</image:title>
+      <image:caption>Philo Legat. 155; Hengel (1991) pp. 6–15; Murphy-O'Connor (1996); Riesner (1998); Wright (2018)</image:caption>
+    </image:image>
   </url>
   <url>
     <loc>https://testamentarchive.org/research/sk-nopoios-material-investigation-leather-tent-stitching-vs-cilician-goat-hair-c/</loc>
     <lastmod>2026-12-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.88</priority>
+    <image:image>
+      <image:loc>https://testamentarchive.org/og/research/sk-nopoios-material-investigation-leather-tent-stitching-vs-cilician-goat-hair-c.jpg</image:loc>
+      <image:title>Skēnopoios Material Investigation: Leather Tent-Stitching vs. Cilician Goat-Hair Cloth (Cilicium)</image:title>
+      <image:caption>John Chrysostom PG 62.622 / PG 50.491; Origen; Hock (1980) pp. 20–25; van Driel-Murray (1990); Pliny NH 8.76 (cf. Pollux 7.189 Attic theatrical contrast)</image:caption>
+    </image:image>
   </url>
   <url>
     <loc>https://testamentarchive.org/research/dispensational-distinction-between-national-israel-s-covenants-and-the-church-as/</loc>
     <lastmod>2026-12-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.88</priority>
+    <image:image>
+      <image:loc>https://testamentarchive.org/og/research/dispensational-distinction-between-national-israel-s-covenants-and-the-church-as.jpg</image:loc>
+      <image:title>Dispensational Distinction Between National Israel's Covenants and the Church as the Body of Christ</image:title>
+      <image:caption>Synthesized from Gen 15:17–21; Rom 11:25–29; Eph 2–3; L. S. Chafer, Grace (1922), pp. 15–18, 42–63</image:caption>
+    </image:image>
   </url>
   <url>
     <loc>https://testamentarchive.org/research/theological-significance-of-saul-s-pre-conversion-blamelessness-under-the-law-vs/</loc>
     <lastmod>2026-12-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.88</priority>
+    <image:image>
+      <image:loc>https://testamentarchive.org/og/research/theological-significance-of-saul-s-pre-conversion-blamelessness-under-the-law-vs.jpg</image:loc>
+      <image:title>Theological Significance of Saul's Pre-Conversion Blamelessness Under the Law vs. Surpassing Grace in Christ</image:title>
+      <image:caption>Philippians 3:6–9; Galatians 1:13–16; 2:16–21; Chafer, Grace (1922) pp. 15–18, 74–78</image:caption>
+    </image:image>
   </url>
   <url>
     <loc>https://testamentarchive.org/people/strabo-of-amaseia/</loc>
     <lastmod>2026-12-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.88</priority>
+    <image:image>
+      <image:loc>https://testamentarchive.org/og/people/strabo-of-amaseia.jpg</image:loc>
+      <image:title>Strabo of Amaseia (c. 64 BC – c. AD 24)</image:title>
+      <image:caption>Anatolian Greek geographer from Pontus whose 17-book Geographica (completed under Augustus and early Tiberius, right during Saul's youth!) provides our most detailed eyewitness-era account of Tarsus's Cydnus River, Rhegm</image:caption>
+    </image:image>
   </url>
   <url>
     <loc>https://testamentarchive.org/people/king-aretas-iv-philopatris/</loc>
     <lastmod>2026-12-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.88</priority>
+    <image:image>
+      <image:loc>https://testamentarchive.org/og/people/king-aretas-iv-philopatris.jpg</image:loc>
+      <image:title>King Aretas IV Philopatris (Reigned 9 BC – AD 40)</image:title>
+      <image:caption>Ruler of the Nabataean Kingdom from 9 BC to AD 40 from his capital at Petra, controlling caravan arteries from Hegra in northern Arabia to the Hauran and Damascus oasis. Defeated Tetrarch Herod Antipas in AD 36 after Ant</image:caption>
+    </image:image>
   </url>
   <url>
     <loc>https://testamentarchive.org/people/joseph-bar-caiaphas/</loc>
     <lastmod>2026-12-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.88</priority>
+    <image:image>
+      <image:loc>https://testamentarchive.org/og/people/joseph-bar-caiaphas.jpg</image:loc>
+      <image:title>Joseph bar Caiaphas (1st Century BC – c. AD 46 (High Priest AD 18–36/37))</image:title>
+      <image:caption>Appointed Jewish High Priest by Roman Prefect Valerius Gratus in AD 18 and deposed by Syrian Legate Lucius Vitellius at Passover AD 36 or 37 (Josephus AJ 18.35, 95). His remarkably long eighteen-year pontificate spanned </image:caption>
+    </image:image>
   </url>
   <url>
     <loc>https://testamentarchive.org/people/gamaliel-the-elder-rabban-gamaliel-i/</loc>
     <lastmod>2026-12-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.88</priority>
+    <image:image>
+      <image:loc>https://testamentarchive.org/og/people/gamaliel-the-elder-rabban-gamaliel-i.jpg</image:loc>
+      <image:title>Gamaliel the Elder (Rabban Gamaliel I) (Active c. AD 20 – AD 50)</image:title>
+      <image:caption>Preeminent first-century Pharisaic teacher in Jerusalem, honored by all the people (Acts 5:34) and teacher of Saul of Tarsus (Acts 22:3). First-century historian Flavius Josephus independently confirms the prestige and l</image:caption>
+    </image:image>
   </url>
   <url>
     <loc>https://testamentarchive.org/people/pontius-pilate/</loc>
     <lastmod>2026-12-03</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.88</priority>
+    <image:image>
+      <image:loc>https://testamentarchive.org/og/people/pontius-pilate.jpg</image:loc>
+      <image:title>Pontius Pilate (Pontius Pilatus) (Prefect of Judea AD 26 – AD 36/37 (exact birth &amp; death dates unknown))</image:title>
+      <image:caption>Roman equestrian governor (praefectus Iudaeae) appointed under Emperor Tiberius in AD 26, governing from the coastal administrative capital of Caesarea Maritima while traveling to Jerusalem with auxiliary cohorts during </image:caption>
+    </image:image>
   </url>
   <url>
     <loc>https://testamentarchive.org/people/stephen-of-jerusalem/</loc>
     <lastmod>2026-12-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.88</priority>
+    <image:image>
+      <image:loc>https://testamentarchive.org/og/people/stephen-of-jerusalem.jpg</image:loc>
+      <image:title>Stephen of Jerusalem (Died c. AD 31/32 – 35 in Jerusalem)</image:title>
+      <image:caption>Hellenistic Jewish believer chosen at the head of the Seven in Jerusalem (Acts 6:5) whose proclamation in the Greek-speaking Freedmen/Cilician synagogue milieu provoked formal charges regarding the Temple and Mosaic cust</image:caption>
+    </image:image>
   </url>
   <url>
     <loc>https://testamentarchive.org/people/paul-of-tarsus/</loc>
     <lastmod>2026-12-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.88</priority>
+    <image:image>
+      <image:loc>https://testamentarchive.org/og/people/paul-of-tarsus.jpg</image:loc>
+      <image:title>Saul of Tarsus (Paul the Apostle) (c. AD 5/10 – c. AD 64/67)</image:title>
+      <image:caption>Born into a Greek-speaking Jewish family of the tribe of Benjamin in Tarsus of Cilicia Pedias possessing hereditary Roman citizenship (civitas Romana), Saul trained in Pharisaic Torah exactness (akribeia) under Gamaliel </image:caption>
+    </image:image>
   </url>
   <url>
     <loc>https://testamentarchive.org/people/flavius-josephus-yosef-ben-matityahu/</loc>
     <lastmod>2026-12-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.88</priority>
+    <image:image>
+      <image:loc>https://testamentarchive.org/og/people/flavius-josephus-yosef-ben-matityahu.jpg</image:loc>
+      <image:title>Flavius Josephus (Yosef ben Matityahu) (AD 37 – c. AD 100)</image:title>
+      <image:caption>Born into an aristocratic priestly family in Jerusalem in AD 37, Josephus authored The Jewish War, Jewish Antiquities, Life (Vita), and Against Apion in Flavian Rome—preserving indispensable primary records of Roman-Jewi</image:caption>
+    </image:image>
   </url>
   <url>
     <loc>https://testamentarchive.org/people/john-chrysostom-of-antioch/</loc>
     <lastmod>2026-12-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.88</priority>
+    <image:image>
+      <image:loc>https://testamentarchive.org/og/people/john-chrysostom-of-antioch.jpg</image:loc>
+      <image:title>John Chrysostom of Antioch (c. AD 347 – AD 407)</image:title>
+      <image:caption>Born and educated in Syrian Antioch—barely 120 miles across the Gulf of Issus from Tarsus—Chrysostom spoke native Syrian-Cilician Greek and repeatedly glossed Paul's craft (skēnopoios) as skytotomos ('leather-cutter') wo</image:caption>
+    </image:image>
   </url>
   <url>
     <loc>https://testamentarchive.org/places/antiocheia-epi-daphnei-syrian-antioch-antakya-hatay-province/</loc>
     <lastmod>2026-12-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.85</priority>
+    <image:image>
+      <image:loc>https://testamentarchive.org/og/places/antiocheia-epi-daphnei-syrian-antioch-antakya-hatay-province.jpg</image:loc>
+      <image:title>Antiocheia epi Daphnei (Syrian Antioch) (Antakya (Hatay Province))</image:title>
+      <image:caption>Princeton excavations (1932–1939) &amp; modern Hatay surveys document the Herodian/Tiberian colonnaded main street beneath modern Kurtuluş Caddesi, Roman bridges, aqueducts, and rich mosaic villas.</image:caption>
+    </image:image>
   </url>
   <url>
     <loc>https://testamentarchive.org/places/caesarea-maritima-stratonos-pyrgos-caesarea/</loc>
     <lastmod>2026-12-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.85</priority>
+    <image:image>
+      <image:loc>https://testamentarchive.org/og/places/caesarea-maritima-stratonos-pyrgos-caesarea.jpg</image:loc>
+      <image:title>Caesarea Maritima / Stratonos Pyrgos (Caesarea)</image:title>
+      <image:caption>Herodian hydraulic concrete harbor (Sebastos), Promontory Palace/Praetorium, Roman theater yielding the limestone Pontius Pilate Inscription, and hippodrome.</image:caption>
+    </image:image>
   </url>
   <url>
     <loc>https://testamentarchive.org/places/damaskos-damascus-damascus/</loc>
     <lastmod>2026-12-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.85</priority>
+    <image:image>
+      <image:loc>https://testamentarchive.org/og/places/damaskos-damascus-damascus.jpg</image:loc>
+      <image:title>Damaskos (Damascus) (Damascus)</image:title>
+      <image:caption>Preserves the 1,500m Roman east-west Decumanus Maximus ('Via Recta' / Straight Street), Bab Sharqi Roman eastern triple gate, Temple of Jupiter Damascenus temenos walls, and excavated Roman arch (~4.5m below street grade</image:caption>
+    </image:image>
   </url>
   <url>
     <loc>https://testamentarchive.org/places/hegra-hijra-mada-in-salih-al-ula/</loc>
     <lastmod>2026-12-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.85</priority>
+    <image:image>
+      <image:loc>https://testamentarchive.org/og/places/hegra-hijra-mada-in-salih-al-ula.jpg</image:loc>
+      <image:title>Hegra (Hijra) (Mada'in Salih / Al-Ula)</image:title>
+      <image:caption>Over 110 monumental rock-cut tombs, many bearing dated Nabataean Aramaic legal inscriptions naming strategoi/prefects under King Aretas IV.</image:caption>
+    </image:image>
   </url>
   <url>
     <loc>https://testamentarchive.org/places/hierosolyma-yerushalayim-jerusalem-jerusalem/</loc>
     <lastmod>2026-12-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.85</priority>
+    <image:image>
+      <image:loc>https://testamentarchive.org/og/places/hierosolyma-yerushalayim-jerusalem-jerusalem.jpg</image:loc>
+      <image:title>Hierosolyma / Yerushalayim (Jerusalem) (Jerusalem)</image:title>
+      <image:caption>Extensive 1st-century BC/AD excavations: Herodian Temple Mount enclosure &amp; Robinson's/Wilson's arches, Southern Hulda steps &amp; miqva'ot, Theodotos Synagogue inscription (City of David), Temple Soreg Greek warning stone, C</image:caption>
+    </image:image>
   </url>
   <url>
     <loc>https://testamentarchive.org/places/ioppe-yafo-joppa-jaffa-tel-aviv-yafo/</loc>
     <lastmod>2026-12-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.85</priority>
+    <image:image>
+      <image:loc>https://testamentarchive.org/og/places/ioppe-yafo-joppa-jaffa-tel-aviv-yafo.jpg</image:loc>
+      <image:title>Ioppe / Yafo (Joppa) (Jaffa (Tel Aviv-Yafo))</image:title>
+      <image:caption>Natural reef-ringed harbor serving Jerusalem (~35 miles inland) alongside Hellenistic-Roman coastal industrial installations.</image:caption>
+    </image:image>
   </url>
   <url>
     <loc>https://testamentarchive.org/places/kilikia-cilicia-pedias-cilicia-tracheia-ukurova-plain-rough-cilicia-mersin-adana/</loc>
     <lastmod>2026-12-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.85</priority>
+    <image:image>
+      <image:loc>https://testamentarchive.org/og/places/kilikia-cilicia-pedias-cilicia-tracheia-ukurova-plain-rough-cilicia-mersin-adana.jpg</image:loc>
+      <image:title>Kilikia (Cilicia Pedias &amp; Cilicia Tracheia) (Çukurova Plain &amp; Rough Cilicia (Mersin/Adana))</image:title>
+      <image:caption>Divided starkly between fertile alluvial Cilicia Pedias (flax/linen, grain, Tarsus) and rugged Taurus highlands of Cilicia Tracheia (timber, shaggy goat herds yielding cilicium hair-cloth).</image:caption>
+    </image:image>
   </url>
   <url>
     <loc>https://testamentarchive.org/places/kilikiai-pylai-pylae-ciliciae-cilician-gates-g-lek-bo-az-taurus-mountains-mersin/</loc>
     <lastmod>2026-12-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.85</priority>
+    <image:image>
+      <image:loc>https://testamentarchive.org/og/places/kilikiai-pylai-pylae-ciliciae-cilician-gates-g-lek-bo-az-taurus-mountains-mersin.jpg</image:loc>
+      <image:title>Kilikiai Pylai / Pylae Ciliciae (Cilician Gates) (Gülek Boğazı (Taurus Mountains, Mersin/Adana))</image:title>
+      <image:caption>Narrow limestone gorge carved along the Gökoluk stream (~1,050m elevation) preserving ancient rock-cut wheel-road scarps and Roman imperial milestones.</image:caption>
+    </image:image>
   </url>
   <url>
     <loc>https://testamentarchive.org/places/paneas-caesarea-philippi-banias-golan-mount-hermon/</loc>
     <lastmod>2026-12-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.85</priority>
+    <image:image>
+      <image:loc>https://testamentarchive.org/og/places/paneas-caesarea-philippi-banias-golan-mount-hermon.jpg</image:loc>
+      <image:title>Paneas / Caesarea Philippi (Banias (Golan / Mount Hermon))</image:title>
+      <image:caption>Sanctuary of Pan grotto, Herodian-Augusteum palace/temple complex, and Roman road junction climbing past Mount Hermon's southern flank toward Damascus.</image:caption>
+    </image:image>
   </url>
   <url>
     <loc>https://testamentarchive.org/places/reqem-petra-wadi-musa-petra/</loc>
     <lastmod>2026-12-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.85</priority>
+    <image:image>
+      <image:loc>https://testamentarchive.org/og/places/reqem-petra-wadi-musa-petra.jpg</image:loc>
+      <image:title>Reqem / Petra (Wadi Musa / Petra)</image:title>
+      <image:caption>Colonnaded street, Qasr al-Bint temple (Aretas IV era), Great Temple complex, hydraulic Siq engineering, and rock-cut royal facades.</image:caption>
+    </image:image>
   </url>
   <url>
     <loc>https://testamentarchive.org/places/seleukeia-pieria-evlik-samanda-hatay/</loc>
     <lastmod>2026-12-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.85</priority>
+    <image:image>
+      <image:loc>https://testamentarchive.org/og/places/seleukeia-pieria-evlik-samanda-hatay.jpg</image:loc>
+      <image:title>Seleukeia Pieria (Çevlik / Samandağ (Hatay))</image:title>
+      <image:caption>Silted inner harbor basin, Hellenistic-Roman breakwaters, market gate, and monumental Vespasian/Titus rock-cut flood diversion tunnel.</image:caption>
+    </image:image>
   </url>
   <url>
     <loc>https://testamentarchive.org/places/tarsos-antiochia-ad-cydnum-tarsus-tarsus-mersin-province/</loc>
     <lastmod>2026-12-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.85</priority>
+    <image:image>
+      <image:loc>https://testamentarchive.org/og/places/tarsos-antiochia-ad-cydnum-tarsus-tarsus-mersin-province.jpg</image:loc>
+      <image:title>Tarsos / Antiochia ad Cydnum (Tarsus) (Tarsus (Mersin Province))</image:title>
+      <image:caption>Excavations at Gözlükule Mound (Goldman 1934–1949; Özyar / Boğaziçi Univ. 2001–present) reveal Hellenistic-Roman domestic/workshop levels; Cumhuriyet Alanı ('Antik Yol', Zoroğlu 1993+) exposes a 6.5m-wide polygonal basal</image:caption>
+    </image:image>
   </url>
   <url>
     <loc>https://testamentarchive.org/events/pompey-s-reorganization-of-cilicia-syria-capture-of-jerusalem/</loc>
     <lastmod>2026-12-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.85</priority>
+    <image:image>
+      <image:loc>https://testamentarchive.org/og/events/pompey-s-reorganization-of-cilicia-syria-capture-of-jerusalem.jpg</image:loc>
+      <image:title>Pompey's Reorganization of Cilicia, Syria &amp; Capture of Jerusalem (67 – 63 BC)</image:title>
+      <image:caption>Pompey clears Cilician piracy, establishes Tarsus as capital of reorganized Cilicia, annexes Syria as a Roman province, and brings Judean captives to Rome—whose subsequent manumission created a substantial community of R</image:caption>
+    </image:image>
   </url>
   <url>
     <loc>https://testamentarchive.org/events/mark-antony-grants-tarsus-free-tax-exempt-civic-status-civitas-libera/</loc>
     <lastmod>2026-12-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.85</priority>
+    <image:image>
+      <image:loc>https://testamentarchive.org/og/events/mark-antony-grants-tarsus-free-tax-exempt-civic-status-civitas-libera.jpg</image:loc>
+      <image:title>Mark Antony Grants Tarsus Free &amp; Tax-Exempt Civic Status (Civitas Libera) (42 – 41 BC)</image:title>
+      <image:caption>Following Philippi, Mark Antony makes Tarsus a free, autonomous, tax-exempt city (civitas libera et immunis), later reinforced under Augustus through his Stoic tutor Athenodorus Cananites.</image:caption>
+    </image:image>
   </url>
   <url>
     <loc>https://testamentarchive.org/events/high-priesthood-of-joseph-bar-caiaphas-in-jerusalem/</loc>
     <lastmod>2026-12-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.85</priority>
+    <image:image>
+      <image:loc>https://testamentarchive.org/og/events/high-priesthood-of-joseph-bar-caiaphas-in-jerusalem.jpg</image:loc>
+      <image:title>High Priesthood of Joseph bar Caiaphas in Jerusalem (AD 18 – AD 36/37)</image:title>
+      <image:caption>Eighteen-year tenure of High Priest Joseph Caiaphas over the Herodian Temple and Jerusalem Sanhedrin, encompassing the execution of Jesus under Pontius Pilate, early apostolic hearings, and the window for Saul's persecut</image:caption>
+    </image:image>
   </url>
   <url>
     <loc>https://testamentarchive.org/events/disputation-in-the-freedmen-s-synagogue-martyrdom-of-stephen/</loc>
     <lastmod>2026-12-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.85</priority>
+    <image:image>
+      <image:loc>https://testamentarchive.org/og/events/disputation-in-the-freedmen-s-synagogue-martyrdom-of-stephen.jpg</image:loc>
+      <image:title>Disputation in the Freedmen's Synagogue &amp; Martyrdom of Stephen (c. AD 31/32 – 35)</image:title>
+      <image:caption>Debate erupts in Jerusalem's Greek-speaking synagogue of Freedmen and Cilicians (Acts 6:9), leading to Stephen's stoning outside the walls while the young man (neanias) Saul guards the witnesses' cloaks and approves his </image:caption>
+    </image:image>
   </url>
   <url>
     <loc>https://testamentarchive.org/events/saul-s-high-priestly-commission-march-toward-damascus/</loc>
     <lastmod>2026-12-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.85</priority>
+    <image:image>
+      <image:loc>https://testamentarchive.org/og/events/saul-s-high-priestly-commission-march-toward-damascus.jpg</image:loc>
+      <image:title>Saul's High-Priestly Commission &amp; March Toward Damascus (c. AD 31/32 – 36 (Strictly Pre-AD 37/40))</image:title>
+      <image:caption>Armed with letters from the Jerusalem High Priest to the synagogues of Damascus, Saul journeys ~135–150 miles north across either the Galilee/Paneas highway or the Jordan Rift/Decapolis corridor—closing Episode 01 on the</image:caption>
+    </image:image>
   </url>
   <url>
     <loc>https://testamentarchive.org/events/paul-s-rope-basket-escape-from-damascus-under-ethnarch-of-king-aretas-iv/</loc>
     <lastmod>2026-12-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.85</priority>
+    <image:image>
+      <image:loc>https://testamentarchive.org/og/events/paul-s-rope-basket-escape-from-damascus-under-ethnarch-of-king-aretas-iv.jpg</image:loc>
+      <image:title>Paul's Rope-Basket Escape from Damascus Under Ethnarch of King Aretas IV (c. AD 34 – AD 39 (Hard Terminus Ante Quem: AD 40))</image:title>
+      <image:caption>After returning from Nabataean Arabia to Damascus, Paul evades arrest by the ethnarch of King Aretas IV when disciples lower him in a woven rope basket (sarganē) through a window in the city wall.</image:caption>
+    </image:image>
   </url>
   <url>
     <loc>https://testamentarchive.org/topics/the-acts-22-3-majuscule-syntax-test-gamaliel-s-pharisaic-akribeia/</loc>
     <lastmod>2026-12-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.90</priority>
+    <image:image>
+      <image:loc>https://testamentarchive.org/og/topics/the-acts-22-3-majuscule-syntax-test-gamaliel-s-pharisaic-akribeia.jpg</image:loc>
+      <image:title>The Acts 22:3 Majuscule Syntax Test &amp; Gamaliel's Pharisaic Akribeia</image:title>
+      <image:caption>Demonstrates how the absence of punctuation in first-century Greek scriptio continua creates a genuine 50/50 scholarly division over whether Saul grew up in Jerusalem from infancy or arrived from Tarsus as an adolescent—</image:caption>
+    </image:image>
   </url>
   <url>
     <loc>https://testamentarchive.org/topics/saul-and-paul-roman-dual-naming-vs-the-damascus-name-change-myth/</loc>
     <lastmod>2026-12-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.90</priority>
+    <image:image>
+      <image:loc>https://testamentarchive.org/og/topics/saul-and-paul-roman-dual-naming-vs-the-damascus-name-change-myth.jpg</image:loc>
+      <image:title>Saul and Paul: Roman Dual Naming vs. The Damascus Name-Change Myth</image:title>
+      <image:caption>Saul did not receive a new name 'Paul' at his Damascus Road conversion; as a Roman-citizen Diaspora Jew from Tarsus, he held both his Hebrew royal Benjaminite name (Sha'ul / Saulos) and his Latin cognomen (Paullus / Paul</image:caption>
+    </image:image>
   </url>
   <url>
     <loc>https://testamentarchive.org/topics/israel-the-law-the-dispensation-of-grace-theological-framework-charter/</loc>
     <lastmod>2026-12-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.90</priority>
+    <image:image>
+      <image:loc>https://testamentarchive.org/og/topics/israel-the-law-the-dispensation-of-grace-theological-framework-charter.jpg</image:loc>
+      <image:title>Israel, the Law &amp; the Dispensation of Grace: Theological Framework Charter</image:title>
+      <image:caption>Sets forth The Testament Archive's transparent theological framework: honoring biblical authority and distinguishing God's national covenant program for Israel under the Law from the revelation of the mystery—Jew and Gen</image:caption>
+    </image:image>
   </url>
   <url>
     <loc>https://testamentarchive.org/topics/sk-nopoios-portable-leather-tentmaking-second-temple-ritual-purity/</loc>
     <lastmod>2026-12-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.90</priority>
+    <image:image>
+      <image:loc>https://testamentarchive.org/og/topics/sk-nopoios-portable-leather-tentmaking-second-temple-ritual-purity.jpg</image:loc>
+      <image:title>Skēnopoios: Portable Leather Tentmaking &amp; Second Temple Ritual Purity</image:title>
+      <image:caption>Evaluates the three lexical readings of skēnopoios (Acts 18:3) alongside Levitical carcass-impurity law to show why stitching already-cured kosher leather hides—unlike foul raw-carcass tanning (bursi)—was portable across</image:caption>
+    </image:image>
   </url>
   <url>
     <loc>https://testamentarchive.org/sources/ross-burns-damascus-a-history-2nd-ed-damascus/</loc>
     <lastmod>2026-12-02</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.80</priority>
+    <image:image>
+      <image:loc>https://testamentarchive.org/og/sources/ross-burns-damascus-a-history-2nd-ed-damascus.jpg</image:loc>
+      <image:title>Ross Burns — Damascus: A History (2nd ed.)</image:title>
+      <image:caption>Documents the alignment, depth (~4.5m below modern grade), and Severan rebuilding phases of Damascus's Roman Via Recta.</image:caption>
+    </image:image>
   </url>
   <url>
     <loc>https://testamentarchive.org/sources/ciip-ii-1277-pontius-pilate-tiberieum-inscription/</loc>
     <lastmod>2026-12-03</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.80</priority>
+    <image:image>
+      <image:loc>https://testamentarchive.org/og/sources/ciip-ii-1277-pontius-pilate-tiberieum-inscription.jpg</image:loc>
+      <image:title>Walter Ameling, Hannah M. Cotton, Werner Eck, Benjamin Isaac, Alla Kushnir-Stein, Haggai Misgav, Jonathan Price &amp; Ada Yardeni (eds.) — Corpus Inscriptionum Iudaeae/Palaestinae (CIIP), Vol. II: Caesarea and the Middle Coast</image:title>
+      <image:caption>Provides definitive measurements (82 × 65 × 20 cm; letter heights 6.5 cm, 6.0 cm, 4.5 cm, 3.0 cm), apex marks over E, and complete bibliography on Pilate's equestrian prefecture.</image:caption>
+    </image:image>
   </url>
   <url>
     <loc>https://testamentarchive.org/sources/hannah-m-cotton-leah-di-segni-werner-eck-et-al-eds-orig-clermont-ganneau-1871-we/</loc>
     <lastmod>2026-12-02</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.80</priority>
+    <image:image>
+      <image:loc>https://testamentarchive.org/og/sources/hannah-m-cotton-leah-di-segni-werner-eck-et-al-eds-orig-clermont-ganneau-1871-we.jpg</image:loc>
+      <image:title>Hannah M. Cotton, Leah Di Segni, Werner Eck et al. (eds.); orig. Clermont-Ganneau (1871) &amp; Weill (1920) — Corpus Inscriptionum Iudaeae/Palaestinae (CIIP) Vol. I, Part 1: Jerusalem, Nos. 2 &amp; 9</image:title>
+      <image:caption>Two pre-AD 70 Jerusalem stones directly illuminating Episode 1: (1) a Greek-speaking Jerusalem synagogue founded by an Italian Roman-freedman priestly family (Vettenus) for Diaspora visitors (parallel to Acts 6:9), and (</image:caption>
+    </image:image>
   </url>
   <url>
     <loc>https://testamentarchive.org/sources/antonio-frova-1961-iscrizione-di-ponzio-pilato-cesarea/</loc>
     <lastmod>2026-12-03</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.80</priority>
+    <image:image>
+      <image:loc>https://testamentarchive.org/og/sources/antonio-frova-1961-iscrizione-di-ponzio-pilato-cesarea.jpg</image:loc>
+      <image:title>Antonio Frova (Missione Archeologica Italiana a Cesarea Marittima) — L'iscrizione di Ponzio Pilato a Cesarea</image:title>
+      <image:caption>First and sole monumental Latin inscription naming Pontius Pilate in situ in Roman Judea, establishing his exact equestrian rank as praefectus Iudaeae (AD 26–36).</image:caption>
+    </image:image>
   </url>
   <url>
     <loc>https://testamentarchive.org/sources/prof-hetty-goldman-bryn-mawr-prof-asl-zyar-bo-azi-i-university-excavations-at-g/</loc>
     <lastmod>2026-12-02</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.80</priority>
+    <image:image>
+      <image:loc>https://testamentarchive.org/og/sources/prof-hetty-goldman-bryn-mawr-prof-asl-zyar-bo-azi-i-university-excavations-at-g.jpg</image:loc>
+      <image:title>Prof. Hetty Goldman (Bryn Mawr) &amp; Prof. Aslı Özyar (Boğaziçi University) — Excavations at Gözlükule, Tarsus, Vol. I: The Hellenistic and Roman Periods (+ Boğaziçi Univ. Reports)</image:title>
+      <image:caption>Establishes 1st-century BC/AD ceramic, lamp, terracotta, and domestic workshop stratigraphy in Tarsus.</image:caption>
+    </image:image>
   </url>
   <url>
     <loc>https://testamentarchive.org/sources/zvi-greenhut-ronny-reich-israel-antiquities-authority-burial-cave-of-the-caiapha/</loc>
     <lastmod>2026-12-02</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.80</priority>
+    <image:image>
+      <image:loc>https://testamentarchive.org/og/sources/zvi-greenhut-ronny-reich-israel-antiquities-authority-burial-cave-of-the-caiapha.jpg</image:loc>
+      <image:title>Zvi Greenhut &amp; Ronny Reich (Israel Antiquities Authority) — Burial Cave of the Caiaphas Family &amp; Ossuary Inscriptions ('Atiqot Vol. 21)</image:title>
+      <image:caption>Material discovery from the family tomb of High Priest Joseph Caiaphas (AD 18–36), who presided over the Jerusalem council during Stephen's trial and Saul's Damascus mission if dated AD 33–36.</image:caption>
+    </image:image>
   </url>
   <url>
     <loc>https://testamentarchive.org/sources/prof-john-f-healey-university-of-manchester-the-nabataean-tomb-inscriptions-of-m/</loc>
     <lastmod>2026-12-02</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.80</priority>
+    <image:image>
+      <image:loc>https://testamentarchive.org/og/sources/prof-john-f-healey-university-of-manchester-the-nabataean-tomb-inscriptions-of-m.jpg</image:loc>
+      <image:title>Prof. John F. Healey (University of Manchester) — The Nabataean Tomb Inscriptions of Mada'in Salih (with CIS II 200 / Jaussen &amp; Savignac JSNab 7 for Tomb IGN 21)</image:title>
+      <image:caption>Establishes the primary epigraphic chronology of King Aretas IV Philopatris (9 BC–AD 40) and attests Nabataean military/provincial officials (hprk' = hipparch, held by Farwan father of Arus in IGN 21 / JSNab 7) parallel </image:caption>
+    </image:image>
   </url>
   <url>
     <loc>https://testamentarchive.org/sources/ya-akov-meshorer-hebrew-university-of-jerusalem-nabataean-coins-qedem-vol-3-abat/</loc>
     <lastmod>2026-12-02</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.80</priority>
+    <image:image>
+      <image:loc>https://testamentarchive.org/og/sources/ya-akov-meshorer-hebrew-university-of-jerusalem-nabataean-coins-qedem-vol-3-abat.jpg</image:loc>
+      <image:title>Ya'akov Meshorer (Hebrew University of Jerusalem) — Nabataean Coins (Qedem Vol. 3)</image:title>
+      <image:caption>Locks King Aretas IV's regnal dates (9 BC – AD 40) via dated royal issues.</image:caption>
+    </image:image>
   </url>
   <url>
     <loc>https://testamentarchive.org/sources/the-metropolitan-museum-of-art-department-of-greek-and-roman-art-metropolitan-mu/</loc>
     <lastmod>2026-12-02</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.80</priority>
+    <image:image>
+      <image:loc>https://testamentarchive.org/og/sources/the-metropolitan-museum-of-art-department-of-greek-and-roman-art-metropolitan-mu.jpg</image:loc>
+      <image:title>The Metropolitan Museum of Art, Department of Greek and Roman Art — Metropolitan Museum of Art Collection Records: Roman Military Diploma (23.160.32a, b), Judean Ossuary (X.248.11a, b) &amp; Iron Knife (03.24.13)</image:title>
+      <image:caption>Provides physical comparative evidence of hinged two-tablet Roman bronze citizenship certificates, Second Temple limestone secondary-burial ossuaries, and ancient iron cutting blades.</image:caption>
+    </image:image>
   </url>
   <url>
     <loc>https://testamentarchive.org/sources/yigael-yadin-avigail-sheffer-hero-granger-taylor-carol-van-driel-murray-cave-of/</loc>
     <lastmod>2026-12-02</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.80</priority>
+    <image:image>
+      <image:loc>https://testamentarchive.org/og/sources/yigael-yadin-avigail-sheffer-hero-granger-taylor-carol-van-driel-murray-cave-of.jpg</image:loc>
+      <image:title>Yigael Yadin; Avigail Sheffer &amp; Hero Granger-Taylor; Carol van Driel-Murray — Cave of Letters (Yadin 1963), Masada IV Textiles (1994) &amp; Vindolanda Roman Leather Tents (van Driel-Murray 1990)</image:title>
+      <image:caption>Establishes (1) authentic 1st-century Jewish dyed wool tunics with twin clavi and notched mantles, and (2) exact construction of Roman stitched goat-leather tents (tabernacula requiring ~70–80 skins with waterproofed fel</image:caption>
+    </image:image>
   </url>
   <url>
     <loc>https://testamentarchive.org/sources/prof-levent-zoro-lu-sel-uk-university-excavator-of-tarsus-cumhuriyet-alan-tarsus/</loc>
     <lastmod>2026-12-02</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.80</priority>
+    <image:image>
+      <image:loc>https://testamentarchive.org/og/sources/prof-levent-zoro-lu-sel-uk-university-excavator-of-tarsus-cumhuriyet-alan-tarsus.jpg</image:loc>
+      <image:title>Prof. Levent Zoroğlu (Selçuk University, Excavator of Tarsus Cumhuriyet Alanı) — Tarsus: Tarihi ve Tarihsel Anıtları [Tarsus: History and Historical Monuments]</image:title>
+      <image:caption>Documents the 6.5m-wide polygonal basalt carriageway, central stone sewer, and limestone colonnade stylobates of late Hellenistic / early Imperial Tarsus.</image:caption>
+    </image:image>
   </url>
   <url>
     <loc>https://testamentarchive.org/sources/paul-the-apostle-luke-1-corinthians-15-3-11-acts-2-22-36-3-1-4-10-12-5-29-32-act/</loc>
     <lastmod>2026-12-02</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.80</priority>
+    <image:image>
+      <image:loc>https://testamentarchive.org/og/sources/paul-the-apostle-luke-1-corinthians-15-3-11-acts-2-22-36-3-1-4-10-12-5-29-32-act.jpg</image:loc>
+      <image:title>Paul the Apostle &amp; Luke — 1 Corinthians 15:3–11 &amp; Acts 2:22–36; 3:1; 4:10–12; 5:29–32</image:title>
+      <image:caption>Establishes from the earliest surviving Christian text (a traditional Semitic-Greek creed received by Paul within years of the crucifixion) and Acts 2–5 the exact proclamation that birthed the Jerusalem Jesus movement—an</image:caption>
+    </image:image>
   </url>
   <url>
     <loc>https://testamentarchive.org/sources/paul-the-apostle-second-epistle-of-paul-to-the-corinthians-11-32-33/</loc>
     <lastmod>2026-12-02</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.80</priority>
+    <image:image>
+      <image:loc>https://testamentarchive.org/og/sources/paul-the-apostle-second-epistle-of-paul-to-the-corinthians-11-32-33.jpg</image:loc>
+      <image:title>Paul the Apostle — Second Epistle of Paul to the Corinthians</image:title>
+      <image:caption>Synchronizes Paul's early post-Damascus timeline directly with the reign of Nabataean King Aretas IV (d. AD 40).</image:caption>
+    </image:image>
   </url>
   <url>
     <loc>https://testamentarchive.org/sources/luke-acts-of-the-apostles-05-34-39/</loc>
     <lastmod>2026-12-02</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.80</priority>
+    <image:image>
+      <image:loc>https://testamentarchive.org/og/sources/luke-acts-of-the-apostles-05-34-39.jpg</image:loc>
+      <image:title>Luke — Acts of the Apostles</image:title>
+      <image:caption>Portrays Gamaliel I as an influential, non-violent Pharisaic legal authority inside the Sadducean-dominated Jerusalem council, sharpening the contrast with young Saul's militant zeal.</image:caption>
+    </image:image>
   </url>
   <url>
     <loc>https://testamentarchive.org/sources/luke-acts-of-the-apostles-08-09-02/</loc>
     <lastmod>2026-12-02</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.80</priority>
+    <image:image>
+      <image:loc>https://testamentarchive.org/og/sources/luke-acts-of-the-apostles-08-09-02.jpg</image:loc>
+      <image:title>Luke — Acts of the Apostles</image:title>
+      <image:caption>Links Stephen's Temple/Torah dispute directly to Diaspora Jews from Cilicia and Roman Freedmen (Libertinoi), while recording Saul's exact role (guarding garments, approving Stephen's death, house-to-house imprisonment, s</image:caption>
+    </image:image>
   </url>
   <url>
     <loc>https://testamentarchive.org/sources/luke-acts-of-the-apostles-09-18-03/</loc>
     <lastmod>2026-12-02</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.80</priority>
+    <image:image>
+      <image:loc>https://testamentarchive.org/og/sources/luke-acts-of-the-apostles-09-18-03.jpg</image:loc>
+      <image:title>Luke — Acts of the Apostles</image:title>
+      <image:caption>Proves 'Paul' was an existing Greco-Roman cognomen ('Saul, who is also Paul') rather than a Damascus name-change, and provides the sole explicit occupational noun (skēnopoios) for Paul's manual labor.</image:caption>
+    </image:image>
   </url>
   <url>
     <loc>https://testamentarchive.org/sources/luke-acts-of-the-apostles-16-26-11/</loc>
     <lastmod>2026-12-02</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.80</priority>
+    <image:image>
+      <image:loc>https://testamentarchive.org/og/sources/luke-acts-of-the-apostles-16-26-11.jpg</image:loc>
+      <image:title>Luke — Acts of the Apostles</image:title>
+      <image:caption>Provides the primary textual basis for Tarsian civic membership, Roman citizenship by birth, Gamaliel's tutelage, multi-generational Pharisaic family background, and a married sister with an adult/adolescent son living i</image:caption>
+    </image:image>
   </url>
   <url>
     <loc>https://testamentarchive.org/sources/moses-mark-paul-deuteronomy-leviticus-mark-galatians-rk-14-62/</loc>
     <lastmod>2026-12-02</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.80</priority>
+    <image:image>
+      <image:loc>https://testamentarchive.org/og/sources/moses-mark-paul-deuteronomy-leviticus-mark-galatians-rk-14-62.jpg</image:loc>
+      <image:title>Moses / Mark / Paul — Deuteronomy, Leviticus, Mark &amp; Galatians</image:title>
+      <image:caption>Explains from Saul's own later letter (Gal 3:13) why proclaiming a crucified man exalted to God's right hand (Mark 14:62; Acts 7:56) struck a Torah-zealous Pharisee as an intolerable contradiction of Deuteronomy 21:23.</image:caption>
+    </image:image>
   </url>
   <url>
     <loc>https://testamentarchive.org/sources/paul-the-apostle-epistle-of-paul-to-the-galatians-01-11-24/</loc>
     <lastmod>2026-12-02</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.80</priority>
+    <image:image>
+      <image:loc>https://testamentarchive.org/og/sources/paul-the-apostle-epistle-of-paul-to-the-galatians-01-11-24.jpg</image:loc>
+      <image:title>Paul the Apostle — Epistle of Paul to the Galatians</image:title>
+      <image:caption>Primary Tier-1 autobiographical testimony written under solemn oath (Gal 1:20) within ~15–20 years of the events.</image:caption>
+    </image:image>
   </url>
   <url>
     <loc>https://testamentarchive.org/sources/moses-book-of-leviticus-11-32-40/</loc>
     <lastmod>2026-12-02</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.80</priority>
+    <image:image>
+      <image:loc>https://testamentarchive.org/og/sources/moses-book-of-leviticus-11-32-40.jpg</image:loc>
+      <image:title>Moses — Book of Leviticus</image:title>
+      <image:caption>Establishes that while touching raw dead carcasses (nevelah, vv. 8, 39–40) imparted evening-long impurity and pig was unclean, finished skin/leather articles ('or) and goat-hair sackcloth (saq) from clean animals were st</image:caption>
+    </image:image>
   </url>
   <url>
     <loc>https://testamentarchive.org/sources/luke-3-1-2-tiberius-pilate-caiaphas-synchronism/</loc>
     <lastmod>2026-12-03</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.80</priority>
+    <image:image>
+      <image:loc>https://testamentarchive.org/og/sources/luke-3-1-2-tiberius-pilate-caiaphas-synchronism.jpg</image:loc>
+      <image:title>Luke (SBLGNT / NA28 Greek Text) — Gospel According to Luke</image:title>
+      <image:caption>Uses the exact general participle ἡγεμονεύοντος ('governing/acting as prefect') matching pre-Claudian Greek usage for Roman equestrian prefects alongside High Priest Caiaphas.</image:caption>
+    </image:image>
   </url>
   <url>
     <loc>https://testamentarchive.org/sources/paul-the-apostle-epistle-of-paul-to-the-philippians-03-04-08/</loc>
     <lastmod>2026-12-02</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.80</priority>
+    <image:image>
+      <image:loc>https://testamentarchive.org/og/sources/paul-the-apostle-epistle-of-paul-to-the-philippians-03-04-08.jpg</image:loc>
+      <image:title>Paul the Apostle — Epistle of Paul to the Philippians</image:title>
+      <image:caption>Our single most concentrated firsthand primary text on Saul's pre-Damascus lineage, linguistic-cultural alignment ('Hebrew of Hebrews'), sect ('Pharisee'), and motive ('zeal').</image:caption>
+    </image:image>
   </url>
   <url>
     <loc>https://testamentarchive.org/sources/paul-the-apostle-romans-2-corinthians-or-11-22/</loc>
     <lastmod>2026-12-02</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.80</priority>
+    <image:image>
+      <image:loc>https://testamentarchive.org/og/sources/paul-the-apostle-romans-2-corinthians-or-11-22.jpg</image:loc>
+      <image:title>Paul the Apostle — Romans &amp; 2 Corinthians</image:title>
+      <image:caption>Independently corroborates Benjaminite tribal identity while introducing the historical puzzle of why Paul endured three Roman lictor rod-beatings (tris erabdisthēn) despite Acts' portrait of Roman citizenship.</image:caption>
+    </image:image>
   </url>
   <url>
     <loc>https://testamentarchive.org/sources/john-chrysostom-of-antioch-c-ad-347-407-origen-of-alexandria-c-ad-185-253-homili/</loc>
     <lastmod>2026-12-02</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.80</priority>
+    <image:image>
+      <image:loc>https://testamentarchive.org/og/sources/john-chrysostom-of-antioch-c-ad-347-407-origen-of-alexandria-c-ad-185-253-homili.jpg</image:loc>
+      <image:title>John Chrysostom of Antioch (c. AD 347–407) &amp; Origen of Alexandria (c. AD 185–253) — Homiliae in Epistulam II ad Timotheum 4 &amp; De laudibus Sancti Pauli 4 (with Origen, Catena in Acta 18:3)</image:title>
+      <image:caption>Primary Eastern Greek patristic witness—written by Chrysostom in Syrian Antioch immediately bordering Cilicia—explicitly identifying Paul's skenopoios craft with cutting and sewing cured leather hides (skytotomos / skeno</image:caption>
+    </image:image>
   </url>
   <url>
     <loc>https://testamentarchive.org/sources/dio-cocceianus-chrysostomus-of-prusa-c-ad-40-c-115-dio-chrysostom-orationes-33-3/</loc>
     <lastmod>2026-12-02</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.80</priority>
+    <image:image>
+      <image:loc>https://testamentarchive.org/og/sources/dio-cocceianus-chrysostomus-of-prusa-c-ad-40-c-115-dio-chrysostom-orationes-33-3.jpg</image:loc>
+      <image:title>Dio Cocceianus Chrysostomus of Prusa (c. AD 40 – c. 115) — Dio Chrysostom, Orationes 33 &amp; 34 (First and Second Tarsian Orations)</image:title>
+      <image:caption>Crucial primary witness to Tarsus's textile industry AND to the 500-drachma timocratic wealth requirement for full Tarsian civic citizenship (politēs, Acts 21:39), showing full Tarsian citizens stood above impoverished d</image:caption>
+    </image:image>
   </url>
   <url>
     <loc>https://testamentarchive.org/sources/eusebius-sophronius-hieronymus-st-jerome-c-ad-347-420-jerome-de-viris-illustribu/</loc>
     <lastmod>2026-12-02</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.80</priority>
+    <image:image>
+      <image:loc>https://testamentarchive.org/og/sources/eusebius-sophronius-hieronymus-st-jerome-c-ad-347-420-jerome-de-viris-illustribu.jpg</image:loc>
+      <image:title>Eusebius Sophronius Hieronymus (St. Jerome, c. AD 347–420) — Jerome, De Viris Illustribus (On Illustrious Men) &amp; Commentary on Philemon</image:title>
+      <image:caption>Preserves a late-4th-century Palestinian folk tradition attempting to explain how a 'Hebrew of Hebrews' came to live in Tarsus.</image:caption>
+    </image:image>
   </url>
   <url>
     <loc>https://testamentarchive.org/sources/flavius-josephus-citing-decrees-of-julius-caesar-consul-lentulus-crus-lucius-ant/</loc>
     <lastmod>2026-12-02</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.80</priority>
+    <image:image>
+      <image:loc>https://testamentarchive.org/og/sources/flavius-josephus-citing-decrees-of-julius-caesar-consul-lentulus-crus-lucius-ant.jpg</image:loc>
+      <image:title>Flavius Josephus (citing decrees of Julius Caesar, Consul Lentulus Crus &amp; Lucius Antonius) — Flavius Josephus, Jewish Antiquities (Preserving Official Roman Legal Decrees)</image:title>
+      <image:caption>Provides indisputable Roman legal documentation that (1) Provincial Diaspora Jews held full hereditary Roman citizenship in Asia Minor by 49 BC while exempted from pagan military oaths/Sabbath violations, and (2) Rome le</image:caption>
+    </image:image>
   </url>
   <url>
     <loc>https://testamentarchive.org/sources/flavius-josephus-yosef-ben-matityahu-ad-37-c-100-flavius-josephus-antiquitates-j/</loc>
     <lastmod>2026-12-02</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.80</priority>
+    <image:image>
+      <image:loc>https://testamentarchive.org/og/sources/flavius-josephus-yosef-ben-matityahu-ad-37-c-100-flavius-josephus-antiquitates-j.jpg</image:loc>
+      <image:title>Flavius Josephus (Yosef ben Matityahu, AD 37 – c. 100) — Flavius Josephus, Antiquitates Judaicae (Jewish Antiquities)</image:title>
+      <image:caption>Establishes active Nabataean military mobilization on the Syrian-Judean border in AD 36–37 and the abrupt Roman stand-down upon Tiberius's death.</image:caption>
+    </image:image>
   </url>
   <url>
     <loc>https://testamentarchive.org/sources/flavius-josephus-flavius-josephus-jewish-antiquities-jewish-war-ital-law/</loc>
     <lastmod>2026-12-02</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.80</priority>
+    <image:image>
+      <image:loc>https://testamentarchive.org/og/sources/flavius-josephus-flavius-josephus-jewish-antiquities-jewish-war-ital-law.jpg</image:loc>
+      <image:title>Flavius Josephus — Flavius Josephus, Jewish Antiquities &amp; Jewish War</image:title>
+      <image:caption>Clarifies both Pharisaic devotion to ancestral traditions (Gal 1:14) AND the exact tension between Roman capital monopoly (John 18:31; AJ 20.202) and Temple-boundary / tumultuous stoning episodes (Acts 7:57–59).</image:caption>
+    </image:image>
   </url>
   <url>
     <loc>https://testamentarchive.org/sources/flavius-josephus-flavius-josephus-vita-the-life-of-flavius-josephus-190-191/</loc>
     <lastmod>2026-12-02</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.80</priority>
+    <image:image>
+      <image:loc>https://testamentarchive.org/og/sources/flavius-josephus-flavius-josephus-vita-the-life-of-flavius-josephus-190-191.jpg</image:loc>
+      <image:title>Flavius Josephus — Flavius Josephus, Vita (The Life of Flavius Josephus)</image:title>
+      <image:caption>First-century non-Christian eyewitness confirmation of the Jerusalem prestige of Gamaliel's family AND verbatim corroboration of the Greek technical term akribeia ('strict/accurate knowledge of ancestral law') used by Pa</image:caption>
+    </image:image>
   </url>
   <url>
     <loc>https://testamentarchive.org/sources/sir-frederic-g-kenyon-university-of-michigan-apis-the-chester-beatty-biblical-pa/</loc>
     <lastmod>2026-12-02</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.80</priority>
+    <image:image>
+      <image:loc>https://testamentarchive.org/og/sources/sir-frederic-g-kenyon-university-of-michigan-apis-the-chester-beatty-biblical-pa.jpg</image:loc>
+      <image:title>Sir Frederic G. Kenyon / University of Michigan APIS — The Chester Beatty Biblical Papyri, Fasciculus III Supplement: Pauline Epistles</image:title>
+      <image:caption>Earliest surviving physical multi-letter Pauline manuscript witness.</image:caption>
+    </image:image>
   </url>
   <url>
     <loc>https://testamentarchive.org/sources/4-maccabees-flavius-josephus-plutarch-danker-et-al-bdag-3rd-ed-2000-hellenistic/</loc>
     <lastmod>2026-12-02</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.80</priority>
+    <image:image>
+      <image:loc>https://testamentarchive.org/og/sources/4-maccabees-flavius-josephus-plutarch-danker-et-al-bdag-3rd-ed-2000-hellenistic.jpg</image:loc>
+      <image:title>4 Maccabees; Flavius Josephus; Plutarch; Danker et al. (BDAG, 3rd ed., 2000) — Hellenistic &amp; Imperial Greek Usage of Psēphon Pherein / Katapherein (4 Maccabees 15:26; Josephus, AJ 10.91; Plutarch; BDAG s.v. ψῆφος)</image:title>
+      <image:caption>Demonstrates lexically why Paul's phrase katēnegka psēphon in Acts 26:10 need not mean formal ordained membership on the Jerusalem Great Sanhedrin, while keeping literal voting in a local synagogue tribunal vs. idiomatic</image:caption>
+    </image:image>
   </url>
   <url>
     <loc>https://testamentarchive.org/sources/redacted-by-rabbi-judah-ha-nasi-tannaitic-corpus-mishnah-avot-1-16-2-2-sotah-9-1/</loc>
     <lastmod>2026-12-02</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.80</priority>
+    <image:image>
+      <image:loc>https://testamentarchive.org/og/sources/redacted-by-rabbi-judah-ha-nasi-tannaitic-corpus-mishnah-avot-1-16-2-2-sotah-9-1.jpg</image:loc>
+      <image:title>Redacted by Rabbi Judah ha-Nasi (Tannaitic Corpus) — Mishnah: Avot 1:16; 2:2; Sotah 9:15; Sanhedrin 6:1–4, 7:4–5; Kelim 26:5 (+ b. Kiddushin 29a)</image:title>
+      <image:caption>Preserves Jewish institutional memory of Rabban Gamaliel ha-Zaqen ('the Elder'), Torah-plus-craft ideals, finished-leather halakhah, and Tannaitic blasphemy/stoning ideals.</image:caption>
+    </image:image>
   </url>
   <url>
     <loc>https://testamentarchive.org/sources/philo-judaeus-of-alexandria-c-20-bc-c-ad-50-philo-of-alexandria-legatio-ad-gaium/</loc>
     <lastmod>2026-12-02</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.80</priority>
+    <image:image>
+      <image:loc>https://testamentarchive.org/og/sources/philo-judaeus-of-alexandria-c-20-bc-c-ad-50-philo-of-alexandria-legatio-ad-gaium.jpg</image:loc>
+      <image:title>Philo Judaeus of Alexandria (c. 20 BC – c. AD 50) — Philo of Alexandria, Legatio ad Gaium (On the Embassy to Gaius Caligula)</image:title>
+      <image:caption>Proves from an exact 1st-century Jewish contemporary that (1) thousands of Torah-observant Jews held genuine hereditary Roman citizenship via ancestral manumission without compromising Jewish law, and (2) Cilicia hosted </image:caption>
+    </image:image>
   </url>
   <url>
     <loc>https://testamentarchive.org/sources/gaius-plinius-secundus-ad-23-24-79-pliny-the-elder-naturalis-historia-natural-hi/</loc>
     <lastmod>2026-12-02</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.80</priority>
+    <image:image>
+      <image:loc>https://testamentarchive.org/og/sources/gaius-plinius-secundus-ad-23-24-79-pliny-the-elder-naturalis-historia-natural-hi.jpg</image:loc>
+      <image:title>Gaius Plinius Secundus (AD 23/24 – 79) — Pliny the Elder, Naturalis Historia (Natural History)</image:title>
+      <image:caption>Confirms that Cilicia gave its very name to coarse sheared goat-hair fabric (cilicium), explaining why many scholars historically connected Tarsus with goat-hair tent canvas.</image:caption>
+    </image:image>
   </url>
   <url>
     <loc>https://testamentarchive.org/sources/julius-pollux-of-naucratis-onomasticon-on-7-189/</loc>
     <lastmod>2026-12-02</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.80</priority>
+    <image:image>
+      <image:loc>https://testamentarchive.org/og/sources/julius-pollux-of-naucratis-onomasticon-on-7-189.jpg</image:loc>
+      <image:title>Julius Pollux of Naucratis — Onomasticon</image:title>
+      <image:caption>Primary 2nd-century AD Greek lexicographical witness showing why skenopoios in classical Attic usage denoted theatrical booth/stage-prop builders (the lexical basis for F. W. Danker's minority hypothesis), whereas Hellen</image:caption>
+    </image:image>
   </url>
   <url>
     <loc>https://testamentarchive.org/sources/strabo-of-amaseia-strabo-geographica-5-12-15/</loc>
     <lastmod>2026-12-02</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.80</priority>
+    <image:image>
+      <image:loc>https://testamentarchive.org/og/sources/strabo-of-amaseia-strabo-geographica-5-12-15.jpg</image:loc>
+      <image:title>Strabo of Amaseia — Strabo, Geographica</image:title>
+      <image:caption>Documents Augustus's direct political patronage of Tarsus via Stoic philosopher-governor Athenodorus Cananites, explaining Tarsus's free tax-exempt status and strong oligarchic property census.</image:caption>
+    </image:image>
   </url>
   <url>
     <loc>https://testamentarchive.org/sources/strabo-of-amaseia-c-64-bc-c-ad-24-strabo-geographica-geography-14-5-13/</loc>
     <lastmod>2026-12-02</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.80</priority>
+    <image:image>
+      <image:loc>https://testamentarchive.org/og/sources/strabo-of-amaseia-c-64-bc-c-ad-24-strabo-geographica-geography-14-5-13.jpg</image:loc>
+      <image:title>Strabo of Amaseia (c. 64 BC – c. AD 24) — Strabo, Geographica (Geography)</image:title>
+      <image:caption>Direct Augustan/Tiberian witness to Tarsus's civic stature, Cydnus harbor, Stoic philosopher-statesmen (Athenodorus Cananites, Nestor), and native educational culture.</image:caption>
+    </image:image>
   </url>
   <url>
     <loc>https://testamentarchive.org/sources/cornelius-tacitus-flavius-josephus-epigraphic-corpus-ciip-ii-tacitus-annals-15-4/</loc>
     <lastmod>2026-12-02</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.80</priority>
+    <image:image>
+      <image:loc>https://testamentarchive.org/og/sources/cornelius-tacitus-flavius-josephus-epigraphic-corpus-ciip-ii-tacitus-annals-15-4.jpg</image:loc>
+      <image:title>Cornelius Tacitus, Flavius Josephus &amp; Epigraphic Corpus CIIP II — Tacitus, Annals 15.44 &amp; Flavius Josephus, Jewish Antiquities 18.63–64, 20.200 (+ Caesarea Pilate Inscription CIIP II #1277)</image:title>
+      <image:caption>Provides non-Christian Roman, Jewish, and archaeological confirmation of Pontius Pilate's Judean prefecture (AD 26–36, epigraphically praefectus Iudaeae on CIIP II #1277), Jesus' execution by crucifixion under Pilate, an</image:caption>
+    </image:image>
   </url>
   <url>
     <loc>https://testamentarchive.org/sources/cornelius-tacitus-c-ad-56-120-gaius-suetonius-tranquillus-c-ad-69-122-tacitus-an/</loc>
     <lastmod>2026-12-02</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.80</priority>
+    <image:image>
+      <image:loc>https://testamentarchive.org/og/sources/cornelius-tacitus-c-ad-56-120-gaius-suetonius-tranquillus-c-ad-69-122-tacitus-an.jpg</image:loc>
+      <image:title>Cornelius Tacitus (c. AD 56–120) &amp; Gaius Suetonius Tranquillus (c. AD 69–122) — Tacitus, Annals &amp; Suetonius, Lives of the Caesars</image:title>
+      <image:caption>Independently confirms (1) a huge population of Jewish Roman freedmen (libertini) in Tiberius's reign (AD 19, directly preceding Acts 6:9's Jerusalem Synagogue of the Libertinoi!), (2) Jesus' execution under Pontius Pila</image:caption>
+    </image:image>
   </url>
   <url>
     <loc>https://testamentarchive.org/sources/cornelius-tacitus-gaius-suetonius-tranquillus-analyzed-in-ronald-syme-anatolica/</loc>
     <lastmod>2026-12-02</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.80</priority>
+    <image:image>
+      <image:loc>https://testamentarchive.org/og/sources/cornelius-tacitus-gaius-suetonius-tranquillus-analyzed-in-ronald-syme-anatolica.jpg</image:loc>
+      <image:title>Cornelius Tacitus &amp; Gaius Suetonius Tranquillus (analyzed in Ronald Syme, Anatolica: Studies in Strabo, Oxford, 1995) — Tacitus, Annals (2.42, 2.78–80, 6.41, 12.55, 13.8) &amp; Suetonius, Divus Vespasianus (8.4) [with Ronald Syme, Anatolica (1995)]</image:title>
+      <image:caption>Provides the independent Roman administrative and military proof—entirely separate from Paul's geographical phrase in Galatians 1:21—that early 1st-century Cilicia Pedias (including free civitas Tarsus) operated within t</image:caption>
+    </image:image>
   </url>
   <url>
     <loc>https://testamentarchive.org/sources/prof-martin-hengel-with-roland-deines-university-of-t-bingen-the-pre-christian-p/</loc>
     <lastmod>2026-12-02</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.80</priority>
+    <image:image>
+      <image:loc>https://testamentarchive.org/og/sources/prof-martin-hengel-with-roland-deines-university-of-t-bingen-the-pre-christian-p.jpg</image:loc>
+      <image:title>Prof. Martin Hengel (with Roland Deines, University of Tübingen) — The Pre-Christian Paul</image:title>
+      <image:caption>Synthesizes Roman legal evidence for Saul's inherited citizenship, Greek-speaking Pharisaic study in Jerusalem, and Shammaite Torah zeal behind the persecution of Stephen's Hellenist circle.</image:caption>
+    </image:image>
   </url>
   <url>
     <loc>https://testamentarchive.org/sources/prof-ronald-f-hock-university-of-southern-california-the-social-context-of-paul/</loc>
     <lastmod>2026-12-02</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.80</priority>
+    <image:image>
+      <image:loc>https://testamentarchive.org/og/sources/prof-ronald-f-hock-university-of-southern-california-the-social-context-of-paul.jpg</image:loc>
+      <image:title>Prof. Ronald F. Hock (University of Southern California) — The Social Context of Paul's Ministry: Tentmaking and Apostleship</image:title>
+      <image:caption>Demonstrated against older commentaries that skēnopoios primarily denoted a leatherworker cutting and sewing hides with portable knives/awls rather than weaving cilicium hair-cloth on fixed looms, and situated workshop l</image:caption>
+    </image:image>
   </url>
   <url>
     <loc>https://testamentarchive.org/sources/craig-s-keener-asbury-n-t-wright-oxford-paula-fredriksen-boston-univ-hebrew-univ/</loc>
     <lastmod>2026-12-02</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.80</priority>
+    <image:image>
+      <image:loc>https://testamentarchive.org/og/sources/craig-s-keener-asbury-n-t-wright-oxford-paula-fredriksen-boston-univ-hebrew-univ.jpg</image:loc>
+      <image:title>Craig S. Keener (Asbury), N. T. Wright (Oxford), Paula Fredriksen (Boston Univ. / Hebrew Univ.) — Craig S. Keener, Acts: An Exegetical Commentary (2012–2015); N. T. Wright, Paul: A Biography (2018); Paula Fredriksen, Paul: The Pagans' Apostle (2017)</image:title>
+      <image:caption>Covers the full spectrum of current Pauline scholarship: Keener's encyclopedic Greco-Roman/Jewish documentation of Acts, Wright's Phinehas-modeled Shammaite zeal reconstruction, and Fredriksen's critical-Jewish argument </image:caption>
+    </image:image>
   </url>
   <url>
     <loc>https://testamentarchive.org/sources/martin-hengel-anna-maria-schwemer-rainer-riesner-glen-w-bowersock-hengel-schweme/</loc>
     <lastmod>2026-12-02</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.80</priority>
+    <image:image>
+      <image:loc>https://testamentarchive.org/og/sources/martin-hengel-anna-maria-schwemer-rainer-riesner-glen-w-bowersock-hengel-schweme.jpg</image:loc>
+      <image:title>Martin Hengel &amp; Anna Maria Schwemer; Rainer Riesner; Glen W. Bowersock — Hengel &amp; Schwemer, Paul Between Damascus and Antioch (1997); Rainer Riesner, Paul's Early Period (1998); Glen W. Bowersock, Roman Arabia (1983)</image:title>
+      <image:caption>Anchors Saul's pre-conversion chronology prior to AD 36/37 given the 3-year interval before his pre-AD 40 escape.</image:caption>
+    </image:image>
   </url>
   <url>
     <loc>https://testamentarchive.org/sources/prof-a-n-sherwin-white-oxford-dr-john-clayton-lentz-jr-edinburgh-ph-d-a-n-sherwi/</loc>
     <lastmod>2026-12-02</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.80</priority>
+    <image:image>
+      <image:loc>https://testamentarchive.org/og/sources/prof-a-n-sherwin-white-oxford-dr-john-clayton-lentz-jr-edinburgh-ph-d-a-n-sherwi.jpg</image:loc>
+      <image:title>Prof. A. N. Sherwin-White (Oxford) &amp; Dr. John Clayton Lentz Jr. (Edinburgh Ph.D.) — A. N. Sherwin-White, Roman Society and Roman Law in the NT (1963) vs. John Clayton Lentz Jr., Luke's Portrait of Paul (1993)</image:title>
+      <image:caption>Presents both the Roman legal historian's defense of viritane citizenship + provocatio accuracy in Acts (Sherwin-White) and the critical skeptic's challenge based on epistolary silence and 2 Cor 11:25 (Lentz / Stegemann)</image:caption>
+    </image:image>
   </url>
   <url>
     <loc>https://testamentarchive.org/sources/prof-willem-cornelis-van-unnik-utrecht-university-tarsus-or-jerusalem-the-city-o/</loc>
     <lastmod>2026-12-02</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.80</priority>
+    <image:image>
+      <image:loc>https://testamentarchive.org/og/sources/prof-willem-cornelis-van-unnik-utrecht-university-tarsus-or-jerusalem-the-city-o.jpg</image:loc>
+      <image:title>Prof. Willem Cornelis van Unnik (Utrecht University) — Tarsus or Jerusalem: The City of Paul's Youth</image:title>
+      <image:caption>Proved from Greek literary parallels (Plato, Plutarch, Philo, Josephus) that gennēsis -&gt; trophē -&gt; paideia denotes birth, early home upbringing, and formal schooling—arguing Acts 22:3 places Saul's childhood upbringing i</image:caption>
+    </image:image>
   </url>
   <url>
     <loc>https://testamentarchive.org/sources/lewis-sperry-chafer-founder-president-evangelical-theological-college-dallas-the/</loc>
     <lastmod>2026-12-02</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.80</priority>
+    <image:image>
+      <image:loc>https://testamentarchive.org/og/sources/lewis-sperry-chafer-founder-president-evangelical-theological-college-dallas-the.jpg</image:loc>
+      <image:title>Lewis Sperry Chafer (Founder &amp; President, Evangelical Theological College / Dallas Theological Seminary) — Grace: An Exposition of God's Marvelous Gift (2nd ed.)</image:title>
+      <image:caption>Foundational dispensational exposition distinguishing Israel's Mosaic Law governance ('Do and live') from the Church's heavenly position in the Age of Grace ('Ye in Me, and I in you', John 14:20).</image:caption>
+    </image:image>
   </url>
 </urlset>

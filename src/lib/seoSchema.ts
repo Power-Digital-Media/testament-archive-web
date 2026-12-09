@@ -28,6 +28,7 @@ export function buildOfficialTrailerVideoNode(): Record<string, unknown> {
     description:
       "Official channel and Season 01 introduction trailer for The Testament Archive—an independent historical and biblical archaeology documentary series investigating the ancient world through excavated inscriptions, papyri, numismatics, and primary texts.",
     thumbnailUrl: [
+      `${SITE_URL}/media/channel-trailer-poster.webp`,
       `https://i.ytimg.com/vi/${OFFICIAL_TRAILER_VIDEO_ID}/hqdefault.jpg`,
       DEFAULT_OG_IMAGE,
     ],
@@ -36,6 +37,7 @@ export function buildOfficialTrailerVideoNode(): Record<string, unknown> {
     embedUrl: `https://www.youtube.com/embed/${OFFICIAL_TRAILER_VIDEO_ID}`,
     contentUrl: OFFICIAL_TRAILER_URL,
     inLanguage: "en-US",
+    isPartOf: { "@id": `${SITE_URL}/#series` },
     publisher: { "@id": `${SITE_URL}/#organization` },
     creator: { "@id": `${SITE_URL}/#organization` },
     productionCompany: { "@id": `${PDM_URL}/#organization` },
@@ -47,7 +49,7 @@ export interface CuratorialFaqItem {
   answer: string;
 }
 
-const WIKIDATA_ENTITY_SAME_AS: Record<string, string[]> = {
+export const WIKIDATA_ENTITY_SAME_AS: Record<string, string[]> = {
   // Historical & Biblical Figures
   "PER-PAUL-OF-TARSUS": ["https://www.wikidata.org/wiki/Q9200"],
   "PER-PONTIUS-PILATE": ["https://www.wikidata.org/wiki/Q51679"],
@@ -66,6 +68,19 @@ const WIKIDATA_ENTITY_SAME_AS: Record<string, string[]> = {
   "ART-JERUSALEM-THEODOTOS-SYNAGOGUE-CIJ1404": ["https://www.wikidata.org/wiki/Q7782192"],
   "ART-DAMASCUS-VIA-RECTA-ARCH": ["https://www.wikidata.org/wiki/Q1571066"],
   "ART-MET-ROMAN-MILITARY-DIPLOMA-23-160-32": ["https://www.wikidata.org/wiki/Q746368"],
+  // Pleiades-Anchored Ancient Archaeological Cities & Passes
+  "GEO-ANTIOCH-658381": ["https://www.wikidata.org/wiki/Q23640759"],
+  "GEO-CAESAREA-MARITIMA-678401": ["https://www.wikidata.org/wiki/Q733611"],
+  "GEO-DAMASCUS-678106": ["https://www.wikidata.org/wiki/Q3766"],
+  "GEO-HEGRA-MADAIN-SALIH": ["https://www.wikidata.org/wiki/Q318854"],
+  "GEO-JERUSALEM-687928": ["https://www.wikidata.org/wiki/Q1218"],
+  "GEO-JOPPA-687931": ["https://www.wikidata.org/wiki/Q180294"],
+  "GEO-CILICIA-REGION-658440": ["https://www.wikidata.org/wiki/Q620864"],
+  "GEO-CILICIAN-GATES-648670": ["https://www.wikidata.org/wiki/Q1091563"],
+  "GEO-CAESAREA-PHILIPPI-678324": ["https://www.wikidata.org/wiki/Q156321"],
+  "GEO-PETRA-697725": ["https://www.wikidata.org/wiki/Q5788"],
+  "GEO-SELEUCIA-PIERIA-658483": ["https://www.wikidata.org/wiki/Q1605894"],
+  "GEO-TARSUS-648789": ["https://www.wikidata.org/wiki/Q134287"],
 };
 
 export function extractDossierLeadAbstract(
@@ -235,6 +250,27 @@ export function ogCardUrlForPath(canonicalPath: string): string {
   const clean = canonicalPath.replace(/^\/+|\/+$/g, "");
   if (!clean) return `${SITE_URL}/og/home.jpg`;
   return `${SITE_URL}/og/${clean}.jpg`;
+}
+
+export function resolveSchemaImages(
+  canonicalPath: string,
+  ...extraUrls: Array<string | null | undefined>
+): string[] {
+  const out = [ogCardUrlForPath(canonicalPath)];
+  for (const raw of extraUrls) {
+    if (!raw) continue;
+    const abs = raw.startsWith("http")
+      ? raw
+      : `${SITE_URL}${raw.startsWith("/") ? raw : `/${raw}`}`;
+    if (!out.includes(abs)) out.push(abs);
+  }
+  return out;
+}
+
+export interface SchemaRelatedEntityRef {
+  name: string;
+  path: string;
+  schemaType?: string;
 }
 
 export function resolveRichMetaDescription(
@@ -552,7 +588,6 @@ export function buildRootInstitutionGraph(): Record<string, unknown> {
         name: "The Testament Archive Documentary Series",
         url: `${SITE_URL}/episodes/`,
         sameAs: [OFFICIAL_YOUTUBE_CHANNEL_URL],
-        trailer: { "@id": `${SITE_URL}/#official-channel-trailer` },
         producer: { "@id": `${SITE_URL}/#organization` },
         productionCompany: { "@id": `${PDM_URL}/#organization` },
         genre: ["Historical Documentary", "Biblical Archaeology", "Ancient History"],
@@ -576,10 +611,10 @@ export function buildHomeDatasetGraph(asOfDate: string): Record<string, unknown>
         "@id": `${SITE_URL}/#dataset`,
         name: "The Testament Archive — Canonical Biblical, Epigraphic & Archaeological Knowledge Graph",
         description:
-          "Structured, provenance-audited dataset of ancient Mediterranean and Second Temple Judean inscriptions, papyri, numismatics, prosopography, Pleiades GIS coordinates, and epistemic historical claims.",
+          "Structured, provenance-audited dataset of ancient Mediterranean and Second Temple Judean inscriptions, papyri, numismatics, prosopography, Pleiades GIS coordinates, five-tier epistemic historical claims, and 13 first-person 3D walkable historical reconstructions.",
         url: `${SITE_URL}/`,
-        identifier: "testament-archive-kb-v3.0.1",
-        version: "3.0.1",
+        identifier: "testament-archive-kb-v3.0.2",
+        version: "3.0.2",
         isAccessibleForFree: true,
         license: `${SITE_URL}/scholars/`,
         creator: { "@id": `${SITE_URL}/#organization` },
@@ -596,6 +631,7 @@ export function buildHomeDatasetGraph(asOfDate: string): Record<string, unknown>
           "Caiaphas ossuary",
           "Saul of Tarsus",
           "Pleiades ancient geography",
+          "3D biblical virtual museum",
         ],
         distribution: [
           {
@@ -606,13 +642,25 @@ export function buildHomeDatasetGraph(asOfDate: string): Record<string, unknown>
           },
           {
             "@type": "DataDownload",
+            name: "AI Agent Directory & Epistemic Charter (llms.txt)",
+            encodingFormat: "text/markdown",
+            contentUrl: `${SITE_URL}/llms.txt`,
+          },
+          {
+            "@type": "DataDownload",
             name: "Complete Scholarly Markdown Corpus (llms-full.txt)",
             encodingFormat: "text/markdown",
             contentUrl: `${SITE_URL}/llms-full.txt`,
           },
           {
             "@type": "DataDownload",
-            name: "Unreal Engine 5.8 Museum Manifest (JSON)",
+            name: "AI Resource Discovery Manifest (ARD v1.0)",
+            encodingFormat: "application/json",
+            contentUrl: `${SITE_URL}/.well-known/ard.json`,
+          },
+          {
+            "@type": "DataDownload",
+            name: "Unreal Engine 5.8 & WebGL Museum Manifest (JSON)",
             encodingFormat: "application/json",
             contentUrl: `${SITE_URL}/api-static/museum_manifest_v1.json`,
           },
@@ -624,6 +672,33 @@ export function buildHomeDatasetGraph(asOfDate: string): Record<string, unknown>
         name: "The Testament Archive Five-Tier Epistemic Historical Grading Standard",
         url: `${SITE_URL}/scholars/`,
         publisher: { "@id": `${SITE_URL}/#organization` },
+        hasDefinedTerm: [
+          {
+            "@type": "DefinedTerm",
+            termCode: "VERIFIED",
+            name: "Tier 1 — Verified Historical / Archaeological Anchor",
+          },
+          {
+            "@type": "DefinedTerm",
+            termCode: "STRONGLY_SUPPORTED",
+            name: "Tier 2 — Strongly Supported Historical Convergence",
+          },
+          {
+            "@type": "DefinedTerm",
+            termCode: "DEBATED",
+            name: "Tier 3 — Scholarly Debate Presented Symmetrically",
+          },
+          {
+            "@type": "DefinedTerm",
+            termCode: "PLAUSIBLE_HYPOTHESIS",
+            name: "Tier 4 — Plausible Historical Hypothesis",
+          },
+          {
+            "@type": "DefinedTerm",
+            termCode: "UNKNOWN",
+            name: "Tier 5 — Explicitly Unattested [UNKNOWN] Slot",
+          },
+        ],
       },
     ],
   };
@@ -631,7 +706,13 @@ export function buildHomeDatasetGraph(asOfDate: string): Record<string, unknown>
 
 export function buildArtifactFaqAndGraph(
   artifact: CanonicalArtifact,
-  asOfDate: string
+  asOfDate: string,
+  opts?: {
+    place?: CanonicalPlace | null;
+    primarySource?: CanonicalSource | null;
+    linkedPeople?: CanonicalPerson[];
+    linkedClaims?: CanonicalClaim[];
+  }
 ): { faqs: CuratorialFaqItem[]; jsonLd: Record<string, unknown> } {
   const pagePath = `/artifacts/${artifact.slug}/`;
   const defaultFaqs: CuratorialFaqItem[] = [
@@ -656,7 +737,7 @@ export function buildArtifactFaqAndGraph(
   const faqs = customFaqs && customFaqs.length > 0 ? customFaqs : defaultFaqs;
 
   const primary3d = artifact.models3d.find((m) => m.allowBrowserWebgl && m.webglGlbUrl);
-  const imgUrl = artifact.imageUrl ? `${SITE_URL}${artifact.imageUrl}` : DEFAULT_OG_IMAGE;
+  const schemaImages = resolveSchemaImages(pagePath, artifact.imageUrl);
 
   const entityNode: Record<string, unknown> = {
     "@type": ["ArchiveComponent", "VisualArtwork"],
@@ -671,7 +752,17 @@ export function buildArtifactFaqAndGraph(
     name: artifact.title,
     description: artifact.whatItDemonstrates,
     url: `${SITE_URL}${pagePath}`,
-    image: imgUrl,
+    image: artifact.imageUrl
+      ? {
+          "@type": "ImageObject",
+          url: `${SITE_URL}${artifact.imageUrl}`,
+          contentUrl: `${SITE_URL}${artifact.imageUrl}`,
+          ...(artifact.imageWidth ? { width: artifact.imageWidth } : {}),
+          ...(artifact.imageHeight ? { height: artifact.imageHeight } : {}),
+          creditText: artifact.attributionCredit || artifact.holdingInstitution,
+          acquireLicensePage: `${SITE_URL}/vault/`,
+        }
+      : schemaImages[0],
     temporalCoverage: artifact.dateDisplay,
     inLanguage: artifact.originalLanguage,
     material: artifact.materialAndDimensions,
@@ -681,7 +772,25 @@ export function buildArtifactFaqAndGraph(
       name: artifact.holdingInstitution,
       url: artifact.institutionalUrl,
     },
-    isPartOf: { "@id": `${SITE_URL}/#dataset` },
+    isPartOf: { "@id": `${SITE_URL}/#website` },
+    ...(opts?.place
+      ? {
+          locationCreated: {
+            "@type": "Place",
+            name: `${opts.place.ancientName} (${opts.place.modernName})`,
+            url: `${SITE_URL}/places/${opts.place.slug}/`,
+          },
+        }
+      : {}),
+    ...(opts?.primarySource
+      ? {
+          isBasedOn: {
+            "@type": "CreativeWork",
+            name: `${opts.primarySource.authorOrInstitution} — ${opts.primarySource.title} (${opts.primarySource.locator})`,
+            url: `${SITE_URL}/sources/${opts.primarySource.slug}/`,
+          },
+        }
+      : {}),
     ...(WIKIDATA_ENTITY_SAME_AS[artifact.id]
       ? { sameAs: WIKIDATA_ENTITY_SAME_AS[artifact.id] }
       : {}),
@@ -701,18 +810,35 @@ export function buildArtifactFaqAndGraph(
     };
   }
 
+  const relatedAbout: Record<string, unknown>[] = [{ "@id": `${SITE_URL}${pagePath}#artifact` }];
+  for (const p of opts?.linkedPeople ?? []) {
+    relatedAbout.push({
+      "@type": "Person",
+      name: p.canonicalName,
+      url: `${SITE_URL}/people/${p.slug}/`,
+    });
+  }
+  for (const c of (opts?.linkedClaims ?? []).slice(0, 5)) {
+    relatedAbout.push({
+      "@type": "Claim",
+      name: c.subject,
+      url: `${SITE_URL}/research/${c.slug}/`,
+    });
+  }
+
   const articleNode: Record<string, unknown> = {
     "@type": ["Article", "ScholarlyArticle"],
     "@id": `${SITE_URL}${pagePath}#dossier`,
     headline: `${artifact.title} — Archaeological & Epigraphic Catalog Dossier`,
     abstract: artifact.whatItDemonstrates,
     description: artifact.whatItDemonstrates,
-    image: imgUrl,
+    image: schemaImages,
     datePublished: asOfDate,
     dateModified: asOfDate,
     author: { "@id": `${SITE_URL}/#organization` },
     publisher: { "@id": `${SITE_URL}/#organization` },
-    about: { "@id": `${SITE_URL}${pagePath}#artifact` },
+    isPartOf: { "@id": `${SITE_URL}/#website` },
+    about: relatedAbout,
     mainEntityOfPage: `${SITE_URL}${pagePath}`,
   };
   enrichScholarlyArticleWithMonograph(
@@ -741,7 +867,12 @@ export function buildArtifactFaqAndGraph(
 export function buildClaimFaqAndGraph(
   claim: CanonicalClaim,
   citationTitles: string[],
-  asOfDate: string
+  asOfDate: string,
+  opts?: {
+    plateImageUrl?: string | null;
+    linkedArtifacts?: SchemaRelatedEntityRef[];
+    linkedSources?: SchemaRelatedEntityRef[];
+  }
 ): { faqs: CuratorialFaqItem[]; jsonLd: Record<string, unknown> } {
   const pagePath = `/research/${claim.slug}/`;
   const defaultFaqs: CuratorialFaqItem[] = [
@@ -760,6 +891,20 @@ export function buildClaimFaqAndGraph(
   ];
   const customFaqs = claim.studyDossier?.curatorialFaqs;
   const faqs = customFaqs && customFaqs.length > 0 ? customFaqs : defaultFaqs;
+  const schemaImages = resolveSchemaImages(pagePath, opts?.plateImageUrl);
+
+  const aboutEntities: Record<string, unknown>[] = [
+    ...(opts?.linkedArtifacts ?? []).map((a) => ({
+      "@type": a.schemaType || "ArchiveComponent",
+      name: a.name,
+      url: `${SITE_URL}${a.path}`,
+    })),
+    ...(opts?.linkedSources ?? []).map((s) => ({
+      "@type": s.schemaType || "CreativeWork",
+      name: s.name,
+      url: `${SITE_URL}${s.path}`,
+    })),
+  ];
 
   const claimArticleNode: Record<string, unknown> = {
     "@type": ["Article", "ScholarlyArticle", "Claim"],
@@ -773,13 +918,15 @@ export function buildClaimFaqAndGraph(
     name: claim.subject,
     abstract: claim.claimStatement,
     description: claim.publicationSummary,
-    image: DEFAULT_OG_IMAGE,
+    temporalCoverage: claim.historicalPeriodOrDate,
+    image: schemaImages,
     datePublished: asOfDate,
     dateModified: asOfDate,
     author: { "@id": `${SITE_URL}/#organization` },
     publisher: { "@id": `${SITE_URL}/#organization` },
     citation: citationTitles,
-    isPartOf: { "@id": `${SITE_URL}/#dataset` },
+    isPartOf: { "@id": `${SITE_URL}/#website` },
+    ...(aboutEntities.length > 0 ? { about: aboutEntities } : {}),
     mainEntityOfPage: `${SITE_URL}${pagePath}`,
   };
   enrichScholarlyArticleWithMonograph(
@@ -806,7 +953,11 @@ export function buildClaimFaqAndGraph(
 
 export function buildPersonFaqAndGraph(
   person: CanonicalPerson,
-  asOfDate: string
+  asOfDate: string,
+  opts?: {
+    plateImageUrl?: string | null;
+    relatedLinks?: SchemaRelatedEntityRef[];
+  }
 ): { faqs: CuratorialFaqItem[]; jsonLd: Record<string, unknown> } {
   const pagePath = `/people/${person.slug}/`;
   const unknownsText =
@@ -830,17 +981,20 @@ export function buildPersonFaqAndGraph(
   ];
   const customFaqs = person.studyDossier?.curatorialFaqs;
   const faqs = customFaqs && customFaqs.length > 0 ? customFaqs : defaultFaqs;
+  const schemaImages = resolveSchemaImages(pagePath, opts?.plateImageUrl);
 
   const personArticleNode: Record<string, unknown> = {
     "@type": ["Article", "ScholarlyArticle"],
     "@id": `${SITE_URL}${pagePath}#dossier`,
     headline: `${person.canonicalName} (${person.lifespanDisplay}) — Prosopographical & Biblical Dossier`,
+    abstract: person.historicalBiography,
     description: person.historicalBiography,
-    image: DEFAULT_OG_IMAGE,
+    image: schemaImages,
     datePublished: asOfDate,
     dateModified: asOfDate,
     author: { "@id": `${SITE_URL}/#organization` },
     publisher: { "@id": `${SITE_URL}/#organization` },
+    isPartOf: { "@id": `${SITE_URL}/#website` },
     about: { "@id": `${SITE_URL}${pagePath}#person` },
     mainEntityOfPage: `${SITE_URL}${pagePath}`,
   };
@@ -849,6 +1003,12 @@ export function buildPersonFaqAndGraph(
     `${SITE_URL}${pagePath}`,
     person.studyDossier
   );
+
+  const subjectOfList = (opts?.relatedLinks ?? []).map((r) => ({
+    "@type": r.schemaType || "CreativeWork",
+    name: r.name,
+    url: `${SITE_URL}${r.path}`,
+  }));
 
   return {
     faqs,
@@ -866,6 +1026,7 @@ export function buildPersonFaqAndGraph(
           name: `${person.canonicalName} — Historical & Prosopographical Dossier`,
           dateModified: asOfDate,
           url: `${SITE_URL}${pagePath}`,
+          isPartOf: { "@id": `${SITE_URL}/#website` },
           mainEntity: {
             "@type": "Person",
             "@id": `${SITE_URL}${pagePath}#person`,
@@ -874,6 +1035,8 @@ export function buildPersonFaqAndGraph(
             alternateName: person.alternativeNames,
             jobTitle: person.rolesAndTitles,
             description: person.historicalBiography,
+            image: schemaImages[0],
+            ...(subjectOfList.length > 0 ? { subjectOf: subjectOfList } : {}),
             ...(WIKIDATA_ENTITY_SAME_AS[person.id]
               ? { sameAs: WIKIDATA_ENTITY_SAME_AS[person.id] }
               : {}),
@@ -887,7 +1050,11 @@ export function buildPersonFaqAndGraph(
 
 export function buildPlaceFaqAndGraph(
   place: CanonicalPlace,
-  asOfDate: string
+  asOfDate: string,
+  opts?: {
+    plateImageUrl?: string | null;
+    relatedLinks?: SchemaRelatedEntityRef[];
+  }
 ): { faqs: CuratorialFaqItem[]; jsonLd: Record<string, unknown> } {
   const pagePath = `/places/${place.slug}/`;
   const defaultFaqs: CuratorialFaqItem[] = [
@@ -906,6 +1073,14 @@ export function buildPlaceFaqAndGraph(
   ];
   const customFaqs = place.studyDossier?.curatorialFaqs;
   const faqs = customFaqs && customFaqs.length > 0 ? customFaqs : defaultFaqs;
+  const schemaImages = resolveSchemaImages(pagePath, opts?.plateImageUrl);
+
+  const sameAsUris = Array.from(
+    new Set([
+      ...(place.pleiadesUri ? [place.pleiadesUri] : []),
+      ...(WIKIDATA_ENTITY_SAME_AS[place.id] ?? []),
+    ])
+  );
 
   const placeNode: Record<string, unknown> = {
     "@type": ["Place", "LandmarksOrHistoricalBuildings"],
@@ -914,26 +1089,40 @@ export function buildPlaceFaqAndGraph(
     name: `${place.ancientName} (${place.modernName})`,
     description: place.archaeologicalSummary,
     url: `${SITE_URL}${pagePath}`,
+    image: schemaImages,
+    containedInPlace: {
+      "@type": "Country",
+      name: place.modernCountry,
+    },
     geo: {
       "@type": "GeoCoordinates",
       latitude: place.latitude,
       longitude: place.longitude,
     },
+    ...(sameAsUris.length > 0 ? { sameAs: sameAsUris } : {}),
+    ...((opts?.relatedLinks ?? []).length > 0
+      ? {
+          subjectOf: (opts?.relatedLinks ?? []).map((r) => ({
+            "@type": r.schemaType || "CreativeWork",
+            name: r.name,
+            url: `${SITE_URL}${r.path}`,
+          })),
+        }
+      : {}),
   };
-  if (place.pleiadesUri) {
-    placeNode.sameAs = [place.pleiadesUri];
-  }
 
   const placeArticleNode: Record<string, unknown> = {
     "@type": ["Article", "ScholarlyArticle"],
     "@id": `${SITE_URL}${pagePath}#dossier`,
     headline: `${place.ancientName} (${place.modernName}) — Archaeological & Historical Gazetteer`,
+    abstract: place.archaeologicalSummary,
     description: place.archaeologicalSummary,
-    image: DEFAULT_OG_IMAGE,
+    image: schemaImages,
     datePublished: asOfDate,
     dateModified: asOfDate,
     author: { "@id": `${SITE_URL}/#organization` },
     publisher: { "@id": `${SITE_URL}/#organization` },
+    isPartOf: { "@id": `${SITE_URL}/#website` },
     about: { "@id": `${SITE_URL}${pagePath}#place` },
     spatialCoverage: { "@id": `${SITE_URL}${pagePath}#place` },
     mainEntityOfPage: `${SITE_URL}${pagePath}`,
@@ -963,7 +1152,13 @@ export function buildPlaceFaqAndGraph(
 
 export function buildEventFaqAndGraph(
   event: CanonicalEvent,
-  asOfDate: string
+  asOfDate: string,
+  opts?: {
+    plateImageUrl?: string | null;
+    participants?: SchemaRelatedEntityRef[];
+    places?: SchemaRelatedEntityRef[];
+    artifacts?: SchemaRelatedEntityRef[];
+  }
 ): { faqs: CuratorialFaqItem[]; jsonLd: Record<string, unknown> } {
   const pagePath = `/events/${event.slug}/`;
   const defaultFaqs: CuratorialFaqItem[] = [
@@ -982,6 +1177,20 @@ export function buildEventFaqAndGraph(
   ];
   const customFaqs = event.studyDossier?.curatorialFaqs;
   const faqs = customFaqs && customFaqs.length > 0 ? customFaqs : defaultFaqs;
+  const schemaImages = resolveSchemaImages(pagePath, opts?.plateImageUrl);
+
+  const aboutEntities: Record<string, unknown>[] = [
+    ...(opts?.participants ?? []).map((p) => ({
+      "@type": "Person",
+      name: p.name,
+      url: `${SITE_URL}${p.path}`,
+    })),
+    ...(opts?.artifacts ?? []).map((a) => ({
+      "@type": "ArchiveComponent",
+      name: a.name,
+      url: `${SITE_URL}${a.path}`,
+    })),
+  ];
 
   const eventArticleNode: Record<string, unknown> = {
     "@type": ["Article", "ScholarlyArticle"],
@@ -996,11 +1205,22 @@ export function buildEventFaqAndGraph(
     abstract: event.eventSummary,
     description: event.eventSummary,
     temporalCoverage: event.dateDisplay,
-    image: DEFAULT_OG_IMAGE,
+    image: schemaImages,
     datePublished: asOfDate,
     dateModified: asOfDate,
     author: { "@id": `${SITE_URL}/#organization` },
     publisher: { "@id": `${SITE_URL}/#organization` },
+    isPartOf: { "@id": `${SITE_URL}/#website` },
+    ...(aboutEntities.length > 0 ? { about: aboutEntities } : {}),
+    ...((opts?.places ?? []).length > 0
+      ? {
+          spatialCoverage: (opts?.places ?? []).map((pl) => ({
+            "@type": "Place",
+            name: pl.name,
+            url: `${SITE_URL}${pl.path}`,
+          })),
+        }
+      : {}),
     mainEntityOfPage: `${SITE_URL}${pagePath}`,
   };
   enrichScholarlyArticleWithMonograph(
@@ -1027,7 +1247,12 @@ export function buildEventFaqAndGraph(
 
 export function buildTopicFaqAndGraph(
   topic: CanonicalTopic,
-  asOfDate: string
+  asOfDate: string,
+  opts?: {
+    plateImageUrl?: string | null;
+    passages?: { reference: string; slug: string; originalLanguage: string; englishTranslation: string }[];
+    claims?: SchemaRelatedEntityRef[];
+  }
 ): { faqs: CuratorialFaqItem[]; jsonLd: Record<string, unknown> } {
   const pagePath = `/topics/${topic.slug}/`;
   const defaultFaqs: CuratorialFaqItem[] = [
@@ -1046,6 +1271,22 @@ export function buildTopicFaqAndGraph(
   ];
   const customFaqs = topic.studyDossier?.curatorialFaqs;
   const faqs = customFaqs && customFaqs.length > 0 ? customFaqs : defaultFaqs;
+  const schemaImages = resolveSchemaImages(pagePath, opts?.plateImageUrl);
+
+  const aboutEntities: Record<string, unknown>[] = [
+    ...(opts?.passages ?? []).map((pas) => ({
+      "@type": "Quotation",
+      name: pas.reference,
+      inLanguage: pas.originalLanguage,
+      text: pas.englishTranslation,
+      url: `${SITE_URL}/topics/#${pas.slug}`,
+    })),
+    ...(opts?.claims ?? []).map((c) => ({
+      "@type": "Claim",
+      name: c.name,
+      url: `${SITE_URL}${c.path}`,
+    })),
+  ];
 
   const topicArticleNode: Record<string, unknown> = {
     "@type": ["Article", "ScholarlyArticle"],
@@ -1059,11 +1300,13 @@ export function buildTopicFaqAndGraph(
     name: topic.title,
     abstract: topic.thesisSummary,
     description: topic.thesisSummary,
-    image: DEFAULT_OG_IMAGE,
+    image: schemaImages,
     datePublished: asOfDate,
     dateModified: asOfDate,
     author: { "@id": `${SITE_URL}/#organization` },
     publisher: { "@id": `${SITE_URL}/#organization` },
+    isPartOf: { "@id": `${SITE_URL}/#website` },
+    ...(aboutEntities.length > 0 ? { about: aboutEntities } : {}),
     mainEntityOfPage: `${SITE_URL}${pagePath}`,
   };
   enrichScholarlyArticleWithMonograph(
@@ -1090,7 +1333,11 @@ export function buildTopicFaqAndGraph(
 
 export function buildSourceGraphAndFaqs(
   source: CanonicalSource,
-  asOfDate: string
+  asOfDate: string,
+  opts?: {
+    plateImageUrl?: string | null;
+    relatedLinks?: SchemaRelatedEntityRef[];
+  }
 ): { jsonLd: Record<string, unknown>; faqs: CuratorialFaqItem[] } {
   const pagePath = `/sources/${source.slug}/`;
   const defaultFaqs: CuratorialFaqItem[] = [
@@ -1105,6 +1352,7 @@ export function buildSourceGraphAndFaqs(
   ];
   const customFaqs = source.studyDossier?.curatorialFaqs;
   const faqs = customFaqs && customFaqs.length > 0 ? customFaqs : defaultFaqs;
+  const schemaImages = resolveSchemaImages(pagePath, opts?.plateImageUrl);
 
   const sourceArticleNode: Record<string, unknown> = {
     "@type": ["Article", "ScholarlyArticle"],
@@ -1115,12 +1363,23 @@ export function buildSourceGraphAndFaqs(
     abstract: source.historicalSignificance,
     description: source.historicalSignificance,
     inLanguage: source.originalLanguage,
-    image: DEFAULT_OG_IMAGE,
+    temporalCoverage: source.compositionDate,
+    image: schemaImages,
     datePublished: asOfDate,
     dateModified: asOfDate,
     author: { "@id": `${SITE_URL}/#organization` },
     publisher: { "@id": `${SITE_URL}/#organization` },
-    isPartOf: { "@id": `${SITE_URL}/#dataset` },
+    isPartOf: { "@id": `${SITE_URL}/#website` },
+    ...(source.accessibleUrl ? { sameAs: [source.accessibleUrl] } : {}),
+    ...((opts?.relatedLinks ?? []).length > 0
+      ? {
+          subjectOf: (opts?.relatedLinks ?? []).map((r) => ({
+            "@type": r.schemaType || "CreativeWork",
+            name: r.name,
+            url: `${SITE_URL}${r.path}`,
+          })),
+        }
+      : {}),
     mainEntityOfPage: `${SITE_URL}${pagePath}`,
   };
   enrichScholarlyArticleWithMonograph(
@@ -1145,18 +1404,57 @@ export function buildSourceGraphAndFaqs(
   };
 }
 
+export interface WalkableWorldSchemaInput {
+  id: string;
+  number: number;
+  title: string;
+  subtitle: string;
+  eraAndPlace: string;
+  posterUrl: string;
+  glbUrl: string;
+  hotspots: {
+    id: string;
+    title: string;
+    originalText: string;
+    translation: string;
+    dossierHref: string;
+  }[];
+}
+
+export function buildWalkableWorldsNodes(
+  worlds: WalkableWorldSchemaInput[],
+  hostPath: string = "/museum/"
+): Record<string, unknown>[] {
+  return worlds.map((w) => ({
+    "@type": "3DModel",
+    "@id": `${SITE_URL}${hostPath}#world-${w.id}`,
+    identifier: `WORLD-${String(w.number).padStart(2, "0")}-${w.id.toUpperCase()}`,
+    name: `World ${String(w.number).padStart(2, "0")}: ${w.title}`,
+    description: `${w.subtitle} (${w.eraAndPlace}). Interactive first-person WebGL 3D archaeological reconstruction featuring ${w.hotspots.length} epigraphic and material witnesses: ${w.hotspots.map((h) => h.title).join("; ")}.`,
+    url: `${SITE_URL}${hostPath}#world-${w.id}`,
+    image: w.posterUrl.startsWith("http") ? w.posterUrl : `${SITE_URL}${w.posterUrl}`,
+    contentUrl: w.glbUrl.startsWith("http") ? w.glbUrl : `${SITE_URL}${w.glbUrl}`,
+    encodingFormat: "model/gltf-binary",
+    temporalCoverage: w.eraAndPlace,
+    creator: { "@id": `${SITE_URL}/#organization` },
+    isPartOf: { "@id": `${SITE_URL}/#virtual-museum` },
+  }));
+}
+
 export function buildCollectionHubGraph({
   title,
   description,
   path,
   items,
   includeDataset = false,
+  extraNodes = [],
 }: {
   title: string;
   description: string;
   path: string;
   items: { name: string; path: string }[];
   includeDataset?: boolean;
+  extraNodes?: Record<string, unknown>[];
 }): Record<string, unknown> {
   const graph: Record<string, unknown>[] = [
     buildBreadcrumbNode([
@@ -1169,16 +1467,17 @@ export function buildCollectionHubGraph({
       name: title,
       description,
       url: `${SITE_URL}${path}`,
+      image: ogCardUrlForPath(path),
       isPartOf: { "@id": `${SITE_URL}/#website` },
       publisher: { "@id": `${SITE_URL}/#organization` },
       mainEntity: {
         "@type": "ItemList",
         numberOfItems: items.length,
-        itemListElement: items.slice(0, 100).map((it, idx) => ({
+        itemListElement: items.slice(0, 120).map((it, idx) => ({
           "@type": "ListItem",
           position: idx + 1,
           name: it.name,
-          url: `${SITE_URL}${it.path}`,
+          url: it.path.startsWith("http") ? it.path : `${SITE_URL}${it.path}`,
         })),
       },
     },
@@ -1197,6 +1496,10 @@ export function buildCollectionHubGraph({
       publisher: { "@id": `${SITE_URL}/#organization` },
       producer: { "@id": `${PDM_URL}/#organization` },
     });
+  }
+
+  for (const node of extraNodes) {
+    graph.push(node);
   }
 
   return {
@@ -1227,6 +1530,8 @@ export interface DocumentaryChapterClipInput {
 /**
  * Documentary Episode Dossier + YouTube VideoObject / Google Key Moments Graph:
  * - Always emits BreadcrumbList + TVEpisode + ScholarlyArticle with deep-linked chapter parts.
+ * - Emits Official Trailer `VideoObject` only when `includeTrailerVideo` is true (i.e. when the
+ *   trailer player is actually mounted on the page, per Google Video Structured Data guidelines).
  * - As soon as `youtubeVideoId` is supplied on YouTube premiere, automatically emits a full
  *   Google-eligible `VideoObject` with `hasPart: Clip[]` (`startOffset`, `endOffset`, `url`)
  *   so Google Search & YouTube cross-index exact chapter Key Moments back to the dossier.
@@ -1243,6 +1548,7 @@ export function buildEpisodeDossierGraph({
   youtubeVideoId,
   uploadDate,
   thumbnailUrl,
+  includeTrailerVideo = false,
   chapters = [],
   aboutArtifactPaths = [],
 }: {
@@ -1257,12 +1563,13 @@ export function buildEpisodeDossierGraph({
   youtubeVideoId?: string | null;
   uploadDate?: string | null;
   thumbnailUrl?: string | null;
+  includeTrailerVideo?: boolean;
   chapters?: DocumentaryChapterClipInput[];
   aboutArtifactPaths?: { name: string; path: string }[];
 }): Record<string, unknown> {
   const pagePath = `/episodes/${slug}/`;
   const pageUrl = `${SITE_URL}${pagePath}`;
-  const thumb = thumbnailUrl || DEFAULT_OG_IMAGE;
+  const thumb = thumbnailUrl || ogCardUrlForPath(pagePath);
 
   const graph: Record<string, unknown>[] = [
     buildBreadcrumbNode([
@@ -1270,6 +1577,7 @@ export function buildEpisodeDossierGraph({
       { name: "Documentary Episodes", path: "/episodes/" },
       { name: `${episodeId}: ${title}`, path: pagePath },
     ]),
+    ...(includeTrailerVideo ? [buildOfficialTrailerVideoNode()] : []),
     {
       "@type": "TVEpisode",
       "@id": `${pageUrl}#episode`,
@@ -1289,7 +1597,9 @@ export function buildEpisodeDossierGraph({
         partOfSeries: { "@id": `${SITE_URL}/#series` },
       },
       partOfSeries: { "@id": `${SITE_URL}/#series` },
-      trailer: buildOfficialTrailerVideoNode(),
+      ...(includeTrailerVideo
+        ? { trailer: { "@id": `${SITE_URL}/#official-channel-trailer` } }
+        : {}),
       creator: { "@id": `${SITE_URL}/#organization` },
       productionCompany: { "@id": `${PDM_URL}/#organization` },
       ...(aboutArtifactPaths.length > 0
@@ -1314,6 +1624,7 @@ export function buildEpisodeDossierGraph({
       dateModified: asOfDate,
       author: { "@id": `${SITE_URL}/#organization` },
       publisher: { "@id": `${SITE_URL}/#organization` },
+      isPartOf: { "@id": `${SITE_URL}/#website` },
       about: { "@id": `${pageUrl}#episode` },
       mainEntityOfPage: pageUrl,
       ...(chapters.length > 0
