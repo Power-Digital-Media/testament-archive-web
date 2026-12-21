@@ -479,11 +479,12 @@ export const handler = async (event) => {
     .toLocaleDateString("en-US", { month: "long", day: "numeric", year: "numeric" })
     .toUpperCase();
   const charterDisplayName = creditName && creditName.toLowerCase() !== "anonymous" ? creditName : fullName;
-  const charterUrl = tierInfo.charterEdition
-    ? `https://testamentarchive.org/patron-charter/?name=${encodeURIComponent(charterDisplayName)}&edition=${encodeURIComponent(
+  const charterQuery = tierInfo.charterEdition
+    ? `name=${encodeURIComponent(charterDisplayName)}&edition=${encodeURIComponent(
         tierInfo.charterEdition
       )}&id=${encodeURIComponent(`${tierInfo.charterPrefix}-${shortRef}`)}&date=${encodeURIComponent(dateLabel)}`
     : "";
+  const charterUrl = charterQuery ? `https://testamentarchive.org/patron-charter/?${charterQuery}` : "";
 
   if (buyerEmail) {
     const targetGroups = alreadySentEp01Guide
@@ -502,7 +503,7 @@ export const handler = async (event) => {
         firstName,
         lastName,
         tags: tierInfo.tpTags,
-        ...(charterUrl ? { customFields: { TA_CHARTER_URL: charterUrl } } : {}),
+        ...(charterQuery ? { customFields: { TA_CHARTER_URL: charterQuery } } : {}),
         notes: `${tierInfo.tierLabel} ($${amountUsd.toFixed(2)}) | Credit: ${creditName}${charterUrl ? ` | Charter: ${charterUrl}` : ""}`,
       });
     }
