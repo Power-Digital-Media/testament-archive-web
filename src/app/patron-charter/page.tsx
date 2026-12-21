@@ -267,27 +267,33 @@ function CharterRenderer() {
               </div>
 
               <div className="flex flex-col items-center justify-center">
-                <svg width="82" height="82" viewBox="0 0 120 120" xmlns="http://www.w3.org/2000/svg">
-                  <defs>
-                    <radialGradient id="webGoldGrad" cx="38%" cy="32%" r="68%">
-                      <stop offset="0%" stopColor="#F6DC9F" />
-                      <stop offset="52%" stopColor={primaryMetal} />
-                      <stop offset="100%" stopColor={deepMetal} />
-                    </radialGradient>
-                  </defs>
-                  <circle cx="60" cy="60" r="54" fill="url(#webGoldGrad)" stroke={deepMetal} strokeWidth="1.5" />
-                  <circle cx="60" cy="60" r="48" fill="none" stroke="#FAF3E3" strokeWidth="1" strokeDasharray="2.5 2" />
-                  <circle cx="60" cy="60" r="38" fill="#0A0E16" stroke={brightMetal} strokeWidth="1.2" />
-                  <text x="60" y="53" textAnchor="middle" fill={brightMetal} fontFamily="Cinzel, Georgia, serif" fontSize="13" fontWeight="700" letterSpacing="1.5">
-                    TA
-                  </text>
-                  <text x="60" y="65" textAnchor="middle" fill="#EAE2D0" fontFamily="monospace" fontSize="5.6" fontWeight="700" letterSpacing="1.1">
-                    VERIFIED
-                  </text>
-                  <text x="60" y="74" textAnchor="middle" fill={brightMetal} fontFamily="monospace" fontSize="5.4" letterSpacing="1">
-                    MMXXVI
-                  </text>
-                </svg>
+                <div
+                  className="flex items-center justify-center rounded-full"
+                  style={{
+                    width: 94,
+                    height: 94,
+                    padding: 5,
+                    background: `radial-gradient(circle at 35% 30%, #F6DC9F 0%, ${primaryMetal} 55%, ${deepMetal} 100%)`,
+                    border: `1.5px solid ${deepMetal}`,
+                    boxShadow: "0 4px 14px rgba(7,10,15,0.20)",
+                  }}
+                >
+                  <div
+                    className="flex h-full w-full items-center justify-center rounded-full"
+                    style={{ border: "1.2px dashed #FAF3E3", padding: 2.5 }}
+                  >
+                    <div
+                      className="flex h-full w-full items-center justify-center overflow-hidden rounded-full"
+                      style={{ background: "#090C13", border: `1.2px solid ${brightMetal}` }}
+                    >
+                      <img
+                        src="/brand/pauline-bust-seal-obsidian.png"
+                        alt="Season One Pauline Marble Bust Seal"
+                        style={{ width: "100%", height: "100%", objectFit: "cover", borderRadius: "50%" }}
+                      />
+                    </div>
+                  </div>
+                </div>
               </div>
 
               <div className="flex flex-col items-end text-right">
