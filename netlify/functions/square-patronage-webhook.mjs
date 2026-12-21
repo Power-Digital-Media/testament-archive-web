@@ -25,6 +25,7 @@ const TRANSPOND_GROUPS = {
   tier3Welcome: 204132,
   tier2Welcome: 204133,
   tier1Welcome: 204134,
+  monthly10Welcome: 204140,
 };
 
 function verifySquareSignature(rawBody, signatureHeader, signatureKey, notificationUrl) {
@@ -98,6 +99,8 @@ function classifyTestamentArchiveTier(amountUsd, itemName, noteText) {
       isTA,
       isMonthly: true,
       tierLabel: "Monthly Research Fellow ($25/mo)",
+      charterEdition: "gold_monthly_fellow",
+      charterPrefix: "TA-S01-FF",
       earlyAccess4k: true,
       creditRollEligible: true,
       capsuleTags: ["TA: Patron", "TA: Monthly Fellow ($25/mo)", "TA: Early-Access 4K", "TA: Credit Roll Pending"],
@@ -107,7 +110,7 @@ function classifyTestamentArchiveTier(amountUsd, itemName, noteText) {
         TRANSPOND_GROUPS.monthlyStudyGuides,
         TRANSPOND_GROUPS.tier3Welcome,
       ],
-      tpTags: ["ta-patron", "tier-monthly-fellow", "early-access-4k", "credit-roll-eligible"],
+      tpTags: ["ta-patron", "tier-monthly-fellow", "early-access-4k", "credit-roll-eligible", "charter-issued"],
     };
   }
   if (isMonthly) {
@@ -115,15 +118,17 @@ function classifyTestamentArchiveTier(amountUsd, itemName, noteText) {
       isTA,
       isMonthly: true,
       tierLabel: "Monthly Study Guide Patron ($10/mo)",
+      charterEdition: "bronze_monthly_reader",
+      charterPrefix: "TA-S01-MF",
       earlyAccess4k: false,
       creditRollEligible: false,
       capsuleTags: ["TA: Patron", "TA: Monthly Study Guide ($10/mo)"],
       tpGroups: [
         TRANSPOND_GROUPS.allPatrons,
         TRANSPOND_GROUPS.monthlyStudyGuides,
-        TRANSPOND_GROUPS.tier1Welcome,
+        TRANSPOND_GROUPS.monthly10Welcome,
       ],
-      tpTags: ["ta-patron", "tier-monthly-study-guide"],
+      tpTags: ["ta-patron", "tier-monthly-study-guide", "charter-issued"],
     };
   }
   if (combined.includes("archivist") || amountUsd >= 50) {
@@ -131,11 +136,13 @@ function classifyTestamentArchiveTier(amountUsd, itemName, noteText) {
       isTA,
       isMonthly: false,
       tierLabel: "Founding Archivist ($50+)",
+      charterEdition: "gold_archivist",
+      charterPrefix: "TA-S01-FA",
       earlyAccess4k: true,
       creditRollEligible: true,
       capsuleTags: ["TA: Patron", "TA: Founding Archivist ($50+)", "TA: Early-Access 4K", "TA: Credit Roll Pending"],
       tpGroups: [TRANSPOND_GROUPS.allPatrons, TRANSPOND_GROUPS.earlyAccess4k, TRANSPOND_GROUPS.tier3Welcome],
-      tpTags: ["ta-patron", "tier-founding-archivist", "early-access-4k", "credit-roll-eligible"],
+      tpTags: ["ta-patron", "tier-founding-archivist", "early-access-4k", "credit-roll-eligible", "charter-issued"],
     };
   }
   if (combined.includes("fellow") || amountUsd >= 25) {
@@ -143,6 +150,8 @@ function classifyTestamentArchiveTier(amountUsd, itemName, noteText) {
       isTA,
       isMonthly: false,
       tierLabel: "Research Fellow ($25+)",
+      charterEdition: null,
+      charterPrefix: null,
       earlyAccess4k: true,
       creditRollEligible: false,
       capsuleTags: ["TA: Patron", "TA: Research Fellow ($25+)", "TA: Early-Access 4K"],
@@ -154,6 +163,8 @@ function classifyTestamentArchiveTier(amountUsd, itemName, noteText) {
     isTA,
     isMonthly: false,
     tierLabel: amountUsd >= 10 ? "Archive Reader ($10+)" : "Custom Production Support",
+    charterEdition: null,
+    charterPrefix: null,
     earlyAccess4k: false,
     creditRollEligible: false,
     capsuleTags: ["TA: Patron", "TA: Archive Reader ($10+)"],
@@ -463,13 +474,25 @@ export const handler = async (event) => {
   });
 
   // 4. Push Subscriber into Isolated Transpond Lists (skipping Welcome Trigger Group on Month 2+ renewals!)
+  const shortRef = payment.id.replace(/[^A-Za-z0-9]/g, "").slice(0, 6).toUpperCase();
+  const dateLabel = new Date(payment.created_at || Date.now())
+    .toLocaleDateString("en-US", { month: "long", day: "numeric", year: "numeric" })
+    .toUpperCase();
+  const charterDisplayName = creditName && creditName.toLowerCase() !== "anonymous" ? creditName : fullName;
+  const charterUrl = tierInfo.charterEdition
+    ? `https://testamentarchive.org/patron-charter/?name=${encodeURIComponent(charterDisplayName)}&edition=${encodeURIComponent(
+        tierInfo.charterEdition
+      )}&id=${encodeURIComponent(`${tierInfo.charterPrefix}-${shortRef}`)}&date=${encodeURIComponent(dateLabel)}`
+    : "";
+
   if (buyerEmail) {
     const targetGroups = alreadySentEp01Guide
       ? tierInfo.tpGroups.filter(
           (g) =>
             g !== TRANSPOND_GROUPS.tier1Welcome &&
             g !== TRANSPOND_GROUPS.tier2Welcome &&
-            g !== TRANSPOND_GROUPS.tier3Welcome
+            g !== TRANSPOND_GROUPS.tier3Welcome &&
+            g !== TRANSPOND_GROUPS.monthly10Welcome
         )
       : tierInfo.tpGroups;
 
@@ -479,7 +502,8 @@ export const handler = async (event) => {
         firstName,
         lastName,
         tags: tierInfo.tpTags,
-        notes: `${tierInfo.tierLabel} ($${amountUsd.toFixed(2)}) | Credit: ${creditName}`,
+        ...(charterUrl ? { customFields: { TA_CHARTER_URL: charterUrl } } : {}),
+        notes: `${tierInfo.tierLabel} ($${amountUsd.toFixed(2)}) | Credit: ${creditName}${charterUrl ? ` | Charter: ${charterUrl}` : ""}`,
       });
     }
   }

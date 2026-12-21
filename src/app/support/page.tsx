@@ -84,6 +84,7 @@ const PATRON_TIERS = [
     featured: true,
     perks: [
       "Permanent recognition by name on the Founding Archive Patrons Roll in Episode 01’s 4K end credits (or Anonymous if preferred)",
+      "Personalized Printable Charter of Founding Patronage PDF (sealed & numbered US-Letter archival certificate)",
       "Printable 6-Page Episode 01 Companion Study Guide PDF + Early-Access 4K Screening Link",
       "Listed on the permanent Founding Patrons Ledger on testamentarchive.org/support/ & directly advances the Prof. N. T. Wright Honorarium Goal",
     ],
@@ -101,6 +102,7 @@ const MONTHLY_TIERS = [
     featured: false,
     perks: [
       "Automatically receive a brand-new Printable Companion Study Guide PDF with every upcoming episode (S01E01, S01E02: Damascus & Arabia, and beyond)",
+      "Personalized Printable Certificate of Open-Access Fellowship PDF recognizing your monthly patronage",
       "Designed for personal Bible study, pastors, Sunday School classes, and small groups",
       "Predictable monthly funding that keeps every documentary 100% free of paywalls",
     ],
@@ -115,6 +117,7 @@ const MONTHLY_TIERS = [
     featured: true,
     perks: [
       "Every new Printable Episode Companion Study Guide PDF delivered automatically as episodes release",
+      "Personalized Printable Charter of Season 01 Fellowship PDF (gold-bordered archival certificate)",
       "Early-Access Private 4K Screening Links for every Season 01 episode before YouTube launch",
       "Permanent Season 01 Founding Patron recognition in episode 4K end credits (or Anonymous)",
     ],
