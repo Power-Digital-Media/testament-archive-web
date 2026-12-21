@@ -198,7 +198,7 @@ function CharterRenderer() {
               </div>
             </div>
 
-            <div className="flex max-w-[800px] flex-col items-center" style={{ margin: "-8px 0 4px 0" }}>
+            <div className="flex max-w-[800px] flex-col items-center">
               <div style={{ fontSize: "12.6pt", fontStyle: "italic", color: "#3D3529", marginBottom: 5 }}>
                 Be it permanently recorded in the archival patron ledger that
               </div>
@@ -206,7 +206,7 @@ function CharterRenderer() {
                 style={{
                   position: "relative",
                   padding: "3px 46px 10px 46px",
-                  marginBottom: 16,
+                  marginBottom: 15,
                   borderBottom: `1.5px solid ${primaryMetal}`,
                 }}
               >
@@ -235,8 +235,7 @@ function CharterRenderer() {
               <div
                 style={{
                   display: "inline-block",
-                  marginTop: 4,
-                  marginBottom: 22,
+                  marginTop: 3,
                   padding: "4px 18px",
                   background: "#0A0E16",
                   color: brightMetal,
@@ -250,7 +249,10 @@ function CharterRenderer() {
               >
                 {tierRubric}
               </div>
-              <p style={{ fontSize: "12.2pt", lineHeight: 1.48, color: "#26211A", maxWidth: "765px" }}>
+            </div>
+
+            <div className="flex max-w-[775px] flex-col items-center">
+              <p style={{ fontSize: "12.2pt", lineHeight: 1.5, color: "#26211A", maxWidth: "765px" }}>
                 {citationNode}
               </p>
             </div>
