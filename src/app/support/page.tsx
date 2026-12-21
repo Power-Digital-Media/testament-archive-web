@@ -12,6 +12,7 @@ import {
   ShieldCheck,
 } from "lucide-react";
 import {
+  FOUNDING_PATRONS_ROLL,
   PATRONAGE_CAMPAIGN,
   PATRONAGE_SQUARE_LINKS,
   resolveSquareTierHref,
@@ -260,7 +261,11 @@ export default function SupportPage() {
                     </span>
                   </div>
                   <span className="font-mono text-xs text-bronze uppercase">
-                    {PATRONAGE_CAMPAIGN.patronCount} Patrons · Updated {PATRONAGE_CAMPAIGN.lastUpdated}
+                    {PATRONAGE_CAMPAIGN.patronCount}{" "}
+                    {PATRONAGE_CAMPAIGN.patronCount === 1
+                      ? "Founding Patron"
+                      : "Founding Patrons"}{" "}
+                    · Updated {PATRONAGE_CAMPAIGN.lastUpdated}
                   </span>
                 </div>
                 <div className="mt-3 h-3 w-full overflow-hidden border border-bronze/30 bg-bathymetry">
@@ -469,6 +474,48 @@ export default function SupportPage() {
               );
             })}
           </div>
+
+          {/* PERMANENT FOUNDING ARCHIVE PATRONS LEDGER */}
+          {FOUNDING_PATRONS_ROLL.length > 0 && (
+            <div
+              id="founding-patrons-roll"
+              className="mt-10 scroll-mt-24 border-2 border-gold/55 bg-obsidian/90 p-7 sm:p-9"
+            >
+              <div className="flex flex-col justify-between gap-3 border-b border-bronze/25 pb-5 sm:flex-row sm:items-end">
+                <div>
+                  <span className="font-mono text-xs tracking-[0.2em] text-gold uppercase">
+                    Permanent Archival Honor Roll · Episode 01 (“Before Paul”)
+                  </span>
+                  <h3 className="mt-1.5 font-serif text-2xl font-semibold text-parchment sm:text-3xl">
+                    Founding Archive Patrons Ledger
+                  </h3>
+                </div>
+                <span className="font-mono text-xs tracking-wider text-bronze uppercase">
+                  Inscribed in Digital Archive &amp; 4K Broadcast End Credits
+                </span>
+              </div>
+
+              <div className="mt-6 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+                {FOUNDING_PATRONS_ROLL.map((patron) => (
+                  <div
+                    key={patron.creditName}
+                    className="border border-gold/40 bg-bathymetry p-5"
+                  >
+                    <span className="font-mono text-[10px] tracking-[0.18em] text-gold uppercase">
+                      {patron.tierBadge}
+                    </span>
+                    <div className="mt-2 font-serif text-2xl font-semibold text-parchment">
+                      {patron.creditName}
+                    </div>
+                    <div className="mt-2 flex items-center justify-between border-t border-bronze/20 pt-2.5 font-mono text-[11px] text-parchment-muted">
+                      <span>{patron.episode}</span>
+                      <span className="text-bronze">{patron.inscribedDate}</span>
+                    </div>
+                  </div>
+                ))}
+              </div>
+            </div>
+          )}
 
           {/* MONTHLY SUBSCRIPTION PATRONS */}
           <div id="monthly-patrons" className="mt-12 scroll-mt-24 border-t border-bronze/25 pt-10">

@@ -7,12 +7,28 @@ export const PATRONAGE_CAMPAIGN = {
   title: "Episode 01 Scholar Honorarium Goal — Prof. N. T. Wright",
   subtitle:
     "Prof. Jodi Magness (UNC-Chapel Hill) has already filmed her Episode 01 segments. Help us reach $650 (£500 GBP) to cover Prof. N. T. Wright’s academic honorarium and book his Episode 01 interview.",
-  raisedUsd: 0,
+  raisedUsd: 50,
   goalUsd: 650,
-  patronCount: 0,
+  patronCount: 1,
   lastUpdated: "December 21, 2026",
   contributionsEmail: "contributions@testamentarchive.org",
 } as const;
+
+export interface FoundingPatronInscription {
+  creditName: string;
+  tierBadge: string;
+  episode: string;
+  inscribedDate: string;
+}
+
+export const FOUNDING_PATRONS_ROLL: readonly FoundingPatronInscription[] = [
+  {
+    creditName: "The Newtons",
+    tierBadge: "Founding Archivist",
+    episode: "Episode 01 — “Before Paul”",
+    inscribedDate: "December 2026",
+  },
+];
 
 export const PATRONAGE_SQUARE_LINKS = {
   // One-time support links (Power Digital Media LLC — MLGAF5PWQGAPM)
