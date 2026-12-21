@@ -1,6 +1,6 @@
 "use client";
 
-import React, { Suspense } from "react";
+import React, { Suspense, useEffect, useRef, useState } from "react";
 import { useSearchParams } from "next/navigation";
 import Link from "next/link";
 import { ArrowLeft, Printer } from "lucide-react";
@@ -63,6 +63,19 @@ function CharterRenderer() {
   }
 
   const namePt = recipientName.length <= 18 ? "44pt" : recipientName.length <= 28 ? "36pt" : "29pt";
+  const wrapRef = useRef<HTMLDivElement | null>(null);
+  const [scale, setScale] = useState(1);
+
+  useEffect(() => {
+    const updateScale = () => {
+      if (!wrapRef.current) return;
+      const avail = wrapRef.current.clientWidth;
+      setScale(avail < 1056 ? Math.max(0.32, avail / 1056) : 1);
+    };
+    updateScale();
+    window.addEventListener("resize", updateScale);
+    return () => window.removeEventListener("resize", updateScale);
+  }, []);
 
   return (
     <div className="min-h-screen bg-[#070A0F] py-10 px-4 print:p-0 print:min-h-0">
@@ -75,7 +88,8 @@ function CharterRenderer() {
           @page { size: letter landscape; margin: 0; }
           header, footer, nav, .no-print { display: none !important; }
           body { background: #070A0F !important; -webkit-print-color-adjust: exact !important; print-color-adjust: exact !important; }
-          .charter-print-shell { width: 11in !important; height: 8.5in !important; margin: 0 !important; box-shadow: none !important; }
+          .charter-scale-outer { height: auto !important; overflow: visible !important; }
+          .charter-print-shell { transform: none !important; width: 11in !important; height: 8.5in !important; margin: 0 !important; box-shadow: none !important; }
         }
       `}</style>
 
@@ -102,13 +116,19 @@ function CharterRenderer() {
         </div>
       </div>
 
-      <div className="overflow-x-auto">
+      <div
+        ref={wrapRef}
+        className="charter-scale-outer mx-auto max-w-[1056px] overflow-hidden"
+        style={{ height: `${Math.round(816 * scale)}px` }}
+      >
         <div
           className="charter-print-shell mx-auto flex shadow-2xl"
           style={{
             width: "1056px",
             height: "816px",
             padding: "29px",
+            transform: scale < 1 ? `scale(${scale})` : undefined,
+            transformOrigin: "top left",
             background: "radial-gradient(circle at 50% 45%, #0D131D 0%, #06080D 100%)",
             fontFamily: "'Cormorant Garamond', Georgia, serif",
           }}
@@ -119,7 +139,7 @@ function CharterRenderer() {
               background: "radial-gradient(ellipse at 50% 38%, #FBF8F1 0%, #F5EFE2 68%, #ECE3D0 100%)",
               border: `2px solid ${brightMetal}`,
               boxShadow: `inset 0 0 0 5px #F6F0E4, inset 0 0 0 6.5px ${primaryMetal}, inset 0 0 0 11px #F6F0E4, inset 0 0 0 12px rgba(184,134,45,0.42)`,
-              padding: "36px 58px 32px 58px",
+              padding: "31px 58px 32px 58px",
             }}
           >
             <div style={{ position: "absolute", top: 18, left: 18, width: 34, height: 34, borderTop: `2.5px solid ${deepMetal}`, borderLeft: `2.5px solid ${deepMetal}` }} />
@@ -178,15 +198,15 @@ function CharterRenderer() {
               </div>
             </div>
 
-            <div className="flex max-w-[800px] flex-col items-center">
-              <div style={{ fontSize: "12.6pt", fontStyle: "italic", color: "#3D3529", marginBottom: 6 }}>
+            <div className="flex max-w-[800px] flex-col items-center" style={{ margin: "-8px 0 4px 0" }}>
+              <div style={{ fontSize: "12.6pt", fontStyle: "italic", color: "#3D3529", marginBottom: 5 }}>
                 Be it permanently recorded in the archival patron ledger that
               </div>
               <div
                 style={{
                   position: "relative",
-                  padding: "4px 44px 10px 44px",
-                  marginBottom: 14,
+                  padding: "3px 46px 10px 46px",
+                  marginBottom: 16,
                   borderBottom: `1.5px solid ${primaryMetal}`,
                 }}
               >
@@ -201,12 +221,23 @@ function CharterRenderer() {
                 >
                   {recipientName}
                 </div>
+                <div
+                  style={{
+                    position: "absolute",
+                    left: "24%",
+                    right: "24%",
+                    bottom: "-5px",
+                    height: "1px",
+                    background: primaryMetal,
+                  }}
+                />
               </div>
               <div
                 style={{
                   display: "inline-block",
-                  marginBottom: 9,
-                  padding: "3.5px 16px",
+                  marginTop: 4,
+                  marginBottom: 22,
+                  padding: "4px 18px",
                   background: "#0A0E16",
                   color: brightMetal,
                   border: `1px solid ${primaryMetal}`,
