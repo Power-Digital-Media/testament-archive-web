@@ -115,6 +115,11 @@ export function SiteFooter() {
                 </Link>
               </li>
               <li>
+                <Link href="/support/" className="text-gold hover:underline">
+                  Support &amp; Episode Underwriting
+                </Link>
+              </li>
+              <li>
                 <Link href="/contact/" className="hover:text-parchment">
                   Production Masthead &amp; Contact
                 </Link>

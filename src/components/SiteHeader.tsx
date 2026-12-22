@@ -3,7 +3,7 @@
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useState } from "react";
-import { Menu, X, ShieldCheck, Search } from "lucide-react";
+import { Menu, X, ShieldCheck, Search, HeartHandshake } from "lucide-react";
 import { cn } from "@/lib/utils";
 
 const NAV_ITEMS = [
@@ -89,6 +89,13 @@ export function SiteHeader() {
             <ShieldCheck className="h-3.5 w-3.5" />
             Charter
           </Link>
+          <Link
+            href="/support/"
+            className="ml-1.5 inline-flex shrink-0 items-center gap-1 whitespace-nowrap border border-gold/80 bg-gold/15 px-2.5 py-1.5 font-mono text-[10.5px] font-semibold tracking-wider text-gold uppercase transition-colors hover:border-gold hover:bg-gold/25"
+          >
+            <HeartHandshake className="h-3.5 w-3.5" />
+            Support
+          </Link>
         </nav>
 
         <button
@@ -136,6 +143,14 @@ export function SiteHeader() {
               >
                 <ShieldCheck className="h-3.5 w-3.5" />
                 Editorial Charter
+              </Link>
+              <Link
+                href="/support/"
+                onClick={() => setMobileOpen(false)}
+                className="inline-flex items-center gap-1.5 border border-gold bg-gold/15 px-3.5 py-2 font-mono text-xs font-semibold text-gold uppercase"
+              >
+                <HeartHandshake className="h-3.5 w-3.5" />
+                Support &amp; Underwriting
               </Link>
               <Link
                 href="/contact/"

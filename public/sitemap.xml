@@ -204,6 +204,12 @@
     </video:video>
   </url>
   <url>
+    <loc>https://testamentarchive.org/support/</loc>
+    <lastmod>2026-12-11</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.85</priority>
+  </url>
+  <url>
     <loc>https://testamentarchive.org/contact/</loc>
     <lastmod>2026-12-09</lastmod>
     <changefreq>monthly</changefreq>
