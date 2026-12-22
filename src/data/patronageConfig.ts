@@ -3,7 +3,17 @@
  * for The Testament Archive (Produced by Power Digital Media LLC, Jackson, MS — Merchant MLGAF5PWQGAPM).
  */
 
-export const PATRONAGE_CAMPAIGN = {
+export interface PatronageCampaignConfig {
+  title: string;
+  subtitle: string;
+  raisedUsd: number;
+  goalUsd: number;
+  patronCount: number;
+  lastUpdated: string;
+  contributionsEmail: string;
+}
+
+export const PATRONAGE_CAMPAIGN: PatronageCampaignConfig = {
   title: "Episode 01 Scholar Honorarium Goal — Prof. N. T. Wright",
   subtitle:
     "Prof. Jodi Magness (UNC-Chapel Hill) has already filmed her Episode 01 segments. Help us reach $650 (£500 GBP) to cover Prof. N. T. Wright’s academic honorarium and book his Episode 01 interview.",
@@ -12,7 +22,7 @@ export const PATRONAGE_CAMPAIGN = {
   patronCount: 2,
   lastUpdated: "December 22, 2026",
   contributionsEmail: "contributions@testamentarchive.org",
-} as const;
+};
 
 export interface FoundingPatronInscription {
   creditName: string;
