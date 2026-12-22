@@ -91,22 +91,31 @@ export function SiteHeader() {
           </Link>
           <Link
             href="/support/"
-            className="ml-1.5 inline-flex shrink-0 items-center gap-1 whitespace-nowrap border border-gold/80 bg-gold/15 px-2.5 py-1.5 font-mono text-[10.5px] font-semibold tracking-wider text-gold uppercase transition-colors hover:border-gold hover:bg-gold/25"
+            className="ml-1.5 inline-flex shrink-0 items-center gap-1.5 whitespace-nowrap border border-gold bg-gold px-3 py-1.5 font-mono text-[10.5px] font-bold tracking-wider text-obsidian uppercase transition-opacity hover:opacity-90"
           >
             <HeartHandshake className="h-3.5 w-3.5" />
             Support
           </Link>
         </nav>
 
-        <button
-          type="button"
-          onClick={() => setMobileOpen((prev) => !prev)}
-          className="inline-flex shrink-0 items-center justify-center border border-bronze/30 p-2 text-parchment xl:hidden"
-          aria-label="Toggle navigation menu"
-          aria-expanded={mobileOpen}
-        >
-          {mobileOpen ? <X className="h-5 w-5" /> : <Menu className="h-5 w-5" />}
-        </button>
+        <div className="flex items-center gap-2 xl:hidden">
+          <Link
+            href="/support/"
+            className="inline-flex shrink-0 items-center gap-1 whitespace-nowrap border border-gold bg-gold px-2.5 py-1.5 font-mono text-[10.5px] font-bold tracking-wider text-obsidian uppercase transition-opacity hover:opacity-90"
+          >
+            <HeartHandshake className="h-3.5 w-3.5" />
+            Support
+          </Link>
+          <button
+            type="button"
+            onClick={() => setMobileOpen((prev) => !prev)}
+            className="inline-flex shrink-0 items-center justify-center border border-bronze/30 p-2 text-parchment"
+            aria-label="Toggle navigation menu"
+            aria-expanded={mobileOpen}
+          >
+            {mobileOpen ? <X className="h-5 w-5" /> : <Menu className="h-5 w-5" />}
+          </button>
+        </div>
       </div>
 
       {mobileOpen && (
